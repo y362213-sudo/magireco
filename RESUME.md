@@ -52,3 +52,11 @@ print(len(miss), miss)"
 2. `python3 tools/aggregate.py digest` → 每個條目一份事實彙整 `/home/user/work/facts/<id>.md`
 3. 依 `SPEC_CHAR.md`、`SPEC_ENTITY.md`、`SPEC_ARTICLE.md`、`SPEC_TIMELINE.md`、`SPEC_POWER.md` 撰寫內容到 `site/content/`
 4. `python3 site/build.py` 建置網站到 `site/dist/`
+
+## 目前進度
+
+已完成 87/186 塊閱讀筆記。尚缺 99 塊：
+
+```
+c080 c083 c085 c086 c088 c090 c091 c092 c093 c094 c095 c096 c098 c100 c101 c102 c103 c104 c105 c106 c107 c108 c109 c110 c111 c112 c113 c114 c115 c116 c117 c118 c119 c120 c121 c122 c123 c124 c125 c126 c127 c128 c129 c130 c131 c132 c133 c134 c135 c136 c137 c138 c139 c140 c141 c142 c143 c144 c145 c146 c147 c148 c149 c150 c151 c152 c153 c154 c155 c156 c157 c158 c159 c160 c161 c162 c163 c164 c165 c166 c167 c168 c169 c170 c171 c172 c173 c174 c175 c176 c177 c178 c179 c180 c181 c182 c183 c184 c185
+```
