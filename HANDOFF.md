@@ -36,15 +36,15 @@
 |---|---|
 | 解壓與抽取劇本 | ✅ 完成。`corpus/`（約 912 萬字，已去重） |
 | 切塊 | ✅ 186 塊（c000–c185，每塊約 5.5 萬字） |
-| 第一輪閱讀筆記 | ⏳ **107/186 完成**。缺 c107–c185（其餘活動劇情、鏡界、登入劇情）。最新清單見 `RESUME.md` 末尾 |
+| 第一輪閱讀筆記 | ✅ **186/186 完成**（2026-11-06）。合計約 6.3 萬條事實、1.38 萬筆實體條目。`tools/check_notes.py` 全數通過 |
 | 角色登錄表 | ✅ `work/char_registry.json`（223 張卡 → 174 頁，49 張併入本體） |
 | 網站前端與建置腳本 | ✅ 骨架完成，在 `site-wiki` 分支的 `site/` |
 | 寫作規格 | ✅ `work/STYLE.md`、`work/SPEC_*.md` |
-| 條目歸併、事實彙整 | ⬜ 未開始（要等筆記到齊，或先用現有的做初版） |
+| 條目歸併、事實彙整 | ⬜ 未開始（筆記已到齊，可以開始） |
 | 撰寫角色頁、條目、專題、時間線 | ⬜ 未開始 |
 | 查核、建置、發布 | ⬜ 未開始 |
 
-**待使用者決定的事**：剩下 79 塊要怎麼跑。上一次一口氣跑約 100 塊就撞到帳號的 5 小時用量上限。使用者目前的做法是**每次指定要跑幾塊**（例如「再跑 20 塊」）。照使用者說的數量，從缺塊清單最前面開始跑。
+**下一步**：閱讀筆記已全部到齊，接著做 6.2 條目歸併。補跑紀錄：c107–c185 共 79 塊分 8 批跑完（每批 10 塊：5 條工作流、每條 2 塊，約 20 分鐘一批）。一個 5 小時用量窗口大約能跑 35–40 塊；撞到上限時，有些代理其實已寫完筆記才失敗，所以重跑前先用 `check_notes.py` 確認哪些真的缺。
 
 ---
 
@@ -88,7 +88,7 @@ main 的 RAR → unar 解壓（p7zip 16 不支援這個 RAR5，要用 unar）→
 ```
 
 ### 閱讀筆記格式（見 `work/READER_SPEC.md`）
-每塊一份 JSON：`units`（單元摘要、劇中時間、正史性質、揭露的設定）、`entities`（每個實體的事實，含分類、出處場景編號、日文引文、可信度）、`relations`、`timeline`、`mechanics`（世界規則）、`feats`（戰力表現）、`potential`（未現型態的線索）、`terms`（術語譯名）。每塊約 300–500 條事實，目前 107 塊合計約 3.7 萬條。
+每塊一份 JSON：`units`（單元摘要、劇中時間、正史性質、揭露的設定）、`entities`（每個實體的事實，含分類、出處場景編號、日文引文、可信度）、`relations`、`timeline`、`mechanics`（世界規則）、`feats`（戰力表現）、`potential`（未現型態的線索）、`terms`（術語譯名）。每塊約 300–500 條事實，186 塊合計約 6.3 萬條。
 - 角色 key：`c` + 角色 id（`c1001`）。換裝變體歸本體；特殊型態（謠鶴乃、聖阿莉娜、究極小圓等）用自己的 id。
 - 其他實體 key：`x:` + 日文正式名。
 
@@ -130,13 +130,13 @@ main 的 RAR → unar 解壓（p7zip 16 不支援這個 RAR5，要用 unar）→
 
 ## 6. 接下來要做的事（依序）
 
-### 6.1 補完閱讀筆記
+### 6.1 補完閱讀筆記（✅ 已完成；以下留作日後重跑或定向補讀的參考）
 照使用者指定的數量，從 `RESUME.md` 缺塊清單最前面開始。用 `tools/read_lane_workflow.js` 這個 Workflow 腳本，`args: {"chunks": [...]}`。**每條工作流同時只跑 2 個代理**（機器 4 核心，上限是 CPU 數減 2），所以要平行多開幾條，例如 20 塊就開 10 條、每條 2 塊。每塊約 12–20 分鐘。
 - 介面顯示「已停滯」通常是誤報：代理人讀完原文後，要花好幾分鐘一次寫出約 15 萬字元的筆記，這段期間沒有任何紀錄。
 - 要取消排隊中的代理、但讓正在跑的做完：把 `work/READER_SPEC.md` 換成「取消通知」（剛開始、還沒讀分塊的直接回 CANCELLED；已在寫筆記的照完整規格做完）。事後務必換回完整規格。
-- 跑完先用 `RESUME.md` 裡的檢查程式確認，再推到 `data` 分支（或開 `tools/autobackup.sh`，每 10 分鐘自動推一次）。
+- 跑完先用 `python3 tools/check_notes.py` 確認（會列出缺的、JSON 不合法的，以及事實數或檔案大小過少的「薄筆記」），再推到 `data` 分支（或開 `tools/autobackup.sh`，每 10 分鐘自動推一次）。
 
-### 6.2 條目歸併（筆記到齊後；也可以先用現有 107 塊做初版）
+### 6.2 條目歸併（筆記已到齊，可以開始）
 1. `python3 tools/aggregate.py keys`、`python3 tools/automap.py`
 2. 依 `work/SPEC_REGISTRY.md`，把 `keys.tsv` 裡的 x: key 按種類或頻率分批（每批約 500 個）交給歸併代理人，合併成 `work/agg/keymap.json`（原始 key → 標準 id）和 `work/agg/entities_draft.json`。
 3. 把 `char_registry.json`（角色）和非角色條目合成 `site/content/entities.json`：每筆 `id, kind, group, name, jp, aliases, short, color, order, keys`。`kind` 用 `character`、`npc`、`witch`、`familiar`、`uwasa`、`doppel`、`organization`、`place`、`concept`、`ability`、`item`、`event`、`term`。page:false 的變體 id（如 c1101）放進本體的 `keys`，讓連結能解析到本體。

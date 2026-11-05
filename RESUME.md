@@ -21,7 +21,7 @@
 
 ## 從頭還原工作環境
 ```bash
-git clone https://github.com/Liu12God/magireco && cd magireco
+git clone https://github.com/y362213-sudo/magireco && cd magireco
 git fetch origin data site-wiki
 git worktree add ../data-wt origin/data
 mkdir -p /home/user/corpus_dd /home/user/notes /home/user/chunks /home/user/work /home/user/tools
@@ -34,7 +34,7 @@ pip install opencc markdown
 ```
 
 ## 補跑缺少的閱讀筆記
-找出 `notes/` 裡缺的或 JSON 不合法的分塊：
+找出 `notes/` 裡缺的或 JSON 不合法的分塊（也可以直接跑 `python3 tools/check_notes.py`，它還會標出事實數過少的筆記）：
 ```bash
 python3 -c "
 import json,os
@@ -57,8 +57,6 @@ print(len(miss), miss)"
 
 ## 目前進度
 
-已完成 107/186 塊閱讀筆記。尚缺 79 塊：
+已完成 **186/186** 塊閱讀筆記（2026-11-06），合計約 6.3 萬條事實。`python3 tools/check_notes.py` 全數通過（沒有缺塊、不合法或過薄的筆記）。
 
-```
-c107 c108 c109 c110 c111 c112 c113 c114 c115 c116 c117 c118 c119 c120 c121 c122 c123 c124 c125 c126 c127 c128 c129 c130 c131 c132 c133 c134 c135 c136 c137 c138 c139 c140 c141 c142 c143 c144 c145 c146 c147 c148 c149 c150 c151 c152 c153 c154 c155 c156 c157 c158 c159 c160 c161 c162 c163 c164 c165 c166 c167 c168 c169 c170 c171 c172 c173 c174 c175 c176 c177 c178 c179 c180 c181 c182 c183 c184 c185
-```
+下一步是「之後的階段」第 1 步：條目歸併。
