@@ -1,0 +1,181 @@
+# 魔紀考據錄：工作交接文件
+
+> 給接手的 Claude 工作階段：這份文件記錄使用者的完整需求、目前做到哪裡、所有設計決定，以及接下來每一步怎麼做。**先整份讀完再動手**，使用者不需要再重新說明。操作細節（還原環境、補跑筆記）見同分支的 `RESUME.md`。
+
+---
+
+## 1. 使用者的需求（原話整理）
+
+使用者要做一個**面向考據粉絲的魔法紀錄（マギアレコード）網站**，素材是 `main` 分支上傳的「魔紀七年遊戲文本」RAR 分卷（遊戲七年份的劇本 JSON）。要求：
+
+- **首要考慮交互順暢度**：不只是實際反應時間，而是「方便操作」這個意義上的順暢。
+- 網站內容包含：
+  - **世界觀**
+  - **時間線**：世界觀每個時間點發生什麼事件
+  - **所有能力體系**和**特殊變種**
+  - **每個角色的百科頁**，細到「跟誰有聯繫」「任何文本提過的設定」
+  - **所有角色的固有魔法**
+  - **理論上誰最強**
+  - **劇情未出現但可能在特定情況下出現的型態、能力**
+- 《魔法少女小圓》本篇已經知道的東西**不用特地詳細**。
+- 文字書寫要**像一本面向民眾的《時間簡史》**。
+- 網站要有**簡繁切換**功能。
+- 這不是玩具，**會公開給大家實際體驗**。**額度消耗不是問題，請盡你所能**（工作階段開著 ultracode：多代理、徹底、要交叉查證）。
+
+之後對話中追加的共識：
+- 中間資料存到 `data` 分支，以後加新主題時不用重讀劇本（使用者同意）。
+- 以後可能加**方向完全不同的主題**，例如**角色之間的百合線**。計畫是做一輪「定向補讀」，**多個主題合併成一輪**（每輪 3–5 個性質相近的主題，例如情感互動、稱呼與暱稱、約定與承諾），再加上用程式統計同場次數、互稱方式、對話往來。使用者覺得合併做省時間，但**還沒正式下令開始**，也還沒給主題清單。百合線要用考據方式寫：分清「文本明說／強烈暗示／粉絲解讀」，每個判斷附原文出處。
+- 使用者有兩個 Claude 帳號，可能把倉庫轉移到另一個 GitHub 帳號再接著做（這份文件就是為此寫的）。
+- 使用者會用繁體或簡體中文發問；**用使用者當下使用的字體回答**。
+
+---
+
+## 2. 目前進度（寫這份文件時）
+
+| 階段 | 狀態 |
+|---|---|
+| 解壓與抽取劇本 | ✅ 完成。`corpus/`（約 912 萬字，已去重） |
+| 切塊 | ✅ 186 塊（c000–c185，每塊約 5.5 萬字） |
+| 第一輪閱讀筆記 | ⏳ **107/186 完成**。缺 c107–c185（其餘活動劇情、鏡界、登入劇情）。最新清單見 `RESUME.md` 末尾 |
+| 角色登錄表 | ✅ `work/char_registry.json`（223 張卡 → 174 頁，49 張併入本體） |
+| 網站前端與建置腳本 | ✅ 骨架完成，在 `site-wiki` 分支的 `site/` |
+| 寫作規格 | ✅ `work/STYLE.md`、`work/SPEC_*.md` |
+| 條目歸併、事實彙整 | ⬜ 未開始（要等筆記到齊，或先用現有的做初版） |
+| 撰寫角色頁、條目、專題、時間線 | ⬜ 未開始 |
+| 查核、建置、發布 | ⬜ 未開始 |
+
+**待使用者決定的事**：剩下 79 塊要怎麼跑。上一次一口氣跑約 100 塊就撞到帳號的 5 小時用量上限。使用者目前的做法是**每次指定要跑幾塊**（例如「再跑 20 塊」）。照使用者說的數量，從缺塊清單最前面開始跑。
+
+---
+
+## 3. 倉庫結構
+
+| 分支 | 內容 |
+|---|---|
+| `main` | 使用者上傳的 RAR 分卷，**不要動** |
+| `site-wiki` | 網站：`site/src/`（index.html 模板、style.css、app.js）、`site/build.py`、`site/content/`（內容原稿） |
+| `data` | 中間資料：`corpus/`、`notes/`、`tools/`、`work/`（規格、登錄表），以及 `RESUME.md`、本文件 |
+
+推送注意：這個倉庫是淺層 clone，預設只追蹤 `main`。新分支推送後要加 fetch refspec，不然 git 會誤報「沒有遠端分支」：
+```bash
+git config --add remote.origin.fetch '+refs/heads/site-wiki:refs/remotes/origin/site-wiki'
+git config --add remote.origin.fetch '+refs/heads/data:refs/remotes/origin/data'
+git fetch origin site-wiki data
+```
+`data` 分支用 git worktree 放在 `/home/user/data-wt`（`git worktree add /home/user/data-wt origin/data`，再 `git checkout -B data origin/data`）。
+
+---
+
+## 4. 資料管線
+
+```
+main 的 RAR → unar 解壓（p7zip 16 不支援這個 RAR5，要用 unar）→ 內層 zip → Scenarios_full/*/…/*.json
+  → tools/extract.py：抽出 textLeft/Right/Center、textAv*、narration、Fnarration、textSelect
+       說話者名稱按左/中/右位置延續（JSON 只在換人時寫名字）
+       [textRed:X] [textBlue:X] [textBlack:X] [textYellow:X] 要保留內文 X（早期版本誤刪過，已修正）
+       其他 [chara:…] [se:…] [wait:…] 標籤刪除，@ 是換行
+       同一說話者的連續台詞合併成一行
+  → tools/dedupe.py：重播活動的重複場景（整段 hash 相同）改成「與 XX 相同，略」→ /home/user/corpus_dd（= data 分支的 corpus/）
+  → tools/chunk.py：切成 186 塊 → /home/user/chunks/cNNN.txt（結果確定，id 穩定）
+  → 閱讀代理人（work/READER_SPEC.md）→ /home/user/notes/cNNN.json
+  → tools/aggregate.py keys → work/agg/keys.tsv
+  → tools/automap.py → 角色名誤寫成 x: key 的自動對回 c id
+  → 條目歸併代理人（work/SPEC_REGISTRY.md）→ keymap.json、entities_draft.json
+  → tools/aggregate.py digest → /home/user/work/facts/<id>.md（每個條目一份事實彙整）+ units.json、timeline_raw.jsonl、mechanics_raw.jsonl、terms.tsv、apps.json
+  → tools/stories.py → site/content/stories.json（617 個劇情單元的摘要索引）+ scene2story.json（場景編號→劇情頁）
+  → 寫手代理人 → site/content/pages/*.json、articles/*.json、timeline.json、magic.json、glossary.json
+  → site/build.py → site/dist/（hant + hans 兩套 JSON 資料分片 + index.html + standalone.html）
+```
+
+### 閱讀筆記格式（見 `work/READER_SPEC.md`）
+每塊一份 JSON：`units`（單元摘要、劇中時間、正史性質、揭露的設定）、`entities`（每個實體的事實，含分類、出處場景編號、日文引文、可信度）、`relations`、`timeline`、`mechanics`（世界規則）、`feats`（戰力表現）、`potential`（未現型態的線索）、`terms`（術語譯名）。每塊約 300–500 條事實，目前 107 塊合計約 3.7 萬條。
+- 角色 key：`c` + 角色 id（`c1001`）。換裝變體歸本體；特殊型態（謠鶴乃、聖阿莉娜、究極小圓等）用自己的 id。
+- 其他實體 key：`x:` + 日文正式名。
+
+### 角色登錄（`work/char_registry.json`）
+每筆：`id, page, base, name, jp, aliases, group, team, color, order`。分組 id：`mikazuki`、`magius`、`kamihama`、`futagi`、`tokime`、`othercity`、`mitakihara`、`spinoff`、`historia`、`special`、`scene0`、`collab`。重點判斷：
+- 二木市勢力是「Promised Blood（プロミストブラッド）」，原文沒有「Prominence」。
+- 新瑪吉斯（藍家姬奈為首）歸 `magius`。
+- 湯國市四人依她們潛入的勢力分組。
+- Puella Care（莉薇婭、月出里、夜鶴）歸 `othercity`。
+- 愛生眩改歸 `scene0`。
+- 注意：閱讀員把 Scene0 ver.、眼鏡焰等變體的事實多半記在**本體 id** 下。寫這些變體頁時，要從本體的事實彙整裡挑出對應來源（Scene0 的場景編號是 90xxxx），並 grep 原文補足。
+
+---
+
+## 5. 網站設計（`site-wiki` 分支）
+
+- **純前端、無框架**：vanilla JS 單頁應用。hash 路由只用 `#名稱` 形式，因為要能在 claude.ai Artifact 裡跑，只允許 `#` 加上 ASCII 字母、數字和連字號。
+  - `#c1001`：角色頁；`#c1001-wish`：角色頁某一節
+  - `#e-<slug>`：設定條目；`#a-<slug>`：專題文章；`#s-<storyid>`：劇情頁；`#era-<id>`：時間線時代；`#q-<詞>`：全文搜尋
+  - `#chars`、`#timeline`、`#world`、`#systems`、`#magic`、`#power`、`#potential`、`#stories`、`#glossary`、`#graph`、`#about`、`#more`
+- **「方便操作」的設計**：
+  - 搜尋面板：`/` 或 Ctrl/⌘K 開啟，可搜中文名、日文名（片假名和平假名互通）、別名；Tab 切換到全文搜尋。
+  - 連結懸停預覽卡（桌面）。
+  - 出處標記 ※ 點開會顯示劇情單元、場景和日文原文，並可跳到劇情頁。
+  - 角色頁：右側資訊欄與目錄跟著捲動並標示目前段落；手機改成頂部小節標籤列。另有關係卡片和關係網小圖、出場劇情清單、「在其他條目中被提及」反向連結、同組上一位／下一位。
+  - 時間線：可依事件性質篩選、依角色或關鍵字過濾、時代跳轉。
+  - 固有魔法：表格與手機卡片兩種版面，可分類篩選。
+  - 全站關係圖：canvas 力導向，可拖曳、縮放、聚焦。
+  - **簡繁切換**：資料在建置時用 OpenCC t2s 預先轉好兩套，切換不重新載入，並保留閱讀位置；日文欄位、日文引文不轉換。
+  - 返回上一頁時還原捲動位置；記住篩選和最近瀏覽；深淺色主題；手機底部分頁列。
+- **內容原稿格式**：Markdown，加兩種擴充語法：
+  - `[[c1002]]`、`[[c1002|八千代]]`、`[[x:ドッペル|魔女化身]]`：內部連結，建置時解析名稱、別名和 key。
+  - `{{src:單元 場景編號|日文引文}}`：出處標記，建置時從 6 位場景編號對到劇情頁。
+- 視覺：淡紫灰紙色加玫瑰洋紅強調色；標題用霞鶩文楷 TC，內文用 Noto Serif TC/SC，介面字用 Noto Sans。角色頁的主題色就是她的靈魂寶石色，並用寶石形狀當圖示。
+- 測試：`tools/shoot.js` 用 Playwright 截圖桌面和手機版（`node shoot.js http://localhost:8765/standalone.html 輸出目錄 路由…`）。用 `MJK_CONTENT=… MJK_DIST=… python3 site/build.py` 指定內容和輸出目錄。
+- 發布計畫：用 Artifact 工具發布多檔案頁面（`dist/index.html` 加 `data/hant/*.json`、`data/hans/*.json`，路徑相對）。網站要清楚標示「非官方粉絲考據」，不能冒充官方。`dist/standalone.html` 可用於 GitHub Pages 等其他主機。
+
+---
+
+## 6. 接下來要做的事（依序）
+
+### 6.1 補完閱讀筆記
+照使用者指定的數量，從 `RESUME.md` 缺塊清單最前面開始。用 `tools/read_lane_workflow.js` 這個 Workflow 腳本，`args: {"chunks": [...]}`。**每條工作流同時只跑 2 個代理**（機器 4 核心，上限是 CPU 數減 2），所以要平行多開幾條，例如 20 塊就開 10 條、每條 2 塊。每塊約 12–20 分鐘。
+- 介面顯示「已停滯」通常是誤報：代理人讀完原文後，要花好幾分鐘一次寫出約 15 萬字元的筆記，這段期間沒有任何紀錄。
+- 要取消排隊中的代理、但讓正在跑的做完：把 `work/READER_SPEC.md` 換成「取消通知」（剛開始、還沒讀分塊的直接回 CANCELLED；已在寫筆記的照完整規格做完）。事後務必換回完整規格。
+- 跑完先用 `RESUME.md` 裡的檢查程式確認，再推到 `data` 分支（或開 `tools/autobackup.sh`，每 10 分鐘自動推一次）。
+
+### 6.2 條目歸併（筆記到齊後；也可以先用現有 107 塊做初版）
+1. `python3 tools/aggregate.py keys`、`python3 tools/automap.py`
+2. 依 `work/SPEC_REGISTRY.md`，把 `keys.tsv` 裡的 x: key 按種類或頻率分批（每批約 500 個）交給歸併代理人，合併成 `work/agg/keymap.json`（原始 key → 標準 id）和 `work/agg/entities_draft.json`。
+3. 把 `char_registry.json`（角色）和非角色條目合成 `site/content/entities.json`：每筆 `id, kind, group, name, jp, aliases, short, color, order, keys`。`kind` 用 `character`、`npc`、`witch`、`familiar`、`uwasa`、`doppel`、`organization`、`place`、`concept`、`ability`、`item`、`event`、`term`。page:false 的變體 id（如 c1101）放進本體的 `keys`，讓連結能解析到本體。
+4. `python3 tools/aggregate.py digest`，產生每個條目的事實彙整與 `apps.json`（出場劇情）。
+5. `python3 tools/stories.py`（環境變數 `MJK_CONTENT=site/content`），產生劇情索引。
+
+### 6.3 撰寫（用 Workflow 平行跑，ultracode）
+- **角色頁**：174 頁，規格 `work/SPEC_CHAR.md`。一頁一位寫手：讀該角色的事實彙整，再**親自讀她的角色劇情**並 grep 回查，寫出 `site/content/pages/c####.json`。主角群的事實彙整可能非常大（環彩羽光前 25 塊就有 550 條事實），超過一個代理吃得下的量時，就分段落交給多位寫手，或先分來源各做一份濃縮再合併。寫完把 `apps.json` 裡的出場劇情填進頁面的 `apps` 欄位。
+- **設定條目頁**：facts 加 refs 大於等於 8，或設定上很重要的非角色條目，規格 `work/SPEC_ENTITY.md`。
+- **專題文章**：先派一位「規劃代理」讀 `mechanics_raw.jsonl` 的主題分佈和各單元揭露的設定，提出文章清單；再一篇一位寫手，規格 `work/SPEC_ARTICLE.md`。預想的清單：
+  - 世界觀（cat=`world`）：神濱市與地理、神濱為什麼能「拯救魔法少女」、瑪吉斯之翼、謠與都市傳說、時女一族、二木市與 Promised Blood、新瑪吉斯與第二部各勢力、湯國市等其他城市、歷史上的魔法少女（Puella Historia）、Scene0 的世界、鏡界、丘比在魔法紀錄中的角色。
+  - 能力體系（cat=`systems`）：願望與固有魔法的規律、魔女化身、自動淨化系統、謠的製造與規則、調整、連結與 Magia、魔女・使魔・結界（簡述）、時女一族的術、鏡界與鏡像、心魔（キモチ）、特殊變種（謠化、聖、究極、∞、惡魔、魔女化身化、Eve 等）、記憶與魔力的傳承。
+- **時間線**：一個時代一位寫手，規格 `work/SPEC_TIMELINE.md`，素材是 `timeline_raw.jsonl` 依 era 篩選的事件和 `units.json`。時代暫定：`ancient`、`history`、`pre_story`、`part1`、`part2`、`ph`、`scene0`、`other_world`、`event`。`part1` 和 `part2` 事件量很大，可再依章節切開。最後合成 `site/content/timeline.json`（`{intro, eras:[{id,t,r,md}], ev:[{e,w,md,c,src,who}]}`）。
+- **固有魔法表** `site/content/magic.json`：從角色頁的 info 欄取出願望與固有魔法，再派一位代理分類（`cats`：例如治癒・修復、精神・記憶、時間・因果、空間・結界、強化・變化、操縱・召喚、感知・預知、創造・幻象…）。
+- **最強論**：角色頁寫完後才做，規格 `work/SPEC_POWER.md`。先讓 3 位分析者各自獨立分析（維度各有側重），再派一位綜合者整合。素材是各角色頁的 power、magic、battle、potential 小節，加上 feats 彙整檔（從各 digest 抽出「戰力表現」段落合成 `work/agg/feats.md`）。
+- **未現之形**（cat=`potential`）：彙整各角色頁「未現的可能」和筆記的 `potential`，按類型寫專題：可能的魔女形態、魔女化身的進化、魔法的極限用法、組合技、覺醒條件。全部明確標示為推測。
+- **首頁**：`site/content/home.json` 補上 `intro`（《時間簡史》式導讀）、`path`（建議閱讀順序 `[[href, 標題, 說明]]`），以及 `facts`（從筆記裡挑 40–80 條冷知識，附連結）。
+- **辭典** `site/content/glossary.json`：用 `terms.tsv` 加上 page:false 的條目。
+
+### 6.4 查核
+重要頁面（主角群約 40 位、全部專題、最強論）另派查核代理：每頁挑 10–20 條關鍵敘述 grep 原文驗證，回報錯誤後修正。可以用多位查核者，各從不同角度找錯（事實、時間、譯名一致性、推測有沒有標示）。
+
+### 6.5 建置與發布
+1. `python3 site/build.py`，檢查 `site/unresolved.json`（解析不了的連結）。
+2. 用 Playwright 截圖檢查桌面與手機版、深淺色、簡繁切換。
+3. 用 Artifact 工具發布 `site/dist/`（多檔案：`files` 對應 `data/hant/*.json` 和 `data/hans/*.json`），`icon` 用 `book`。
+4. 提交 `site-wiki`，`site/content/` 也一併備份到 `data` 分支。
+
+### 6.6 之後（使用者有興趣、還沒下令）
+- 百合線與角色羈絆分區：統計、定向補讀、每對 CP 一頁，前端加「選兩位角色看所有同場劇情和關係時間線」的工具。
+- 其他主題併入同一輪定向補讀。
+
+---
+
+## 7. 踩過的坑
+
+- **RAR5**：p7zip 16.02 解不開，用 `unar`。內層是 zip，也用 unar 解（`apt-get install -y unar`）。
+- **劇本標籤**：`[textRed:電波少女]` 這類標籤的內文是劇本重點詞，一定要保留。
+- **用量上限**：Workflow 失敗訊息是「You've hit your 5-hour limit」時，代表帳號用量到頂，要等重置時間過了才能再跑。失敗的分塊不會產出檔案，重跑即可。
+- **工作者程序重啟**之後，背景的 `nohup` 程序會消失（例如自動備份），要重新啟動。
+- **Artifact 限制**：hash 只能用 `#名稱`；外部腳本只能從 cdnjs 等白名單載入（目前完全沒用外部腳本）；字型只能用 Google Fonts；`fetch` 只能讀同一個 artifact 的相對路徑檔案。
+- 寫手引用原文時，日文引文要**原封不動**照抄（建置時不轉簡體），方便日後 grep 查核。
