@@ -1,0 +1,59 @@
+# event_story / 5083 - 起始和永远～The Lost Record～
+## 508301-0.json
+（與 event_story/5049 - 起始和永远～The Lost Record～ 504901-0.json 相同，略）
+## 508301-1.json
+（與 event_story/5049 - 起始和永远～The Lost Record～ 504901-1.json 相同，略）
+## 508301-2.json
+（與 event_story/5049 - 起始和永远～The Lost Record～ 504901-2.json 相同，略）
+## 508301-3.json
+（與 event_story/5049 - 起始和永远～The Lost Record～ 504901-3.json 相同，略）
+## 508301-4.json
+（與 event_story/5049 - 起始和永远～The Lost Record～ 504901-4.json 相同，略）
+## 508301-5.json
+（與 event_story/5049 - 起始和永远～The Lost Record～ 504901-5.json 相同，略）
+## 508301-6.json
+（與 event_story/5049 - 起始和永远～The Lost Record～ 504901-6.json 相同，略）
+## 508301-7.json
+（與 event_story/5049 - 起始和永远～The Lost Record～ 504901-7.json 相同，略）
+## 508301-8.json
+（與 event_story/5049 - 起始和永远～The Lost Record～ 504901-8.json 相同，略）
+## 508301-9.json
+（與 event_story/5049 - 起始和永远～The Lost Record～ 504901-9.json 相同，略）
+## 508301-10.json
+（與 event_story/5049 - 起始和永远～The Lost Record～ 504901-10.json 相同，略）
+## 508301-11.json
+（與 event_story/5049 - 起始和永远～The Lost Record～ 504901-11.json 相同，略）
+## 508301-12.json
+（與 event_story/5049 - 起始和永远～The Lost Record～ 504901-12.json 相同，略）
+## 508301-13.json
+（與 event_story/5049 - 起始和永远～The Lost Record～ 504901-13.json 相同，略）
+## 508301-14.json
+（與 event_story/5049 - 起始和永远～The Lost Record～ 504901-14.json 相同，略）
+## 508301-15.json
+（與 event_story/5049 - 起始和永远～The Lost Record～ 504901-15.json 相同，略）
+## 508301-16.json
+（與 event_story/5049 - 起始和永远～The Lost Record～ 504901-16.json 相同，略）
+## 508301-17.json
+（與 event_story/5049 - 起始和永远～The Lost Record～ 504901-17.json 相同，略）
+## 508301-18.json
+（與 event_story/5049 - 起始和永远～The Lost Record～ 504901-18.json 相同，略）
+## 508301-19.json
+（與 event_story/5049 - 起始和永远～The Lost Record～ 504901-19.json 相同，略）
+## 508301-20.json
+（與 event_story/5049 - 起始和永远～The Lost Record～ 504901-20.json 相同，略）
+## 508301-21.json
+（與 event_story/5049 - 起始和永远～The Lost Record～ 504901-21.json 相同，略）
+## 508301-22.json
+（與 event_story/5049 - 起始和永远～The Lost Record～ 504901-22.json 相同，略）
+## 508301-23.json
+（與 event_story/5049 - 起始和永远～The Lost Record～ 504901-23.json 相同，略）
+## 508301-24.json
+（與 event_story/5049 - 起始和永远～The Lost Record～ 504901-24.json 相同，略）
+## 508301-25.json
+（與 event_story/5049 - 起始和永远～The Lost Record～ 504901-25.json 相同，略）
+## 508301-26.json
+（與 event_story/5049 - 起始和永远～The Lost Record～ 504901-26.json 相同，略）
+## 508301-27.json
+（與 event_story/5049 - 起始和永远～The Lost Record～ 504901-27.json 相同，略）
+## 508301-28.json
+（與 event_story/5049 - 起始和永远～The Lost Record～ 504901-28.json 相同，略）

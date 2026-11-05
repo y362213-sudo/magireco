@@ -1,0 +1,46 @@
+# event_story / 5188 - 神滨SPA大冒险 席卷沙滩的恶魔怨叹
+## 518801-0.json
+（與 event_story/5161 - 神滨SPA大冒险 席卷沙滩的恶魔怨叹 516101-0.json 相同，略）
+## 518801-1_52GGy.json
+（與 event_story/5161 - 神滨SPA大冒险 席卷沙滩的恶魔怨叹 516101-1_DpzxE.json 相同，略）
+## 518801-2_52GGy.json
+（與 event_story/5161 - 神滨SPA大冒险 席卷沙滩的恶魔怨叹 516101-2_DpzxE.json 相同，略）
+## 518801-3_52GGy.json
+（與 event_story/5161 - 神滨SPA大冒险 席卷沙滩的恶魔怨叹 516101-3_DpzxE.json 相同，略）
+## 518801-4_52GGy.json
+（與 event_story/5161 - 神滨SPA大冒险 席卷沙滩的恶魔怨叹 516101-4_DpzxE.json 相同，略）
+## 518802-1_IfdWw.json
+（與 event_story/5161 - 神滨SPA大冒险 席卷沙滩的恶魔怨叹 516102-1_VRMGk.json 相同，略）
+## 518802-2_IfdWw.json
+（與 event_story/5161 - 神滨SPA大冒险 席卷沙滩的恶魔怨叹 516102-2_VRMGk.json 相同，略）
+## 518803-1_b6HsW.json
+（與 event_story/5161 - 神滨SPA大冒险 席卷沙滩的恶魔怨叹 516103-1_5EcMp.json 相同，略）
+## 518803-2_b6HsW.json
+（與 event_story/5161 - 神滨SPA大冒险 席卷沙滩的恶魔怨叹 516103-2_5EcMp.json 相同，略）
+## 518804-1_1YiwC.json
+（與 event_story/5161 - 神滨SPA大冒险 席卷沙滩的恶魔怨叹 516104-1_xQUJI.json 相同，略）
+## 518804-2_1YiwC.json
+（與 event_story/5161 - 神滨SPA大冒险 席卷沙滩的恶魔怨叹 516104-2_xQUJI.json 相同，略）
+## 518805-1_wsrlT.json
+（與 event_story/5161 - 神滨SPA大冒险 席卷沙滩的恶魔怨叹 516105-1_JHL8w.json 相同，略）
+## 518805-2_wsrlT.json
+（與 event_story/5161 - 神滨SPA大冒险 席卷沙滩的恶魔怨叹 516105-2_JHL8w.json 相同，略）
+## 518806-1_PS5mx.json
+（與 event_story/5161 - 神滨SPA大冒险 席卷沙滩的恶魔怨叹 516106-1_o2c7N.json 相同，略）
+## 518806-2_PS5mx.json
+（與 event_story/5161 - 神滨SPA大冒险 席卷沙滩的恶魔怨叹 516106-2_o2c7N.json 相同，略）
+## 518807-1_ydz99.json
+（與 event_story/5161 - 神滨SPA大冒险 席卷沙滩的恶魔怨叹 516107-1_EmmZh.json 相同，略）
+## 518807-2_ydz99.json
+（與 event_story/5161 - 神滨SPA大冒险 席卷沙滩的恶魔怨叹 516107-2_EmmZh.json 相同，略）
+## 518807-3_ydz99.json
+（與 event_story/5161 - 神滨SPA大冒险 席卷沙滩的恶魔怨叹 516107-3_EmmZh.json 相同，略）
+## 518808-1_tpZmE.json
+（與 event_story/5161 - 神滨SPA大冒险 席卷沙滩的恶魔怨叹 516108-1_i17X3.json 相同，略）
+## 518808-2_tpZmE.json
+悪魔ほむらちゃん：今日のところは引き上げるわ…　でも私は再びあなたの前に現れる…　…ガチャとかで
+ほむらちゃん：…勝ったんですね
+いろはちゃん：…悪魔ほむらちゃんガチャは４月５日まで　お引き逃しのないよう
+〔旁白〕皆さんにとんだご迷惑を！　まあ怪我人も出なかったことですし　それに暁美さんの気持ち…少しわかります　私も妹のういが友達同士で出かける時に置いていかれたような気持ちになっちゃいます　特にういはかわいいからみんなに愛されて姉としてはうれしいけれどちょっと複雑かな　あっそれ…鹿目さんもです！
+## 518808-3_tpZmE.json
+（與 event_story/5161 - 神滨SPA大冒险 席卷沙滩的恶魔怨叹 516108-3_i17X3.json 相同，略）

@@ -1,0 +1,3087 @@
+[
+{
+"cat": "main_story",
+"unit": "0000-00 - 第I部 序章",
+"chars": 1830
+},
+{
+"cat": "main_story",
+"unit": "1011-01 - 第I部 第1章",
+"chars": 12290
+},
+{
+"cat": "main_story",
+"unit": "1012-02 - 第I部 第2章",
+"chars": 23159
+},
+{
+"cat": "main_story",
+"unit": "1013-03 - 第I部 第3章",
+"chars": 30741
+},
+{
+"cat": "main_story",
+"unit": "1014-04 - 第I部 第4章",
+"chars": 37663
+},
+{
+"cat": "main_story",
+"unit": "1015-05 - 第I部 第5章",
+"chars": 50795
+},
+{
+"cat": "main_story",
+"unit": "1016-06 - 第I部 第6章",
+"chars": 54695
+},
+{
+"cat": "main_story",
+"unit": "1017-07 - 第I部 第7章",
+"chars": 55490
+},
+{
+"cat": "main_story",
+"unit": "1018-08 - 第I部 第8章",
+"chars": 71589
+},
+{
+"cat": "main_story",
+"unit": "1019-09 - 第I部 第9章",
+"chars": 64558
+},
+{
+"cat": "main_story",
+"unit": "1020-10 - 第I部 第10章",
+"chars": 66823
+},
+{
+"cat": "main_story",
+"unit": "1021-11 - 第II部 序章 - 集結の百禍編",
+"chars": 3424
+},
+{
+"cat": "main_story",
+"unit": "1022-12 - 第II部 第1章 - 集結の百禍編",
+"chars": 72046
+},
+{
+"cat": "main_story",
+"unit": "1023-13 - 第II部 第2章 - 集結の百禍編",
+"chars": 81030
+},
+{
+"cat": "main_story",
+"unit": "1024-14 - 第II部 第3章 - 集結の百禍編",
+"chars": 80392
+},
+{
+"cat": "main_story",
+"unit": "1025-15 - 第II部 第4章 - 集結の百禍編",
+"chars": 69199
+},
+{
+"cat": "main_story",
+"unit": "1026-16 - 第II部 第5章 - 集結の百禍編",
+"chars": 85946
+},
+{
+"cat": "main_story",
+"unit": "1027-17 - 第II部 第6章 - 集結の百禍編",
+"chars": 85874
+},
+{
+"cat": "main_story",
+"unit": "1028-18 - 第II部 第7章 - 集結の百禍編",
+"chars": 81725
+},
+{
+"cat": "main_story",
+"unit": "1029-19 - 第II部 第8章 - 集結の百禍編",
+"chars": 84826
+},
+{
+"cat": "main_story",
+"unit": "1030-20 - 第II部 第9章 - 集結の百禍編",
+"chars": 74476
+},
+{
+"cat": "main_story",
+"unit": "1031-21 - 第II部 第10章 - 集結の百禍編",
+"chars": 94444
+},
+{
+"cat": "main_story",
+"unit": "1032-22 - 第II部 第11章 - 集結の百禍編",
+"chars": 80239
+},
+{
+"cat": "main_story",
+"unit": "1033-23 - 第II部 第12章 - 集結の百禍編",
+"chars": 85160
+},
+{
+"cat": "main_story",
+"unit": "1034-24 - Puella Historia篇 - 現代神浜編",
+"chars": 16058
+},
+{
+"cat": "main_story",
+"unit": "1041-25 - Puella Historia篇 - 終章 Pillar of Tomorrow",
+"chars": 11374
+},
+{
+"cat": "main_story",
+"unit": "2052 - 支线剧情(AS) 第I部 第2章",
+"chars": 5749
+},
+{
+"cat": "main_story",
+"unit": "2053 - 支线剧情(AS) 第I部 第3章",
+"chars": 9600
+},
+{
+"cat": "main_story",
+"unit": "2054 - 支线剧情(AS) 第I部 第4章",
+"chars": 15011
+},
+{
+"cat": "main_story",
+"unit": "2055 - 支线剧情(AS) 第I部 第5章",
+"chars": 12263
+},
+{
+"cat": "main_story",
+"unit": "2056 - 支线剧情(AS) 第I部 第6章",
+"chars": 8918
+},
+{
+"cat": "main_story",
+"unit": "2057 - 支线剧情(AS) 第I部 第7章",
+"chars": 13368
+},
+{
+"cat": "main_story",
+"unit": "2058 - 支线剧情(AS) 第I部 第8章",
+"chars": 12436
+},
+{
+"cat": "main_story",
+"unit": "2059 - 支线剧情(AS) 第I部 第9章",
+"chars": 17140
+},
+{
+"cat": "main_story",
+"unit": "2060 - 支线剧情(AS) 第I部 第10章",
+"chars": 9776
+},
+{
+"cat": "main_story",
+"unit": "2071 - 支线剧情(AS) 第II部 第1章",
+"chars": 13299
+},
+{
+"cat": "main_story",
+"unit": "2072 - 支线剧情(AS) 第II部 第2章",
+"chars": 12743
+},
+{
+"cat": "main_story",
+"unit": "2073 - 支线剧情(AS) 第II部 第3章",
+"chars": 12285
+},
+{
+"cat": "main_story",
+"unit": "2074 - 支线剧情(AS) 第II部 第4章",
+"chars": 12503
+},
+{
+"cat": "main_story",
+"unit": "2075 - 支线剧情(AS) 第II部 第5章",
+"chars": 12802
+},
+{
+"cat": "main_story",
+"unit": "2076 - 支线剧情(AS) 第II部 第6章",
+"chars": 14751
+},
+{
+"cat": "main_story",
+"unit": "2077 - 支线剧情(AS) 第II部 第7章",
+"chars": 16546
+},
+{
+"cat": "main_story",
+"unit": "2078 - 支线剧情(AS) 第II部 第8章",
+"chars": 13219
+},
+{
+"cat": "main_story",
+"unit": "2079 - 支线剧情(AS) 第II部 第9章",
+"chars": 12773
+},
+{
+"cat": "main_story",
+"unit": "2080 - 支线剧情(AS) 第II部 第10章",
+"chars": 17371
+},
+{
+"cat": "main_story",
+"unit": "2081 - 支线剧情(AS) 第II部 第11章",
+"chars": 12196
+},
+{
+"cat": "Scene0主线",
+"unit": "film0",
+"chars": 6978
+},
+{
+"cat": "Scene0主线",
+"unit": "film1",
+"chars": 12063
+},
+{
+"cat": "Scene0主线",
+"unit": "film10",
+"chars": 906
+},
+{
+"cat": "Scene0主线",
+"unit": "film11",
+"chars": 2507
+},
+{
+"cat": "Scene0主线",
+"unit": "film12Mami Time",
+"chars": 14013
+},
+{
+"cat": "Scene0主线",
+"unit": "film12（上）",
+"chars": 10152
+},
+{
+"cat": "Scene0主线",
+"unit": "film12（下）",
+"chars": 4721
+},
+{
+"cat": "Scene0主线",
+"unit": "film13",
+"chars": 2783
+},
+{
+"cat": "Scene0主线",
+"unit": "film1前日谈",
+"chars": 603
+},
+{
+"cat": "Scene0主线",
+"unit": "film2",
+"chars": 35821
+},
+{
+"cat": "Scene0主线",
+"unit": "film3",
+"chars": 6299
+},
+{
+"cat": "Scene0主线",
+"unit": "film4",
+"chars": 35705
+},
+{
+"cat": "Scene0主线",
+"unit": "film5",
+"chars": 16362
+},
+{
+"cat": "Scene0主线",
+"unit": "film6",
+"chars": 10583
+},
+{
+"cat": "Scene0主线",
+"unit": "film7",
+"chars": 6755
+},
+{
+"cat": "Scene0主线",
+"unit": "film8",
+"chars": 3090
+},
+{
+"cat": "Scene0主线",
+"unit": "film9",
+"chars": 3090
+},
+{
+"cat": "Scene0支线",
+"unit": "film0",
+"chars": 9998
+},
+{
+"cat": "Scene0支线",
+"unit": "film1",
+"chars": 11658
+},
+{
+"cat": "Scene0支线",
+"unit": "film10",
+"chars": 923
+},
+{
+"cat": "Scene0支线",
+"unit": "film11",
+"chars": 917
+},
+{
+"cat": "Scene0支线",
+"unit": "film12",
+"chars": 1337
+},
+{
+"cat": "Scene0支线",
+"unit": "film2",
+"chars": 7359
+},
+{
+"cat": "Scene0支线",
+"unit": "film3",
+"chars": 2640
+},
+{
+"cat": "Scene0支线",
+"unit": "film4",
+"chars": 5120
+},
+{
+"cat": "Scene0支线",
+"unit": "film5",
+"chars": 2365
+},
+{
+"cat": "Scene0支线",
+"unit": "film6",
+"chars": 548
+},
+{
+"cat": "Scene0支线",
+"unit": "film7",
+"chars": 1206
+},
+{
+"cat": "Scene0支线",
+"unit": "film8",
+"chars": 744
+},
+{
+"cat": "character_story",
+"unit": "1001 - 环彩羽（環 いろは）",
+"chars": 11837
+},
+{
+"cat": "character_story",
+"unit": "1002 - 七海八千代（七海 やちよ）",
+"chars": 8165
+},
+{
+"cat": "character_story",
+"unit": "1003 - 由比鹤乃（由比 鶴乃）",
+"chars": 9029
+},
+{
+"cat": "character_story",
+"unit": "1004 - 二叶莎奈（二葉 さな）",
+"chars": 7888
+},
+{
+"cat": "character_story",
+"unit": "1005 - 深月菲莉希亚（深月 フェリシア）",
+"chars": 9087
+},
+{
+"cat": "character_story",
+"unit": "1006 - 梓美冬（梓 みふゆ）",
+"chars": 9253
+},
+{
+"cat": "character_story",
+"unit": "1007 - 里见灯花（里見 灯花）",
+"chars": 11585
+},
+{
+"cat": "character_story",
+"unit": "1008 - 阿莉娜·格雷（アリナ・グレイ）",
+"chars": 11610
+},
+{
+"cat": "character_story",
+"unit": "1009 - 水波玲奈（水波 レナ）",
+"chars": 10813
+},
+{
+"cat": "character_story",
+"unit": "1010 - 十咎桃子（十咎 ももこ）",
+"chars": 8722
+},
+{
+"cat": "character_story",
+"unit": "1011 - 秋野枫（秋野 かえで）",
+"chars": 10418
+},
+{
+"cat": "character_story",
+"unit": "1012 - 御园花凛（御園 かりん）",
+"chars": 13318
+},
+{
+"cat": "character_story",
+"unit": "1013 - 龙城明日香（竜城 明日香）",
+"chars": 8804
+},
+{
+"cat": "character_story",
+"unit": "1014 - 柊音梦（柊 ねむ）",
+"chars": 11837
+},
+{
+"cat": "character_story",
+"unit": "1015 - 环忧（環 うい）",
+"chars": 11616
+},
+{
+"cat": "character_story",
+"unit": "1016 - 和泉十七夜（和泉 十七夜）",
+"chars": 11820
+},
+{
+"cat": "character_story",
+"unit": "1017 - 八云御魂（八雲 みたま）",
+"chars": 12317
+},
+{
+"cat": "character_story",
+"unit": "1018 - 天音月夜（天音 月夜）",
+"chars": 10823
+},
+{
+"cat": "character_story",
+"unit": "1019 - 天音月咲（天音 月咲）",
+"chars": 11252
+},
+{
+"cat": "character_story",
+"unit": "1020 - 佐鸟笼目（佐鳥 かごめ）",
+"chars": 13176
+},
+{
+"cat": "character_story",
+"unit": "1021 - 红晴结菜（紅晴 結菜）",
+"chars": 15025
+},
+{
+"cat": "character_story",
+"unit": "1022 - 煌里光（煌里 ひかる）",
+"chars": 13813
+},
+{
+"cat": "character_story",
+"unit": "1023 - 笠音青（笠音 アオ）",
+"chars": 12387
+},
+{
+"cat": "character_story",
+"unit": "1024 - 大庭树里（大庭 樹里）",
+"chars": 14264
+},
+{
+"cat": "character_story",
+"unit": "1025 - 时女静香（時女 静香）",
+"chars": 13487
+},
+{
+"cat": "character_story",
+"unit": "1026 - 广江千春（広江 ちはる）",
+"chars": 14747
+},
+{
+"cat": "character_story",
+"unit": "1027 - 土岐沙绪（土岐 すなお）",
+"chars": 13247
+},
+{
+"cat": "character_story",
+"unit": "1028 - 蓝家姬奈（藍家 ひめな）",
+"chars": 14946
+},
+{
+"cat": "character_story",
+"unit": "1029 - 宫尾时雨（宮尾 時雨）",
+"chars": 10401
+},
+{
+"cat": "character_story",
+"unit": "1030 - 安积育梦（安積 はぐむ）",
+"chars": 12166
+},
+{
+"cat": "character_story",
+"unit": "1031 - 神乐灿（神楽 燦）",
+"chars": 14885
+},
+{
+"cat": "character_story",
+"unit": "1032 - 游狩美由利（遊狩 ミユリ）",
+"chars": 14329
+},
+{
+"cat": "character_story",
+"unit": "1033 - 冰室拉比（氷室 ラビ）",
+"chars": 11968
+},
+{
+"cat": "character_story",
+"unit": "1034 - 三浦旭（三浦 旭）",
+"chars": 15228
+},
+{
+"cat": "character_story",
+"unit": "1035 - 栗栖亚历山德拉（栗栖 アレクサンドラ）",
+"chars": 15899
+},
+{
+"cat": "character_story",
+"unit": "1036 - 有爱丽（有愛 うらら）",
+"chars": 15421
+},
+{
+"cat": "character_story",
+"unit": "1037 - 里见那由他（里見 那由他）",
+"chars": 15525
+},
+{
+"cat": "character_story",
+"unit": "1038 - 八云御影（八雲 みかげ）",
+"chars": 13504
+},
+{
+"cat": "character_story",
+"unit": "1039 - 佐和月出里（佐和 月出里）",
+"chars": 12225
+},
+{
+"cat": "character_story",
+"unit": "1040 - 篠目夜鹤（篠目 ヨヅル）",
+"chars": 13596
+},
+{
+"cat": "character_story",
+"unit": "1041 - 莉薇娅·梅黛洛斯（リヴィア・メディロス）",
+"chars": 4191
+},
+{
+"cat": "character_story",
+"unit": "1042 - 小丘比（小さなキュゥべえ）",
+"chars": 14190
+},
+{
+"cat": "character_story",
+"unit": "1043 - 黑江（黒江）",
+"chars": 16739
+},
+{
+"cat": "character_story",
+"unit": "1044 - 濑奈命（瀬奈 みこと）",
+"chars": 19013
+},
+{
+"cat": "character_story",
+"unit": "1045 - 水名露（水名 露）",
+"chars": 11570
+},
+{
+"cat": "character_story",
+"unit": "1046 - 千鹤（千鶴）",
+"chars": 11104
+},
+{
+"cat": "character_story",
+"unit": "1047 - 小黑（くろ）",
+"chars": 14281
+},
+{
+"cat": "character_story",
+"unit": "1048 - 埃博妮（エボニー）",
+"chars": 10887
+},
+{
+"cat": "character_story",
+"unit": "1049 - 奥尔加（オルガ）",
+"chars": 7472
+},
+{
+"cat": "character_story",
+"unit": "1050 - 冈希尔德（ガンヒルト）",
+"chars": 8242
+},
+{
+"cat": "character_story",
+"unit": "1051 - 赫露迦（ヘルカ）",
+"chars": 18090
+},
+{
+"cat": "character_story",
+"unit": "1052 - 台与（トヨ）",
+"chars": 14993
+},
+{
+"cat": "character_story",
+"unit": "1053 - 阿玛琉莉丝（アマリュリス）",
+"chars": 15470
+},
+{
+"cat": "character_story",
+"unit": "1101 - 环彩羽（泳装ver.）（環 いろは（水着ver.））",
+"chars": 7230
+},
+{
+"cat": "character_story",
+"unit": "1102 - 八千代·美冬（起始ver.）（やちよ・みふゆ（始まりver.））",
+"chars": 13422
+},
+{
+"cat": "character_story",
+"unit": "1103 - 谣鹤乃（ウワサの鶴乃）",
+"chars": 11723
+},
+{
+"cat": "character_story",
+"unit": "1104 - 谣莎奈（ウワサのさな）",
+"chars": 14103
+},
+{
+"cat": "character_story",
+"unit": "1105 - 小菲莉希亚（深月 フェリシアちゃん）",
+"chars": 601
+},
+{
+"cat": "character_story",
+"unit": "1106 - 梓美冬（童话ver.）（梓 みふゆ（おとぎ話ver.））",
+"chars": 11283
+},
+{
+"cat": "character_story",
+"unit": "1107 - 灯花·音梦（圣夜ver.）（灯花・ねむ（聖夜ver.））",
+"chars": 13409
+},
+{
+"cat": "character_story",
+"unit": "1108 - 圣阿莉娜（ホーリーアリナ）",
+"chars": 12566
+},
+{
+"cat": "character_story",
+"unit": "1109 - 小玲奈（偶像ver.）（レナちゃん（アイドルver.））",
+"chars": 874
+},
+{
+"cat": "character_story",
+"unit": "1110 - 十咎桃子（修女ver.）（十咎 ももこ（シスターver.））",
+"chars": 9587
+},
+{
+"cat": "character_story",
+"unit": "1112 - 花凛·阿莉娜（万圣ver.）（かりん・アリナ（ハロウィンver.））",
+"chars": 16115
+},
+{
+"cat": "character_story",
+"unit": "1113 - 龙城明日香（新春龙神ver.）（竜城 明日香（新春龍神ver.））",
+"chars": 16648
+},
+{
+"cat": "character_story",
+"unit": "1116 - 和泉十七夜（吸血鬼ver.）（和泉 十七夜（ヴァンパイアver.））",
+"chars": 12604
+},
+{
+"cat": "character_story",
+"unit": "1117 - 八云御魂（晴着ver.）（八雲 みたま（晴着ver.））",
+"chars": 13525
+},
+{
+"cat": "character_story",
+"unit": "1118 - 天音姐妹（泳装ver.）（天音姉妹（水着ver.））",
+"chars": 13752
+},
+{
+"cat": "character_story",
+"unit": "1120 - 佐鸟笼目（百鬼夜行ver.）（佐鳥 かごめ（百鬼夜行ver.））",
+"chars": 10472
+},
+{
+"cat": "character_story",
+"unit": "1121 - 结菜·树里（吸血鬼ver.）（結菜・樹里（ヴァンパイアver.））",
+"chars": 15887
+},
+{
+"cat": "character_story",
+"unit": "1125 - 时女静香（元旦日出ver.）（時女 静香（初日の出ver.））",
+"chars": 12383
+},
+{
+"cat": "character_story",
+"unit": "1133 - 冰室拉比（心魔ver.）（氷室 ラビ（キモチver.））",
+"chars": 15705
+},
+{
+"cat": "character_story",
+"unit": "1137 - 那由他·御影（圣诞ver.）（那由他・みかげ（クリスマスver.））",
+"chars": 15189
+},
+{
+"cat": "character_story",
+"unit": "1139 - 佐和月出里（情人节ver.）（佐和 月出里（バレンタインver.））",
+"chars": 15539
+},
+{
+"cat": "character_story",
+"unit": "1143 - 黑江（泳装ver.）（黒江（水着ver.））",
+"chars": 13939
+},
+{
+"cat": "character_story",
+"unit": "1144 - 谣命（ウワサのみこと）",
+"chars": 19385
+},
+{
+"cat": "character_story",
+"unit": "1201 - 小彩羽（いろはちゃん）",
+"chars": 1139
+},
+{
+"cat": "character_story",
+"unit": "1202 - 七海八千代（七夕ver.）（七海 やちよ（七夕ver.））",
+"chars": 12059
+},
+{
+"cat": "character_story",
+"unit": "1203 - 鹤乃·菲莉希亚（快递ver.）（鶴乃・フェリシア（宅配ver.））",
+"chars": 15812
+},
+{
+"cat": "character_story",
+"unit": "1209 - 玲奈·枫（泳装ver.）（レナ・かえで（水着ver.））",
+"chars": 13538
+},
+{
+"cat": "character_story",
+"unit": "1210 - 桃子·御魂（人鱼ver.）（ももこ・みたま（人魚ver.））",
+"chars": 11802
+},
+{
+"cat": "character_story",
+"unit": "1216 - 和泉十七夜（常暗ver.）（和泉 十七夜（常闇ver.））",
+"chars": 16351
+},
+{
+"cat": "character_story",
+"unit": "1217 - 八云御魂（常暗ver.）（八雲 みたま（常闇ver.））",
+"chars": 13224
+},
+{
+"cat": "character_story",
+"unit": "1301 - 彩羽·八千代（决战ver.）（いろは・やちよ（決戦ver.））",
+"chars": 12332
+},
+{
+"cat": "character_story",
+"unit": "1302 - 七海八千代（动画ver.）（七海 やちよ（アニメver.））",
+"chars": 4480
+},
+{
+"cat": "character_story",
+"unit": "1303 - 谣鹤乃（动画ver.）（ウワサの鶴乃（アニメver.））",
+"chars": 4452
+},
+{
+"cat": "character_story",
+"unit": "1309 - 水波玲奈（动画ver.）（水波 レナ（アニメver.））",
+"chars": 5693
+},
+{
+"cat": "character_story",
+"unit": "1401 - 彩羽·忧（巫女ver.）（いろは・うい（巫女ver.））",
+"chars": 12635
+},
+{
+"cat": "character_story",
+"unit": "1402 - 七海八千代（童话ver.）（七海 やちよ（おとぎ話ver.））",
+"chars": 12043
+},
+{
+"cat": "character_story",
+"unit": "1501 - 环彩羽（动画ver.）（環 いろは（アニメver.））",
+"chars": 6760
+},
+{
+"cat": "character_story",
+"unit": "1502 - 七海八千代（历史ver.）（七海 やちよ（ヒストリアver.））",
+"chars": 15247
+},
+{
+"cat": "character_story",
+"unit": "1601 - ∞彩羽（∞いろは）",
+"chars": 16804
+},
+{
+"cat": "character_story",
+"unit": "1701 - 无限大小彩羽（無限大いろはちゃん）",
+"chars": 606
+},
+{
+"cat": "character_story",
+"unit": "1801 - 彩羽·黑江（いろは・黒江）",
+"chars": 11470
+},
+{
+"cat": "character_story",
+"unit": "2001 - 鹿目圆（鹿目 まどか）",
+"chars": 10923
+},
+{
+"cat": "character_story",
+"unit": "2002 - 晓美焰（暁美 ほむら）",
+"chars": 13899
+},
+{
+"cat": "character_story",
+"unit": "2003 - 晓美焰（眼镜ver.）（暁美 ほむら（眼鏡ver.））",
+"chars": 10510
+},
+{
+"cat": "character_story",
+"unit": "2004 - 美树沙耶香（美樹 さやか）",
+"chars": 10161
+},
+{
+"cat": "character_story",
+"unit": "2005 - 巴麻美（巴 マミ）",
+"chars": 12319
+},
+{
+"cat": "character_story",
+"unit": "2006 - 佐仓杏子（佐倉 杏子）",
+"chars": 9943
+},
+{
+"cat": "character_story",
+"unit": "2007 - 百江渚（百江 なぎさ）",
+"chars": 9622
+},
+{
+"cat": "character_story",
+"unit": "2009 - 爱生眩（愛生 まばゆ）",
+"chars": 11396
+},
+{
+"cat": "character_story",
+"unit": "2100 - 鹿目圆（晴着ver.）（鹿目 まどか（晴着ver.））",
+"chars": 6380
+},
+{
+"cat": "character_story",
+"unit": "2101 - 圆神（アルティメットまどか）",
+"chars": 8558
+},
+{
+"cat": "character_story",
+"unit": "2102 - 小圆前辈（まどか先輩）",
+"chars": 1263
+},
+{
+"cat": "character_story",
+"unit": "2103 - 究极小圆前辈（究極まどか先輩）",
+"chars": 652
+},
+{
+"cat": "character_story",
+"unit": "2104 - 圆·彩羽（まどか・いろは）",
+"chars": 12618
+},
+{
+"cat": "character_story",
+"unit": "2105 - 鹿目圆（scene0 ver.）（鹿目 まどか（scene0 ver.））",
+"chars": 10687
+},
+{
+"cat": "character_story",
+"unit": "2106 - 鹿目圆（泳装ver.）（鹿目 まどか（水着ver.））",
+"chars": 11739
+},
+{
+"cat": "character_story",
+"unit": "2107 - 小圆前辈·小彩羽（まどか先輩・いろはちゃん）",
+"chars": 1288
+},
+{
+"cat": "character_story",
+"unit": "2201 - 恶魔小焰（悪魔ほむらちゃん）",
+"chars": 951
+},
+{
+"cat": "character_story",
+"unit": "2202 - 恶魔焰（悪魔ほむら）",
+"chars": 16494
+},
+{
+"cat": "character_story",
+"unit": "2203 - 晓美焰（晴着ver.）（暁美 ほむら（晴着ver.））",
+"chars": 11264
+},
+{
+"cat": "character_story",
+"unit": "2300 - 晓美焰（泳装ver.）（暁美 ほむら（水着ver.））",
+"chars": 11933
+},
+{
+"cat": "character_story",
+"unit": "2301 - 晓美焰（scene0 ver.）（暁美 ほむら（scene0 ver.））",
+"chars": 7073
+},
+{
+"cat": "character_story",
+"unit": "2400 - 美树沙耶香（晴着ver.）（美樹 さやか（晴着ver.））",
+"chars": 7856
+},
+{
+"cat": "character_story",
+"unit": "2401 - 美树沙耶香（冲浪ver.）（美樹 さやか（波乗りver.））",
+"chars": 13745
+},
+{
+"cat": "character_story",
+"unit": "2402 - 美树沙耶香（scene0 ver.）（美樹 さやか（scene0 ver.））",
+"chars": 9756
+},
+{
+"cat": "character_story",
+"unit": "2500 - 圣麻美（ホーリーマミ）",
+"chars": 8000
+},
+{
+"cat": "character_story",
+"unit": "2501 - 巴麻美（泳装ver.）（巴 マミ（水着ver.））",
+"chars": 9343
+},
+{
+"cat": "character_story",
+"unit": "2502 - 圣麻美（动画ver.）（ホーリーマミ（アニメver.））",
+"chars": 3467
+},
+{
+"cat": "character_story",
+"unit": "2503 - 巴麻美（scene0 ver.）（巴 マミ（scene0 ver.））",
+"chars": 12766
+},
+{
+"cat": "character_story",
+"unit": "2600 - 佐仓杏子（泳装ver.）（佐倉 杏子（水着ver.））",
+"chars": 10718
+},
+{
+"cat": "character_story",
+"unit": "2601 - 佐仓杏子（scene0 ver.）（佐倉 杏子（scene0 ver.））",
+"chars": 9407
+},
+{
+"cat": "character_story",
+"unit": "2602 - 佐仓杏子（魔女化身ver.）（佐倉 杏子（ドッペルver.））",
+"chars": 10604
+},
+{
+"cat": "character_story",
+"unit": "2700 - 百江渚（情人节ver.）（百江 なぎさ（バレンタインver.））",
+"chars": 9123
+},
+{
+"cat": "character_story",
+"unit": "2701 - 百江渚（泳装ver.）（百江 なぎさ（水着ver.））",
+"chars": 15833
+},
+{
+"cat": "character_story",
+"unit": "3001 - 矢宵鹿乃子（矢宵 かのこ）",
+"chars": 9208
+},
+{
+"cat": "character_story",
+"unit": "3002 - 空穗夏希（空穂 夏希）",
+"chars": 9696
+},
+{
+"cat": "character_story",
+"unit": "3003 - 都雏乃（都 ひなの）",
+"chars": 9597
+},
+{
+"cat": "character_story",
+"unit": "3004 - 美凪纱纱罗（美凪 ささら）",
+"chars": 7915
+},
+{
+"cat": "character_story",
+"unit": "3005 - 常盘七香（常盤 ななか）",
+"chars": 8318
+},
+{
+"cat": "character_story",
+"unit": "3006 - 木崎衣美里（木崎 衣美里）",
+"chars": 11069
+},
+{
+"cat": "character_story",
+"unit": "3007 - 保澄雫（保澄 雫）",
+"chars": 8635
+},
+{
+"cat": "character_story",
+"unit": "3008 - 志伸晶（志伸 あきら）",
+"chars": 8834
+},
+{
+"cat": "character_story",
+"unit": "3009 - 胡桃爱香（胡桃 まなか）",
+"chars": 10872
+},
+{
+"cat": "character_story",
+"unit": "3010 - 阿见莉爱（阿見 莉愛）",
+"chars": 11527
+},
+{
+"cat": "character_story",
+"unit": "3011 - 夏目佳子（夏目 かこ）",
+"chars": 7488
+},
+{
+"cat": "character_story",
+"unit": "3012 - 纯美雨（純 美雨）",
+"chars": 7781
+},
+{
+"cat": "character_story",
+"unit": "3013 - 伊吹丽良（伊吹 れいら）",
+"chars": 8366
+},
+{
+"cat": "character_story",
+"unit": "3014 - 桑水清佳（桑水 せいか）",
+"chars": 7124
+},
+{
+"cat": "character_story",
+"unit": "3015 - 相野未都（相野 みと）",
+"chars": 7789
+},
+{
+"cat": "character_story",
+"unit": "3016 - 粟根心（粟根 こころ）",
+"chars": 9280
+},
+{
+"cat": "character_story",
+"unit": "3017 - 七濑幸佳（七瀬 ゆきか）",
+"chars": 12277
+},
+{
+"cat": "character_story",
+"unit": "3018 - 更纱帆奈（更紗 帆奈）",
+"chars": 9422
+},
+{
+"cat": "character_story",
+"unit": "3019 - 毬子亚弥华（毬子 あやか）",
+"chars": 10284
+},
+{
+"cat": "character_story",
+"unit": "3020 - 真尾日美香（眞尾 ひみか）",
+"chars": 11009
+},
+{
+"cat": "character_story",
+"unit": "3021 - 铃鹿朔夜（鈴鹿 さくや）",
+"chars": 7502
+},
+{
+"cat": "character_story",
+"unit": "3022 - 伊并满（伊並 満）",
+"chars": 8544
+},
+{
+"cat": "character_story",
+"unit": "3023 - 江利爱实（江利 あいみ）",
+"chars": 9605
+},
+{
+"cat": "character_story",
+"unit": "3024 - 若菜纺（若菜 つむぎ）",
+"chars": 14856
+},
+{
+"cat": "character_story",
+"unit": "3025 - 五十铃怜（五十鈴 れん）",
+"chars": 10532
+},
+{
+"cat": "character_story",
+"unit": "3026 - 静海木叶（静海 このは）",
+"chars": 10563
+},
+{
+"cat": "character_story",
+"unit": "3027 - 游佐叶月（遊佐 葉月）",
+"chars": 9676
+},
+{
+"cat": "character_story",
+"unit": "3028 - 三栗菖蒲（三栗 あやめ）",
+"chars": 11676
+},
+{
+"cat": "character_story",
+"unit": "3029 - 加贺见真良（加賀見 まさら）",
+"chars": 8180
+},
+{
+"cat": "character_story",
+"unit": "3030 - 春名木乃美（春名 このみ）",
+"chars": 11362
+},
+{
+"cat": "character_story",
+"unit": "3031 - 绫野梨花（綾野 梨花）",
+"chars": 11538
+},
+{
+"cat": "character_story",
+"unit": "3032 - 梢麻友（梢 麻友）",
+"chars": 10596
+},
+{
+"cat": "character_story",
+"unit": "3033 - 史乃沙优希（史乃 沙優希）",
+"chars": 15393
+},
+{
+"cat": "character_story",
+"unit": "3034 - 惠萌花（恵 萌花）",
+"chars": 10388
+},
+{
+"cat": "character_story",
+"unit": "3035 - 千秋理子（千秋 理子）",
+"chars": 14058
+},
+{
+"cat": "character_story",
+"unit": "3036 - 由贵真里爱（由貴 真里愛）",
+"chars": 8372
+},
+{
+"cat": "character_story",
+"unit": "3037 - 安名梅露（安名 メル）",
+"chars": 13066
+},
+{
+"cat": "character_story",
+"unit": "3038 - 古町美仓（古町 みくら）",
+"chars": 10919
+},
+{
+"cat": "character_story",
+"unit": "3039 - 三穗野星罗（三穂野 せいら）",
+"chars": 9802
+},
+{
+"cat": "character_story",
+"unit": "3040 - 吉良手鞠（吉良 てまり）",
+"chars": 11379
+},
+{
+"cat": "character_story",
+"unit": "3041 - 柚希步鸟（柚希 ほとり）",
+"chars": 12158
+},
+{
+"cat": "character_story",
+"unit": "3042 - 枇枇木巡（枇々木 めぐる）",
+"chars": 14420
+},
+{
+"cat": "character_story",
+"unit": "3043 - 万年樱之谣（万年桜のウワサ）",
+"chars": 17779
+},
+{
+"cat": "character_story",
+"unit": "3044 - 智珠兰华（智珠 らんか）",
+"chars": 12578
+},
+{
+"cat": "character_story",
+"unit": "3045 - 柚希理音（柚希 りおん）",
+"chars": 12307
+},
+{
+"cat": "character_story",
+"unit": "3046 - 观鸟令（観鳥 令）",
+"chars": 16115
+},
+{
+"cat": "character_story",
+"unit": "3047 - 青叶知花（青葉 ちか）",
+"chars": 10581
+},
+{
+"cat": "character_story",
+"unit": "3048 - 由良萤（由良 蛍）",
+"chars": 13062
+},
+{
+"cat": "character_story",
+"unit": "3049 - 雪野加奈惠（雪野 かなえ）",
+"chars": 10144
+},
+{
+"cat": "character_story",
+"unit": "3050 - 香春优奈（香春 ゆうな）",
+"chars": 14253
+},
+{
+"cat": "character_story",
+"unit": "3051 - 饰利润（飾利 潤）",
+"chars": 12064
+},
+{
+"cat": "character_story",
+"unit": "3052 - 阿什莉·泰勒（アシュリー・テイラー）",
+"chars": 12684
+},
+{
+"cat": "character_story",
+"unit": "3053 - 牧野郁美（牧野 郁美）",
+"chars": 18886
+},
+{
+"cat": "character_story",
+"unit": "3054 - 三轮光音（三輪 みつね）",
+"chars": 13309
+},
+{
+"cat": "character_story",
+"unit": "3055 - 桐野纱枝（桐野 紗枝）",
+"chars": 16011
+},
+{
+"cat": "character_story",
+"unit": "3056 - 水树垒（水樹 塁）",
+"chars": 8396
+},
+{
+"cat": "character_story",
+"unit": "3057 - 真井灯（真井 あかり）",
+"chars": 13666
+},
+{
+"cat": "character_story",
+"unit": "3058 - 南津凉子（南津 涼子）",
+"chars": 12030
+},
+{
+"cat": "character_story",
+"unit": "3059 - 入名库什（入名 クシュ）",
+"chars": 14755
+},
+{
+"cat": "character_story",
+"unit": "3501 - 梨花·怜（圣诞ver.）（梨花・れん（クリスマスver.））",
+"chars": 12814
+},
+{
+"cat": "character_story",
+"unit": "3502 - 万年樱之谣（泳装ver.）（万年桜のウワサ（水着ver.））",
+"chars": 13255
+},
+{
+"cat": "character_story",
+"unit": "3503 - 木叶·叶月（このは・葉月）",
+"chars": 13294
+},
+{
+"cat": "character_story",
+"unit": "3504 - 真良·心（花嫁ver.）（まさら・こころ（花嫁ver.））",
+"chars": 18949
+},
+{
+"cat": "character_story",
+"unit": "3505 - 丽良·清佳（れいら・せいか）",
+"chars": 10039
+},
+{
+"cat": "character_story",
+"unit": "3901 - 夕（ユゥ）",
+"chars": 12205
+},
+{
+"cat": "character_story",
+"unit": "3902 - 椎（シィ）",
+"chars": 9217
+},
+{
+"cat": "character_story",
+"unit": "4001 - 美国织莉子（美国 織莉子）",
+"chars": 10639
+},
+{
+"cat": "character_story",
+"unit": "4002 - 吴纪里香（呉 キリカ）",
+"chars": 8469
+},
+{
+"cat": "character_story",
+"unit": "4003 - 千岁由麻（千歳 ゆま）",
+"chars": 9231
+},
+{
+"cat": "character_story",
+"unit": "4004 - 美国织莉子（ver.Final）（美国 織莉子（ver.Final））",
+"chars": 10807
+},
+{
+"cat": "character_story",
+"unit": "4011 - 和美（かずみ）",
+"chars": 8792
+},
+{
+"cat": "character_story",
+"unit": "4012 - 御崎海香（御崎 海香）",
+"chars": 12269
+},
+{
+"cat": "character_story",
+"unit": "4013 - 牧薰（牧 カオル）",
+"chars": 6852
+},
+{
+"cat": "character_story",
+"unit": "4014 - 昴和美（昴 かずみ）",
+"chars": 12792
+},
+{
+"cat": "character_story",
+"unit": "4021 - 塔鲁特（タルト）",
+"chars": 9526
+},
+{
+"cat": "character_story",
+"unit": "4022 - 莉兹（リズ）",
+"chars": 8133
+},
+{
+"cat": "character_story",
+"unit": "4023 - 梅丽莎（メリッサ）",
+"chars": 11060
+},
+{
+"cat": "character_story",
+"unit": "4024 - 米诺（ミヌゥ）",
+"chars": 7859
+},
+{
+"cat": "character_story",
+"unit": "4025 - 可鲁波（コルボー）",
+"chars": 9792
+},
+{
+"cat": "character_story",
+"unit": "4026 - 爱丽莎（エリザ）",
+"chars": 10429
+},
+{
+"cat": "character_story",
+"unit": "4027 - 拉皮努（ラピヌ）",
+"chars": 10133
+},
+{
+"cat": "character_story",
+"unit": "4028 - 塔鲁特（ver.Final）（タルト（ver.Final））",
+"chars": 10920
+},
+{
+"cat": "character_story",
+"unit": "4029 - 佩尔内勒（ペレネル）",
+"chars": 15194
+},
+{
+"cat": "character_story",
+"unit": "4031 - 天乃铃音（天乃 鈴音）",
+"chars": 6630
+},
+{
+"cat": "character_story",
+"unit": "4032 - 日向茉莉（日向 茉莉）",
+"chars": 14162
+},
+{
+"cat": "character_story",
+"unit": "4033 - 成见亚里纱（成見 亜里紗）",
+"chars": 7675
+},
+{
+"cat": "character_story",
+"unit": "4034 - 诗音千里（詩音 千里）",
+"chars": 7674
+},
+{
+"cat": "character_story",
+"unit": "4035 - 奏遥香（奏 遥香）",
+"chars": 9400
+},
+{
+"cat": "character_story",
+"unit": "4036 - 美琴椿（美琴 椿）",
+"chars": 11444
+},
+{
+"cat": "character_story",
+"unit": "4051 - 高町奈叶（高町 なのは）",
+"chars": 8037
+},
+{
+"cat": "character_story",
+"unit": "4052 - 菲特（フェイト）",
+"chars": 8026
+},
+{
+"cat": "character_story",
+"unit": "4053 - 八神疾风（八神 はやて）",
+"chars": 8796
+},
+{
+"cat": "character_story",
+"unit": "4061 - 锦木千束（錦木 千束）",
+"chars": 19234
+},
+{
+"cat": "character_story",
+"unit": "4062 - 井之上泷奈（井ノ上 たきな）",
+"chars": 18226
+},
+{
+"cat": "character_story",
+"unit": "4121 - 伊莎贝拉（魔女ver.）（イザボー（魔女ver.））",
+"chars": 11419
+},
+{
+"cat": "character_story",
+"unit": "4122 - 伊莎贝拉（イザボー）",
+"chars": 13396
+},
+{
+"cat": "event_story",
+"unit": "5010 - 三日月庄的Merry Christmas",
+"chars": 25099
+},
+{
+"cat": "event_story",
+"unit": "5011 - 在水名神社Happy New Year！",
+"chars": 19520
+},
+{
+"cat": "event_story",
+"unit": "5012 - 御魂的特训 伊吕波、八千代篇",
+"chars": 4841
+},
+{
+"cat": "event_story",
+"unit": "5013 - 2018镜界排名（无内容，仅开场动画）",
+"chars": 44
+},
+{
+"cat": "event_story",
+"unit": "5014 - 缤纷情人节～大家传达情意的方法～",
+"chars": 59604
+},
+{
+"cat": "event_story",
+"unit": "5015 - 超越时空的钟声～魔法少女贞德～",
+"chars": 53033
+},
+{
+"cat": "event_story",
+"unit": "5016 - 御魂的特训 阿莉娜、雏乃篇",
+"chars": 5042
+},
+{
+"cat": "event_story",
+"unit": "5017 - 拜拜，明天见～神滨大东小区的记忆～",
+"chars": 53856
+},
+{
+"cat": "event_story",
+"unit": "5019 - 呆萌少女要加油！～等等，那是误会！～",
+"chars": 22697
+},
+{
+"cat": "event_story",
+"unit": "5020 - 御魂的摄影会",
+"chars": 3256
+},
+{
+"cat": "event_story",
+"unit": "5021 - FM神滨 Holy Radio Station 圣广播电台",
+"chars": 3408
+},
+{
+"cat": "event_story",
+"unit": "5022 - 御魂的特训 御魂篇",
+"chars": 6129
+},
+{
+"cat": "event_story",
+"unit": "5023 - CROSS CONNECTION～魔法少女铃音～",
+"chars": 31266
+},
+{
+"cat": "event_story",
+"unit": "5025 - 轻抚耳畔的彼岸之声",
+"chars": 11436
+},
+{
+"cat": "event_story",
+"unit": "5026 - 御魂的特训 谣鹤乃篇",
+"chars": 5791
+},
+{
+"cat": "event_story",
+"unit": "5027 - 成为导火索的裂痕",
+"chars": 22345
+},
+{
+"cat": "event_story",
+"unit": "5028 - 初出茅庐女仆十七夜 阔达自在！",
+"chars": 25772
+},
+{
+"cat": "event_story",
+"unit": "5029 - 御魂的特训 焰（眼镜ver.）篇",
+"chars": 4868
+},
+{
+"cat": "event_story",
+"unit": "5030 - 海岸边的缎带",
+"chars": 26638
+},
+{
+"cat": "event_story",
+"unit": "5031 - 御魂的特训 菲莉希亚篇",
+"chars": 4882
+},
+{
+"cat": "event_story",
+"unit": "5032 - 三日月庄的Summer Vacation",
+"chars": 71267
+},
+{
+"cat": "event_story",
+"unit": "5033 - 然后从此开始。",
+"chars": 17952
+},
+{
+"cat": "event_story",
+"unit": "5034 - 御魂的特训 枫篇",
+"chars": 5269
+},
+{
+"cat": "event_story",
+"unit": "5035 - 复刻 与你谱写的日记（有新内容）",
+"chars": 21016
+},
+{
+"cat": "event_story",
+"unit": "5036 - 复刻 超越昔日之最",
+"chars": 16665
+},
+{
+"cat": "event_story",
+"unit": "5038 - 千秋理子之笨手笨脚也没关系啦",
+"chars": 14871
+},
+{
+"cat": "event_story",
+"unit": "5040 - 百江渚实现了愿望",
+"chars": 19634
+},
+{
+"cat": "event_story",
+"unit": "5041 - 神滨奶酪恐慌！",
+"chars": 14873
+},
+{
+"cat": "event_story",
+"unit": "5042 - Whereabouts of the feather ～羽翼的去向～",
+"chars": 24183
+},
+{
+"cat": "event_story",
+"unit": "5045 - 阿莉娜进城来 ～白色圣诞狂想曲～",
+"chars": 23523
+},
+{
+"cat": "event_story",
+"unit": "5046 - 御魂与美味新年会",
+"chars": 28948
+},
+{
+"cat": "event_story",
+"unit": "5047 - 御魂的特训 明日香篇",
+"chars": 4455
+},
+{
+"cat": "event_story",
+"unit": "5048 - 御魂的特训 七夏篇",
+"chars": 4751
+},
+{
+"cat": "event_story",
+"unit": "5049 - 起始和永远～The Lost Record～",
+"chars": 18968
+},
+{
+"cat": "event_story",
+"unit": "5050 - 缤纷情人节2nd～如果那孩子是今天的主角？～",
+"chars": 69565
+},
+{
+"cat": "event_story",
+"unit": "5054 - 做梦的樱花",
+"chars": 25966
+},
+{
+"cat": "event_story",
+"unit": "5056 - 神滨稀有度之星",
+"chars": 2939
+},
+{
+"cat": "event_story",
+"unit": "5057 - 离巢雏鸟仰望天空",
+"chars": 23107
+},
+{
+"cat": "event_story",
+"unit": "5058 - 三日月庄的Summer Vacation",
+"chars": 6073
+},
+{
+"cat": "event_story",
+"unit": "5059 - 而后杜鹃花开",
+"chars": 53658
+},
+{
+"cat": "event_story",
+"unit": "5060 - 散花愁章",
+"chars": 45933
+},
+{
+"cat": "event_story",
+"unit": "5061 - 复刻 超越时空的钟声～魔法少女贞德～（新内容）",
+"chars": 6547
+},
+{
+"cat": "event_story",
+"unit": "5062 - 沙优希更上一层楼！的说～",
+"chars": 15454
+},
+{
+"cat": "event_story",
+"unit": "5063 - Magia Clash! ～魔法少女奈叶 Detonation～",
+"chars": 17462
+},
+{
+"cat": "event_story",
+"unit": "5064 - 转瞬即逝的夏夜",
+"chars": 21507
+},
+{
+"cat": "event_story",
+"unit": "5065 - 常夜之国的叛乱者～魔法少女贞德～",
+"chars": 73180
+},
+{
+"cat": "event_story",
+"unit": "5067 - 夏日寻宝！～火中消失的夏之宝物～",
+"chars": 24548
+},
+{
+"cat": "event_story",
+"unit": "5068 - 深碧之巫",
+"chars": 55160
+},
+{
+"cat": "event_story",
+"unit": "5069 - 来自新风",
+"chars": 16284
+},
+{
+"cat": "event_story",
+"unit": "5071 - 赏月就在优雅的茶会后",
+"chars": 25757
+},
+{
+"cat": "event_story",
+"unit": "5072 - CROSS CONNECTION～魔法少女铃音～",
+"chars": 3211
+},
+{
+"cat": "event_story",
+"unit": "5073 - 御魂的特训 美雨篇",
+"chars": 6270
+},
+{
+"cat": "event_story",
+"unit": "5074 - Crimson Resolve～深红的决断～",
+"chars": 64481
+},
+{
+"cat": "event_story",
+"unit": "5075 - Rumors in Disguise～魔法少女铃音～",
+"chars": 39939
+},
+{
+"cat": "event_story",
+"unit": "5078 - 忘却之圆舞曲永远沉睡着",
+"chars": 51247
+},
+{
+"cat": "event_story",
+"unit": "5080 - 圣夜铭刻的一页～与你，从此～",
+"chars": 26784
+},
+{
+"cat": "event_story",
+"unit": "5081 - 初出茅庐女仆十七夜 阔达自在！",
+"chars": 2620
+},
+{
+"cat": "event_story",
+"unit": "5082 - 新年初次节庆！～恋心与真心～",
+"chars": 22411
+},
+{
+"cat": "event_story",
+"unit": "5083 - 起始和永远～The Lost Record～",
+"chars": 2461
+},
+{
+"cat": "event_story",
+"unit": "5084 - 御魂的特训 衣美里篇",
+"chars": 4427
+},
+{
+"cat": "event_story",
+"unit": "5085 - 永远向你招手",
+"chars": 18415
+},
+{
+"cat": "event_story",
+"unit": "5087 - 镜之国的巧克力匠人 Part1",
+"chars": 26332
+},
+{
+"cat": "event_story",
+"unit": "5088 - 镜之国的巧克力匠人 Part2",
+"chars": 7709
+},
+{
+"cat": "event_story",
+"unit": "5091 - 复刻 轻抚耳畔的彼岸之声",
+"chars": 9207
+},
+{
+"cat": "event_story",
+"unit": "5092 - 樱之辙",
+"chars": 27454
+},
+{
+"cat": "event_story",
+"unit": "5093 - 神Fes 神滨偶像节2020",
+"chars": 2610
+},
+{
+"cat": "event_story",
+"unit": "5094 - 御魂的特训 鹤乃、天音姐妹篇",
+"chars": 5343
+},
+{
+"cat": "event_story",
+"unit": "5096 - Magia Clash! ～魔法少女奈叶 Detonation～",
+"chars": 1825
+},
+{
+"cat": "event_story",
+"unit": "5097 - 转生霸王的我，要华丽地阻止“他们”的阴谋！！",
+"chars": 14683
+},
+{
+"cat": "event_story",
+"unit": "5098 - 复刻 夏日寻宝！～火中消失的夏之宝物～（新内容）",
+"chars": 14105
+},
+{
+"cat": "event_story",
+"unit": "5099 - 诡计☆骚乱☆学园祭～马上解决！交给纺吧！～",
+"chars": 71087
+},
+{
+"cat": "event_story",
+"unit": "5100 - 空虚的心中绽放之花",
+"chars": 23470
+},
+{
+"cat": "event_story",
+"unit": "51003 - 与你谱写的日记",
+"chars": 2010
+},
+{
+"cat": "event_story",
+"unit": "51004 - 御魂的特训 杏子、菲莉希亚篇",
+"chars": 4542
+},
+{
+"cat": "event_story",
+"unit": "51005 - 而后杜鹃花开",
+"chars": 2936
+},
+{
+"cat": "event_story",
+"unit": "51006 - Magical Halloween Theater ～仅限1日的魔法少女剧团～",
+"chars": 18848
+},
+{
+"cat": "event_story",
+"unit": "51007 - 超越昔日之最",
+"chars": 1811
+},
+{
+"cat": "event_story",
+"unit": "51008 - Another Daze～魔法少女和美～",
+"chars": 26845
+},
+{
+"cat": "event_story",
+"unit": "51009 - 御魂的特训 天音姐妹、鹤乃篇",
+"chars": 334
+},
+{
+"cat": "event_story",
+"unit": "5101 - 常夜之国的叛乱者 ~魔法少女贞德~",
+"chars": 6190
+},
+{
+"cat": "event_story",
+"unit": "5102 - 传说的终章，光辉的尽头～魔法少女贞德～",
+"chars": 65211
+},
+{
+"cat": "event_story",
+"unit": "5103 - 御魂的特训 月出里篇",
+"chars": 8673
+},
+{
+"cat": "event_story",
+"unit": "5105 - Mixed Summer！～梦幻的最佳镜头～",
+"chars": 26125
+},
+{
+"cat": "event_story",
+"unit": "5106 - Unknown Story～盛夏的魔法和明天的记忆～",
+"chars": 19572
+},
+{
+"cat": "event_story",
+"unit": "5107 - 欢迎来到谣言水族馆～将回忆寄托在玉手箱中～",
+"chars": 24628
+},
+{
+"cat": "event_story",
+"unit": "5108 - 玩转全神祭！～我们短暂的休息时间～",
+"chars": 31417
+},
+{
+"cat": "event_story",
+"unit": "5109 - Another Daze～魔法少女和美～",
+"chars": 1696
+},
+{
+"cat": "event_story",
+"unit": "5110 - 御魂的特训 静香篇",
+"chars": 13128
+},
+{
+"cat": "event_story",
+"unit": "5111 - Girls in the Hood",
+"chars": 22738
+},
+{
+"cat": "event_story",
+"unit": "5114 - 传达至彼方的希望之诗篇～成为魔法少女之初的故事～",
+"chars": 23678
+},
+{
+"cat": "event_story",
+"unit": "5115 - 祈祷和悼念的万圣夜之城～生者迷茫，死者沉默～",
+"chars": 24713
+},
+{
+"cat": "event_story",
+"unit": "5116 - 御魂的特训 御影篇",
+"chars": 11571
+},
+{
+"cat": "event_story",
+"unit": "5117 - 圣夜铭刻的一页～与你，从此～",
+"chars": 1723
+},
+{
+"cat": "event_story",
+"unit": "5119 - Angels on the Road～驯鹿圣诞老人兴隆记～",
+"chars": 65609
+},
+{
+"cat": "event_story",
+"unit": "5120 - Christmas String～指尖相连的那一天～",
+"chars": 22054
+},
+{
+"cat": "event_story",
+"unit": "5121 - 超越今天的梦",
+"chars": 22569
+},
+{
+"cat": "event_story",
+"unit": "5122 - Rumors in Disguise～魔法少女铃音～",
+"chars": 4741
+},
+{
+"cat": "event_story",
+"unit": "5123 - Memorable Flower～魔法少女铃音～",
+"chars": 40958
+},
+{
+"cat": "event_story",
+"unit": "5124 - 镜之国的巧克力匠人（复刻）",
+"chars": 10722
+},
+{
+"cat": "event_story",
+"unit": "5125 - Bittersweet AI Memory",
+"chars": 28309
+},
+{
+"cat": "event_story",
+"unit": "5126 - 日式恐怖在哪里!",
+"chars": 25066
+},
+{
+"cat": "event_story",
+"unit": "5127 - 欢迎来到谣言水族馆～将回忆寄托在玉手箱中～",
+"chars": 2098
+},
+{
+"cat": "event_story",
+"unit": "5129 - Dependence Blue",
+"chars": 66230
+},
+{
+"cat": "event_story",
+"unit": "5130 - 神滨末日决战",
+"chars": 2630
+},
+{
+"cat": "event_story",
+"unit": "5132 - 始于反复的梦",
+"chars": 61819
+},
+{
+"cat": "event_story",
+"unit": "5133 - 御魂的特训 枫篇",
+"chars": 303
+},
+{
+"cat": "event_story",
+"unit": "5134 - 假面学生会的逆袭～魔法少女贞德（圣少女学院篇）～",
+"chars": 40702
+},
+{
+"cat": "event_story",
+"unit": "5135 - 镜中映出的真正的我",
+"chars": 30602
+},
+{
+"cat": "event_story",
+"unit": "5136 - 那由他小姐家的和平日常",
+"chars": 21402
+},
+{
+"cat": "event_story",
+"unit": "5137 - 梶叶传说故事～让摇曳的思绪，在重叠中更迷人～",
+"chars": 20636
+},
+{
+"cat": "event_story",
+"unit": "5139 - 激荡之海的呼唤",
+"chars": 45566
+},
+{
+"cat": "event_story",
+"unit": "5140 - 暗夜童话～水滨曾有你～",
+"chars": 27882
+},
+{
+"cat": "event_story",
+"unit": "5141 - 拜托了结菜小姐～烦恼就交给长女解决吧～",
+"chars": 21710
+},
+{
+"cat": "event_story",
+"unit": "5142 - 穿越时间的盛宴",
+"chars": 28189
+},
+{
+"cat": "event_story",
+"unit": "5144 - Only Dreamers～寓言做着少女的梦～",
+"chars": 33847
+},
+{
+"cat": "event_story",
+"unit": "5146 - 祈祷和悼念的万圣夜之城～生者迷茫，死者沉默～（复刻）",
+"chars": 4160
+},
+{
+"cat": "event_story",
+"unit": "5147 - The Cuddly Despairs～魔法少女和美～",
+"chars": 35570
+},
+{
+"cat": "event_story",
+"unit": "5148 - Dream Halloween Festa～阿莉娜前辈！做个好孩子！～",
+"chars": 48580
+},
+{
+"cat": "event_story",
+"unit": "5150 - 游狩美由利的现在修行中！",
+"chars": 24968
+},
+{
+"cat": "event_story",
+"unit": "5151 - Angels on the Road～驯鹿圣诞老人兴隆记～",
+"chars": 5564
+},
+{
+"cat": "event_story",
+"unit": "5153 - 融雪的贝法娜女巫",
+"chars": 27895
+},
+{
+"cat": "event_story",
+"unit": "5154 - 时女拾遗物语～唤来元旦日出吧！～",
+"chars": 25029
+},
+{
+"cat": "event_story",
+"unit": "5156 - 灰色革命",
+"chars": 79322
+},
+{
+"cat": "event_story",
+"unit": "5157 - Homecoming～佐仓杏子的3天～",
+"chars": 27892
+},
+{
+"cat": "event_story",
+"unit": "5158 - 传说的终章，光辉的尽头～魔法少女贞德～",
+"chars": 5672
+},
+{
+"cat": "event_story",
+"unit": "5159 - 思念的传承者们～魔法少女贞德～",
+"chars": 37327
+},
+{
+"cat": "event_story",
+"unit": "5160 - Little Bird's Star",
+"chars": 24556
+},
+{
+"cat": "event_story",
+"unit": "5161 - 神滨SPA大冒险 席卷沙滩的恶魔怨叹",
+"chars": 4450
+},
+{
+"cat": "event_story",
+"unit": "5164 - 丽与秘密与送别会",
+"chars": 24916
+},
+{
+"cat": "event_story",
+"unit": "5165 - My Only Salvation～魔法少女织莉子～",
+"chars": 28213
+},
+{
+"cat": "event_story",
+"unit": "5166 - 暗夜童话～水滨曾有你～（复刻）",
+"chars": 1858
+},
+{
+"cat": "event_story",
+"unit": "5167 - 恋是△ 爱是●",
+"chars": 24071
+},
+{
+"cat": "event_story",
+"unit": "5170 - 七彩夏日绘～笔记中记录的日常～",
+"chars": 132990
+},
+{
+"cat": "event_story",
+"unit": "5171 - 繁星的幻景",
+"chars": 39263
+},
+{
+"cat": "event_story",
+"unit": "5172 - 握成拳头然后张开座谈会～第2部的整理总结～",
+"chars": 39865
+},
+{
+"cat": "event_story",
+"unit": "5173 - Sayonara Storage",
+"chars": 30738
+},
+{
+"cat": "event_story",
+"unit": "5175 - Dream Halloween Festa～阿莉娜前辈！做要好孩子的说！～",
+"chars": 5492
+},
+{
+"cat": "event_story",
+"unit": "5176 - 暗夜色万圣节染上恋爱的颜色!～连起来呀・东西边的恋爱最前线！～",
+"chars": 24977
+},
+{
+"cat": "event_story",
+"unit": "5178 - 不对劲!小阿鲁警报！",
+"chars": 19716
+},
+{
+"cat": "event_story",
+"unit": "5179 - Winter Recollection～来自仍然透明的我们～旧时物语",
+"chars": 23733
+},
+{
+"cat": "event_story",
+"unit": "5180 - Winter Recollection～来自仍然透明的我们～梦幻物语",
+"chars": 41268
+},
+{
+"cat": "event_story",
+"unit": "5181 - 新春☆初梦Scramble",
+"chars": 26723
+},
+{
+"cat": "event_story",
+"unit": "5182 - 思念的传承者们～魔法少女贞德～",
+"chars": 2480
+},
+{
+"cat": "event_story",
+"unit": "5183 - Puella Historia 神滨战神子篇",
+"chars": 50005
+},
+{
+"cat": "event_story",
+"unit": "5184 - 情人节祝福～回忆是褪色的黑～",
+"chars": 25992
+},
+{
+"cat": "event_story",
+"unit": "5185 - Little Bird's Star",
+"chars": 1923
+},
+{
+"cat": "event_story",
+"unit": "5186 - Puella Historia 亚历山德里亚的蜃楼篇",
+"chars": 33834
+},
+{
+"cat": "event_story",
+"unit": "5188 - 神滨SPA大冒险 席卷沙滩的恶魔怨叹",
+"chars": 2103
+},
+{
+"cat": "event_story",
+"unit": "5189 - 神滨MVD 环伊吕波的事件簿",
+"chars": 3096
+},
+{
+"cat": "event_story",
+"unit": "5190 - Puella Historia 维京的女武神篇",
+"chars": 38863
+},
+{
+"cat": "event_story",
+"unit": "5191 - Puella Historia 藏地的罗刹女篇",
+"chars": 51069
+},
+{
+"cat": "event_story",
+"unit": "5192 - 七色夏日绘～笔记中记录的日常～",
+"chars": 10952
+},
+{
+"cat": "event_story",
+"unit": "5193 - 为明天的幸福献上花束",
+"chars": 25910
+},
+{
+"cat": "event_story",
+"unit": "5194 - Puella Historia 邪马台国的后嗣篇",
+"chars": 45595
+},
+{
+"cat": "event_story",
+"unit": "5195 - Summer Pop Festival！～渚的炎炎暑假～",
+"chars": 25378
+},
+{
+"cat": "event_story",
+"unit": "5196 - Puella Historia 罗马治世的恋人篇",
+"chars": 49980
+},
+{
+"cat": "event_story",
+"unit": "5197 - 笼目的百怪波澜～炎夏之宴～",
+"chars": 18601
+},
+{
+"cat": "event_story",
+"unit": "5198 - Puella Historia Pillar of Tomorrow",
+"chars": 10601
+},
+{
+"cat": "event_story",
+"unit": "5199 - Paradise Shift～归还的物语～",
+"chars": 27903
+},
+{
+"cat": "event_story",
+"unit": "5200 - 想「普通」地活着的伊并满",
+"chars": 19404
+},
+{
+"cat": "event_story",
+"unit": "5201 - Agent Magica～魔法纪录×Lycoris Recoil～",
+"chars": 37207
+},
+{
+"cat": "event_story",
+"unit": "5203 - 在万圣夜苏醒的同胞们",
+"chars": 31232
+},
+{
+"cat": "event_story",
+"unit": "5204 - Sayonara Storage",
+"chars": 1803
+},
+{
+"cat": "event_story",
+"unit": "5205 - Omoide Drops",
+"chars": 42734
+},
+{
+"cat": "event_story",
+"unit": "5206 - 新年龙突猛进！",
+"chars": 31522
+},
+{
+"cat": "event_story",
+"unit": "5208 - 从远方，寄给你～神滨大东团地的黄昏～",
+"chars": 26306
+},
+{
+"cat": "event_story",
+"unit": "5209 - 为明天的幸福献上花束",
+"chars": 1677
+},
+{
+"cat": "event_story",
+"unit": "5210 - 阿莉娜的工作室～Factor of Despair～（一期）",
+"chars": 5227
+},
+{
+"cat": "event_story",
+"unit": "5211 - 神滨MVD 环彩羽的事件簿",
+"chars": 2186
+},
+{
+"cat": "event_story",
+"unit": "5212 - 神滨大运动会",
+"chars": 3992
+},
+{
+"cat": "event_story",
+"unit": "5213 - 百江渚实现了愿望",
+"chars": 1609
+},
+{
+"cat": "event_story",
+"unit": "5214 - 阿莉娜的工作室～Factor of Despair～（二期）",
+"chars": 6349
+},
+{
+"cat": "event_story",
+"unit": "5215 - Last Bird's Hope",
+"chars": 44715
+},
+{
+"cat": "event_story",
+"unit": "5216 - 海边的缎带",
+"chars": 3174
+},
+{
+"cat": "event_story",
+"unit": "5218 - 笼目的百怪波澜～炎夏之宴～",
+"chars": 1740
+},
+{
+"cat": "event_story",
+"unit": "5219 - 阿莉娜的工作室～Factor of Despair～（三期）",
+"chars": 6918
+},
+{
+"cat": "mirror_story",
+"unit": "4000-无尽镜界",
+"chars": 52508
+},
+{
+"cat": "mirror_story",
+"unit": "420011-心魔战（2019-2020）",
+"chars": 657
+},
+{
+"cat": "mirror_story",
+"unit": "420031-心魔战（2021）",
+"chars": 715
+},
+{
+"cat": "mirror_story",
+"unit": "420091-歼灭战 魔女们的悖论",
+"chars": 13480
+},
+{
+"cat": "mirror_story",
+"unit": "420111-歼灭战 魔女们的悖论2",
+"chars": 1652
+},
+{
+"cat": "mirror_story",
+"unit": "420131-0记忆博物馆-序",
+"chars": 1336
+},
+{
+"cat": "mirror_story",
+"unit": "420131-1~4记忆博物馆-篠目夜鹤",
+"chars": 5357
+},
+{
+"cat": "mirror_story",
+"unit": "420171-战斗博物馆-佐和月出里",
+"chars": 6180
+},
+{
+"cat": "mirror_story",
+"unit": "420191-心魔战特别篇 幸福的魔女",
+"chars": 201
+},
+{
+"cat": "mirror_story",
+"unit": "420221-记忆博物馆-和泉十七夜",
+"chars": 7074
+},
+{
+"cat": "mirror_story",
+"unit": "420271-记忆博物馆-五十铃怜",
+"chars": 4719
+},
+{
+"cat": "mirror_story",
+"unit": "420371-战斗博物馆-常盘七香",
+"chars": 4319
+},
+{
+"cat": "costume_story",
+"unit": "1001 - 环彩羽（環 いろは）",
+"chars": 9187
+},
+{
+"cat": "costume_story",
+"unit": "1002 - 七海八千代（七海 やちよ）",
+"chars": 7473
+},
+{
+"cat": "costume_story",
+"unit": "1003 - 由比鹤乃（由比 鶴乃）",
+"chars": 9626
+},
+{
+"cat": "costume_story",
+"unit": "1004 - 二叶莎奈（二葉 さな）",
+"chars": 7323
+},
+{
+"cat": "costume_story",
+"unit": "1005 - 深月菲莉希亚（深月 フェリシア）",
+"chars": 7918
+},
+{
+"cat": "costume_story",
+"unit": "1006 - 梓美冬（梓 みふゆ）",
+"chars": 4173
+},
+{
+"cat": "costume_story",
+"unit": "1007 - 里见灯花（里見 灯花）",
+"chars": 2480
+},
+{
+"cat": "costume_story",
+"unit": "1008 - 阿莉娜·格雷（アリナ・グレイ）",
+"chars": 2672
+},
+{
+"cat": "costume_story",
+"unit": "1009 - 水波玲奈（水波 レナ）",
+"chars": 3485
+},
+{
+"cat": "costume_story",
+"unit": "1010 - 十咎桃子（十咎 ももこ）",
+"chars": 2418
+},
+{
+"cat": "costume_story",
+"unit": "1011 - 秋野枫（秋野 かえで）",
+"chars": 3729
+},
+{
+"cat": "costume_story",
+"unit": "1012 - 御园花凛（御園 かりん）",
+"chars": 2902
+},
+{
+"cat": "costume_story",
+"unit": "1013 - 龙城明日香（竜城 明日香）",
+"chars": 1300
+},
+{
+"cat": "costume_story",
+"unit": "1014 - 柊音梦（柊 ねむ）",
+"chars": 2305
+},
+{
+"cat": "costume_story",
+"unit": "1015 - 环忧（環 うい）",
+"chars": 3432
+},
+{
+"cat": "costume_story",
+"unit": "1016 - 和泉十七夜（和泉 十七夜）",
+"chars": 4576
+},
+{
+"cat": "costume_story",
+"unit": "1017 - 八云御魂（八雲 みたま）",
+"chars": 1894
+},
+{
+"cat": "costume_story",
+"unit": "1018 - 天音月夜（天音 月夜）",
+"chars": 2825
+},
+{
+"cat": "costume_story",
+"unit": "1019 - 天音月咲（天音 月咲）",
+"chars": 2850
+},
+{
+"cat": "costume_story",
+"unit": "1020 - 佐鸟笼目（佐鳥 かごめ）",
+"chars": 840
+},
+{
+"cat": "costume_story",
+"unit": "1021 - 红晴结菜（紅晴 結菜）",
+"chars": 1944
+},
+{
+"cat": "costume_story",
+"unit": "1022 - 煌里光（煌里 ひかる）",
+"chars": 2563
+},
+{
+"cat": "costume_story",
+"unit": "1023 - 笠音青（笠音 アオ）",
+"chars": 2594
+},
+{
+"cat": "costume_story",
+"unit": "1024 - 大庭树里（大庭 樹里）",
+"chars": 2227
+},
+{
+"cat": "costume_story",
+"unit": "1025 - 时女静香（時女 静香）",
+"chars": 11716
+},
+{
+"cat": "costume_story",
+"unit": "1026 - 广江千春（広江 ちはる）",
+"chars": 5647
+},
+{
+"cat": "costume_story",
+"unit": "1027 - 土岐沙绪（土岐 すなお）",
+"chars": 5637
+},
+{
+"cat": "costume_story",
+"unit": "1028 - 蓝家姬奈（藍家 ひめな）",
+"chars": 1342
+},
+{
+"cat": "costume_story",
+"unit": "1029 - 宫尾时雨（宮尾 時雨）",
+"chars": 1510
+},
+{
+"cat": "costume_story",
+"unit": "1030 - 安积育梦（安積 はぐむ）",
+"chars": 1854
+},
+{
+"cat": "costume_story",
+"unit": "1031 - 神乐灿（神楽 燦）",
+"chars": 1024
+},
+{
+"cat": "costume_story",
+"unit": "1032 - 游狩美由利（遊狩 ミユリ）",
+"chars": 1574
+},
+{
+"cat": "costume_story",
+"unit": "1033 - 冰室拉比（氷室 ラビ）",
+"chars": 2699
+},
+{
+"cat": "costume_story",
+"unit": "1034 - 三浦旭（三浦 旭）",
+"chars": 1758
+},
+{
+"cat": "costume_story",
+"unit": "1035 - 栗栖亚历山德拉（栗栖 アレクサンドラ）",
+"chars": 1105
+},
+{
+"cat": "costume_story",
+"unit": "1036 - 有爱丽（有愛 うらら）",
+"chars": 1705
+},
+{
+"cat": "costume_story",
+"unit": "1038 - 八云御影（八雲 みかげ）",
+"chars": 7207
+},
+{
+"cat": "costume_story",
+"unit": "1039 - 佐和月出里（佐和 月出里）",
+"chars": 1452
+},
+{
+"cat": "costume_story",
+"unit": "1040 - 篠目夜鹤（篠目 ヨヅル）",
+"chars": 3124
+},
+{
+"cat": "costume_story",
+"unit": "1201 - 小彩羽（いろはちゃん）",
+"chars": 335
+},
+{
+"cat": "costume_story",
+"unit": "2001 - 鹿目圆（鹿目 まどか）",
+"chars": 3224
+},
+{
+"cat": "costume_story",
+"unit": "2003 - 晓美焰（眼镜ver.）（暁美 ほむら（眼鏡ver.））",
+"chars": 3269
+},
+{
+"cat": "costume_story",
+"unit": "2004 - 美树沙耶香（美樹 さやか）",
+"chars": 3092
+},
+{
+"cat": "costume_story",
+"unit": "2005 - 巴麻美（巴 マミ）",
+"chars": 4904
+},
+{
+"cat": "costume_story",
+"unit": "2006 - 佐仓杏子（佐倉 杏子）",
+"chars": 5727
+},
+{
+"cat": "costume_story",
+"unit": "2007 - 百江渚（百江 なぎさ）",
+"chars": 2768
+},
+{
+"cat": "costume_story",
+"unit": "2009 - 爱生眩（愛生 まばゆ）",
+"chars": 5065
+},
+{
+"cat": "costume_story",
+"unit": "2203 - 晓美焰（晴着ver.）（暁美 ほむら（晴着ver.））",
+"chars": 2130
+},
+{
+"cat": "costume_story",
+"unit": "3001 - 矢宵鹿乃子（矢宵 かのこ）",
+"chars": 1812
+},
+{
+"cat": "costume_story",
+"unit": "3002 - 空穗夏希（空穂 夏希）",
+"chars": 2945
+},
+{
+"cat": "costume_story",
+"unit": "3003 - 都雏乃（都 ひなの）",
+"chars": 2794
+},
+{
+"cat": "costume_story",
+"unit": "3004 - 美凪纱纱罗（美凪 ささら）",
+"chars": 1224
+},
+{
+"cat": "costume_story",
+"unit": "3005 - 常盘七香（常盤 ななか）",
+"chars": 943
+},
+{
+"cat": "costume_story",
+"unit": "3006 - 木崎衣美里（木崎 衣美里）",
+"chars": 3011
+},
+{
+"cat": "costume_story",
+"unit": "3007 - 保澄雫（保澄 雫）",
+"chars": 9380
+},
+{
+"cat": "costume_story",
+"unit": "3008 - 志伸晶（志伸 あきら）",
+"chars": 1583
+},
+{
+"cat": "costume_story",
+"unit": "3009 - 胡桃爱香（胡桃 まなか）",
+"chars": 1280
+},
+{
+"cat": "costume_story",
+"unit": "3010 - 阿见莉爱（阿見 莉愛）",
+"chars": 11280
+},
+{
+"cat": "costume_story",
+"unit": "3011 - 夏目佳子（夏目 かこ）",
+"chars": 3484
+},
+{
+"cat": "costume_story",
+"unit": "3012 - 纯美雨（純 美雨）",
+"chars": 1219
+},
+{
+"cat": "costume_story",
+"unit": "3013 - 伊吹丽良（伊吹 れいら）",
+"chars": 7706
+},
+{
+"cat": "costume_story",
+"unit": "3015 - 相野未都（相野 みと）",
+"chars": 1522
+},
+{
+"cat": "costume_story",
+"unit": "3016 - 粟根心（粟根 こころ）",
+"chars": 3021
+},
+{
+"cat": "costume_story",
+"unit": "3019 - 毬子亚弥华（毬子 あやか）",
+"chars": 2376
+},
+{
+"cat": "costume_story",
+"unit": "3023 - 江利爱实（江利 あいみ）",
+"chars": 1466
+},
+{
+"cat": "costume_story",
+"unit": "3025 - 五十铃怜（五十鈴 れん）",
+"chars": 4318
+},
+{
+"cat": "costume_story",
+"unit": "3028 - 三栗菖蒲（三栗 あやめ）",
+"chars": 1265
+},
+{
+"cat": "costume_story",
+"unit": "3029 - 加贺见真良（加賀見 まさら）",
+"chars": 3418
+},
+{
+"cat": "costume_story",
+"unit": "3030 - 春名木乃美（春名 このみ）",
+"chars": 2914
+},
+{
+"cat": "costume_story",
+"unit": "3031 - 绫野梨花（綾野 梨花）",
+"chars": 1627
+},
+{
+"cat": "costume_story",
+"unit": "3032 - 梢麻友（梢 麻友）",
+"chars": 1291
+},
+{
+"cat": "costume_story",
+"unit": "3033 - 史乃沙优希（史乃 沙優希）",
+"chars": 1827
+},
+{
+"cat": "costume_story",
+"unit": "3034 - 惠萌花（恵 萌花）",
+"chars": 1516
+},
+{
+"cat": "costume_story",
+"unit": "3035 - 千秋理子（千秋 理子）",
+"chars": 3188
+},
+{
+"cat": "costume_story",
+"unit": "3037 - 安名梅露（安名 メル）",
+"chars": 2726
+},
+{
+"cat": "costume_story",
+"unit": "3040 - 吉良手鞠（吉良 てまり）",
+"chars": 9872
+},
+{
+"cat": "costume_story",
+"unit": "3044 - 智珠兰华（智珠 らんか）",
+"chars": 1308
+},
+{
+"cat": "costume_story",
+"unit": "3046 - 观鸟令（観鳥 令）",
+"chars": 2330
+},
+{
+"cat": "costume_story",
+"unit": "3047 - 青叶知花（青葉 ちか）",
+"chars": 2068
+},
+{
+"cat": "costume_story",
+"unit": "3048 - 由良萤（由良 蛍）",
+"chars": 1112
+},
+{
+"cat": "costume_story",
+"unit": "3049 - 雪野加奈惠（雪野 かなえ）",
+"chars": 1418
+},
+{
+"cat": "costume_story",
+"unit": "3050 - 香春优奈（香春 ゆうな）",
+"chars": 6424
+},
+{
+"cat": "costume_story",
+"unit": "3052 - 阿什莉·泰勒（アシュリー・テイラー）",
+"chars": 3671
+},
+{
+"cat": "costume_story",
+"unit": "3053 - 牧野郁美（牧野 郁美）",
+"chars": 3250
+},
+{
+"cat": "costume_story",
+"unit": "3057 - 真井灯（真井 あかり）",
+"chars": 1694
+},
+{
+"cat": "costume_story",
+"unit": "3058 - 南津凉子（南津 涼子）",
+"chars": 1681
+},
+{
+"cat": "costume_story",
+"unit": "3059 - 入名库什（入名 クシュ）",
+"chars": 1563
+},
+{
+"cat": "login_story",
+"unit": "6017 - 2018阿见莉爱登场纪念 主角无论何时都是我！",
+"chars": 4212
+},
+{
+"cat": "login_story",
+"unit": "6019 - 2018开服300日纪念 三日月庄和平的一天",
+"chars": 5437
+},
+{
+"cat": "login_story",
+"unit": "6023 - 2018一周年纪念 女神大人与不可思议的唱片",
+"chars": 2681
+},
+{
+"cat": "login_story",
+"unit": "6039 - 2018万圣节 欢迎来到愉快的万圣节！",
+"chars": 4211
+},
+{
+"cat": "login_story",
+"unit": "6046 - 2018圣诞节 双子圣诞老人的幻术",
+"chars": 1424
+},
+{
+"cat": "login_story",
+"unit": "6049 - 2019新年 新春的幸运梦",
+"chars": 4414
+},
+{
+"cat": "login_story",
+"unit": "6051 - 2019情人节 请不要离去的情人节",
+"chars": 858
+},
+{
+"cat": "login_story",
+"unit": "6061 - 2019黄金周 节日的意外喵喜！",
+"chars": 6600
+},
+{
+"cat": "login_story",
+"unit": "6062 - CoCo壹番屋联动纪念 壹番咖喱与10辛级的危机",
+"chars": 13454
+},
+{
+"cat": "login_story",
+"unit": "6063 - 2019两周年纪念 成为环的神滨",
+"chars": 9851
+},
+{
+"cat": "login_story",
+"unit": "6084 - 2019万圣节 笑容的？万圣节现场表演！",
+"chars": 4271
+},
+{
+"cat": "login_story",
+"unit": "6091 - 2020新年 蘸墨挥笔写下今年的抱负！",
+"chars": 3390
+},
+{
+"cat": "login_story",
+"unit": "6107 - 无法变得坦率的14日",
+"chars": 1578
+},
+{
+"cat": "login_story",
+"unit": "6112 - 2020情人节 暖暖情人节",
+"chars": 13471
+},
+{
+"cat": "login_story",
+"unit": "6117 - 2020女儿节 快乐的手工女儿节",
+"chars": 5099
+},
+{
+"cat": "login_story",
+"unit": "6132 - 镜界采访",
+"chars": 4300
+},
+{
+"cat": "login_story",
+"unit": "6157 - 2020三周年纪念 今年最暖心的一天",
+"chars": 2626
+},
+{
+"cat": "login_story",
+"unit": "6168 - 请看着这多愁善感的心",
+"chars": 11524
+},
+{
+"cat": "login_story",
+"unit": "6175 - 2020圣诞节 传递笑容！驯鹿圣诞老人！",
+"chars": 1610
+},
+{
+"cat": "login_story",
+"unit": "6184 - 2021新年 各自的福袋梦",
+"chars": 5513
+},
+{
+"cat": "login_story",
+"unit": "6185 - 新年抽签对话（2018-2022？）",
+"chars": 137
+},
+{
+"cat": "login_story",
+"unit": "6189 - 2021情人节 神滨巧克力少女",
+"chars": 1030
+},
+{
+"cat": "login_story",
+"unit": "6190 - 阿什莉·泰勒登场纪念 神滨卡哇伊收藏",
+"chars": 8591
+},
+{
+"cat": "login_story",
+"unit": "6236 - 与海相连的时刻",
+"chars": 1560
+},
+{
+"cat": "login_story",
+"unit": "6244 - 2021四周年纪念 女神大人与守望的唱片",
+"chars": 2609
+},
+{
+"cat": "login_story",
+"unit": "6251 - 睡眼朦胧的睡衣赏月派对",
+"chars": 13979
+},
+{
+"cat": "login_story",
+"unit": "6264 - 神乐灿想变得坦率",
+"chars": 13510
+},
+{
+"cat": "login_story",
+"unit": "6266 - 2021圣诞节 圣诞快乐在大家手中",
+"chars": 1451
+},
+{
+"cat": "login_story",
+"unit": "6275 - 2022新年 新春！黏黏年糕大会！",
+"chars": 4600
+},
+{
+"cat": "login_story",
+"unit": "6276 - 新年抽签对话寅年版（2022）",
+"chars": 142
+},
+{
+"cat": "login_story",
+"unit": "6281 - 2022情人节 将思念包围的情人节！",
+"chars": 1356
+},
+{
+"cat": "login_story",
+"unit": "6319 - 2022五周年纪念 极彩色的奇迹",
+"chars": 3737
+},
+{
+"cat": "login_story",
+"unit": "6341 - 2022圣诞节 不要让圣诞老人看见眼泪",
+"chars": 1705
+},
+{
+"cat": "login_story",
+"unit": "6347 - 2023新年 感受新年之风",
+"chars": 5889
+},
+{
+"cat": "login_story",
+"unit": "6348 - 新年抽签（2023）",
+"chars": 240
+},
+{
+"cat": "login_story",
+"unit": "6354 - 2023情人节 怦怦心跳！Valentine Days",
+"chars": 4929
+},
+{
+"cat": "login_story",
+"unit": "6358 - 少女史记维京篇实装预告",
+"chars": 98
+},
+{
+"cat": "login_story",
+"unit": "6412 - 2023圣诞节 予反抗者以祝福",
+"chars": 867
+},
+{
+"cat": "login_story",
+"unit": "6418 - 2024新年 大凶是雪融化的预感",
+"chars": 5430
+},
+{
+"cat": "login_story",
+"unit": "6426 - 2024情人节 稍微传达的“谢谢”",
+"chars": 1432
+},
+{
+"cat": "login_story",
+"unit": "6444 - 未来への装関関係 ～お姉さまとの現在地～",
+"chars": 4241
+},
+{
+"cat": "login_story",
+"unit": "6452 - 未来への装関関係 ～楽しい夕べに～",
+"chars": 6370
+},
+{
+"cat": "login_story",
+"unit": "6460 - 未来への装関関係 ～絵から物語る～",
+"chars": 8375
+},
+{
+"cat": "login_story",
+"unit": "6463 - 心是一年一万年",
+"chars": 11498
+}
+]

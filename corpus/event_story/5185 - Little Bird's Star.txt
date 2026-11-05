@@ -1,0 +1,43 @@
+# event_story / 5185 - Little Bird's Star
+## 518510-0.json
+（與 event_story/5160 - Little Bird's Star 516010-0.json 相同，略）
+## 518510-1_VY6we.json
+（與 event_story/5160 - Little Bird's Star 516010-1_GKU3X.json 相同，略）
+## 518510-2_VY6we.json
+（與 event_story/5160 - Little Bird's Star 516010-2_GKU3X.json 相同，略）
+## 518510-3_VY6we.json
+（與 event_story/5160 - Little Bird's Star 516010-3_GKU3X.json 相同，略）
+## 518510-4_VY6we.json
+（與 event_story/5160 - Little Bird's Star 516010-4_GKU3X.json 相同，略）
+## 518510-5_VY6we.json
+（與 event_story/5160 - Little Bird's Star 516010-5_GKU3X.json 相同，略）
+## 518510-6_VY6we.json
+（與 event_story/5160 - Little Bird's Star 516010-6_GKU3X.json 相同，略）
+## 518510-7_VY6we.json
+（與 event_story/5160 - Little Bird's Star 516010-7_GKU3X.json 相同，略）
+## 518510-8_VY6we.json
+（與 event_story/5160 - Little Bird's Star 516010-8_GKU3X.json 相同，略）
+## 518510-9_VY6we.json
+（與 event_story/5160 - Little Bird's Star 516010-9_GKU3X.json 相同，略）
+## 518510-10_VY6we.json
+（與 event_story/5160 - Little Bird's Star 516010-10_GKU3X.json 相同，略）
+## 518520-1_ahr5t.json
+（與 event_story/5160 - Little Bird's Star 516020-1_e1M3z.json 相同，略）
+## 518520-2_ahr5t.json
+（與 event_story/5160 - Little Bird's Star 516020-2_e1M3z.json 相同，略）
+## 518520-3_ahr5t.json
+（與 event_story/5160 - Little Bird's Star 516020-3_e1M3z.json 相同，略）
+## 518520-4_ahr5t.json
+（與 event_story/5160 - Little Bird's Star 516020-4_e1M3z.json 相同，略）
+## 518520-5_ahr5t.json
+（與 event_story/5160 - Little Bird's Star 516020-5_e1M3z.json 相同，略）
+## 518520-6_ahr5t.json
+（與 event_story/5160 - Little Bird's Star 516020-6_e1M3z.json 相同，略）
+## 518520-7_ahr5t.json
+（與 event_story/5160 - Little Bird's Star 516020-7_e1M3z.json 相同，略）
+## 518520-8_ahr5t.json
+（與 event_story/5160 - Little Bird's Star 516020-8_e1M3z.json 相同，略）
+## 518520-9_ahr5t.json
+（與 event_story/5160 - Little Bird's Star 516020-9_e1M3z.json 相同，略）
+## 518520-10_ahr5t.json
+（與 event_story/5160 - Little Bird's Star 516020-10_e1M3z.json 相同，略）
