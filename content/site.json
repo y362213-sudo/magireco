@@ -1,0 +1,23 @@
+{
+  "groups": [
+    {"id": "mikazuki", "t": "三日月莊", "c": "#d9467c"},
+    {"id": "magius", "t": "瑪吉斯之翼", "c": "#7b5cc4"},
+    {"id": "kamihama", "t": "神濱市", "c": "#2f8fb0"},
+    {"id": "futagi", "t": "二木市", "c": "#c8642c"},
+    {"id": "tokime", "t": "時女一族", "c": "#b0893a"},
+    {"id": "othercity", "t": "其他城市", "c": "#5f8a4a"},
+    {"id": "mitakihara", "t": "見瀧原", "c": "#e0739b"},
+    {"id": "spinoff", "t": "外傳作品", "c": "#4d79c7"},
+    {"id": "historia", "t": "歷史上的魔法少女", "c": "#9a7b4f"},
+    {"id": "special", "t": "謠、變體與特殊存在", "c": "#a04fa8"},
+    {"id": "scene0", "t": "Scene0", "c": "#5b6b8c"},
+    {"id": "collab", "t": "聯動角色", "c": "#6c8f8f"},
+    {"id": "npc", "t": "非魔法少女角色", "c": "#8a8494"}
+  ],
+  "kindName": {"character": "魔法少女", "npc": "人物", "witch": "魔女", "familiar": "使魔", "uwasa": "謠", "doppel": "魔女化身", "organization": "組織", "place": "地點", "concept": "概念", "ability": "能力", "item": "道具", "event": "事件", "term": "術語"},
+  "canonName": {"main": "主線", "side": "支線", "character": "角色劇情", "event": "活動", "gag": "搞笑活動", "if": "IF／夢境", "crossover": "聯動"},
+  "statLabels": {"chars": "位角色", "events": "條時間線事件", "ents": "個設定條目", "stories": "篇劇情摘要"},
+  "graphIntro": "每一條線代表角色頁裡記錄的一段關係。點一下角色會亮出她的關係，再點一次開啟角色頁。",
+  "graphHint": "拖曳平移・滾輪或雙指縮放",
+  "foot": "**魔紀考據錄**是粉絲自發整理的非官方考據百科，與遊戲官方無關。內容根據《魔法紀錄 魔法少女小圓外傳》七年間的遊戲劇本文本整理而成，劇中原文版權屬於原權利人，本站只引用必要的短句作為考據出處。標示為「推測」的內容是根據文本的推論，不是官方設定。"
+}
