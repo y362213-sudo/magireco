@@ -1,6 +1,6 @@
 import json,glob
 run=[];canc=0
-for j in glob.glob('/root/.claude/projects/-home-user-magireco/988561c9-0c2e-5265-af1d-146677cdeade/subagents/workflows/wf_*/journal.jsonl'):
+for j in glob.glob('/root/.claude/projects/*/*/subagents/workflows/wf_*/journal.jsonl'):
     st={};done=set()
     for line in open(j):
         d=json.loads(line)
