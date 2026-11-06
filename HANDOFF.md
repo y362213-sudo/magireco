@@ -40,11 +40,11 @@
 | 角色登錄表 | ✅ `work/char_registry.json`（223 張卡 → 174 頁，49 張併入本體） |
 | 網站前端與建置腳本 | ✅ 骨架完成，在 `site-wiki` 分支的 `site/` |
 | 寫作規格 | ✅ `work/STYLE.md`、`work/SPEC_*.md` |
-| 條目歸併、事實彙整 | ⬜ 未開始（筆記已到齊，可以開始） |
+| 條目歸併、事實彙整 | ✅ 完成（2026-11-06）。3850 個 x: key → 3344 個非角色條目（622 個有頁），加上 174 位角色 = `content/entities.json` 3518 筆、796 頁。事實彙整 `work/facts/*.md` 3504 份 |
 | 撰寫角色頁、條目、專題、時間線 | ⬜ 未開始 |
 | 查核、建置、發布 | ⬜ 未開始 |
 
-**下一步**：閱讀筆記已全部到齊，接著做 6.2 條目歸併。補跑紀錄：c107–c185 共 79 塊分 8 批跑完（每批 10 塊：5 條工作流、每條 2 塊，約 20 分鐘一批）。一個 5 小時用量窗口大約能跑 35–40 塊；撞到上限時，有些代理其實已寫完筆記才失敗，所以重跑前先用 `check_notes.py` 確認哪些真的缺。
+**下一步**：條目歸併已完成，接著做 6.3 撰寫（專題選題規劃已在進行，結果在 `work/plan/articles_plan.json`）。補跑紀錄：c107–c185 共 79 塊分 8 批跑完（每批 10 塊：5 條工作流、每條 2 塊，約 20 分鐘一批）。一個 5 小時用量窗口大約能跑 35–40 塊；撞到上限時，有些代理其實已寫完筆記才失敗，所以重跑前先用 `check_notes.py` 確認哪些真的缺。
 
 ---
 
@@ -136,7 +136,16 @@ main 的 RAR → unar 解壓（p7zip 16 不支援這個 RAR5，要用 unar）→
 - 要取消排隊中的代理、但讓正在跑的做完：把 `work/READER_SPEC.md` 換成「取消通知」（剛開始、還沒讀分塊的直接回 CANCELLED；已在寫筆記的照完整規格做完）。事後務必換回完整規格。
 - 跑完先用 `python3 tools/check_notes.py` 確認（會列出缺的、JSON 不合法的，以及事實數或檔案大小過少的「薄筆記」），再推到 `data` 分支（或開 `tools/autobackup.sh`，每 10 分鐘自動推一次）。
 
-### 6.2 條目歸併（筆記已到齊，可以開始）
+### 6.2 條目歸併（✅ 已完成；以下是實際做法，重做時照這個）
+實際流程（工具都在 `tools/`）：
+1. `aggregate.py keys` → `reg_prep.py`：依種類與預分群把 x: key 分 15 批（`work/agg/reg/bNN.tsv`，b01 因內容過濾拆成 b01a/b01b）。
+2. 每批一位歸併代理寫 `reg/bNN.json`，再一位查核代理修正（備份 `bNN.pre-verify.json`）。查證工具 `keyfacts.py`（依 key 印事實）。
+3. `reg_merge.py check` → `recon_prep.py`：產生 6 個種類組清單 `reg/fam_*.tsv` 與總索引 `reg/all_index.tsv`；每組一位跨批合併代理寫 `reg/recon_*.json`，再一位懷疑者推翻誤併。查證工具 `entfacts.py`（依條目 uid 印事實）。
+4. `reg_merge.py final` → `work/agg/keymap.json`、`entities_draft.json`；`build_entities.py` → `content/entities.json`（暫存在 `/home/user/work/content/`，備份在本分支 `content/`）。
+5. `stories.py`（`MJK_CONTENT=/home/user/work/content`）→ `aggregate.py digest` → 再跑一次 `stories.py`。stories.py 已改成依「類別＋單元編號」對摘要（616/617）。
+注意：代理在回覆或指令裡大段抄錄劇本原文時會被內容過濾擋下，提示詞要寫明不要抄錄原文。
+
+以下是原本的計畫說明：
 1. `python3 tools/aggregate.py keys`、`python3 tools/automap.py`
 2. 依 `work/SPEC_REGISTRY.md`，把 `keys.tsv` 裡的 x: key 按種類或頻率分批（每批約 500 個）交給歸併代理人，合併成 `work/agg/keymap.json`（原始 key → 標準 id）和 `work/agg/entities_draft.json`。
 3. 把 `char_registry.json`（角色）和非角色條目合成 `site/content/entities.json`：每筆 `id, kind, group, name, jp, aliases, short, color, order, keys`。`kind` 用 `character`、`npc`、`witch`、`familiar`、`uwasa`、`doppel`、`organization`、`place`、`concept`、`ability`、`item`、`event`、`term`。page:false 的變體 id（如 c1101）放進本體的 `keys`，讓連結能解析到本體。

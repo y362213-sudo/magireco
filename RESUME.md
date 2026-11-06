@@ -59,4 +59,4 @@ print(len(miss), miss)"
 
 已完成 **186/186** 塊閱讀筆記（2026-11-06），合計約 6.3 萬條事實。`python3 tools/check_notes.py` 全數通過（沒有缺塊、不合法或過薄的筆記）。
 
-下一步是「之後的階段」第 1 步：條目歸併。
+條目歸併與事實彙整也已完成（2026-11-06）：`work/agg/keymap.json`、`content/entities.json`、`work/facts/*.md`。還原時把 `work/agg/`、`work/facts/` 複製回 `/home/user/work/`，`content/` 複製到 `/home/user/work/content/`。下一步是撰寫（HANDOFF 6.3）。
