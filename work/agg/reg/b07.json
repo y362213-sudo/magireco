@@ -476,9 +476,9 @@
    "short": "新西區建設放棄地附近預定拆除的廢棄大樓，內有魔女結界，後因瓦斯外洩引發大爆炸。"
   },
   {
-   "id": "e-uwasa-aquarium-ruins",
+   "id": "e-aquarium-meetup-ruins",
    "kind": "place",
-   "name": "謠水族館集合地的廢墟",
+   "name": "謠之水族館集合地的廢墟",
    "jp": "廃墟",
    "aliases": [],
    "keys": [
@@ -486,7 +486,7 @@
    ],
    "page": false,
    "group": "",
-   "short": "第二次謠水族館的集合地點，眾人在此換上泳裝，再由保澄雫以魔法傳送進場。"
+   "short": "第二次謠之水族館的集合地點，眾人在此換上泳裝，再由保澄雫以魔法傳送進場。"
   },
   {
    "id": "e-abandoned-merry-go-round",
@@ -647,7 +647,7 @@
    "short": "網路上查不到、知者自知的名店料亭，新市長與院長在此會食，店內被人裝了竊聽器。"
   },
   {
-   "id": "e-minagi-new-building",
+   "id": "e-mizuna-new-building",
    "kind": "place",
    "name": "水名女學園新校舍",
    "jp": "新校舎",
@@ -714,7 +714,7 @@
    "short": "卑彌呼派台與前去試驗的持續乾旱的村子，村人一度以「巫女大人」款待台與。"
   },
   {
-   "id": "e-minagi-old-building",
+   "id": "e-mizuna-old-building",
    "kind": "place",
    "name": "水名女學園舊校舍",
    "jp": "水名女学園の旧校舎",
@@ -850,9 +850,11 @@
   {
    "id": "e-komorebi-no-oka",
    "kind": "place",
-   "name": "木漏れ日之丘",
+   "name": "木漏日之丘",
    "jp": "木漏れ日の丘",
-   "aliases": [],
+   "aliases": [
+    "木漏れ日の丘"
+   ],
    "keys": [
     "x:木漏れ日の丘"
    ],
@@ -1019,7 +1021,7 @@
    "short": "神濱榮區的學校，阿莉娜·格雷與御園花凜在此進行社團活動，牧野郁美是畢業生。"
   },
   {
-   "id": "e-minagi-schoolyard",
+   "id": "e-mizuna-schoolyard",
    "kind": "place",
    "name": "水名女學園校庭",
    "jp": "校庭",
@@ -1058,7 +1060,7 @@
    "short": "見瀧原的人行天橋；某一輪中沙耶香在此向圓吐露自己已非人類，靈魂寶石被扔進橋下的卡車。"
   },
   {
-   "id": "e-nagi-minshuku",
+   "id": "e-minagi-minshuku",
    "kind": "place",
    "name": "南凪的民宿",
    "jp": "民宿",
@@ -1071,7 +1073,7 @@
    "short": "福引特賞住宿券指定、位於海水浴場附近的民宿，三日月莊一行與桃子隊在此同宿六泊七日。"
   },
   {
-   "id": "e-minagi-ward",
+   "id": "e-mizuna-ward",
    "kind": "place",
    "name": "水名區",
    "jp": "水名区",
@@ -1087,7 +1089,7 @@
    "short": "神濱市西側歷史悠久的一區，有水名女學園、水名神社等，名門世家聚集。"
   },
   {
-   "id": "e-minagi-hotel-sanbankan",
+   "id": "e-mizuna-hotel-sanbankan",
    "kind": "place",
    "name": "水名飯店參番館",
    "jp": "水名ホテル参番館",
@@ -1100,7 +1102,7 @@
    "short": "水名區一棟屋頂有神社的大樓，從電車上看得到，彩羽懷疑它已經歇業。"
   },
   {
-   "id": "e-minagi-branch-office",
+   "id": "e-mizuna-branch-office",
    "kind": "place",
    "name": "水名區支所",
    "jp": "水名区の支所",
@@ -1113,7 +1115,7 @@
    "short": "神濱市設在水名區的支所，十七夜與御魂曾在此準備使用防災無線。"
   },
   {
-   "id": "e-minagi-castle",
+   "id": "e-mizuna-castle",
    "kind": "place",
    "name": "水名城",
    "jp": "水名城",
@@ -1126,7 +1128,7 @@
    "short": "戰國時代水名氏的居城，水名露與千鶴故事的舞台；現代仍是水名區的地標。"
   },
   {
-   "id": "e-minagi-bridge",
+   "id": "e-mizuna-bridge",
    "kind": "place",
    "name": "水名大橋",
    "jp": "水名大橋",
@@ -1139,7 +1141,7 @@
    "short": "連接神濱水名區與新西區兩座城區的大橋，從水名區搭電車到新西區時會從橋上經過。"
   },
   {
-   "id": "e-minagi-girls-school",
+   "id": "e-mizuna-girls-school",
    "kind": "place",
    "name": "水名女學園",
    "jp": "水名女学園",
@@ -1152,7 +1154,7 @@
    "short": "水名區有傳統的名門女校（國高中），天音月夜、二葉莎奈、龍城明日香等人就讀。"
   },
   {
-   "id": "e-minagi-shrine",
+   "id": "e-mizuna-shrine",
    "kind": "place",
    "name": "水名神社",
    "jp": "水名神社",
@@ -1181,7 +1183,7 @@
    "short": "位於水名區、通稱水名美術館的美術館，梢麻友在此打工，以刀劍收藏聞名，也保存水名露的相關資料。"
   },
   {
-   "id": "e-mizutoku-3chome",
+   "id": "e-suitoku-3chome",
    "kind": "place",
    "name": "水德三丁目",
    "jp": "水徳三丁目",
@@ -1194,7 +1196,7 @@
    "short": "神濱市內的地名，村越家所在之處，是中華飯店萬萬歲外送的目的地，在第一部劇情中出現。"
   },
   {
-   "id": "e-mizutoku-shopping-street",
+   "id": "e-suitoku-shopping-street",
    "kind": "place",
    "name": "水德商店街",
    "jp": "水徳商店街",
@@ -1207,7 +1209,7 @@
    "short": "神濱參京區的商店街，由比鶴乃家的中華飯店萬萬歲就在這裡，貓咪雜貨店等也在街上。"
   },
   {
-   "id": "e-mizutoku-station",
+   "id": "e-suitoku-station",
    "kind": "place",
    "name": "水德商店街站",
    "jp": "水徳商店街駅",
@@ -1300,7 +1302,7 @@
    ],
    "page": false,
    "group": "",
-   "short": "河岸空地；二木市篇中笠音青與智珠蘭華對決的地點附近，煌里光在抵達前遇到蛇之宮成員。"
+   "short": "劇中多處出現的河岸空地，如二木市笠音青與智珠蘭華對決處附近，以及全神祭時眾人看煙火的特等席。"
   },
   {
    "id": "e-dream-clothing-store",
@@ -1433,19 +1435,6 @@
    "page": false,
    "group": "",
    "short": "天音姊妹泳裝故事中人潮洶湧的公共海水浴場，舉辦四人制沙灘排球大會。"
-  },
-  {
-   "id": "e-seaside-park",
-   "kind": "place",
-   "name": "海濱公園",
-   "jp": "海浜公園",
-   "aliases": [],
-   "keys": [
-    "x:海浜公園"
-   ],
-   "page": true,
-   "group": "",
-   "short": "神濱南凪區的海濱公園，第一部最終戰中眾人把瓦爾普吉斯之夜引到此處圍攻。"
   },
   {
    "id": "e-seaside-villa",
@@ -1674,30 +1663,21 @@
    "short": "水德商店街一家擺滿貓咪商品的雜貨店，彩羽以前沒注意到；福袋內容全是貓咪商品。"
   },
   {
-   "id": "e-tamaki-family",
-   "kind": "place",
-   "name": "環家",
-   "jp": "環家",
-   "aliases": [],
-   "keys": [
-    "x:環家"
-   ],
-   "page": false,
-   "group": "",
-   "short": "環彩羽與環憂的家，老家在寶崎市；憂回想中家風是「故障就用敲的修」。"
-  },
-  {
    "id": "e-tamaki-takarazaki-house",
    "kind": "place",
    "name": "環家寶崎老家",
    "jp": "環家の宝崎の家",
-   "aliases": [],
+   "aliases": [
+    "環家",
+    "環家の宝崎の家"
+   ],
    "keys": [
-    "x:環家の宝崎の家"
+    "x:環家の宝崎の家",
+    "x:環家"
    ],
    "page": false,
    "group": "",
-   "short": "環家在寶崎市的老家，現在無人居住，由父母支付水電費、彩羽保管鑰匙。"
+   "short": "環彩羽與環憂一家在寶崎市的老家，現在無人居住，由父母支付水電費、彩羽保管鑰匙。"
   },
   {
    "id": "e-otherworld-village",
@@ -1762,7 +1742,7 @@
    ],
    "page": false,
    "group": "",
-   "short": "劇團成員「配置換え」的去處，異臭與屍山瀰漫；莉薇婭在此中彈並與丘比簽約。"
+   "short": "劇團成員被「重新配置」後送去的地方，充滿異臭與屍山；莉薇婭在此中彈並與丘比簽約。"
   },
   {
    "id": "e-shiraha-girls",
@@ -1775,10 +1755,10 @@
    ],
    "page": false,
    "group": "",
-   "short": "美國織莉子就讀的名門女校，被他校學生稱為「大小姐學校」，打招呼用「ごきげんよう」。"
+   "short": "美國織莉子就讀的名門女校，被他校學生稱為「大小姐學校」，校內有「良家組」與「成金組」之分。"
   },
   {
-   "id": "e-souma-province",
+   "id": "e-soma-province",
    "kind": "place",
    "name": "相磨國",
    "jp": "相磨の国",
@@ -1795,15 +1775,17 @@
   {
    "id": "e-kitsuke-class",
    "kind": "place",
-   "name": "著付體驗教室",
+   "name": "和服著裝體驗教室",
    "jp": "着付け体験教室",
-   "aliases": [],
+   "aliases": [
+    "著付體驗教室"
+   ],
    "keys": [
     "x:着付け体験教室"
    ],
    "page": false,
    "group": "",
-   "short": "圓家附近民宅舉辦的晴著著付體驗教室，老師先示範再讓學員練習。"
+   "short": "圓家附近民宅舉辦的盛裝和服著裝體驗教室，老師先示範穿好，再讓學員自己練習。"
   },
   {
    "id": "e-yayoi-sheet-metal",
@@ -2157,7 +2139,7 @@
    ],
    "page": false,
    "group": "",
-   "short": "神濱市東側地區的泛稱，與西側長年對立；第一部御魂提到東邊正在流傳的傳聞。"
+   "short": "神濱市東側地區的泛稱，與西側長年對立；第二部御魂提到東邊正在流傳的傳聞，八雲姊妹也出身東部。"
   },
   {
    "id": "e-kamihama-aquarium",
@@ -2445,7 +2427,7 @@
    ],
    "page": false,
    "group": "",
-   "short": "謠水族館中環繞龍宮城、形如羽衣的滑水道，可調整速度慢慢欣賞景色。"
+   "short": "謠之水族館中環繞龍宮城、形如羽衣的滑水道，可調整速度慢慢欣賞景色。"
   },
   {
    "id": "e-st-catherine-church",
@@ -2751,15 +2733,17 @@
   {
    "id": "e-ferris-wheel-meadow",
    "kind": "place",
-   "name": "觀覽車草原",
+   "name": "摩天輪草原",
    "jp": "観覧車草原",
-   "aliases": [],
+   "aliases": [
+    "觀覽車草原"
+   ],
    "keys": [
     "x:観覧車草原"
    ],
    "page": false,
    "group": "",
-   "short": "大東區十七夜地盤內有一座觀覽車遺跡的草原，八千代只在很小時去過。"
+   "short": "大東區十七夜地盤內留有摩天輪遺跡的草原，是遊樂園之謠的所在地，入口是摩天輪的吊艙。"
   },
   {
    "id": "e-kantori-grave",
@@ -3133,9 +3117,12 @@
   {
    "id": "e-hanare-sato",
    "kind": "place",
-   "name": "離れ里",
+   "name": "離里",
    "jp": "離れ里",
-   "aliases": [],
+   "aliases": [
+    "離れ里",
+    "偏遠村落"
+   ],
    "keys": [
     "x:離れ里"
    ],
@@ -3402,6 +3389,7 @@
   "x:神浜市中央区": "x:中央区",
   "x:枕の中の世界": "x:パジャマパーティーの世界",
   "x:牧野郁美の勤務先": "x:郁美の働くメイドカフェ",
-  "x:洋食店ウォールナッツ": "x:ウォールナッツ"
+  "x:洋食店ウォールナッツ": "x:ウォールナッツ",
+  "x:海浜公園": "x:南凪海浜公園"
  }
 }

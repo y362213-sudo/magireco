@@ -1,0 +1,3148 @@
+{
+ "entities": [
+  {
+   "id": "e-scene0-first-loop",
+   "kind": "concept",
+   "name": "空白的第一輪",
+   "jp": "1周目",
+   "aliases": [
+    "第一輪",
+    "１周目"
+   ],
+   "keys": [
+    "x:1周目"
+   ],
+   "page": false,
+   "group": "",
+   "short": "Scene0中曉美焰的第一輪時間軸；愛生眩剪掉了自己這一輪的記憶底片，對她而言是一片空白。"
+  },
+  {
+   "id": "e-21cm-line",
+   "kind": "term",
+   "name": "21公分線",
+   "jp": "21cm線",
+   "aliases": [],
+   "keys": [
+    "x:21cm線"
+   ],
+   "page": false,
+   "group": "",
+   "short": "頻率1420.40575MHz的電波，用於探索地外生命；里見燈花說它能穿透魔女肉體直達悲嘆之種。"
+  },
+  {
+   "id": "e-dotuber",
+   "kind": "term",
+   "name": "Dotuber",
+   "jp": "Dotuber",
+   "aliases": [],
+   "keys": [
+    "x:Dotuber"
+   ],
+   "page": false,
+   "group": "",
+   "short": "劇中世界的影片創作者，相當於現實中的YouTuber；阿見莉愛等人曾遇上Dotuber的聯合直播企劃。"
+  },
+  {
+   "id": "e-if-factor",
+   "kind": "concept",
+   "name": "IF因子",
+   "jp": "IFファクター",
+   "aliases": [],
+   "keys": [
+    "x:IFファクター"
+   ],
+   "page": false,
+   "group": "",
+   "short": "從其他IF世界流入的「不可能之物」，本質是某人「如果…就好了」的夢想化為形體，強大者能生出整個世界。"
+  },
+  {
+   "id": "e-if-world",
+   "kind": "concept",
+   "name": "IF世界",
+   "jp": "IFの世界",
+   "aliases": [
+    "もしもの世界",
+    "如果世界"
+   ],
+   "keys": [
+    "x:IF世界"
+   ],
+   "page": false,
+   "group": "",
+   "short": "從某人「如果」的夢想誕生的架空世界，例如聖乙女學園世界；極不穩定，存在基盤依存於人類。"
+  },
+  {
+   "id": "e-usn",
+   "kind": "ability",
+   "name": "USN",
+   "jp": "USN",
+   "aliases": [
+    "アンダー スリープ ネゴシエーション",
+    "桌下談判"
+   ],
+   "keys": [
+    "x:USN"
+   ],
+   "page": false,
+   "group": "",
+   "short": "搞笑劇情中究極裝甲服的特殊兵裝，全名「アンダー スリープ ネゴシエーション」。"
+  },
+  {
+   "id": "e-that-hypothesis",
+   "kind": "concept",
+   "name": "那個假說",
+   "jp": "あの仮説",
+   "aliases": [],
+   "keys": [
+    "x:あの仮説"
+   ],
+   "page": false,
+   "group": "",
+   "short": "里見燈花與柊音夢之間仍在調查的秘密假說；環憂推測它與宇宙的問題有關。"
+  },
+  {
+   "id": "e-good-dream-charm",
+   "kind": "concept",
+   "name": "好夢咒語",
+   "jp": "いい夢が見られるおまじない",
+   "aliases": [
+    "いい夢を見るおまじない",
+    "好夢咒術",
+    "御魂教的咒語"
+   ],
+   "keys": [
+    "x:いい夢が見られるおまじない",
+    "x:みたまのおまじない"
+   ],
+   "page": true,
+   "group": "",
+   "short": "八雲御魂學到、據說源自中世紀歐洲的咒語；配上古董蠟燭使用時，把環彩羽等人帶進了夢中的法國。"
+  },
+  {
+   "id": "e-urara-special",
+   "kind": "ability",
+   "name": "麗特製技",
+   "jp": "うららスペシャル",
+   "aliases": [
+    "有愛麗特製技"
+   ],
+   "keys": [
+    "x:うららスペシャル"
+   ],
+   "page": false,
+   "group": "",
+   "short": "有愛麗小學時參考街頭藝人表演、改變技巧組合編出的招牌技，原本被認為只有她做得到。"
+  },
+  {
+   "id": "e-space-of-uwasa",
+   "kind": "concept",
+   "name": "謠的空間",
+   "jp": "うわさ空間",
+   "aliases": [],
+   "keys": [
+    "x:うわさ空間"
+   ],
+   "page": false,
+   "group": "",
+   "short": "謠所擁有的專屬空間；萬年櫻之謠的空間可透過在謠的內容空白處增寫來改裝。"
+  },
+  {
+   "id": "e-oshimai-spell",
+   "kind": "concept",
+   "name": "終結咒語",
+   "jp": "おしまい",
+   "aliases": [
+    "「結束了」"
+   ],
+   "keys": [
+    "x:おしまい"
+   ],
+   "page": false,
+   "group": "",
+   "short": "佐倉杏子夢中的設定：閉上眼就會浮現的咒語「おしまい」，只要有人說出口，世界就會結束。"
+  },
+  {
+   "id": "e-otentosama",
+   "kind": "term",
+   "name": "老天爺",
+   "jp": "お天道様",
+   "aliases": [
+    "上天",
+    "太陽"
+   ],
+   "keys": [
+    "x:お天道様"
+   ],
+   "page": false,
+   "group": "",
+   "short": "莉薇婭·梅黛洛斯說自己的目的是「為了お天道様」，獨處時會仰望天空祈禱，與她的戒指有關。"
+  },
+  {
+   "id": "e-otakiage",
+   "kind": "term",
+   "name": "焚燒供養",
+   "jp": "お焚き上げ",
+   "aliases": [],
+   "keys": [
+    "x:お焚き上げ"
+   ],
+   "page": false,
+   "group": "",
+   "short": "寺院焚燒故人遺物以示供養的儀式；水德寺住持認為新品若還能穿用，穿用更好。"
+  },
+  {
+   "id": "e-kaguya-hime",
+   "kind": "term",
+   "name": "輝夜姬",
+   "jp": "かぐや姫",
+   "aliases": [
+    "竹取物語"
+   ],
+   "keys": [
+    "x:かぐや姫"
+   ],
+   "page": false,
+   "group": "",
+   "short": "《竹取物語》的女主角；柊音夢以她開出難題拒婚的故事，比喻里見燈花提出不存在之書當條件。"
+  },
+  {
+   "id": "e-kazumi-series",
+   "kind": "concept",
+   "name": "和美系列",
+   "jp": "かずみシリーズ",
+   "aliases": [],
+   "keys": [
+    "x:かずみシリーズ"
+   ],
+   "page": true,
+   "group": "",
+   "short": "聖團為了讓和紗米琪復活而製造的米琪複製體系列，共十三號，第十三號就是和美。"
+  },
+  {
+   "id": "e-pumpkin-king-command",
+   "kind": "ability",
+   "name": "南瓜國王的命令",
+   "jp": "かぼちゃの王様の命令",
+   "aliases": [
+    "命令"
+   ],
+   "keys": [
+    "x:かぼちゃの王様の命令"
+   ],
+   "page": true,
+   "group": "",
+   "short": "御園花凜被調整成南瓜國王姿態後出現的能力：她以命令語氣說出的話，對象無法違抗，違抗就會被糖果砸。"
+  },
+  {
+   "id": "e-nagisa-that-problem",
+   "kind": "concept",
+   "name": "渚的「那個問題」",
+   "jp": "あの問題",
+   "aliases": [
+    "例の件"
+   ],
+   "keys": [
+    "x:なぎさのあの問題"
+   ],
+   "page": false,
+   "group": "",
+   "short": "百江渚說回到圓環之理之前必須解決的問題，以及她懷疑與夕有關的「那件事」；具體內容未揭露。"
+  },
+  {
+   "id": "e-nada-no-yobigoe",
+   "kind": "concept",
+   "name": "灘之呼聲",
+   "jp": "なだのよびごえ",
+   "aliases": [],
+   "keys": [
+    "x:なだのよびごえ"
+   ],
+   "page": false,
+   "group": "",
+   "short": "梶之葉傳說中把兩位少女引到海邊的聲音；「灘」指潮流湍急之處，被認為就是波間之聲。"
+  },
+  {
+   "id": "e-nurarihyon",
+   "kind": "term",
+   "name": "滑瓢",
+   "jp": "ぬらりひょん",
+   "aliases": [],
+   "keys": [
+    "x:ぬらりひょん"
+   ],
+   "page": false,
+   "group": "",
+   "short": "日本妖怪名；夢中藍家姬奈把持杖的佐鳥籠目說成滑瓢，這個說法後來變成了傳聞。"
+  },
+  {
+   "id": "e-hikaru-army",
+   "kind": "ability",
+   "name": "光軍團",
+   "jp": "ひかる軍団",
+   "aliases": [
+    "影之軍勢"
+   ],
+   "keys": [
+    "x:ひかる軍団"
+   ],
+   "page": true,
+   "group": "",
+   "short": "煌里光的招式，喊出「行け！ひかる軍団」召來大量部下，用來包圍、築牆分斷敵人或掩護撤退。"
+  },
+  {
+   "id": "e-hina-kunimise",
+   "kind": "term",
+   "name": "雛之國見",
+   "jp": "ひなの国見せ",
+   "aliases": [],
+   "keys": [
+    "x:ひなの国見せ"
+   ],
+   "page": false,
+   "group": "",
+   "short": "江戶時代常見的女兒節習俗：天氣好時帶著點心與雛人形出門，讓人偶看看外面的美景。"
+  },
+  {
+   "id": "e-hinamatsuri",
+   "kind": "term",
+   "name": "女兒節",
+   "jp": "ひな祭り",
+   "aliases": [
+    "桃の節句"
+   ],
+   "keys": [
+    "x:ひな祭り"
+   ],
+   "page": false,
+   "group": "",
+   "short": "三月三日的日本節日，又稱桃之節句；劇中介紹了流雛、吊雛與雛霰等習俗。"
+  },
+  {
+   "id": "e-madocalibur",
+   "kind": "ability",
+   "name": "圓劍形態",
+   "jp": "まどカリバー",
+   "aliases": [],
+   "keys": [
+    "x:まどカリバー"
+   ],
+   "page": false,
+   "group": "",
+   "short": "搞笑劇情中小圓前輩的劍形態，單體Magia，能把感情能量轉為破壞力。"
+  },
+  {
+   "id": "e-madocannon",
+   "kind": "ability",
+   "name": "圓砲形態",
+   "jp": "まどキャノン",
+   "aliases": [],
+   "keys": [
+    "x:まどキャノン"
+   ],
+   "page": false,
+   "group": "",
+   "short": "搞笑劇情中小圓前輩的重裝砲擊形態，名為「圓環無限軌道」，另有能奔跑的形態。"
+  },
+  {
+   "id": "e-madocancer",
+   "kind": "ability",
+   "name": "圓蟹形態",
+   "jp": "まどキャンサー",
+   "aliases": [],
+   "keys": [
+    "x:まどキャンサー"
+   ],
+   "page": false,
+   "group": "",
+   "short": "搞笑劇情中小圓前輩的螃蟹形態，必殺技是「ダブルまどカット」。"
+  },
+  {
+   "id": "e-mitama-cooking",
+   "kind": "concept",
+   "name": "御魂美味料理",
+   "jp": "みたまデリシャス",
+   "aliases": [
+    "みたまの料理",
+    "御魂的料理",
+    "御魂料理"
+   ],
+   "keys": [
+    "x:みたまデリシャス",
+    "x:みたまの料理"
+   ],
+   "page": false,
+   "group": "",
+   "short": "八雲御魂把現成食品疊在一起做成的料理，菲莉希亞稱為「みたまデリシャス」；吃過的人都怕，會鬧肚子。"
+  },
+  {
+   "id": "e-arrow-made-by-everyone",
+   "kind": "ability",
+   "name": "眾人合力的一矢",
+   "jp": "みんなで作った一矢",
+   "aliases": [],
+   "keys": [
+    "x:みんなで作った一矢"
+   ],
+   "page": false,
+   "group": "",
+   "short": "第一部最終戰中，全體魔法少女的魔力凝聚成的一支箭，用來貫穿瓦爾普吉斯之夜。"
+  },
+  {
+   "id": "e-another-future",
+   "kind": "concept",
+   "name": "另一個未來",
+   "jp": "もうひとつの未来",
+   "aliases": [],
+   "keys": [
+    "x:もうひとつの未来"
+   ],
+   "page": false,
+   "group": "",
+   "short": "由「女王的黃昏」統治的未來；曾差點成為現實，因來自未來的干涉而消滅並被遺忘。"
+  },
+  {
+   "id": "e-world-without-contract",
+   "kind": "concept",
+   "name": "「如果沒成為魔法少女」的世界",
+   "jp": "もしも魔法少女にならなかった世界",
+   "aliases": [],
+   "keys": [
+    "x:もしも魔法少女にならなかった世界"
+   ],
+   "page": false,
+   "group": "",
+   "short": "環彩羽透過心魔看見的IF日常，魔法少女們若沒簽約可能過的生活，許多正史中被化解的悲劇在此沒有得救。"
+  },
+  {
+   "id": "e-yukinko",
+   "kind": "term",
+   "name": "雪童子",
+   "jp": "ゆきんこ",
+   "aliases": [
+    "雪わらし"
+   ],
+   "keys": [
+    "x:ゆきんこ"
+   ],
+   "page": false,
+   "group": "",
+   "short": "民間故事裡的可愛雪精，回應老夫婦想要孩子的願望而出現，春天將近時融化消失。"
+  },
+  {
+   "id": "e-yumekawa",
+   "kind": "term",
+   "name": "夢幻可愛",
+   "jp": "ゆめかわ",
+   "aliases": [],
+   "keys": [
+    "x:ゆめかわ"
+   ],
+   "page": false,
+   "group": "",
+   "short": "顏色柔和夢幻的可愛風格；阿什莉·泰勒向千秋理子介紹的流行用語。"
+  },
+  {
+   "id": "e-apep",
+   "kind": "term",
+   "name": "阿佩普",
+   "jp": "アペプ",
+   "aliases": [
+    "アぺプ"
+   ],
+   "keys": [
+    "x:アぺプ"
+   ],
+   "page": false,
+   "group": "",
+   "short": "埃及神話的邪神；埃博妮認為克麗奧佩脫拉是受它詛咒而心智崩壞。"
+  },
+  {
+   "id": "e-aaru",
+   "kind": "term",
+   "name": "雅盧",
+   "jp": "アアル",
+   "aliases": [
+    "葦の原野",
+    "蘆葦原野"
+   ],
+   "keys": [
+    "x:アアル"
+   ],
+   "page": false,
+   "group": "",
+   "short": "埃及神話中的死後樂園「蘆葦原野」；埃博妮相信先人在那裡生活，也希望把犧牲的魔法少女送去。"
+  },
+  {
+   "id": "e-assault-paranoia",
+   "kind": "ability",
+   "name": "突擊妄想",
+   "jp": "アサルトパラノイア",
+   "aliases": [
+    "Assault Paranoia"
+   ],
+   "keys": [
+    "x:アサルトパラノイア"
+   ],
+   "page": false,
+   "group": "",
+   "short": "梓美冬的Magia，在幻覺世界中傷害對手；她曾以此對菲恩特霍普之謠一擊耗盡全部魔力。"
+  },
+  {
+   "id": "e-anubis",
+   "kind": "term",
+   "name": "阿努比斯",
+   "jp": "アヌビス",
+   "aliases": [],
+   "keys": [
+    "x:アヌビス"
+   ],
+   "page": false,
+   "group": "",
+   "short": "埃及神話中在冥界杜阿特秤量死者心臟的神；埃博妮說長老的天秤必將傾斜。"
+  },
+  {
+   "id": "e-day-for-night",
+   "kind": "term",
+   "name": "美國之夜",
+   "jp": "アメリカの夜",
+   "aliases": [],
+   "keys": [
+    "x:アメリカの夜"
+   ],
+   "page": false,
+   "group": "",
+   "short": "原指用濾鏡把白天拍成夜景的電影術語；吉良手鞠用來形容三穗野星羅改變周圍亮度的魔法。"
+  },
+  {
+   "id": "e-alina-barrier",
+   "kind": "ability",
+   "name": "阿莉娜的結界",
+   "jp": "アリナの結界",
+   "aliases": [],
+   "keys": [
+    "x:アリナの結界"
+   ],
+   "page": false,
+   "group": "",
+   "short": "阿莉娜·格雷製造的結界，可讓同伴藏身其中；梓美冬等人曾藏在裡面繞到村民背後奪回靈魂寶石。"
+  },
+  {
+   "id": "e-alina-gray-evolution-plan",
+   "kind": "concept",
+   "name": "阿莉娜·格雷進化計畫",
+   "jp": "アリナ・グレイ進化計画",
+   "aliases": [],
+   "keys": [
+    "x:アリナ・グレイ進化計画"
+   ],
+   "page": false,
+   "group": "",
+   "short": "瀨奈命的計畫：與阿莉娜·格雷經由鏡子周遊各個世界後才歸還記憶；阿莉娜最後選擇參與。"
+  },
+  {
+   "id": "e-ics-fiele",
+   "kind": "ability",
+   "name": "伊克斯·菲雷",
+   "jp": "イクス・フィーレ",
+   "aliases": [
+    "讀取魔法"
+   ],
+   "keys": [
+    "x:イクス・フィーレ"
+   ],
+   "page": false,
+   "group": "",
+   "short": "御崎海香的讀取魔法，由和紗米琪命名，能在戰鬥中讀出魔女的弱點，也能讀取人心。"
+  },
+  {
+   "id": "e-irregular",
+   "kind": "concept",
+   "name": "異常者",
+   "jp": "イレギュラー",
+   "aliases": [
+    "Irregular"
+   ],
+   "keys": [
+    "x:イレギュラー"
+   ],
+   "page": true,
+   "group": "",
+   "short": "丘比對牠沒有簽約記憶的魔法少女的稱呼；Scene0中指時間回溯者曉美焰與剪掉記憶的愛生眩。"
+  },
+  {
+   "id": "e-imperator",
+   "kind": "term",
+   "name": "英白拉多",
+   "jp": "インペラートル",
+   "aliases": [
+    "Imperator"
+   ],
+   "keys": [
+    "x:インペラートル"
+   ],
+   "page": false,
+   "group": "",
+   "short": "古羅馬最高統帥的稱號，柊音夢解釋為相當於現代的「皇帝」；提圖斯說連它也無法強制集體移住。"
+  },
+  {
+   "id": "e-uwasa",
+   "kind": "concept",
+   "name": "謠",
+   "jp": "ウワサ",
+   "aliases": [
+    "うわさ",
+    "Uwasa"
+   ],
+   "keys": [
+    "x:ウワサ"
+   ],
+   "page": true,
+   "group": "",
+   "short": "里見燈花與柊音夢以魔法把神濱的傳聞化成的實體，照傳聞內容行動並捲入路人，替瑪吉斯收集能量、守護計畫。"
+  },
+  {
+   "id": "e-queens-of-uwasa",
+   "kind": "concept",
+   "name": "謠之女王",
+   "jp": "ウワサの女王",
+   "aliases": [],
+   "keys": [
+    "x:ウワサの女王"
+   ],
+   "page": false,
+   "group": "",
+   "short": "里見燈花與柊音夢在第二部末的身分：不再是魔法少女，而是生出謠、自身也成為謠的存在。"
+  },
+  {
+   "id": "e-einherjar",
+   "kind": "term",
+   "name": "英靈戰士",
+   "jp": "エインヘリャル",
+   "aliases": [
+    "Einherjar"
+   ],
+   "keys": [
+    "x:エインヘリャル"
+   ],
+   "page": false,
+   "group": "",
+   "short": "北歐神話中死後被女武神迎入英靈殿的戰士；劇中哈拉爾軍的戰士也以英靈戰士自稱。"
+  },
+  {
+   "id": "e-episodio-incrocio",
+   "kind": "ability",
+   "name": "交錯插曲",
+   "jp": "エピソーディオ・インクローチョ",
+   "aliases": [
+    "Episodio Incrocio"
+   ],
+   "keys": [
+    "x:エピソーディオ・インクローチョ"
+   ],
+   "page": false,
+   "group": "",
+   "short": "御崎海香與牧薰的合體魔法，能封住對手的行動；兩人曾用它封住魔女化的四人。"
+  },
+  {
+   "id": "e-organheim",
+   "kind": "concept",
+   "name": "奧爾加海姆",
+   "jp": "オルガンヘイム",
+   "aliases": [],
+   "keys": [
+    "x:オルガンヘイム"
+   ],
+   "page": false,
+   "group": "",
+   "short": "奧爾加仿照北歐神話的九世界自創的「她和岡希爾德住的世界」，氣候宜人，食物與蜂蜜都很多。"
+  },
+  {
+   "id": "e-kamugon",
+   "kind": "term",
+   "name": "卡姆貢",
+   "jp": "カムゴン",
+   "aliases": [
+    "Kamugon"
+   ],
+   "keys": [
+    "x:カムゴン"
+   ],
+   "page": true,
+   "group": "",
+   "short": "三日月莊夏季旅行時鬧得滿城風雨的謎之詞，真相是毬子亞彌華與桑水清佳搞笑短劇的收尾喊聲。"
+  },
+  {
+   "id": "e-gacha",
+   "kind": "term",
+   "name": "轉蛋",
+   "jp": "ガチャ",
+   "aliases": [],
+   "keys": [
+    "x:ガチャ"
+   ],
+   "page": false,
+   "group": "",
+   "short": "搞笑後設劇情的核心笑點：限定卡抽不到、保底天井等手遊轉蛋梗。"
+  },
+  {
+   "id": "e-glass-slipper",
+   "kind": "concept",
+   "name": "玻璃鞋",
+   "jp": "ガラスの靴",
+   "aliases": [],
+   "keys": [
+    "x:ガラスの靴"
+   ],
+   "page": false,
+   "group": "",
+   "short": "安積育夢內心的隱喻，指能賦予自己價值、讓人認同自己的東西；她的自信崩潰時聽見它裂開。"
+  },
+  {
+   "id": "e-kikkake-seed",
+   "kind": "item",
+   "name": "契機種子",
+   "jp": "キッカケのタネ",
+   "aliases": [],
+   "keys": [
+    "x:キッカケのタネ"
+   ],
+   "page": false,
+   "group": "",
+   "short": "犯人以「製造契機的魔法」生成的種子，會給予持有者達成目標的契機，但常以出人意料的形式實現。"
+  },
+  {
+   "id": "e-kimochi",
+   "kind": "concept",
+   "name": "心魔",
+   "jp": "キモチ",
+   "aliases": [
+    "心緒",
+    "心意",
+    "Kimochi"
+   ],
+   "keys": [
+    "x:キモチ"
+   ],
+   "page": true,
+   "group": "",
+   "short": "伊芙散落後誕生的八個強大存在，各對應一種感情，被打倒後留下心魔之石，是第二部各陣營爭奪的對象。"
+  },
+  {
+   "id": "e-kimochi-rules",
+   "kind": "concept",
+   "name": "心魔規則",
+   "jp": "キモチのルール",
+   "aliases": [],
+   "keys": [
+    "x:キモチのルール"
+   ],
+   "page": false,
+   "group": "",
+   "short": "心魔強加給爭奪者的規則：參戰者限十二人，被攻擊者會被送進心魔結界；丘比支配自動淨化系統後消失。"
+  },
+  {
+   "id": "e-kimochi-barrier",
+   "kind": "concept",
+   "name": "心魔結界",
+   "jp": "キモチの結界",
+   "aliases": [],
+   "keys": [
+    "x:キモチの結界"
+   ],
+   "page": false,
+   "group": "",
+   "short": "爭奪心魔之石期間，交戰中被擊中的人會被傳送到的結界，等於被保護而退場。"
+  },
+  {
+   "id": "e-coexistence-with-kyubey",
+   "kind": "concept",
+   "name": "與丘比共存",
+   "jp": "キュゥべえとの共存",
+   "aliases": [],
+   "keys": [
+    "x:キュゥべえとの共存"
+   ],
+   "page": false,
+   "group": "",
+   "short": "環彩羽與環憂找到的戰鬥理由：維持宇宙、讓魔法少女保持笑容，也讓丘比完成職責。"
+  },
+  {
+   "id": "e-kirisaki-san",
+   "kind": "concept",
+   "name": "切裂小姐",
+   "jp": "キリサキさん",
+   "aliases": [],
+   "keys": [
+    "x:キリサキさん"
+   ],
+   "page": true,
+   "group": "",
+   "short": "源自常盤七香請純美雨散布、用來警告魔法少女殺手的傳聞，後來演變成酸漿市與神濱的都市傳說。"
+  },
+  {
+   "id": "e-christmas",
+   "kind": "term",
+   "name": "聖誕節",
+   "jp": "クリスマス",
+   "aliases": [],
+   "keys": [
+    "x:クリスマス"
+   ],
+   "page": false,
+   "group": "",
+   "short": "十二月二十五日的節日；在〈Omoide Drops〉中，瀨奈命與更紗帆奈逃亡就是為了過一場閃亮的聖誕。"
+  },
+  {
+   "id": "e-christmas-guardian-spirits",
+   "kind": "concept",
+   "name": "聖誕守護靈",
+   "jp": "クリスマスの守護霊",
+   "aliases": [],
+   "keys": [
+    "x:クリスマスの守護霊"
+   ],
+   "page": false,
+   "group": "",
+   "short": "《聖誕的羈絆》中的兩人組守護靈；化為幽靈的里見燈花與柊音夢被兩個孩子當成她們，便順勢扮演。"
+  },
+  {
+   "id": "e-gurokawa",
+   "kind": "term",
+   "name": "獵奇可愛",
+   "jp": "グロかわ",
+   "aliases": [],
+   "keys": [
+    "x:グロかわ"
+   ],
+   "page": false,
+   "group": "",
+   "short": "「獵奇又KAWAII」的簡稱；阿什莉·泰勒說重點是在可愛中加入獵奇，反過來不行。"
+  },
+  {
+   "id": "e-gurokawa-teddy-curse",
+   "kind": "concept",
+   "name": "獵奇可愛泰迪熊的詛咒",
+   "jp": "グロかわテディベアの呪い",
+   "aliases": [],
+   "keys": [
+    "x:グロかわテディベアの呪い"
+   ],
+   "page": false,
+   "group": "",
+   "short": "千秋理子的同學傳來的怪談：把隨身的熊布偶寄放後出門，熊會吃醋，讓遇到的事與期望相反。"
+  },
+  {
+   "id": "e-gate",
+   "kind": "concept",
+   "name": "門",
+   "jp": "ゲート",
+   "aliases": [
+    "ヘンな鏡",
+    "怪鏡"
+   ],
+   "keys": [
+    "x:ゲート"
+   ],
+   "page": true,
+   "group": "",
+   "short": "鏡之國巧克力活動中，鏡之結界裡通往平行世界結界的門，門後各有魔女；常夜之國的傳送球也叫這個名字。"
+  },
+  {
+   "id": "e-connect",
+   "kind": "ability",
+   "name": "連結",
+   "jp": "コネクト",
+   "aliases": [
+    "Connect"
+   ],
+   "keys": [
+    "x:コネクト"
+   ],
+   "page": true,
+   "group": "",
+   "short": "魔法少女互相連結心意、合力發動的攻擊；動畫版設定中用來把謠從被占據的魔法少女身上分離。"
+  },
+  {
+   "id": "e-nanaka-side-business",
+   "kind": "concept",
+   "name": "副業",
+   "jp": "サイドビジネス",
+   "aliases": [],
+   "keys": [
+    "x:サイドビジネス"
+   ],
+   "page": false,
+   "group": "",
+   "short": "常盤七香經營、細節保密的副業，收入很高；她說是為了籌措重建華心流的資金。"
+  },
+  {
+   "id": "e-santa-claus-agency",
+   "kind": "organization",
+   "name": "聖誕老人機關",
+   "jp": "サンタクロース機関",
+   "aliases": [],
+   "keys": [
+    "x:サンタクロース機関"
+   ],
+   "page": false,
+   "group": "",
+   "short": "三輪光音半開玩笑提到的組織，說各家都有負責送禮的「代理人」。"
+  },
+  {
+   "id": "e-system-barrier",
+   "kind": "concept",
+   "name": "系統結界",
+   "jp": "システムの結界",
+   "aliases": [],
+   "keys": [
+    "x:システムの結界"
+   ],
+   "page": false,
+   "group": "",
+   "short": "〈Angels on the Road〉遊戲世界中央塔周邊的結界，身處其中就等於成為系統的一部分。"
+  },
+  {
+   "id": "e-shambhala",
+   "kind": "concept",
+   "name": "香巴拉",
+   "jp": "シャンバラ",
+   "aliases": [],
+   "keys": [
+    "x:シャンバラ"
+   ],
+   "page": false,
+   "group": "",
+   "short": "藏人心中的理想鄉；傳說羅剎女犧牲自身，為西藏帶來這片樂土，蒙古兵中的信徒也視之為極樂。"
+  },
+  {
+   "id": "e-jack-o-lantern",
+   "kind": "term",
+   "name": "傑克南瓜燈",
+   "jp": "ジャック・オー・ランタン",
+   "aliases": [
+    "ジャック・オ・ランタン"
+   ],
+   "keys": [
+    "x:ジャック・オー・ランタン"
+   ],
+   "page": false,
+   "group": "",
+   "short": "萬聖節南瓜燈的由來傳說：騙了惡魔的傑克死後上不了天國也下不了地獄，只能提燈徘徊。"
+  },
+  {
+   "id": "e-johari-window",
+   "kind": "term",
+   "name": "周哈里窗",
+   "jp": "ジョハリの窓",
+   "aliases": [],
+   "keys": [
+    "x:ジョハリの窓"
+   ],
+   "page": false,
+   "group": "",
+   "short": "社會心理學的自我分析模型；里見那由他用它勸和八雲御影與佐和月出里。"
+  },
+  {
+   "id": "e-sup",
+   "kind": "term",
+   "name": "立槳衝浪",
+   "jp": "スタンドアップパドルボード",
+   "aliases": [
+    "SUP"
+   ],
+   "keys": [
+    "x:スタンドアップパドルボード"
+   ],
+   "page": false,
+   "group": "",
+   "short": "站在板上划槳的水上活動；〈七彩夏日繪〉中提到雙人同乘、SUP瑜伽等玩法。"
+  },
+  {
+   "id": "e-stafnbui",
+   "kind": "term",
+   "name": "船首勇者",
+   "jp": "スタヴンブーイ",
+   "aliases": [],
+   "keys": [
+    "x:スタヴンブーイ"
+   ],
+   "page": false,
+   "group": "",
+   "short": "維京船上站在船首的最勇敢者，由船主擔任；岡希爾德說將來應由姊姊奧爾加擔任。"
+  },
+  {
+   "id": "e-thrall",
+   "kind": "term",
+   "name": "斯雷爾",
+   "jp": "スレール",
+   "aliases": [
+    "奴隸"
+   ],
+   "keys": [
+    "x:スレール"
+   ],
+   "page": false,
+   "group": "",
+   "short": "北歐維京社會的奴隸身分，被當成主人的財產，不會被無故虐待，也不受珍惜。"
+  },
+  {
+   "id": "e-solo-wedding",
+   "kind": "term",
+   "name": "單人婚紗攝影",
+   "jp": "ソロウェディング",
+   "aliases": [],
+   "keys": [
+    "x:ソロウェディング"
+   ],
+   "page": false,
+   "group": "",
+   "short": "一個人穿婚紗拍照的形式；在〈為明天的幸福獻上花束〉中，加賀見真良說明後，粟根心稱讚很棒。"
+  },
+  {
+   "id": "e-time-paradox",
+   "kind": "concept",
+   "name": "時間悖論",
+   "jp": "タイムパラドクス",
+   "aliases": [
+    "時の歪み",
+    "歴史改変"
+   ],
+   "keys": [
+    "x:タイムパラドクス"
+   ],
+   "page": true,
+   "group": "",
+   "short": "過去與現在的事件產生無法修復的矛盾時，世界無法成立，連宇宙都可能消失；第二部以後反覆討論的設定。"
+  },
+  {
+   "id": "e-tsutsuji",
+   "kind": "term",
+   "name": "杜鵑花",
+   "jp": "ツツジ",
+   "aliases": [],
+   "keys": [
+    "x:ツツジ"
+   ],
+   "page": false,
+   "group": "",
+   "short": "〈而後杜鵑花開〉中象徵杜鵑之家與院長的花，出現在靜海木葉的回憶裡。"
+  },
+  {
+   "id": "e-ui-swallows",
+   "kind": "ability",
+   "name": "燕子",
+   "jp": "ツバメさん",
+   "aliases": [],
+   "keys": [
+    "x:ツバメさん"
+   ],
+   "page": false,
+   "group": "",
+   "short": "環憂召喚的燕子，能接住攻擊保護同伴；在丘比控制的自動淨化系統空間中，也有燕子般的敵人一再襲來。"
+  },
+  {
+   "id": "e-tiro-finale",
+   "kind": "ability",
+   "name": "終曲射擊",
+   "jp": "ティロ・フィナーレ",
+   "aliases": [
+    "Tiro Finale"
+   ],
+   "keys": [
+    "x:ティロ・フィナーレ"
+   ],
+   "page": true,
+   "group": "",
+   "short": "巴麻美的必殺技，常用來為戰鬥收尾；在神濱與Scene0的劇情中都多次登場。"
+  },
+  {
+   "id": "e-telepathy",
+   "kind": "ability",
+   "name": "心電感應",
+   "jp": "テレパシー",
+   "aliases": [
+    "念話",
+    "心靈感應",
+    "思念"
+   ],
+   "keys": [
+    "x:テレパシー",
+    "x:念話"
+   ],
+   "page": true,
+   "group": "",
+   "short": "魔法少女之間不必開口的遠距通話，有距離上限，魔女結界內外也不通；丘比也用它直接對人說話。"
+  },
+  {
+   "id": "e-der-drache-lindwurm",
+   "kind": "ability",
+   "name": "龍·林德蟲",
+   "jp": "デア・ドラッヘ・リントヴルム",
+   "aliases": [
+    "Der Drache Lindwurm"
+   ],
+   "keys": [
+    "x:デア・ドラッヘ・リントヴルム"
+   ],
+   "page": false,
+   "group": "",
+   "short": "愛麗莎的Magia，以龍的雷火焚燒敵人；曾擊倒洛什城的魔女，對拉·雷納之黃昏卻無效。"
+  },
+  {
+   "id": "e-destrudo",
+   "kind": "term",
+   "name": "死亡驅力",
+   "jp": "デストルドー",
+   "aliases": [
+    "Destrudo"
+   ],
+   "keys": [
+    "x:デストルドー"
+   ],
+   "page": false,
+   "group": "",
+   "short": "精神分析用語，指對死亡的無意識欲動；里見燈花推測阿莉娜·格雷受它影響。"
+  },
+  {
+   "id": "e-tocco-del-male",
+   "kind": "ability",
+   "name": "邪惡之觸",
+   "jp": "トッコ・デル・マーレ",
+   "aliases": [
+    "Tocco del Male"
+   ],
+   "keys": [
+    "x:トッコ・デル・マーレ"
+   ],
+   "page": false,
+   "group": "",
+   "short": "神那妮可（二號）的魔法，能從魔法少女身上抽出靈魂寶石，使身體停止機能。"
+  },
+  {
+   "id": "e-duat",
+   "kind": "term",
+   "name": "杜阿特",
+   "jp": "ドゥアト",
+   "aliases": [],
+   "keys": [
+    "x:ドゥアト"
+   ],
+   "page": false,
+   "group": "",
+   "short": "埃及神話中人死後前往的冥界；埃博妮說長老會在那裡被阿努比斯秤量心臟。"
+  },
+  {
+   "id": "e-doppel",
+   "kind": "concept",
+   "name": "魔女化身",
+   "jp": "ドッペル",
+   "aliases": [
+    "Doppel"
+   ],
+   "keys": [
+    "x:ドッペル"
+   ],
+   "page": true,
+   "group": "",
+   "short": "在自動淨化系統範圍內，靈魂寶石汙穢滿溢的魔法少女不會魔女化，而是放出魔女般的分身並淨化汙穢。"
+  },
+  {
+   "id": "e-doppelganger",
+   "kind": "term",
+   "name": "二重身",
+   "jp": "ドッペルゲンガー",
+   "aliases": [
+    "影の病"
+   ],
+   "keys": [
+    "x:ドッペルゲンガー"
+   ],
+   "page": false,
+   "group": "",
+   "short": "民間傳說「影之病」：看見另一個自己就會死；天音月夜與月咲都聽說過。"
+  },
+  {
+   "id": "e-system-doppel-anime",
+   "kind": "concept",
+   "name": "魔女化身系統",
+   "jp": "ドッペルシステム",
+   "aliases": [
+    "Doppel系統"
+   ],
+   "keys": [
+    "x:ドッペルシステム"
+   ],
+   "page": false,
+   "group": "",
+   "short": "動畫世界中瑪吉斯所說的系統，推定相當於遊戲版的自動淨化系統；據柊音夢說，完成它需要奪取一般人的生命能量。"
+  },
+  {
+   "id": "e-two-platoon-attack",
+   "kind": "ability",
+   "name": "魔女化身雙人合擊",
+   "jp": "ドッペルツープラトン",
+   "aliases": [],
+   "keys": [
+    "x:ドッペルツープラトン"
+   ],
+   "page": false,
+   "group": "",
+   "short": "搞笑劇情中小圓前輩與小彩羽的合體技：先轉扭蛋累積汙穢，再一起發動魔女化身打倒魔女。"
+  },
+  {
+   "id": "e-nightmare",
+   "kind": "concept",
+   "name": "夢魘",
+   "jp": "ナイトメア",
+   "aliases": [
+    "Nightmare"
+   ],
+   "keys": [
+    "x:ナイトメア"
+   ],
+   "page": false,
+   "group": "",
+   "short": "偽見瀧原中由人的怨氣化成的敵人；Holy Quintet削弱它後唱蛋糕歌把它淨化。"
+  },
+  {
+   "id": "e-neo-magius-password",
+   "kind": "concept",
+   "name": "新瑪吉斯的暗號",
+   "jp": "ネオマギウスの合言葉",
+   "aliases": [],
+   "keys": [
+    "x:ネオマギウスの合言葉"
+   ],
+   "page": false,
+   "group": "",
+   "short": "新瑪吉斯成員使用的暗號，原句是「たかみなるはねへ」，每週以數字編碼傳送。"
+  },
+  {
+   "id": "e-name-drawing",
+   "kind": "term",
+   "name": "分鏡草圖",
+   "jp": "ネーム絵",
+   "aliases": [],
+   "keys": [
+    "x:ネーム絵"
+   ],
+   "page": false,
+   "group": "",
+   "short": "漫畫分鏡階段的草圖；搞笑劇情中被未完成的環彩羽碰到的人會變成這種畫風。"
+  },
+  {
+   "id": "e-hatsu-dream",
+   "kind": "concept",
+   "name": "初的夢",
+   "jp": "ハツの夢",
+   "aliases": [],
+   "keys": [
+    "x:ハツの夢"
+   ],
+   "page": false,
+   "group": "",
+   "short": "時女靜香在集落夢見自己以時女初的視角與人爭執的記憶之夢，契機疑似是摸到紋章。"
+  },
+  {
+   "id": "e-halloween",
+   "kind": "term",
+   "name": "萬聖節",
+   "jp": "ハロウィン",
+   "aliases": [],
+   "keys": [
+    "x:ハロウィン"
+   ],
+   "page": false,
+   "group": "",
+   "short": "被認為此世與彼世界線模糊的日子；時女一族把它理解成類似盂蘭盆，在寺裡辦和風萬聖節。"
+  },
+  {
+   "id": "e-butterfly-effect",
+   "kind": "concept",
+   "name": "蝴蝶效應",
+   "jp": "バタフライ・エフェクト",
+   "aliases": [],
+   "keys": [
+    "x:バタフライ・エフェクト"
+   ],
+   "page": false,
+   "group": "",
+   "short": "微小差異引發世界劇變的連鎖；圓神用它說明環彩羽踢到小石頭帶來的一連串變化。"
+  },
+  {
+   "id": "e-pax-romana",
+   "kind": "term",
+   "name": "羅馬和平",
+   "jp": "パクス・ロマーナ",
+   "aliases": [
+    "Pax Romana"
+   ],
+   "keys": [
+    "x:パクス・ロマーナ"
+   ],
+   "page": false,
+   "group": "",
+   "short": "古羅馬輝煌時代的稱呼；阿瑪琉莉絲也自稱「羅馬和平的戀人」，誓言獻身羅馬。"
+  },
+  {
+   "id": "e-patchwork",
+   "kind": "concept",
+   "name": "拼布現象",
+   "jp": "パッチワーク",
+   "aliases": [
+    "パッチワーク現象"
+   ],
+   "keys": [
+    "x:パッチワーク現象"
+   ],
+   "page": true,
+   "group": "",
+   "short": "神濱市與異世界之間的場所互換；互換擴大會讓宇宙變成拼布，每換一次就離宇宙消滅更近一步。"
+  },
+  {
+   "id": "e-beachcombing",
+   "kind": "term",
+   "name": "海灘拾荒",
+   "jp": "ビーチコーミング",
+   "aliases": [],
+   "keys": [
+    "x:ビーチコーミング"
+   ],
+   "page": false,
+   "group": "",
+   "short": "撿拾漂到海灘上的東西加以收集，可做展示品或調查研究；劇中也介紹了不碰危險物等注意事項。"
+  },
+  {
+   "id": "e-pixel-and-bit",
+   "kind": "concept",
+   "name": "像素與位元",
+   "jp": "ピクセル",
+   "aliases": [
+    "ビット"
+   ],
+   "keys": [
+    "x:ピクセルとビット"
+   ],
+   "page": false,
+   "group": "",
+   "short": "〈Angels on the Road〉遊戲世界的構成單位：萬物由像素構成，分解後是最小單位位元。"
+  },
+  {
+   "id": "e-fiore-finale",
+   "kind": "ability",
+   "name": "花之終曲",
+   "jp": "フィオレ・フィナーレ",
+   "aliases": [
+    "Fiore Finale"
+   ],
+   "keys": [
+    "x:フィオレ・フィナーレ"
+   ],
+   "page": false,
+   "group": "",
+   "short": "巴麻美泳裝型態的新必殺技，參考曉美焰給的火箭筒資料排列魔法煙火齊射；fiore是義大利文的「花」。"
+  },
+  {
+   "id": "e-fylgja",
+   "kind": "term",
+   "name": "菲爾吉亞",
+   "jp": "フィルギャ",
+   "aliases": [
+    "守護靈"
+   ],
+   "keys": [
+    "x:フィルギャ"
+   ],
+   "page": false,
+   "group": "",
+   "short": "北歐信仰中人的魂化為動物形態出現的守護精靈；奧爾加把丘比誤認為菲爾吉亞。"
+  },
+  {
+   "id": "e-film",
+   "kind": "concept",
+   "name": "底片",
+   "jp": "フィルム",
+   "aliases": [
+    "film"
+   ],
+   "keys": [
+    "x:フィルム"
+   ],
+   "page": false,
+   "group": "",
+   "short": "愛生眩把人的人生與記憶看成可以剪下的底片；Scene0各章也以film命名。"
+  },
+  {
+   "id": "e-fortress-the-wizard",
+   "kind": "term",
+   "name": "堡壘巫師",
+   "jp": "フォートレス・ザ・ウィザード",
+   "aliases": [
+    "Fortress the Wizard"
+   ],
+   "keys": [
+    "x:フォートレス・ザ・ウィザード"
+   ],
+   "page": false,
+   "group": "",
+   "short": "水樹壘妄想出的人格兼戰鬥名號，自稱曾平定異世界大戰，個性冷酷帥氣。"
+  },
+  {
+   "id": "e-formula-system",
+   "kind": "ability",
+   "name": "Formula系統",
+   "jp": "フォーミュラシステム",
+   "aliases": [],
+   "keys": [
+    "x:フォーミュラシステム"
+   ],
+   "page": false,
+   "group": "",
+   "short": "高町奈葉的強化系統，配合防禦能硬接全力攻擊，也能以Formula Drive發動短時間的加速。"
+  },
+  {
+   "id": "e-prophecy-of-france",
+   "kind": "concept",
+   "name": "法國救國預言",
+   "jp": "フランス救国の予言",
+   "aliases": [
+    "フランスの予言",
+    "フランスはひとりの女によって滅び、ひとりの少女によって救われる"
+   ],
+   "keys": [
+    "x:フランス救国の予言",
+    "x:フランスの予言"
+   ],
+   "page": true,
+   "group": "",
+   "short": "「法國將因一個女人而亡，因一個少女而得救」的預言；人們寄託其上的心願匯成因果，集中到塔魯特身上。"
+  },
+  {
+   "id": "e-bootstrap-paradox",
+   "kind": "concept",
+   "name": "靴帶悖論",
+   "jp": "ブートストラップ・パラドクス",
+   "aliases": [],
+   "keys": [
+    "x:ブートストラップ・パラドクス"
+   ],
+   "page": false,
+   "group": "",
+   "short": "因果自我循環的悖論；里見燈花用它說明日記與守護靈互為因果的關係。"
+  },
+  {
+   "id": "e-prize-box",
+   "kind": "concept",
+   "name": "獎品盒",
+   "jp": "プライズボックス",
+   "aliases": [],
+   "keys": [
+    "x:プライズボックス"
+   ],
+   "page": false,
+   "group": "",
+   "short": "稀有度之星之謠的陷阱，把以星數交換的魔法少女送進去，取自轉蛋獎品的玩笑。"
+  },
+  {
+   "id": "e-hansel-and-gretel",
+   "kind": "term",
+   "name": "糖果屋",
+   "jp": "ヘンゼルとグレーテル",
+   "aliases": [
+    "漢賽爾與葛麗特"
+   ],
+   "keys": [
+    "x:ヘンゼルとグレーテル"
+   ],
+   "page": false,
+   "group": "",
+   "short": "格林童話；黑江說循著掉落物前進就像這個故事，環彩羽也說迷路時要學他們沿路丟東西。"
+  },
+  {
+   "id": "e-befana",
+   "kind": "concept",
+   "name": "貝法娜",
+   "jp": "ベファーナ",
+   "aliases": [],
+   "keys": [
+    "x:ベファーナ"
+   ],
+   "page": false,
+   "group": "",
+   "short": "義大利聖誕傳說中分送點心的魔法使；里見那由他與八雲御影曾被調整成貝法娜的姿態。"
+  },
+  {
+   "id": "e-bella-spina",
+   "kind": "ability",
+   "name": "貝拉·斯皮納",
+   "jp": "ベラ・スピーナ",
+   "aliases": [],
+   "keys": [
+    "x:ベラ・スピーナ"
+   ],
+   "page": false,
+   "group": "",
+   "short": "阿見莉愛的必殺技，發動時拉長聲音大喊招式名，蓄力很長，第一次就被鶴乃打斷。"
+  },
+  {
+   "id": "e-hotsure",
+   "kind": "concept",
+   "name": "綻線",
+   "jp": "ホツレ",
+   "aliases": [
+    "宇宙のホツレ"
+   ],
+   "keys": [
+    "x:ホツレ"
+   ],
+   "page": true,
+   "group": "",
+   "short": "百江渚的用語，指只在脫離圓環之理的這個宇宙中出現、會導向最壞未來的因子；她把夕視為綻線。"
+  },
+  {
+   "id": "e-white-christmas",
+   "kind": "term",
+   "name": "白色聖誕",
+   "jp": "ホワイトクリスマス",
+   "aliases": [],
+   "keys": [
+    "x:ホワイトクリスマス"
+   ],
+   "page": false,
+   "group": "",
+   "short": "〈Winter Recollection〉劇中劇的結局意象；活動當晚現實中也下了雪。"
+  },
+  {
+   "id": "e-hornet-javelin",
+   "kind": "ability",
+   "name": "黃蜂標槍",
+   "jp": "ホーネットジャベリン",
+   "aliases": [],
+   "keys": [
+    "x:ホーネットジャベリン"
+   ],
+   "page": false,
+   "group": "",
+   "short": "菲特的全力攻擊，喊出「ジャベリン、セット」並設定錨點、裝填全部卡匣後發射。"
+  },
+  {
+   "id": "e-holy-spiral-hope",
+   "kind": "ability",
+   "name": "聖夜螺旋希望",
+   "jp": "ホーリースパイラルホープ",
+   "aliases": [],
+   "keys": [
+    "x:ホーリースパイラルホープ"
+   ],
+   "page": false,
+   "group": "",
+   "short": "夢中綾野梨花與五十鈴憐心意相通時一起喊出的合體技，一擊打倒巨大化的敵人。"
+  },
+  {
+   "id": "e-magia-record",
+   "kind": "concept",
+   "name": "魔法紀錄",
+   "jp": "マギアレコード",
+   "aliases": [
+    "Magia Record",
+    "瑪吉亞紀錄"
+   ],
+   "keys": [
+    "x:マギアレコード"
+   ],
+   "page": true,
+   "group": "",
+   "short": "魔法少女們的記錄與汙穢匯集之處，存放各人的「書」；第二部後環彩羽、環憂、里見燈花、柊音夢在此維持系統。"
+  },
+  {
+   "id": "e-magia-record-game",
+   "kind": "term",
+   "name": "魔法紀錄（手機遊戲）",
+   "jp": "マギアレコード",
+   "aliases": [
+    "マギレコ"
+   ],
+   "keys": [
+    "x:マギアレコード（ゲーム）"
+   ],
+   "page": false,
+   "group": "",
+   "short": "後設劇情中提到的手機遊戲本身；小彩羽說它原定2017年春天上線，延到盛夏過後才推出。"
+  },
+  {
+   "id": "e-magica-currency",
+   "kind": "term",
+   "name": "瑪奇卡",
+   "jp": "マギカ",
+   "aliases": [],
+   "keys": [
+    "x:マギカ"
+   ],
+   "page": false,
+   "group": "",
+   "short": "夢境中使用的貨幣單位，在圓與焰迷失的夢與新春雙六之夢中都出現。"
+  },
+  {
+   "id": "e-midchilda-style",
+   "kind": "ability",
+   "name": "米德契爾達式",
+   "jp": "ミッドチルダ式",
+   "aliases": [],
+   "keys": [
+    "x:ミッドチルダ式"
+   ],
+   "page": false,
+   "group": "",
+   "short": "高町奈葉與菲特使用的魔法體系，使用者稱為「魔導師」；八神疾風的夜天之書則滿載古代貝爾卡式。"
+  },
+  {
+   "id": "e-mirrors-illusion",
+   "kind": "concept",
+   "name": "鏡界幻影",
+   "jp": "ミラーズの幻影",
+   "aliases": [],
+   "keys": [
+    "x:ミラーズの幻影"
+   ],
+   "page": false,
+   "group": "",
+   "short": "在鏡界深層出現、重現當事人創傷場景的幻影；與他人的幻影互相干涉、彼此呼喊就能脫離。"
+  },
+  {
+   "id": "e-metamorphoses",
+   "kind": "ability",
+   "name": "變形術",
+   "jp": "メタモルフォセス",
+   "aliases": [
+    "冒充的魔法",
+    "轉身的魔法"
+   ],
+   "keys": [
+    "x:メタモルフォセス"
+   ],
+   "page": false,
+   "group": "",
+   "short": "阿瑪琉莉絲的固有魔法，又稱冒充的魔法，能變得和別人一模一樣，騙過周圍的人。"
+  },
+  {
+   "id": "e-merry-bad-end",
+   "kind": "term",
+   "name": "幸福的壞結局",
+   "jp": "メリーバッドエンド",
+   "aliases": [
+    "Merry Bad End"
+   ],
+   "keys": [
+    "x:メリーバッドエンド"
+   ],
+   "page": false,
+   "group": "",
+   "short": "依觀者不同可視為幸福也可視為悲劇的結局；七海八千代當年為劇本預定的結局。"
+  },
+  {
+   "id": "e-yowamushi-heart",
+   "kind": "concept",
+   "name": "膽小之心",
+   "jp": "ヨワムシハート",
+   "aliases": [],
+   "keys": [
+    "x:ヨワムシハート"
+   ],
+   "page": false,
+   "group": "",
+   "short": "夢中的概念：無法鼓起勇氣的軟弱之心；當事人鼓起勇氣時才會現形，只有聖誕精靈的力量能趕走。"
+  },
+  {
+   "id": "e-rakshasi",
+   "kind": "concept",
+   "name": "羅剎女",
+   "jp": "ラクシャーシー",
+   "aliases": [],
+   "keys": [
+    "x:ラクシャーシー"
+   ],
+   "page": true,
+   "group": "",
+   "short": "西藏傳說中犧牲自身成為大地根基、帶來樂土的存在，被尊為護法；尼僧院的少女僧以成為羅剎女為目標。"
+  },
+  {
+   "id": "e-rakshasi-rite",
+   "kind": "event",
+   "name": "羅剎女之儀",
+   "jp": "ラクシャーシーの儀",
+   "aliases": [],
+   "keys": [
+    "x:ラクシャーシーの儀"
+   ],
+   "page": false,
+   "group": "",
+   "short": "在洞窟中舉行、讓少女僧被闍陀伽大人選中而成為真正羅剎女的儀式；它的停辦引發了政變。"
+  },
+  {
+   "id": "e-lucky-music",
+   "kind": "concept",
+   "name": "幸運音樂",
+   "jp": "ラッキーミュージック",
+   "aliases": [],
+   "keys": [
+    "x:ラッキーミュージック"
+   ],
+   "page": false,
+   "group": "",
+   "short": "Scene0中愛生眩以未來視替美樹沙耶香「占卜」時附帶給出的幸運音樂。"
+  },
+  {
+   "id": "e-rapunzel-syndrome",
+   "kind": "term",
+   "name": "長髮公主症候群",
+   "jp": "ラプンツェル症候群",
+   "aliases": [],
+   "keys": [
+    "x:ラプンツェル症候群"
+   ],
+   "page": false,
+   "group": "",
+   "short": "網路論壇上用來嘲諷等待王子帶自己出塔的繭居者的說法，也有人指正應叫灰姑娘症候群。"
+  },
+  {
+   "id": "e-ranking-record",
+   "kind": "term",
+   "name": "排名紀錄",
+   "jp": "ランキングレコード",
+   "aliases": [],
+   "keys": [
+    "x:ランキングレコード"
+   ],
+   "page": false,
+   "group": "",
+   "short": "被心魔侵蝕的笠音青把一切當成遊戲，說不戰而勝被記上排名紀錄毫無意義。"
+  },
+  {
+   "id": "e-la-lumiere",
+   "kind": "ability",
+   "name": "光芒",
+   "jp": "ラ・リュミエール",
+   "aliases": [
+    "La Lumière"
+   ],
+   "keys": [
+    "x:ラ・リュミエール"
+   ],
+   "page": false,
+   "group": "",
+   "short": "塔魯特規模巨大的光之魔法，能消滅魔女、轟塌城堡，但軌道直接、會波及周圍。"
+  },
+  {
+   "id": "e-limiti-esterni",
+   "kind": "ability",
+   "name": "極限外界",
+   "jp": "リーミティ・エステールニ",
+   "aliases": [
+    "Limiti Esterni"
+   ],
+   "keys": [
+    "x:リーミティ・エステールニ"
+   ],
+   "page": false,
+   "group": "",
+   "short": "和美與和紗米琪的必殺技；兩人同時施放的「雙重」版本威力強大。"
+  },
+  {
+   "id": "e-record-worldline",
+   "kind": "concept",
+   "name": "紀錄",
+   "jp": "レコード",
+   "aliases": [
+    "唱片",
+    "世界線"
+   ],
+   "keys": [
+    "x:レコード"
+   ],
+   "page": false,
+   "group": "",
+   "short": "圓神對一個個宇宙或世界線的稱呼，以「一張」來數；以神濱為中心的這張紀錄正在被改變。"
+  },
+  {
+   "id": "e-roman-citizenship",
+   "kind": "term",
+   "name": "羅馬市民權",
+   "jp": "ローマ市民権",
+   "aliases": [],
+   "keys": [
+    "x:ローマ市民権"
+   ],
+   "page": false,
+   "group": "",
+   "short": "古羅馬的公民身分；柊音夢說當時連女兒也算擁有市民權的父親的所有物。"
+  },
+  {
+   "id": "e-valkyrie",
+   "kind": "term",
+   "name": "女武神",
+   "jp": "ワルキューレ",
+   "aliases": [
+    "瓦爾基麗"
+   ],
+   "keys": [
+    "x:ワルキューレ"
+   ],
+   "page": false,
+   "group": "",
+   "short": "北歐神話中在戰士死時騎馬奔馳於天、迎接他們前往英靈殿的女神，數量多如戰士團。"
+  },
+  {
+   "id": "e-viking",
+   "kind": "term",
+   "name": "維京人",
+   "jp": "ヴァイキング",
+   "aliases": [],
+   "keys": [
+    "x:ヴァイキング"
+   ],
+   "page": false,
+   "group": "",
+   "short": "柊音夢說像奧爾加姊妹這樣的戰士團就是維京人，轉折點是斯坦福橋之戰。"
+  },
+  {
+   "id": "e-hanna-villain",
+   "kind": "concept",
+   "name": "反派",
+   "jp": "ヴィラン",
+   "aliases": [
+    "惡棍"
+   ],
+   "keys": [
+    "x:ヴィラン"
+   ],
+   "page": false,
+   "group": "",
+   "short": "更紗帆奈的自我定位：讓神濱陷入混亂的反派，不示弱，以完全的惡擋在人前。"
+  },
+  {
+   "id": "e-yachiyo-vow",
+   "kind": "concept",
+   "name": "一年前的誓言",
+   "jp": "一年前の誓い",
+   "aliases": [],
+   "keys": [
+    "x:一年前の誓い"
+   ],
+   "page": false,
+   "group": "",
+   "short": "七海八千代在舊隊伍悲劇後立下不再結交夥伴的誓言；環彩羽等人讓她破了誓。"
+  },
+  {
+   "id": "e-tanabata",
+   "kind": "term",
+   "name": "七夕",
+   "jp": "七夕",
+   "aliases": [
+    "七夕伝説",
+    "織女與牛郎"
+   ],
+   "keys": [
+    "x:七夕",
+    "x:七夕伝説"
+   ],
+   "page": false,
+   "group": "",
+   "short": "織女與牛郎隔著天之川的傳說與節日；梶葉被視為七夕短冊的前身，水名露也曾向傳說中的鵲求助。"
+  },
+  {
+   "id": "e-three-sages",
+   "kind": "concept",
+   "name": "三賢者",
+   "jp": "三賢者",
+   "aliases": [],
+   "keys": [
+    "x:三賢者"
+   ],
+   "page": false,
+   "group": "",
+   "short": "〈小小假期〉遊戲世界傳說中創造世界的三名賢者，真面目是里見燈花、柊音夢與環憂。"
+  },
+  {
+   "id": "e-overwrite-magic",
+   "kind": "ability",
+   "name": "覆寫魔法",
+   "jp": "上書きの魔法",
+   "aliases": [],
+   "keys": [
+    "x:上書きの魔法"
+   ],
+   "page": true,
+   "group": "",
+   "short": "更紗帆奈的固有魔法，能複製他人的魔法化為己用；她最常用的是瀨奈命的暗示魔法。"
+  },
+  {
+   "id": "e-geten",
+   "kind": "term",
+   "name": "下天",
+   "jp": "下天",
+   "aliases": [],
+   "keys": [
+    "x:下天"
+   ],
+   "page": false,
+   "group": "",
+   "short": "佛教天上世界中最低的一層，那裡的一天等於人間五十年，居民能活五百歲。"
+  },
+  {
+   "id": "e-world-constants",
+   "kind": "concept",
+   "name": "世界常數",
+   "jp": "世界の定数",
+   "aliases": [],
+   "keys": [
+    "x:世界の定数"
+   ],
+   "page": false,
+   "group": "",
+   "short": "讓遊戲世界成立的不變常數，類似光速；里見燈花可以改寫它，使穿越兩個世界所需的能量暴增。"
+  },
+  {
+   "id": "e-evil-will-of-the-world",
+   "kind": "concept",
+   "name": "世界的惡之意志",
+   "jp": "世界の悪しき意志",
+   "aliases": [
+    "世界的惡意（暫稱）"
+   ],
+   "keys": [
+    "x:世界の悪しき意志（仮称）"
+   ],
+   "page": false,
+   "group": "",
+   "short": "七瀨幸佳替阻撓她的謎之力取的暫稱，真面目是柚希理音改寫世界、排除事故的祈願。"
+  },
+  {
+   "id": "e-world-end-little-vacation",
+   "kind": "place",
+   "name": "世界盡頭",
+   "jp": "世界の果て",
+   "aliases": [],
+   "keys": [
+    "x:世界の果て",
+    "x:世界の果て（リトル・バケーション）"
+   ],
+   "page": false,
+   "group": "",
+   "short": "〈小小假期〉遊戲世界中鶴乃與菲莉希亞旅行的目的地，傳說位於願星正下方，實際上是世界的邊界。"
+  },
+  {
+   "id": "e-homecoming-world-end",
+   "kind": "concept",
+   "name": "世界終結",
+   "jp": "世界の終わり",
+   "aliases": [],
+   "keys": [
+    "x:世界の終わり"
+   ],
+   "page": false,
+   "group": "",
+   "short": "〈Homecoming〉中佐倉杏子夢裡的設定：人人都知道世界會在三天內結束，只想一起迎接快樂結局。"
+  },
+  {
+   "id": "e-pre-world",
+   "kind": "concept",
+   "name": "世界未滿",
+   "jp": "世界未満",
+   "aliases": [],
+   "keys": [
+    "x:世界未満"
+   ],
+   "page": false,
+   "group": "",
+   "short": "IF世界誕生前「不足以稱為世界」的混沌；米諾與伊莎貝拉在其中徘徊了數百年。"
+  },
+  {
+   "id": "e-chuunibyou",
+   "kind": "term",
+   "name": "中二病",
+   "jp": "中二病",
+   "aliases": [],
+   "keys": [
+    "x:中二病"
+   ],
+   "page": false,
+   "group": "",
+   "short": "自己編造虛構設定、在腦中妄想的人；水樹壘向三穗野星羅從頭解釋這個詞。"
+  },
+  {
+   "id": "e-kyubei-sama",
+   "kind": "concept",
+   "name": "久兵衛大人",
+   "jp": "久兵衛様",
+   "aliases": [],
+   "keys": [
+    "x:久兵衛様"
+   ],
+   "page": false,
+   "group": "",
+   "short": "時女一族在集落供奉、祈求守護的對象；讀音與「キュゥべえ」相同，被推斷就是丘比。"
+  },
+  {
+   "id": "e-kuon-no-yumeji",
+   "kind": "term",
+   "name": "久遠的夢路",
+   "jp": "久遠の夢路",
+   "aliases": [],
+   "keys": [
+    "x:久遠の夢路"
+   ],
+   "page": false,
+   "group": "",
+   "short": "瑠璃願望中的說法，指像物語主角那樣充滿浪漫的一生；她說出「久遠の夢路はここにない」後刺殺了月木彥。"
+  },
+  {
+   "id": "e-fact-disguise-magic",
+   "kind": "ability",
+   "name": "偽裝事實的魔法",
+   "jp": "事実を偽装する魔法",
+   "aliases": [],
+   "keys": [
+    "x:事実を偽装する魔法"
+   ],
+   "page": false,
+   "group": "",
+   "short": "純美雨的固有魔法，刻下的是「事實」而非幻覺；相關的人與物必須在旁才能發動。"
+  },
+  {
+   "id": "e-dead-disguise",
+   "kind": "ability",
+   "name": "亡者變裝",
+   "jp": "亡者に紛れ込むための変装",
+   "aliases": [],
+   "keys": [
+    "x:亡者の変装"
+   ],
+   "page": false,
+   "group": "",
+   "short": "引路人替伊吹麗良等人施加的變裝，讓她們混在亡者中不被當成敵人，代價是身體可能被亡者操縱。"
+  },
+  {
+   "id": "e-humanoid-witch",
+   "kind": "concept",
+   "name": "人型魔女",
+   "jp": "人型の魔女",
+   "aliases": [],
+   "keys": [
+    "x:人型の魔女"
+   ],
+   "page": false,
+   "group": "",
+   "short": "巴麻美對環彩羽及其魔女化身的誤解，認為她是外表像魔法少女、混在人群中的魔女。"
+  },
+  {
+   "id": "e-hitomi-goku",
+   "kind": "term",
+   "name": "人身御供",
+   "jp": "人身御供",
+   "aliases": [
+    "活人獻祭"
+   ],
+   "keys": [
+    "x:人身御供"
+   ],
+   "page": false,
+   "group": "",
+   "short": "以活人獻祭求大願成就；玄雲說古時水名曾在御神木下行人身御供，由水德寺僧人鎮魂。"
+  },
+  {
+   "id": "e-mermaid-form",
+   "kind": "ability",
+   "name": "人魚姿態",
+   "jp": "人魚の姿",
+   "aliases": [],
+   "keys": [
+    "x:人魚の姿"
+   ],
+   "page": false,
+   "group": "",
+   "short": "八雲御魂借巫的記憶與力量，把自己與十咎桃子調整成能在大海自由行動的人魚姿態。"
+  },
+  {
+   "id": "e-butsuriki",
+   "kind": "term",
+   "name": "佛力",
+   "jp": "仏力",
+   "aliases": [],
+   "keys": [
+    "x:仏力"
+   ],
+   "page": false,
+   "group": "",
+   "short": "赫露迦等藏人對魔法少女力量的稱呼；赫露迦知道冰室拉比和她的同伴都具備佛力。"
+  },
+  {
+   "id": "e-buppatsu",
+   "kind": "term",
+   "name": "佛罰",
+   "jp": "仏罰",
+   "aliases": [],
+   "keys": [
+    "x:仏罰"
+   ],
+   "page": false,
+   "group": "",
+   "short": "佛降下的懲罰；蒙古兵相信對赫露迦放箭會遭佛罰，因而大量棄械撤退，指揮官則斥為迷信。"
+  },
+  {
+   "id": "e-literary-agent-system",
+   "kind": "term",
+   "name": "作家經紀人制度",
+   "jp": "代理人制度",
+   "aliases": [],
+   "keys": [
+    "x:代理人制度"
+   ],
+   "page": false,
+   "group": "",
+   "short": "柊音夢說明的海外出版慣例：與出版社交涉的是代理人，而非作家本人。"
+  },
+  {
+   "id": "e-legend-of-hope",
+   "kind": "concept",
+   "name": "「即使被絕望吞沒」的傳說",
+   "jp": "絶望に呑まれたとしても祈れば希望を未来に届けてくれる伝説",
+   "aliases": [],
+   "keys": [
+    "x:伝説（絶望に呑まれても）"
+   ],
+   "page": false,
+   "group": "",
+   "short": "環彩羽在第二部終章向過去的魔法少女預告的傳說：即使被絕望吞沒，只要祈禱，希望就會被送往未來。"
+  },
+  {
+   "id": "e-correction-effect",
+   "kind": "concept",
+   "name": "修正作用",
+   "jp": "修正作用",
+   "aliases": [],
+   "keys": [
+    "x:修正作用"
+   ],
+   "page": false,
+   "group": "",
+   "short": "里見燈花的假說：宇宙即使產生過去與未來的矛盾，也有把帳對平、歸於一致的作用，只是需要時間。"
+  },
+  {
+   "id": "e-light-orbs",
+   "kind": "concept",
+   "name": "光球",
+   "jp": "光の球",
+   "aliases": [],
+   "keys": [
+    "x:光の球"
+   ],
+   "page": false,
+   "group": "",
+   "short": "宇宙再編中出現的光球，觸碰就能看到對應世界的記憶；大光球靠近時曉美焰會被拉進記憶裡。"
+  },
+  {
+   "id": "e-mabayu-optical-camouflage",
+   "kind": "ability",
+   "name": "光學迷彩",
+   "jp": "光学迷彩",
+   "aliases": [],
+   "keys": [
+    "x:光学迷彩（愛生まばゆ）"
+   ],
+   "page": false,
+   "group": "",
+   "short": "愛生眩扭曲周圍光線、讓前後景象穿透而使自己不被看見的魔法，但無法消除聲音。"
+  },
+  {
+   "id": "e-ghost-license-suspension",
+   "kind": "concept",
+   "name": "停照",
+   "jp": "免停",
+   "aliases": [],
+   "keys": [
+    "x:免停"
+   ],
+   "page": false,
+   "group": "",
+   "short": "夢中幽靈的處分：刻意與現世交信就會被吊照，送回幽靈咖啡廳暫時只能守望現世。"
+  },
+  {
+   "id": "e-child-protection-program",
+   "kind": "concept",
+   "name": "新兒童保護計畫",
+   "jp": "児童保護プログラム",
+   "aliases": [
+    "改定プログラム"
+   ],
+   "keys": [
+    "x:児童保護プログラム"
+   ],
+   "page": false,
+   "group": "",
+   "short": "當時推行的國家政策，在全國新設施收容孤兒並施以改定課程，網上有利益掛勾的傳聞。"
+  },
+  {
+   "id": "e-iroha-ification-plan",
+   "kind": "concept",
+   "name": "全魔法少女環彩羽化計畫",
+   "jp": "全魔法少女環いろは化計画",
+   "aliases": [],
+   "keys": [
+    "x:全魔法少女環いろは化計画"
+   ],
+   "page": false,
+   "group": "",
+   "short": "搞笑劇情中的計畫：用I追蹤器讓所有魔法少女都像環彩羽一樣厭惡爭鬥。"
+  },
+  {
+   "id": "e-yakumo-christmas-rules",
+   "kind": "concept",
+   "name": "八雲家聖誕特別規則",
+   "jp": "八雲家クリスマス特別ルール",
+   "aliases": [],
+   "keys": [
+    "x:八雲家のクリスマス特別ルール"
+   ],
+   "page": false,
+   "group": "",
+   "short": "八雲家的聖誕規矩：每人帶一道今年學會的創作料理、飯前全家唱歌，九點前打掃完畢。"
+  },
+  {
+   "id": "e-law-of-cycles",
+   "kind": "concept",
+   "name": "圓環之理",
+   "jp": "円環の理",
+   "aliases": [
+    "神様"
+   ],
+   "keys": [
+    "x:円環の理"
+   ],
+   "page": true,
+   "group": "",
+   "short": "在魔法少女魔女化之前將她們引導而去的救濟之力，源自一名魔法少女；神濱所在的宇宙已脫離它。"
+  },
+  {
+   "id": "e-envoy-of-law-of-cycles",
+   "kind": "ability",
+   "name": "圓環之理的使者",
+   "jp": "円環の理の使者",
+   "aliases": [],
+   "keys": [
+    "x:円環の理の使者"
+   ],
+   "page": false,
+   "group": "",
+   "short": "百江渚被圓環之理派往神濱調查異變的身分與力量，能把魔女吃掉吸收。"
+  },
+  {
+   "id": "e-hatsuyume",
+   "kind": "term",
+   "name": "初夢",
+   "jp": "初夢",
+   "aliases": [],
+   "keys": [
+    "x:初夢"
+   ],
+   "page": false,
+   "group": "",
+   "short": "新年的第一個夢；巴麻美說過了元旦才做也算，日本習俗會在枕邊放寶船畫以求好夢。"
+  },
+  {
+   "id": "e-past-life-hypothesis",
+   "kind": "concept",
+   "name": "前世假說",
+   "jp": "前世仮説",
+   "aliases": [],
+   "keys": [
+    "x:前世仮説"
+   ],
+   "page": false,
+   "group": "",
+   "short": "遊戲世界部分居民的想法，認為自己擁有轉生前的記憶；後來發現多半是大空白以前的記憶。"
+  },
+  {
+   "id": "e-norse-mythology",
+   "kind": "term",
+   "name": "北歐神話",
+   "jp": "北欧神話",
+   "aliases": [],
+   "keys": [
+    "x:北欧神話"
+   ],
+   "page": false,
+   "group": "",
+   "short": "奧爾加愛講的神話，劇中出現阿薩神族、托爾、伊登的蘋果、英靈殿等元素。"
+  },
+  {
+   "id": "e-jugoya-custom",
+   "kind": "term",
+   "name": "十五夜偷團子習俗",
+   "jp": "十五夜の風習",
+   "aliases": [],
+   "keys": [
+    "x:十五夜の風習"
+   ],
+   "page": false,
+   "group": "",
+   "short": "某地的習俗：只有十五夜，小孩可以偷吃別人家供奉的團子，被當成月亮吃掉了供品。"
+  },
+  {
+   "id": "e-half-witch",
+   "kind": "concept",
+   "name": "半魔女",
+   "jp": "半魔女",
+   "aliases": [],
+   "keys": [
+    "x:半魔女"
+   ],
+   "page": false,
+   "group": "",
+   "short": "同時擁有靈魂寶石與魔女肉體的不穩定存在，柊音夢用來稱呼伊芙。"
+  },
+  {
+   "id": "e-meru-fortune-enforcement",
+   "kind": "ability",
+   "name": "占卜的強制成立",
+   "jp": "占いの強制的な成立",
+   "aliases": [],
+   "keys": [
+    "x:占いの強制的な成立"
+   ],
+   "page": false,
+   "group": "",
+   "short": "七海八千代對安名梅露固有魔法的命名：她的占卜不是預知，而是把未來誘導成占卜的結果。"
+  },
+  {
+   "id": "e-tomochoco",
+   "kind": "term",
+   "name": "友情巧克力",
+   "jp": "友チョコ",
+   "aliases": [],
+   "keys": [
+    "x:友チョコ"
+   ],
+   "page": false,
+   "group": "",
+   "short": "情人節送給朋友的巧克力，空穗夏希說是女生之間的應援交換，鹿目圓、曉美焰等多人都準備了。"
+  },
+  {
+   "id": "e-kuchisake-onna",
+   "kind": "term",
+   "name": "裂嘴女",
+   "jp": "口裂け女",
+   "aliases": [],
+   "keys": [
+    "x:口裂け女"
+   ],
+   "page": false,
+   "group": "",
+   "short": "日本都市傳說；江利愛實把天乃鈴音錯認成她，連喊驅退她的咒語「ポマード」。"
+  },
+  {
+   "id": "e-ancient-belka-style",
+   "kind": "ability",
+   "name": "古代貝爾卡式",
+   "jp": "古代ベルカ式",
+   "aliases": [],
+   "keys": [
+    "x:古代ベルカ式"
+   ],
+   "page": false,
+   "group": "",
+   "short": "已滅亡的古老世界的魔法體系，使用者稱「魔導騎士」，八神疾風的夜天之書滿載此式。"
+  },
+  {
+   "id": "e-koken",
+   "kind": "term",
+   "name": "古劍",
+   "jp": "古剣",
+   "aliases": [
+    "大和古剣"
+   ],
+   "keys": [
+    "x:古剣"
+   ],
+   "page": false,
+   "group": "",
+   "short": "史乃沙優希解說的刀劍分類：室町時代以後的雙刃直劍稱古劍，更早的稱大和古劍。"
+  },
+  {
+   "id": "e-purgatory-summoning",
+   "kind": "ability",
+   "name": "召喚術",
+   "jp": "召喚術",
+   "aliases": [],
+   "keys": [
+    "x:召喚術"
+   ],
+   "page": false,
+   "group": "",
+   "short": "煉獄中佩爾內勒與米諾使用的召喚；米諾能從人們的惡夢召喚無魂者的似姿。"
+  },
+  {
+   "id": "e-awasekagami",
+   "kind": "concept",
+   "name": "對鏡",
+   "jp": "合わせ鏡",
+   "aliases": [],
+   "keys": [
+    "x:合わせ鏡"
+   ],
+   "page": false,
+   "group": "",
+   "short": "互相面對的一對鏡子會形成連接兩地或兩個時代的通道；打碎一端就能阻止入侵。"
+  },
+  {
+   "id": "e-himena-synthesis",
+   "kind": "ability",
+   "name": "合成",
+   "jp": "合成",
+   "aliases": [],
+   "keys": [
+    "x:合成"
+   ],
+   "page": false,
+   "group": "",
+   "short": "藍家姬奈的魔法，觸碰對象即可取用其能力，並把能力合成到其他東西上使用。"
+  },
+  {
+   "id": "e-synthetic-magical-girl",
+   "kind": "concept",
+   "name": "合成魔法少女",
+   "jp": "合成魔法少女",
+   "aliases": [],
+   "keys": [
+    "x:合成魔法少女"
+   ],
+   "page": false,
+   "group": "",
+   "short": "用聖團的合體魔法製造出的生命，即和美系列；和紗米琪說和美是和她一樣的合成魔法少女。"
+  },
+  {
+   "id": "e-juin",
+   "kind": "term",
+   "name": "咒印",
+   "jp": "呪印",
+   "aliases": [
+    "悪鬼の呪印"
+   ],
+   "keys": [
+    "x:呪印",
+    "x:悪鬼の呪印"
+   ],
+   "page": false,
+   "group": "",
+   "short": "妖魔或惡鬼留在被操控者身上的印記，相當於魔女之吻；戰國時代的水名露與時女一族都這樣稱呼。"
+  },
+  {
+   "id": "e-akunin-shoki",
+   "kind": "term",
+   "name": "善人尚能往生，何況惡人",
+   "jp": "善人なおもて往生をとぐ、いわんや悪人をや",
+   "aliases": [],
+   "keys": [
+    "x:善人なおもて往生をとぐ"
+   ],
+   "page": false,
+   "group": "",
+   "short": "親鸞《歎異抄》的惡人正機說；住持引用來回應立誓行善的時女靜香。"
+  },
+  {
+   "id": "e-rumor",
+   "kind": "term",
+   "name": "傳聞",
+   "jp": "噂",
+   "aliases": [],
+   "keys": [
+    "x:噂"
+   ],
+   "page": false,
+   "group": "",
+   "short": "人們口耳相傳的話；鶴乃查到「噂」字由口與尊組成，八千代說傳聞改變枝葉也能延續多年。"
+  },
+  {
+   "id": "e-four-gods",
+   "kind": "term",
+   "name": "四神",
+   "jp": "四神",
+   "aliases": [],
+   "keys": [
+    "x:四神"
+   ],
+   "page": false,
+   "group": "",
+   "short": "代表東西南北的玄武、朱雀、白虎、青龍；各地都有四神傳說，新年活動裡眾人以此分配角色重現故事。"
+  },
+  {
+   "id": "e-karma",
+   "kind": "concept",
+   "name": "因果",
+   "jp": "因果",
+   "aliases": [],
+   "keys": [
+    "x:因果"
+   ],
+   "page": false,
+   "group": "",
+   "short": "決定魔法少女潛力的東西；人們渴望救世主的心會形成巨大因果，聚集到一位少女身上。"
+  },
+  {
+   "id": "e-innate-magic",
+   "kind": "concept",
+   "name": "固有魔法",
+   "jp": "固有魔法",
+   "aliases": [],
+   "keys": [
+    "x:固有魔法"
+   ],
+   "page": false,
+   "group": "",
+   "short": "每位魔法少女各自擁有、多與願望相關的魔法，受魔力與魔法本身的極限限制。"
+  },
+  {
+   "id": "e-out-of-service",
+   "kind": "term",
+   "name": "收不到訊號",
+   "jp": "圏外",
+   "aliases": [],
+   "keys": [
+    "x:圏外"
+   ],
+   "page": false,
+   "group": "",
+   "short": "殲滅作戰當天，神濱各區的手機都顯示圏外而無法聯絡，原因文本未說明。"
+  },
+  {
+   "id": "e-gate-of-hell",
+   "kind": "ability",
+   "name": "地獄之門",
+   "jp": "地獄の門",
+   "aliases": [],
+   "keys": [
+    "x:地獄の門"
+   ],
+   "page": false,
+   "group": "",
+   "short": "莉茲詠唱「汝等進入此門者，當捨棄一切希望」後開啟的終極魔法；她說門已為對手也為自己開啟。"
+  },
+  {
+   "id": "e-mohism",
+   "kind": "term",
+   "name": "墨家",
+   "jp": "墨家",
+   "aliases": [],
+   "keys": [
+    "x:墨家"
+   ],
+   "page": false,
+   "group": "",
+   "short": "諸子百家之一，主張博愛與和平；冰室拉比把環彩羽的想法比作墨家。"
+  },
+  {
+   "id": "e-outsider-magical-girls",
+   "kind": "term",
+   "name": "外地魔法少女",
+   "jp": "外の魔法少女",
+   "aliases": [
+    "外から来た魔法少女",
+    "外部の魔法少女"
+   ],
+   "keys": [
+    "x:外の魔法少女",
+    "x:外部の魔法少女"
+   ],
+   "page": false,
+   "group": "",
+   "short": "從神濱以外來的魔法少女；活動劇情中神濱屢有外來魔法少女引發事件，出事時常先被懷疑。"
+  },
+  {
+   "id": "e-outsider-romance-ban",
+   "kind": "concept",
+   "name": "禁止與外人戀愛的村規",
+   "jp": "外部の人との恋愛禁止",
+   "aliases": [],
+   "keys": [
+    "x:外部の人との恋愛禁止のしきたり"
+   ],
+   "page": false,
+   "group": "",
+   "short": "時女分家村子的規矩，村中孩子成年前禁止與外人戀愛；真相是時女本家來信要求留住可能成為巫的人。"
+  },
+  {
+   "id": "e-multiverse",
+   "kind": "concept",
+   "name": "多元宇宙論",
+   "jp": "多元宇宙論",
+   "aliases": [
+    "マルチバース"
+   ],
+   "keys": [
+    "x:多元宇宙"
+   ],
+   "page": false,
+   "group": "",
+   "short": "搞笑劇情開場旁白提到的說法：無數宇宙並行存在，有乾淨的、骯髒的，也有不認識的宇宙。"
+  },
+  {
+   "id": "e-dream-divination",
+   "kind": "ability",
+   "name": "夢占卜",
+   "jp": "夢占い",
+   "aliases": [
+    "初夢占い"
+   ],
+   "keys": [
+    "x:夢占い"
+   ],
+   "page": false,
+   "group": "",
+   "short": "新春夢中八雲御魂在調整屋提供的服務，讓人在夢中再做夢，看到夢外現實的記憶。"
+  },
+  {
+   "id": "e-sleepwalking-ghost",
+   "kind": "concept",
+   "name": "夢遊亡靈",
+   "jp": "夢遊の亡霊",
+   "aliases": [],
+   "keys": [
+    "x:夢遊の亡霊"
+   ],
+   "page": false,
+   "group": "",
+   "short": "在夢中殺人的鬼魂；椎決定為了夢中的某人成為夢遊亡靈，持續消滅夢中的仇敵。"
+  },
+  {
+   "id": "e-angels-little-vacation",
+   "kind": "concept",
+   "name": "天使",
+   "jp": "天使",
+   "aliases": [],
+   "keys": [
+    "x:天使"
+   ],
+   "page": false,
+   "group": "",
+   "short": "〈小小假期〉遊戲世界居民對願星彼側世界住民的稱呼，真相是現實中的玩家。"
+  },
+  {
+   "id": "e-world-of-angels",
+   "kind": "concept",
+   "name": "天使們的世界",
+   "jp": "天使たちの世界",
+   "aliases": [],
+   "keys": [
+    "x:天使たちの世界"
+   ],
+   "page": false,
+   "group": "",
+   "short": "〈小小假期〉的AI們對世界盡頭外側的稱呼，相信天使與三賢者住在那裡，實際上應是現實世界。"
+  },
+  {
+   "id": "e-amano-iwato",
+   "kind": "term",
+   "name": "天岩戶",
+   "jp": "天岩戸",
+   "aliases": [],
+   "keys": [
+    "x:天岩戸"
+   ],
+   "page": false,
+   "group": "",
+   "short": "日本神話典故；由良螢提議仿效在外熱鬧引出藏身神明的做法，在夢中遊行引出御園花凜。"
+  },
+  {
+   "id": "e-tenpen",
+   "kind": "concept",
+   "name": "頂點",
+   "jp": "天辺",
+   "aliases": [],
+   "keys": [
+    "x:天辺"
+   ],
+   "page": false,
+   "group": "",
+   "short": "新瑪吉斯追求的最終目標：比天花板更高、超越人類再立於魔法少女之上的地方。"
+  },
+  {
+   "id": "e-tenmongan",
+   "kind": "ability",
+   "name": "天門眼",
+   "jp": "天門眼",
+   "aliases": [],
+   "keys": [
+    "x:天門眼"
+   ],
+   "page": false,
+   "group": "",
+   "short": "水樹壘的魔法之眼，能以黑影看出對象距離死亡的遠近，但像占卜一樣不是定論。"
+  },
+  {
+   "id": "e-contract",
+   "kind": "concept",
+   "name": "契約",
+   "jp": "契約",
+   "aliases": [
+    "魔法少女の契約"
+   ],
+   "keys": [
+    "x:契約"
+   ],
+   "page": false,
+   "group": "",
+   "short": "與丘比簽約、實現一個願望並成為魔法少女；契約通常會被記錄，愛生眩是罕見的例外。"
+  },
+  {
+   "id": "e-womens-hardball",
+   "kind": "term",
+   "name": "女子硬式棒球",
+   "jp": "女子硬式野球",
+   "aliases": [],
+   "keys": [
+    "x:女子硬式野球"
+   ],
+   "page": false,
+   "group": "",
+   "short": "文中提到女子硬式棒球遲遲未被列入奧運項目；空穗夏希說「棒球女子」常常不受重視。"
+  },
+  {
+   "id": "e-lost-child-legend",
+   "kind": "concept",
+   "name": "迷路小學生的都市傳說",
+   "jp": "迷子の小学生があちら側に連れて行かれる都市伝説",
+   "aliases": [],
+   "keys": [
+    "x:子どもの幽霊の都市伝説"
+   ],
+   "page": false,
+   "group": "",
+   "short": "神濱流傳迷路到底的小學生會被帶往「另一邊」；都雛乃的遭遇其實是學童保育的孩子們。"
+  },
+  {
+   "id": "e-existence-affirmation",
+   "kind": "ability",
+   "name": "存在肯定",
+   "jp": "存在肯定",
+   "aliases": [],
+   "keys": [
+    "x:存在肯定"
+   ],
+   "page": false,
+   "group": "",
+   "short": "黑江的固有魔法，以「自己誰也不是」為代價換取存在被肯定，不被任何人怨恨也不被依賴。"
+  },
+  {
+   "id": "e-cosmic-energy",
+   "kind": "concept",
+   "name": "宇宙能量",
+   "jp": "宇宙のエネルギー",
+   "aliases": [
+    "エントロピー"
+   ],
+   "keys": [
+    "x:宇宙のエネルギー"
+   ],
+   "page": false,
+   "group": "",
+   "short": "宇宙的能量持續減少，放著不管宇宙可能消滅；丘比的目的就是維持宇宙。"
+  },
+  {
+   "id": "e-will-of-the-universe",
+   "kind": "concept",
+   "name": "宇宙的意志",
+   "jp": "宇宙の意思",
+   "aliases": [
+    "宇宙意志",
+    "自淨作用"
+   ],
+   "keys": [
+    "x:宇宙の意思"
+   ],
+   "page": true,
+   "group": "",
+   "short": "里見太助等人提出的假說：宇宙會以自淨作用阻止魔法少女的存在廣為人知。"
+  },
+  {
+   "id": "e-family-little-vacation",
+   "kind": "concept",
+   "name": "家族",
+   "jp": "家族",
+   "aliases": [],
+   "keys": [
+    "x:家族"
+   ],
+   "page": false,
+   "group": "",
+   "short": "〈小小假期〉遊戲世界居民不懂的詞，因為那裡的人不是出生而是突然出現，暗示另一個世界存在。"
+  },
+  {
+   "id": "e-target-change",
+   "kind": "ability",
+   "name": "對象變更",
+   "jp": "対象変更",
+   "aliases": [],
+   "keys": [
+    "x:対象変更"
+   ],
+   "page": false,
+   "group": "",
+   "short": "紅晴結菜的固有魔法，攻擊某物，魔力卻打在另一個目標上，可從意外方向命中。"
+  },
+  {
+   "id": "e-girl-monks",
+   "kind": "term",
+   "name": "少女僧",
+   "jp": "少女僧",
+   "aliases": [],
+   "keys": [
+    "x:少女僧"
+   ],
+   "page": false,
+   "group": "",
+   "short": "以成為羅剎女為目標、在西藏尼僧院修行的少女，多半是想要向蒙古軍復仇的力量。"
+  },
+  {
+   "id": "e-girl-vampire-rumor",
+   "kind": "concept",
+   "name": "少女吸血鬼的傳聞",
+   "jp": "少女吸血鬼の噂",
+   "aliases": [
+    "吸血鬼の噂"
+   ],
+   "keys": [
+    "x:少女吸血鬼の噂",
+    "x:吸血鬼の噂"
+   ],
+   "page": false,
+   "group": "",
+   "short": "神濱郊外到市外一帶流傳會出現吸血少女的傳聞，部分真相是入名庫什與青葉知花。"
+  },
+  {
+   "id": "e-ibasho",
+   "kind": "concept",
+   "name": "歸屬之所",
+   "jp": "居場所",
+   "aliases": [],
+   "keys": [
+    "x:居場所"
+   ],
+   "page": false,
+   "group": "",
+   "short": "保澄雫故事的主題：能讓人想一直待在那裡的安心之處，最後她領悟它存在於重要之人的心中。"
+  },
+  {
+   "id": "e-kannagi",
+   "kind": "concept",
+   "name": "巫",
+   "jp": "巫",
+   "aliases": [
+    "かんなぎ"
+   ],
+   "keys": [
+    "x:巫"
+   ],
+   "page": true,
+   "group": "",
+   "short": "時女一族對自家魔法少女的稱呼，以守護日之本為使命；向久兵衛獻上願望與魂魄後成為巫。"
+  },
+  {
+   "id": "e-kannagi-and-sailor-legend",
+   "kind": "concept",
+   "name": "巫與船夫的傳說",
+   "jp": "巫と船乗りの伝承",
+   "aliases": [],
+   "keys": [
+    "x:巫と船乗りの伝承"
+   ],
+   "page": false,
+   "group": "",
+   "short": "時女分家村子流傳的悲戀故事，村中版本說巫被船夫拐走而遭天罰；真相是兩人翻船失散後各自生還。"
+  },
+  {
+   "id": "e-iroha-rewind",
+   "kind": "ability",
+   "name": "倒轉",
+   "jp": "巻戻し",
+   "aliases": [],
+   "keys": [
+    "x:巻戻し"
+   ],
+   "page": false,
+   "group": "",
+   "short": "環彩羽固有魔法的真相：讓對象的時間倒轉而非回復，治療與修復靈魂寶石都由此而來。"
+  },
+  {
+   "id": "e-interference-blocking-field",
+   "kind": "concept",
+   "name": "干涉遮斷力場",
+   "jp": "干渉遮断フィールド",
+   "aliases": [],
+   "keys": [
+    "x:干渉遮断フィールド"
+   ],
+   "page": false,
+   "group": "",
+   "short": "孵化者包住曉美焰靈魂寶石的力場，使圓環之理無法感知她，在其中死去就會在「卵」中魔女化。"
+  },
+  {
+   "id": "e-heike-fugitive-legend",
+   "kind": "concept",
+   "name": "平家落人傳說",
+   "jp": "平家の落人伝説",
+   "aliases": [],
+   "keys": [
+    "x:平家の落人伝説"
+   ],
+   "page": false,
+   "group": "",
+   "short": "湯國市流傳的平家敗逃者傳說，長期缺乏證據；劇中拿它與不被知覺的魔法少女對照。"
+  },
+  {
+   "id": "e-parallel-world",
+   "kind": "concept",
+   "name": "平行世界",
+   "jp": "平行世界",
+   "aliases": [
+    "別の宇宙",
+    "他の宇宙"
+   ],
+   "keys": [
+    "x:平行世界"
+   ],
+   "page": true,
+   "group": "",
+   "short": "因行動或時間回溯而分歧出的另一個世界；鏡之結界等處可通往平行世界，改變過去也只救得了分歧後的人。"
+  },
+  {
+   "id": "e-toshikoshi-soba",
+   "kind": "term",
+   "name": "年越蕎麥麵",
+   "jp": "年越しそば",
+   "aliases": [],
+   "keys": [
+    "x:年越しそば"
+   ],
+   "page": false,
+   "group": "",
+   "short": "除夕吃的蕎麥麵，南津涼子等人認為是一年的收尾，霧峰村卻沒有這個習慣。"
+  },
+  {
+   "id": "e-ghost",
+   "kind": "concept",
+   "name": "幽靈",
+   "jp": "幽霊",
+   "aliases": [],
+   "keys": [
+    "x:幽霊"
+   ],
+   "page": true,
+   "group": "",
+   "short": "〈輕撫耳畔的彼岸之聲〉夢中的設定：死去的魔法少女成為幽靈，能窺看現世，念頭偶爾能傳給活人。"
+  },
+  {
+   "id": "e-ghost-magical-girl",
+   "kind": "concept",
+   "name": "幽靈魔法少女",
+   "jp": "幽霊の魔法少女",
+   "aliases": [],
+   "keys": [
+    "x:幽霊の魔法少女"
+   ],
+   "page": false,
+   "group": "",
+   "short": "二木市抗爭時期的都市傳說，攻擊會從死角飛來；真相是伊並滿的偏轉魔法把攻擊偏開。"
+  },
+  {
+   "id": "e-tomurai",
+   "kind": "concept",
+   "name": "弔唁",
+   "jp": "弔い",
+   "aliases": [],
+   "keys": [
+    "x:弔い"
+   ],
+   "page": false,
+   "group": "",
+   "short": "活動的核心主題：每個人想被弔唁的方式與面對死亡的態度各不相同。"
+  },
+  {
+   "id": "e-kobo-proverb",
+   "kind": "term",
+   "name": "弘法不擇筆",
+   "jp": "弘法筆を選ばず",
+   "aliases": [],
+   "keys": [
+    "x:弘法筆を選ばず"
+   ],
+   "page": false,
+   "group": "",
+   "short": "諺語，意為高手不挑工具；真井燈與由良螢想用它激勵阿莉娜·格雷，結果失敗。"
+  },
+  {
+   "id": "e-minu-compulsion-magic",
+   "kind": "ability",
+   "name": "強制魔法",
+   "jp": "強制の魔法",
+   "aliases": [],
+   "keys": [
+    "x:強制の魔法"
+   ],
+   "page": false,
+   "group": "",
+   "short": "米諾施加在玩家身上的魔法，要它回到現實後把手機給周圍的人看。"
+  },
+  {
+   "id": "e-mikura-restoration",
+   "kind": "ability",
+   "name": "復元",
+   "jp": "復元",
+   "aliases": [],
+   "keys": [
+    "x:復元"
+   ],
+   "page": false,
+   "group": "",
+   "short": "古町美倉的固有魔法，能把失去的事物復元成「本物」，甚至讓遺物中的人格現身。"
+  },
+  {
+   "id": "e-tokusei",
+   "kind": "term",
+   "name": "德政",
+   "jp": "徳政",
+   "aliases": [],
+   "keys": [
+    "x:徳政"
+   ],
+   "page": false,
+   "group": "",
+   "short": "免除借貸的政令；戰國時代飢荒中農民為此蜂起，水名自行實施的私德政引發衝突。"
+  },
+  {
+   "id": "e-mito-heart-link",
+   "kind": "ability",
+   "name": "連結心靈的力量",
+   "jp": "心を繋げる力",
+   "aliases": [],
+   "keys": [
+    "x:心を繋げる力"
+   ],
+   "page": false,
+   "group": "",
+   "short": "相野未都的願望兼固有魔法，牽手後讓雙方進入彼此的心中景象，對丘比無效。"
+  },
+  {
+   "id": "e-kanagi-mind-reading",
+   "kind": "ability",
+   "name": "讀心能力",
+   "jp": "心を読む能力",
+   "aliases": [],
+   "keys": [
+    "x:心を読む能力"
+   ],
+   "page": false,
+   "group": "",
+   "short": "和泉十七夜的固有魔法，源自「想知道大家討厭大東的理由」的願望。"
+  },
+  {
+   "id": "e-seizensetsu",
+   "kind": "term",
+   "name": "性善說",
+   "jp": "性善説",
+   "aliases": [],
+   "keys": [
+    "x:性善説"
+   ],
+   "page": false,
+   "group": "",
+   "short": "孟子主張人性本善的學說；住持的解說成為時女靜香的精神支柱，土岐沙緒卻擔心她因此偏執。"
+  },
+  {
+   "id": "e-malice-hanna",
+   "kind": "concept",
+   "name": "惡意",
+   "jp": "悪意",
+   "aliases": [],
+   "keys": [
+    "x:悪意"
+   ],
+   "page": false,
+   "group": "",
+   "short": "怒氣、憎恨等會流入帆奈之謠的感情；帆奈能把它化為力量，代價是自我被侵蝕、記憶流失。"
+  },
+  {
+   "id": "e-akki",
+   "kind": "term",
+   "name": "惡鬼",
+   "jp": "悪鬼",
+   "aliases": [],
+   "keys": [
+    "x:悪鬼"
+   ],
+   "page": true,
+   "group": "",
+   "short": "時女一族對魔女的稱呼；她們把魔女化說成「變成惡鬼」，相信巫終將化為惡鬼。"
+  },
+  {
+   "id": "e-emotional-energy",
+   "kind": "concept",
+   "name": "感情能量",
+   "jp": "感情エネルギー",
+   "aliases": [
+    "感情の落差が生むエネルギー"
+   ],
+   "keys": [
+    "x:感情エネルギー"
+   ],
+   "page": true,
+   "group": "",
+   "short": "人類感情波動產生的能量，不受熱力學法則束縛；丘比靠它維持宇宙，第二性徵期少女的落差效率最高。"
+  },
+  {
+   "id": "e-ikusamiko",
+   "kind": "concept",
+   "name": "戰神子",
+   "jp": "戦神子",
+   "aliases": [],
+   "keys": [
+    "x:戦神子"
+   ],
+   "page": true,
+   "group": "",
+   "short": "戰國時代相磨國一帶對魔法少女的稱呼，指簽約與妖魔戰鬥的存在，西之水名露與東之千鶴最有名。"
+  },
+  {
+   "id": "e-chariot-race",
+   "kind": "term",
+   "name": "戰車競賽",
+   "jp": "戦車競走",
+   "aliases": [],
+   "keys": [
+    "x:戦車競走"
+   ],
+   "page": false,
+   "group": "",
+   "short": "古羅馬的熱門娛樂，御者多半是奴隸；〈羅馬治世的戀人〉中，希拉魯斯在柯爾涅莉亞生日當天首次奪冠。"
+  },
+  {
+   "id": "e-territory",
+   "kind": "concept",
+   "name": "地盤",
+   "jp": "テリトリー",
+   "aliases": [
+    "ナワバリ",
+    "縄張り"
+   ],
+   "keys": [
+    "x:テリトリー",
+    "x:神浜の東西テリトリー",
+    "x:ナワバリ"
+   ],
+   "page": true,
+   "group": "",
+   "short": "魔法少女或隊伍狩獵魔女的勢力範圍；越界狩獵被視為搶獵場，悲嘆之種歸地盤主，神濱東西兩側也各有地盤。"
+  }
+ ],
+ "map": {
+  "x:マギアレポート": "x:マギア☆レポート"
+ }
+}

@@ -22,9 +22,11 @@ def nz(s):
     s=re.sub(r'[（(][^）)]*[）)]','',s or '')
     s=re.sub(r'[\s　・･·=＝「」『』〈〉【】“”"\'’ー～〜]','',s)
     return s.replace('キュウべえ','キュゥべえ').lower()
+def batch_files():
+    return sorted(p for p in glob.glob(f'{R}/b*.json') if re.fullmatch(r'b\d\d[a-z]?\.json', os.path.basename(p)))
 def load():
     ents=[]; maps={}; problems=[]
-    for p in sorted(glob.glob(f'{R}/b[0-9][0-9]*.json')):
+    for p in batch_files():
         b=os.path.basename(p)[:-5]
         try: d=json.load(open(p,encoding='utf-8'))
         except Exception as e: problems.append(f'{b}: bad json {e}'); continue
@@ -65,7 +67,7 @@ def resolve(ents,maps):
 def cmd_check():
     ents,maps,problems=load()
     k2,pr=resolve(ents,maps); problems+=pr
-    done=set(glob.glob(f'{R}/b[0-9][0-9]*.json'))
+    done=set(batch_files())
     missing=[k for k in XKEYS if k not in k2]
     extra=[k for k in k2 if k not in W]
     bad={k:v for k,v in k2.items() if v and v.startswith('BAD')}

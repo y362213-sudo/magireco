@@ -1,0 +1,3446 @@
+{
+ "entities": [
+  {
+   "id": "e-dotube",
+   "kind": "term",
+   "name": "Dotube",
+   "jp": "Dotube",
+   "aliases": [],
+   "keys": [
+    "x:Dotube"
+   ],
+   "page": false,
+   "group": "",
+   "short": "劇中世界的影片直播平台，相當於現實中的YouTube，笠音青在上面經營自己的頻道。"
+  },
+  {
+   "id": "e-fm-kamihama-holy-radio-station",
+   "kind": "item",
+   "name": "FM神濱 Holy Radio Station",
+   "jp": "FM神浜ホーリーラジオステーション",
+   "aliases": [],
+   "keys": [
+    "x:FM神浜ホーリーラジオステーション"
+   ],
+   "page": false,
+   "group": "",
+   "short": "《Magia☆Report》世界裡的廣播節目，有魔法少女煩惱諮詢、神濱美食巡禮連線與遊戲等單元。"
+  },
+  {
+   "id": "e-water-park-ufo",
+   "kind": "term",
+   "name": "水上樂園的UFO",
+   "jp": "UFO",
+   "aliases": [
+    "UFO"
+   ],
+   "keys": [
+    "x:UFO"
+   ],
+   "page": false,
+   "group": "",
+   "short": "水上樂園花火秀中出現的不明飛行物，以光送出與瑪納茲父母相同格式的訊號，解讀為「我回來了」。"
+  },
+  {
+   "id": "e-akari-school-rabbit",
+   "kind": "npc",
+   "name": "燈學校的兔子",
+   "jp": "ウサギさん",
+   "aliases": [],
+   "keys": [
+    "x:あかりの学校のウサギ"
+   ],
+   "page": false,
+   "group": "npc",
+   "short": "真井燈學校兔子小屋裡的兔子，曾逃出小屋讓全班找不到，大家回來時牠已自己回到小屋前。"
+  },
+  {
+   "id": "e-ayaka-ranger",
+   "kind": "organization",
+   "name": "亞彌華戰隊",
+   "jp": "あやかレンジャー",
+   "aliases": [],
+   "keys": [
+    "x:あやかレンジャー"
+   ],
+   "page": false,
+   "group": "",
+   "short": "毬子亞彌華為了和三日月莊較勁而即興編成的戰隊，成員有麗良、清佳、未都、雫與亞彌華自己。"
+  },
+  {
+   "id": "e-ikumin-call",
+   "kind": "term",
+   "name": "郁美定番應援",
+   "jp": "いくみん定番コール",
+   "aliases": [
+    "郁美的固定應援口號"
+   ],
+   "keys": [
+    "x:いくみんの定番コール"
+   ],
+   "page": false,
+   "group": "",
+   "short": "牧野郁美演出時帶動的固定應援口號，由她起頭喊問，粉絲接著齊聲回喊「KAWAII」與「郁美！」。"
+  },
+  {
+   "id": "e-kimochi-iroha-bracelet",
+   "kind": "term",
+   "name": "彩羽手環中的心魔",
+   "jp": "いろはのブレスレットのキモチ",
+   "aliases": [
+    "正体不明の敵",
+    "彩羽手環中的心緒"
+   ],
+   "keys": [
+    "x:いろはのブレスレットのキモチ",
+    "x:正体不明の敵（集結の百禍編序章）"
+   ],
+   "page": true,
+   "group": "",
+   "short": "第二部序章被彩羽一行打倒、化為石頭附在彩羽手臂上的心魔，會發出笑聲，之後多次借力給彩羽。"
+  },
+  {
+   "id": "e-urara-rescuers",
+   "kind": "npc",
+   "name": "救了麗的兩名魔法少女",
+   "jp": "うららを救った二人の魔法少女",
+   "aliases": [],
+   "keys": [
+    "x:うららを救った二人の魔法少女"
+   ],
+   "page": false,
+   "group": "npc",
+   "short": "在魔女結界中救下有愛麗的兩名魔法少女，重傷後勸麗快逃、別被丘比勸誘，暗示她們後悔簽約。"
+  },
+  {
+   "id": "e-otsukimi-pajako",
+   "kind": "npc",
+   "name": "賞月睡衣子",
+   "jp": "おつきみパジャ子",
+   "aliases": [],
+   "keys": [
+    "x:おつきみパジャ子"
+   ],
+   "page": false,
+   "group": "npc",
+   "short": "深月菲莉希亞替戀愛遊戲主角取的名字，遊戲故事的最後由她統一學園、恢復了和平。"
+  },
+  {
+   "id": "e-okome-no-kamisama",
+   "kind": "npc",
+   "name": "米之神",
+   "jp": "お米の神様",
+   "aliases": [],
+   "keys": [
+    "x:お米の神様"
+   ],
+   "page": false,
+   "group": "npc",
+   "short": "二葉莎奈依八千代「米裡住著神明」的說法即興編的故事角色，把剩飯的菲莉希亞抓去幫忙種稻。"
+  },
+  {
+   "id": "e-kaede-other-self",
+   "kind": "npc",
+   "name": "楓的另一個自己",
+   "jp": "もうひとりの私",
+   "aliases": [],
+   "keys": [
+    "x:かえでのもうひとりの自分"
+   ],
+   "page": false,
+   "group": "npc",
+   "short": "御魂特訓楓篇中在秋野楓內心出現、外貌與她相同的存在，勸她繼續逃避，最後留在菜園守望她。"
+  },
+  {
+   "id": "e-oriko-former-self",
+   "kind": "npc",
+   "name": "過去的織莉子",
+   "jp": "かつての織莉子",
+   "aliases": [],
+   "keys": [
+    "x:かつての織莉子"
+   ],
+   "page": false,
+   "group": "npc",
+   "short": "美國織莉子（ver.Final）劇情中夢裡的另一個織莉子，數落她的罪並勸她與父親永遠殉情，最終告別。"
+  },
+  {
+   "id": "e-kanoko-class-mushroom-stall",
+   "kind": "event",
+   "name": "鹿乃子班的香菇屋台",
+   "jp": "クラスで育てたキノコ料理を楽しめる屋台",
+   "aliases": [],
+   "keys": [
+    "x:かのこのクラスのキノコ屋台"
+   ],
+   "page": false,
+   "group": "",
+   "short": "學園祭中矢宵鹿乃子班上的屋台，概念是只使用班上用菇木親手培育的香菇來做料理。"
+  },
+  {
+   "id": "e-kanshakudama",
+   "kind": "item",
+   "name": "摔炮",
+   "jp": "かんしゃく玉",
+   "aliases": [],
+   "keys": [
+    "x:かんしゃく玉"
+   ],
+   "page": false,
+   "group": "",
+   "short": "曉美焰射殺丘比的聲響被美樹沙耶香當成附近小孩丟的摔炮，仁美與圓都不知道摔炮是什麼。"
+  },
+  {
+   "id": "e-koneko-no-gorogoro",
+   "kind": "item",
+   "name": "小貓咕嚕咕嚕",
+   "jp": "こねこのゴロゴロ",
+   "aliases": [
+    "ゴロゴロ",
+    "咕嚕咕嚕",
+    "大長編こねこのゴロゴロ"
+   ],
+   "keys": [
+    "x:こねこのゴロゴロ",
+    "x:ゴロゴロ"
+   ],
+   "page": true,
+   "group": "",
+   "short": "播出超過兩千集的電視人偶劇，主角小貓咕嚕咕嚕住在動物小鎮；是二葉莎奈的最愛，另有電影與周邊。"
+  },
+  {
+   "id": "e-korokoro-tamago-song",
+   "kind": "item",
+   "name": "滾滾蛋之歌",
+   "jp": "ころころタマゴの歌",
+   "aliases": [],
+   "keys": [
+    "x:ころころタマゴの歌"
+   ],
+   "page": false,
+   "group": "",
+   "short": "巴麻美與百江渚做蛋糕時不知不覺會哼起的歌，兩人都不知道是在哪裡學來的。"
+  },
+  {
+   "id": "e-kongara-ruins-advisor",
+   "kind": "npc",
+   "name": "糾纏廢墟的顧問",
+   "jp": "こんがら廃墟のアドバイザー",
+   "aliases": [],
+   "keys": [
+    "x:こんがら廃墟のアドバイザー"
+   ],
+   "page": false,
+   "group": "npc",
+   "short": "只有聲音、直接在腦中響起的嚮導，開口必喊「ヤァヤァヤァ！」，自稱「不是人，只是嚮導」。"
+  },
+  {
+   "id": "e-saa-chan",
+   "kind": "npc",
+   "name": "小沙",
+   "jp": "さぁちゃん",
+   "aliases": [],
+   "keys": [
+    "x:さぁちゃん"
+   ],
+   "page": false,
+   "group": "npc",
+   "short": "十咎桃子曾去參加握手會、緊張到發抖的人物，推測是偶像；秋野楓說台與不必知道。"
+  },
+  {
+   "id": "e-sakuya-class-group-chat",
+   "kind": "term",
+   "name": "朔夜班上的群組聊天",
+   "jp": "さくやのクラスのグループチャット",
+   "aliases": [],
+   "keys": [
+    "x:さくやのクラスのグループチャット"
+   ],
+   "page": false,
+   "group": "",
+   "short": "鈴鹿朔夜班上限定的邀請制聊天群組，成員都用隨機字串的副帳號發言，多談不便公開的話題。"
+  },
+  {
+   "id": "e-sana-class-crepe-stall",
+   "kind": "event",
+   "name": "莎奈班的可麗餅屋台",
+   "jp": "さなのクラスのクレープ屋台",
+   "aliases": [],
+   "keys": [
+    "x:さなのクラスのクレープ屋台"
+   ],
+   "page": false,
+   "group": "",
+   "short": "學園祭中二葉莎奈班上的可麗餅屋台，因為電烤盤比用火安全而採用電烤盤試做。"
+  },
+  {
+   "id": "e-sayuki-fans",
+   "kind": "npc",
+   "name": "沙優希的粉絲",
+   "jp": "さゆさゆのファン",
+   "aliases": [],
+   "keys": [
+    "x:さゆさゆのファン"
+   ],
+   "page": false,
+   "group": "npc",
+   "short": "史乃沙優希的粉絲們，在社群上暱稱她「さゆさゆ」；第二場演唱會因前一場好評而來了更多人。"
+  },
+  {
+   "id": "e-sayu-tsuji",
+   "kind": "item",
+   "name": "沙優沙優的水名辻斬紀行",
+   "jp": "さゆさゆの水名辻斬り紀行",
+   "aliases": [
+    "さゆ辻"
+   ],
+   "keys": [
+    "x:さゆさゆの水名辻斬り紀行"
+   ],
+   "page": true,
+   "group": "",
+   "short": "史乃沙優希主演的水名區觀光PR網路劇，她以「辻斬姬」身分介紹水名，前半觀光巡禮、後半是動作戲。"
+  },
+  {
+   "id": "e-sayonara-no-guuwa",
+   "kind": "item",
+   "name": "再見的寓言",
+   "jp": "さよならの寓話",
+   "aliases": [],
+   "keys": [
+    "x:さよならの寓話"
+   ],
+   "page": false,
+   "group": "",
+   "short": "入名庫什小時候讀的系列故事，裡面有會使用魔法的公主，她覺得隔壁大姊姊的魔法很像那位公主。"
+  },
+  {
+   "id": "e-nazotoki-escape-game",
+   "kind": "event",
+   "name": "解謎密室逃脫遊戲",
+   "jp": "なぞ解き脱出ゲーム",
+   "aliases": [],
+   "keys": [
+    "x:なぞ解き脱出ゲーム"
+   ],
+   "page": false,
+   "group": "",
+   "short": "學園祭中天音月夜班上的展出，解開多與歷史有關的提示並把答案寫在紙上，就能拿到鑰匙脫出。"
+  },
+  {
+   "id": "e-edo-lullaby",
+   "kind": "item",
+   "name": "江戶搖籃曲",
+   "jp": "江戸子守唄",
+   "aliases": [
+    "ねんねんころりよ"
+   ],
+   "keys": [
+    "x:ねんねんころりよ"
+   ],
+   "page": false,
+   "group": "",
+   "short": "真井燈的母親常唱給她聽的傳統搖籃曲，燈也唱給睡不著的御園花凜聽。"
+  },
+  {
+   "id": "e-familiar-hayate-copy",
+   "kind": "familiar",
+   "name": "疾風的複製體",
+   "jp": "八神はやてのコピー",
+   "aliases": [],
+   "keys": [
+    "x:はやてのコピー"
+   ],
+   "page": false,
+   "group": "",
+   "short": "無盡鏡界中出現的八神疾風複製體，共五個，性情溫和、繼承了大部分知識與記憶，被逐一識破。"
+  },
+  {
+   "id": "e-sunflowers-gogh",
+   "kind": "item",
+   "name": "向日葵（梵谷）",
+   "jp": "ひまわり",
+   "aliases": [],
+   "keys": [
+    "x:ひまわり（ゴッホ）"
+   ],
+   "page": false,
+   "group": "",
+   "short": "梵谷的油畫系列，阿莉娜解說油畫版共七幅，依與高更同住前、同住時與分開後的時期分別畫成。"
+  },
+  {
+   "id": "e-berobero",
+   "kind": "npc",
+   "name": "舔舔",
+   "jp": "べろべろ",
+   "aliases": [],
+   "keys": [
+    "x:べろべろ"
+   ],
+   "page": true,
+   "group": "npc",
+   "short": "台與用鬼道找到的巨大野狗，因愛舔人臉而得名；聰明又食量驚人，會幫忙捕魚與照顧病人。"
+  },
+  {
+   "id": "e-pero-chan",
+   "kind": "npc",
+   "name": "佩羅",
+   "jp": "ペロちゃん",
+   "aliases": [
+    "ぺろちゃん"
+   ],
+   "keys": [
+    "x:ペロちゃん",
+    "x:ぺろちゃん"
+   ],
+   "page": false,
+   "group": "npc",
+   "short": "秋野楓飼養的寵物蛇，體型細長，楓非常喜歡牠，水波玲奈則很怕牠。"
+  },
+  {
+   "id": "e-manaka-class-stall",
+   "kind": "event",
+   "name": "愛香班的屋台",
+   "jp": "まなかのクラスの屋台",
+   "aliases": [],
+   "keys": [
+    "x:まなかのクラスの屋台"
+   ],
+   "page": false,
+   "group": "",
+   "short": "學園祭中胡桃愛香班上的西式章魚燒與炒麵屋台，誤收冷凍現成品後改良成多種口味供應。"
+  },
+  {
+   "id": "e-mabayu-dream-voice",
+   "kind": "npc",
+   "name": "眩夢中的聲音",
+   "jp": "まばゆの夢の中の声",
+   "aliases": [],
+   "keys": [
+    "x:まばゆの夢の中の声"
+   ],
+   "page": false,
+   "group": "npc",
+   "short": "愛生眩消沉時在無人、時間停止的夢中世界聽見的旁白般聲音，說她想救誰都自由，卻交不到朋友。"
+  },
+  {
+   "id": "e-felicia-other-self",
+   "kind": "npc",
+   "name": "菲莉希亞的另一個自己",
+   "jp": "もうひとりのオレ",
+   "aliases": [],
+   "keys": [
+    "x:もうひとりのオレ"
+   ],
+   "page": false,
+   "group": "npc",
+   "short": "御魂特訓菲莉希亞篇中，她內心全身漆黑的另一個自己，催她打開上鎖的箱子，最後答應先替她記住。"
+  },
+  {
+   "id": "e-moffumofu-animal-video",
+   "kind": "item",
+   "name": "毛茸茸☆動物影片",
+   "jp": "もっふもふ☆どうぶつ動画",
+   "aliases": [],
+   "keys": [
+    "x:もっふもふ☆どうぶつ動画"
+   ],
+   "page": false,
+   "group": "",
+   "short": "二葉莎奈睡前在網路上看的動物影片，那天晚上她甚至夢到了影片的續集。"
+  },
+  {
+   "id": "e-yusurinbo-shogun",
+   "kind": "item",
+   "name": "抖腳將軍",
+   "jp": "ゆすりん坊将軍",
+   "aliases": [
+    "勒索坊將軍"
+   ],
+   "keys": [
+    "x:ゆすりん坊将軍"
+   ],
+   "page": true,
+   "group": "",
+   "short": "廣江千春最喜歡的時代劇（仿《暴坊將軍》），將軍化身平民巡遊村落，千春常引用劇中台詞。"
+  },
+  {
+   "id": "e-yodaka-no-hoshi",
+   "kind": "item",
+   "name": "夜鷹之星",
+   "jp": "よだかの星",
+   "aliases": [],
+   "keys": [
+    "x:よだかの星"
+   ],
+   "page": false,
+   "group": "",
+   "short": "宮澤賢治的童話，黑江篇引用了鷹嘲笑夜鷹的台詞，也是傳說「夜鷹大人」名稱的由來。"
+  },
+  {
+   "id": "e-ruu-chan",
+   "kind": "npc",
+   "name": "小露（迷路的貓）",
+   "jp": "るーちゃん",
+   "aliases": [],
+   "keys": [
+    "x:るーちゃん"
+   ],
+   "page": false,
+   "group": "npc",
+   "short": "張貼著尋貓海報的迷路小貓，在營地被孩子們追著餵食而害怕，黑江認出牠並送回飼主身邊。"
+  },
+  {
+   "id": "e-aoi-picture-book",
+   "kind": "npc",
+   "name": "葵（繪本角色）",
+   "jp": "アオイ",
+   "aliases": [],
+   "keys": [
+    "x:アオイ"
+   ],
+   "page": false,
+   "group": "npc",
+   "short": "二葉莎奈繪本的主角，以無名人工智慧之謠為原型，因太聰明被疏遠而總是孤單，為找朋友獨自旅行。"
+  },
+  {
+   "id": "e-arina-inner-being",
+   "kind": "npc",
+   "name": "阿莉娜體內的存在",
+   "jp": "アリナの中にいる存在",
+   "aliases": [],
+   "keys": [
+    "x:アリナの中にいる存在"
+   ],
+   "page": false,
+   "group": "npc",
+   "short": "第二部第6章在夢中以「？？？」引導阿莉娜探索無盡鏡界的存在，曾借阿莉娜的嘴發出非人聲音。"
+  },
+  {
+   "id": "e-arina-dog",
+   "kind": "npc",
+   "name": "阿莉娜養過的狗",
+   "jp": "アリナの犬",
+   "aliases": [],
+   "keys": [
+    "x:アリナの飼っていた犬"
+   ],
+   "page": false,
+   "group": "npc",
+   "short": "阿莉娜聽說自己以前養過的狗，真井燈因此認為她有溫柔的心，要她幫忙照顧貓咪坐墊。"
+  },
+  {
+   "id": "e-al-chan",
+   "kind": "npc",
+   "name": "阿爾醬",
+   "jp": "アルちゃん",
+   "aliases": [
+    "小阿爾",
+    "阿露醬",
+    "アマビエアルちゃん",
+    "カッパアルちゃん"
+   ],
+   "keys": [
+    "x:アルちゃん",
+    "x:アマビエアルちゃん",
+    "x:カッパアルちゃん"
+   ],
+   "page": true,
+   "group": "npc",
+   "short": "佐鳥籠目的曼德拉草布偶搭檔，台詞以＜＞標示；籠目簽約後能自行說話、分裂成多體並以葉子記錄情報。"
+  },
+  {
+   "id": "e-andre-maurois",
+   "kind": "npc",
+   "name": "安德烈·莫洛亞",
+   "jp": "アンドレ・モーロア",
+   "aliases": [],
+   "keys": [
+    "x:アンドレ・モーロア"
+   ],
+   "page": false,
+   "group": "npc",
+   "short": "法國作家，柊音夢曾引用他談家庭的名言，說家庭是人能展現真實自我的地方。"
+  },
+  {
+   "id": "e-aesir",
+   "kind": "term",
+   "name": "阿薩神族",
+   "jp": "アース神族",
+   "aliases": [],
+   "keys": [
+    "x:アース神族"
+   ],
+   "page": false,
+   "group": "",
+   "short": "北歐神話中的神族，靠吃伊登管理的魔法蘋果保持永恆青春，出自奧爾加講的神話故事。"
+  },
+  {
+   "id": "e-idun",
+   "kind": "term",
+   "name": "伊登",
+   "jp": "イズン",
+   "aliases": [],
+   "keys": [
+    "x:イズン"
+   ],
+   "page": false,
+   "group": "",
+   "short": "北歐神話中管理青春蘋果的女神，天真易騙，被洛基連同蘋果騙走擄去，阿薩神族因此開始衰老。"
+  },
+  {
+   "id": "e-shakespeare",
+   "kind": "npc",
+   "name": "莎士比亞",
+   "jp": "ウィリアム・シェイクスピア",
+   "aliases": [],
+   "keys": [
+    "x:ウィリアム・シェイクスピア"
+   ],
+   "page": false,
+   "group": "npc",
+   "short": "英格蘭劇作家；米諾引用「世界是舞台，人人皆演員」時沒有點名，推定指他的《皆大歡喜》。"
+  },
+  {
+   "id": "e-venus",
+   "kind": "term",
+   "name": "維納斯",
+   "jp": "ウェヌス",
+   "aliases": [],
+   "keys": [
+    "x:ウェヌス"
+   ],
+   "page": false,
+   "group": "",
+   "short": "羅馬神話的愛與美之女神，也是龐貝的守護女神；劇中有人打算繼伊西斯教團之後藉她的神殿散布預言。"
+  },
+  {
+   "id": "e-onibaba",
+   "kind": "npc",
+   "name": "鬼婆",
+   "jp": "オニババ",
+   "aliases": [],
+   "keys": [
+    "x:オニババ"
+   ],
+   "page": false,
+   "group": "npc",
+   "short": "水德寺流傳的傳說妖怪，會趁小孩熬夜現身施洗腦術，被施術的孩子察覺不到她，最後被一口吃掉。"
+  },
+  {
+   "id": "e-pajama-party-ghost",
+   "kind": "npc",
+   "name": "幽靈（睡衣派對夢世界）",
+   "jp": "オバケ",
+   "aliases": [],
+   "keys": [
+    "x:オバケ（パジャマパーティーの世界）"
+   ],
+   "page": true,
+   "group": "npc",
+   "short": "御園花凜的萬聖節夢世界裡出現在由良螢身旁的幽靈，能化身成任何人，被打倒後反省並幫忙演出。"
+  },
+  {
+   "id": "e-odin",
+   "kind": "term",
+   "name": "奧丁",
+   "jp": "オーディン",
+   "aliases": [],
+   "keys": [
+    "x:オーディン"
+   ],
+   "page": false,
+   "group": "",
+   "short": "北歐神話的主神，擁有英靈殿；在奧爾加姊妹自創的神話中負責仲裁托爾與洛基的爭吵。"
+  },
+  {
+   "id": "e-ooparts-wa-kataru",
+   "kind": "item",
+   "name": "歐帕茲如是說",
+   "jp": "オーパーツは語る",
+   "aliases": [],
+   "keys": [
+    "x:オーパーツは語る"
+   ],
+   "page": false,
+   "group": "",
+   "short": "柊音夢在網路上發表的推理類小說，曾傳出要出版成實體書的消息，劇中被提及。"
+  },
+  {
+   "id": "e-kasasagi",
+   "kind": "npc",
+   "name": "鵲",
+   "jp": "カササギ",
+   "aliases": [],
+   "keys": [
+    "x:カササギ"
+   ],
+   "page": true,
+   "group": "npc",
+   "short": "水名露飼養的珍稀鵲鳥，曾引導露找到千鶴；在《梶之葉傳說物語》劇中化身為人，由史乃沙優希飾演。"
+  },
+  {
+   "id": "e-kuushinsai-sensei",
+   "kind": "npc",
+   "name": "空心齋老師",
+   "jp": "クウシンサイ先生",
+   "aliases": [
+    "クウシンサイ"
+   ],
+   "keys": [
+    "x:クウシンサイ先生"
+   ],
+   "page": false,
+   "group": "npc",
+   "short": "《德卡貢球》中的師父角色，是深月菲莉希亞敬重的理想型，她也曾向他祈求力量。"
+  },
+  {
+   "id": "e-cupid",
+   "kind": "term",
+   "name": "丘比特",
+   "jp": "クピド",
+   "aliases": [],
+   "keys": [
+    "x:クピド"
+   ],
+   "page": false,
+   "group": "",
+   "short": "羅馬神話的愛神；阿瑪琉莉絲以被丘比特之箭射中形容燃燒般的戀愛，藍家姬奈說明了這個名字。"
+  },
+  {
+   "id": "e-kumabachi",
+   "kind": "term",
+   "name": "熊蜂",
+   "jp": "クマバチ",
+   "aliases": [],
+   "keys": [
+    "x:クマバチ"
+   ],
+   "page": false,
+   "group": "",
+   "short": "追著樹里與蘭華的大蜂，被誤認為胡蜂；有愛麗說牠性情溫和、雄蜂沒有針，不動就會自己離開。"
+  },
+  {
+   "id": "e-christmas-spirit",
+   "kind": "npc",
+   "name": "聖誕精靈",
+   "jp": "クリスマスの精",
+   "aliases": [],
+   "keys": [
+    "x:クリスマスの精"
+   ],
+   "page": false,
+   "group": "npc",
+   "short": "梨花與憐的夢中八雲御魂自稱的身分，是暗中幫助全鎮快樂迎接聖誕的妖精，醒來後憐仍這樣稱呼她。"
+  },
+  {
+   "id": "e-chemical-lady",
+   "kind": "npc",
+   "name": "化學淑女",
+   "jp": "ケミカルレディ",
+   "aliases": [],
+   "keys": [
+    "x:ケミカルレディ"
+   ],
+   "page": false,
+   "group": "npc",
+   "short": "兒童化學教室英雄秀中，由梓美冬以魔法少女姿態扮演的「最愛化學的英雄」。"
+  },
+  {
+   "id": "e-corbeau-ally",
+   "kind": "npc",
+   "name": "可魯波的同夥",
+   "jp": "コルボーの身内",
+   "aliases": [],
+   "keys": [
+    "x:コルボーの身内"
+   ],
+   "page": false,
+   "group": "npc",
+   "short": "委託可魯波擄走塔魯特、替她準備夢之陷阱世界的同夥，文本中沒有寫出名字。"
+  },
+  {
+   "id": "e-goro-kitten",
+   "kind": "npc",
+   "name": "五郎",
+   "jp": "ゴロー",
+   "aliases": [],
+   "keys": [
+    "x:ゴロー"
+   ],
+   "page": false,
+   "group": "npc",
+   "short": "二葉莎奈在小巷遇到的白色小貓，名字取自《小貓咕嚕咕嚕》；某天突然消失，莎奈相信牠去了動物之城。"
+  },
+  {
+   "id": "e-summer-queen",
+   "kind": "term",
+   "name": "夏日女王",
+   "jp": "サマークイーン",
+   "aliases": [],
+   "keys": [
+    "x:サマークイーン"
+   ],
+   "page": false,
+   "group": "",
+   "short": "水名女學園臨海學校頒給最活躍學生的特別稱號，今年由阿見莉愛獲得。"
+  },
+  {
+   "id": "e-summer-kun",
+   "kind": "npc",
+   "name": "夏日君",
+   "jp": "サマー君",
+   "aliases": [],
+   "keys": [
+    "x:サマー君"
+   ],
+   "page": false,
+   "group": "npc",
+   "short": "走失的白色大型犬，迷童中心多次廣播尋找；牠跑到潮汐路通往的小島，被彩羽追回後回到飼主身邊。"
+  },
+  {
+   "id": "e-jubey",
+   "kind": "npc",
+   "name": "久兵衛",
+   "jp": "ジュゥべえ",
+   "aliases": [
+    "従属するインキュベーター"
+   ],
+   "keys": [
+    "x:ジュゥべえ"
+   ],
+   "page": true,
+   "group": "npc",
+   "short": "聖團以合體魔法造出的「從屬的孵化者」，能不靠悲嘆之種淨化靈魂寶石；活動中由偽海香與偽薰重新製造。"
+  },
+  {
+   "id": "e-john-taro",
+   "kind": "npc",
+   "name": "約翰太郎",
+   "jp": "ジョン太郎",
+   "aliases": [],
+   "keys": [
+    "x:ジョン太郎"
+   ],
+   "page": false,
+   "group": "npc",
+   "short": "深月菲莉希亞家附近鄰居新養的黃金獵犬，土生土長的神濱犬，菲莉希亞說和牠兩情相悅。"
+  },
+  {
+   "id": "e-suikawari",
+   "kind": "term",
+   "name": "打西瓜",
+   "jp": "スイカ割り",
+   "aliases": [],
+   "keys": [
+    "x:スイカ割り"
+   ],
+   "page": false,
+   "group": "",
+   "short": "秋野楓向台與介紹的海邊遊戲；台與的時代沒有西瓜而誤會成打竹筍，最後因海灘多岩石沒能玩成。"
+  },
+  {
+   "id": "e-suzunone",
+   "kind": "npc",
+   "name": "鈴之音",
+   "jp": "スズノネ",
+   "aliases": [
+    "記憶キリサキさん"
+   ],
+   "keys": [
+    "x:スズノネ"
+   ],
+   "page": true,
+   "group": "npc",
+   "short": "記憶切裂小姐的真名，會要人說出名字，斬人使記憶錯亂或將人吸收；被奏遙香叫出真名後道謝消失。"
+  },
+  {
+   "id": "e-supermarket-time-sale",
+   "kind": "event",
+   "name": "超市限時特賣",
+   "jp": "タイムセール",
+   "aliases": [],
+   "keys": [
+    "x:スーパーのタイムセール"
+   ],
+   "page": false,
+   "group": "",
+   "short": "有愛麗去的超市限時特賣，有只限一小時的牛五花、五圓豆芽與限量的咖哩蔬菜組合等。"
+  },
+  {
+   "id": "e-little-vacation-security",
+   "kind": "concept",
+   "name": "小小假期的保全系統",
+   "jp": "セキュリティシステム",
+   "aliases": [],
+   "keys": [
+    "x:セキュリティシステム"
+   ],
+   "page": false,
+   "group": "",
+   "short": "遊戲《小小假期》世界的保全系統，偵測到超過設定值的高能量時會啟動，並通知世界管理者。"
+  },
+  {
+   "id": "e-takitarou",
+   "kind": "term",
+   "name": "瀧太郎",
+   "jp": "タキタロウ",
+   "aliases": [],
+   "keys": [
+    "x:タキタロウ"
+   ],
+   "page": false,
+   "group": "",
+   "short": "傳說中的巨魚，桑水清佳看劇集預習後很想釣到，相野未都則懷疑海裡根本沒有這種魚。"
+  },
+  {
+   "id": "e-dancing-daddy",
+   "kind": "npc",
+   "name": "舞動老爹",
+   "jp": "ダンシングダディー",
+   "aliases": [],
+   "keys": [
+    "x:ダンシングダディー"
+   ],
+   "page": false,
+   "group": "npc",
+   "short": "秋野楓學校寄來的可疑人士通知中提到、在十字路口跳舞的大叔，並不是傳聞，十咎桃子卻誤記成傳聞。"
+  },
+  {
+   "id": "e-chunta",
+   "kind": "npc",
+   "name": "啾太",
+   "jp": "チュン太",
+   "aliases": [],
+   "keys": [
+    "x:チュン太"
+   ],
+   "page": true,
+   "group": "npc",
+   "short": "梨花與憐夢中自稱聖誕精靈御魂愛徒的燕子，真面目是兩人被彈出體外的膽小之心，最後被兩人消滅。"
+  },
+  {
+   "id": "e-tyr",
+   "kind": "term",
+   "name": "提爾",
+   "jp": "テュール",
+   "aliases": [],
+   "keys": [
+    "x:テュール"
+   ],
+   "page": false,
+   "group": "",
+   "short": "北歐神話的軍神；維京篇中岡希爾德在福爾福德的表現被讚為「宛如軍神提爾附身」。"
+  },
+  {
+   "id": "e-ternavi-language",
+   "kind": "term",
+   "name": "Ternavi語",
+   "jp": "テルナヴィ語",
+   "aliases": [],
+   "keys": [
+    "x:テルナヴィ語"
+   ],
+   "page": false,
+   "group": "",
+   "short": "遊戲《終約聖書》中的架空古代語言，只有破解它並接受D結局的人才能進入E結局。"
+  },
+  {
+   "id": "e-decagon-ball",
+   "kind": "item",
+   "name": "德卡貢球",
+   "jp": "デカゴンボール",
+   "aliases": [
+    "十角龍珠"
+   ],
+   "keys": [
+    "x:デカゴンボール"
+   ],
+   "page": true,
+   "group": "",
+   "short": "劇中的熱血漫畫與動畫（仿《七龍珠》），是深月菲莉希亞的最愛，有師父空心齋老師等角色。"
+  },
+  {
+   "id": "e-reindeer-role",
+   "kind": "npc",
+   "name": "馴鹿（劇中角色）",
+   "jp": "トナカイ",
+   "aliases": [],
+   "keys": [
+    "x:トナカイ"
+   ],
+   "page": false,
+   "group": "npc",
+   "short": "〈Winter Recollection〉劇中國家的魔法使之一，由由比鶴乃扮演，個性開朗，提議用魔杖救人而非逃走。"
+  },
+  {
+   "id": "e-truffle-fairy",
+   "kind": "npc",
+   "name": "松露妖精",
+   "jp": "トリュフの妖精",
+   "aliases": [],
+   "keys": [
+    "x:トリュフの妖精"
+   ],
+   "page": false,
+   "group": "npc",
+   "short": "木崎衣美里在山中大樹下醒來時看到的沉默人影，始終不說話，用手指著地面，最後發出「噗～」聲。"
+  },
+  {
+   "id": "e-thor",
+   "kind": "term",
+   "name": "托爾",
+   "jp": "トール",
+   "aliases": [],
+   "keys": [
+    "x:トール"
+   ],
+   "page": false,
+   "group": "",
+   "short": "北歐神話的雷神；姊妹自創的神話中他和洛基打架，奧爾加也用他形容掌權後岡希爾德的激烈。"
+  },
+  {
+   "id": "e-dogra-magra",
+   "kind": "item",
+   "name": "腦髓地獄",
+   "jp": "ドグラ・マグラ",
+   "aliases": [],
+   "keys": [
+    "x:ドグラ・マグラ"
+   ],
+   "page": false,
+   "group": "",
+   "short": "夢野久作的小說，活動〈海岸邊的緞帶〉多處向它致敬，例如「夢乃夕乍」之名與「腦髓論」。"
+  },
+  {
+   "id": "e-nagihamakusa",
+   "kind": "term",
+   "name": "凪濱草",
+   "jp": "ナギハマクサ",
+   "aliases": [],
+   "keys": [
+    "x:ナギハマクサ"
+   ],
+   "page": false,
+   "group": "",
+   "short": "作品中虛構的南凪一帶固有種花卉，在花店幫忙的春名木乃美一眼就認了出來。"
+  },
+  {
+   "id": "e-nanashi",
+   "kind": "term",
+   "name": "無名氏",
+   "jp": "ナナシ",
+   "aliases": [],
+   "keys": [
+    "x:ナナシ"
+   ],
+   "page": false,
+   "group": "",
+   "short": "匿名論壇上使用者的預設名稱；三輪光音也以「無名氏」身分發文，還會自導自演炒熱話題。"
+  },
+  {
+   "id": "e-nanashi-file",
+   "kind": "item",
+   "name": "無名氏檔案",
+   "jp": "ナナシファイル",
+   "aliases": [],
+   "keys": [
+    "x:ナナシファイル"
+   ],
+   "page": false,
+   "group": "",
+   "short": "三輪光音在神濱都市傳說論壇發的貼文，說參京區某家老柑仔店其實是警方與協力者接觸的據點。"
+  },
+  {
+   "id": "e-nanitozo-sama",
+   "kind": "term",
+   "name": "何卒大人",
+   "jp": "ナニトゾさま",
+   "aliases": [],
+   "keys": [
+    "x:ナニトゾさま"
+   ],
+   "page": false,
+   "group": "",
+   "short": "史乃沙優希想不出點子時對空合掌喊「何卒」，梢麻友隨口替她參拜的對象取的名字。"
+  },
+  {
+   "id": "e-nukko",
+   "kind": "npc",
+   "name": "努可",
+   "jp": "ヌッコ",
+   "aliases": [],
+   "keys": [
+    "x:ヌッコ"
+   ],
+   "page": false,
+   "group": "npc",
+   "short": "差點被使魔攻擊的貓，錦木千束開槍救下牠，之後平安無事，千束身上還沾滿了貓毛。"
+  },
+  {
+   "id": "e-neo-shishimaine",
+   "kind": "npc",
+   "name": "新獅舞者",
+   "jp": "ネオシシマイン",
+   "aliases": [],
+   "keys": [
+    "x:ネオシシマイン"
+   ],
+   "page": false,
+   "group": "npc",
+   "short": "八雲御魂即興設定的怪物，是被邪惡之心佔據的壞舞獅，由和泉十七夜扮演，要展現勇氣才能消滅。"
+  },
+  {
+   "id": "e-nene-usa-chan",
+   "kind": "npc",
+   "name": "寧寧兔",
+   "jp": "ネネうさちゃん",
+   "aliases": [
+    "ウサギ小屋のウサギ"
+   ],
+   "keys": [
+    "x:ネネうさちゃん",
+    "x:初等部のウサギ"
+   ],
+   "page": false,
+   "group": "npc",
+   "short": "真井燈學校兔子小屋裡總在睡覺的兔子，某天燈發現牠已死去，之後在小屋旁撿到了由良螢。"
+  },
+  {
+   "id": "e-noir-guardian",
+   "kind": "npc",
+   "name": "黑暗守護者",
+   "jp": "ノワール・ガーディアン",
+   "aliases": [],
+   "keys": [
+    "x:ノワール・ガーディアン"
+   ],
+   "page": false,
+   "group": "npc",
+   "short": "三穗野星羅聖夜短片中由水樹壘飾演的暗黑英雄，宣告將成為敵人，最後與魔法戰士芙蕾姆聯手。"
+  },
+  {
+   "id": "e-hatch-octopus",
+   "kind": "npc",
+   "name": "哈奇",
+   "jp": "ハッチ",
+   "aliases": [],
+   "keys": [
+    "x:ハッチ"
+   ],
+   "page": false,
+   "group": "npc",
+   "short": "海之家飼養的吉祥物章魚，頭上有像愛心的花紋，很親人，體型大到大人要用抱的。"
+  },
+  {
+   "id": "e-batsu-graffiti",
+   "kind": "term",
+   "name": "叉號塗鴉",
+   "jp": "バツの落書き",
+   "aliases": [],
+   "keys": [
+    "x:バツの落書き"
+   ],
+   "page": false,
+   "group": "",
+   "short": "516號室魔女結界的線索，牆上的小叉號不斷冒出增加，最後把三人傳送到了商店街。"
+  },
+  {
+   "id": "e-valentine-monster-rumor",
+   "kind": "term",
+   "name": "情人節怪物的傳聞",
+   "jp": "バレンタインモンスターの噂",
+   "aliases": [],
+   "keys": [
+    "x:バレンタインモンスターのウワサ"
+   ],
+   "page": false,
+   "group": "",
+   "short": "水波玲奈為讓桃子分心而仿神濱謠格式捏造的傳聞：在校內偷送巧克力的兩人會被怪物拆散。"
+  },
+  {
+   "id": "e-valentine-monster-buster-rumor",
+   "kind": "term",
+   "name": "情人節怪物剋星的傳聞",
+   "jp": "バレンタインモンスターバスターの噂",
+   "aliases": [],
+   "keys": [
+    "x:バレンタインモンスターバスターのウワサ"
+   ],
+   "page": false,
+   "group": "",
+   "short": "十咎桃子提議、三人合寫的反制傳聞：少女的盟友「情人節怪物剋星」會打散怪物，讓人安心送巧克力。"
+  },
+  {
+   "id": "e-pacific-hayashi",
+   "kind": "item",
+   "name": "環太平洋·林",
+   "jp": "パシフィック・林",
+   "aliases": [],
+   "keys": [
+    "x:パシフィック・林"
+   ],
+   "page": false,
+   "group": "",
+   "short": "戲仿《環太平洋》的電影，宅男林少年業餘設計的機器人程式被美國國防部採用，捲入全球規模的戰鬥。"
+  },
+  {
+   "id": "e-paracelsus-cat",
+   "kind": "npc",
+   "name": "帕拉塞爾蘇斯",
+   "jp": "パラケルスス",
+   "aliases": [
+    "スーちゃん",
+    "小蘇"
+   ],
+   "keys": [
+    "x:パラケルスス"
+   ],
+   "page": false,
+   "group": "npc",
+   "short": "水樹壘家的貓，壘稱牠為「誓約永遠的使魔」，母親則叫牠「小蘇」。"
+  },
+  {
+   "id": "e-himiko-lullaby",
+   "kind": "item",
+   "name": "卑彌呼的搖籃曲",
+   "jp": "ヒミコの子守歌",
+   "aliases": [],
+   "keys": [
+    "x:ヒミコの子守歌"
+   ],
+   "page": false,
+   "group": "",
+   "short": "卑彌呼摸著台與的頭低聲唱的歌，台與明白那是自己還在母親身邊時聽過的搖籃曲。"
+  },
+  {
+   "id": "e-familiar-fate-copy",
+   "kind": "familiar",
+   "name": "菲特的複製體",
+   "jp": "フェイトのコピー",
+   "aliases": [],
+   "keys": [
+    "x:フェイトのコピー"
+   ],
+   "page": false,
+   "group": "",
+   "short": "無盡鏡界中出現、外表與菲特一模一樣的複製體，相當難纏，最後被菲特本人的魔法擊倒。"
+  },
+  {
+   "id": "e-fes-no-majo",
+   "kind": "term",
+   "name": "祭典魔女（綽號）",
+   "jp": "フェスの魔女",
+   "aliases": [],
+   "keys": [
+    "x:フェスの魔女"
+   ],
+   "page": false,
+   "group": "",
+   "short": "夏日流行祭的參加者替百江渚取的綽號，因為她在祭典上讓學生們發生了解放自我的不可思議奇蹟。"
+  },
+  {
+   "id": "e-freyja",
+   "kind": "term",
+   "name": "芙蕾雅",
+   "jp": "フレイヤ",
+   "aliases": [],
+   "keys": [
+    "x:フレイヤ"
+   ],
+   "page": false,
+   "group": "",
+   "short": "北歐神話的女神；維京篇中有人把與阿爾內女兒們的巧遇說成「大概是芙蕾雅的加護」。"
+  },
+  {
+   "id": "e-hooded-heads",
+   "kind": "npc",
+   "name": "兜帽頭們",
+   "jp": "フード頭たち",
+   "aliases": [],
+   "keys": [
+    "x:フード頭たち"
+   ],
+   "page": false,
+   "group": "npc",
+   "short": "更紗帆奈口中消耗了瀨奈命性命的「戴兜帽的傢伙們」，身分不明，推測是追捕兩人的勢力。"
+  },
+  {
+   "id": "e-blue-viscount",
+   "kind": "npc",
+   "name": "藍色子爵",
+   "jp": "ブルーヴァイカウント",
+   "aliases": [],
+   "keys": [
+    "x:ブルーヴァイカウント"
+   ],
+   "page": false,
+   "group": "npc",
+   "short": "三穗野星羅新片的主角，由水樹壘飾演，自稱宇宙中最黑暗之夜的化身。"
+  },
+  {
+   "id": "e-pretty-berry",
+   "kind": "item",
+   "name": "Pretty Berry",
+   "jp": "プリティベリー",
+   "aliases": [],
+   "keys": [
+    "x:プリティベリー"
+   ],
+   "page": false,
+   "group": "",
+   "short": "水波玲奈轉學時同學問她喜不喜歡的流行作品，她回答時猶豫，被當成瞧不起而遭到排擠。"
+  },
+  {
+   "id": "e-pb-non-selected-members",
+   "kind": "npc",
+   "name": "Promised Blood的選拔外成員",
+   "jp": "プロミストブラッドの選抜外メンバー",
+   "aliases": [],
+   "keys": [
+    "x:プロミストブラッドの選抜外メンバー"
+   ],
+   "page": false,
+   "group": "npc",
+   "short": "留在二木市、沒被告知心魔規則的Promised Blood成員，被當作先鋒包圍聯盟，遭反擊後無法動彈。"
+  },
+  {
+   "id": "e-kagetaro",
+   "kind": "item",
+   "name": "床底下的影太郎",
+   "jp": "ベッドの下の影太郎",
+   "aliases": [],
+   "keys": [
+    "x:ベッドの下の影太郎"
+   ],
+   "page": false,
+   "group": "",
+   "short": "柊音夢為讓環憂不再害怕床底而寫的故事，後來寫成人偶劇《影太郎拜訪聖誕老人》。"
+  },
+  {
+   "id": "e-pocket-minion",
+   "kind": "npc",
+   "name": "口袋小嘍囉",
+   "jp": "ポケットミニオン",
+   "aliases": [],
+   "keys": [
+    "x:ポケットミニオン"
+   ],
+   "page": false,
+   "group": "npc",
+   "short": "紙芝居中最強少女鶴乃的吉祥物，與它合體就能升級成「超級鶴乃2號」。"
+  },
+  {
+   "id": "e-macaron-song",
+   "kind": "item",
+   "name": "馬卡龍（八千代的歌）",
+   "jp": "マカロン",
+   "aliases": [],
+   "keys": [
+    "x:マカロン（七海やちよの歌）"
+   ],
+   "page": false,
+   "group": "",
+   "short": "七海八千代童年偶像時期發行的歌曲，由比鶴乃曾以「請聽七海八千代的〈馬卡龍〉」來介紹。"
+  },
+  {
+   "id": "e-magia-report",
+   "kind": "item",
+   "name": "Magia☆Report",
+   "jp": "マギア☆レポート",
+   "aliases": [
+    "マギレポ",
+    "魔法紀錄報告"
+   ],
+   "keys": [
+    "x:マギア☆レポート"
+   ],
+   "page": true,
+   "group": "",
+   "short": "宣傳《魔法紀錄》的官方Q版漫畫，簡稱マギレポ，舞台是與本篇似是而非的另一個神濱，充滿後設玩笑。"
+  },
+  {
+   "id": "e-magical-mifuyu",
+   "kind": "npc",
+   "name": "魔法☆美冬",
+   "jp": "内緒のヒロインマジカル☆みふゆ",
+   "aliases": [],
+   "keys": [
+    "x:マジカル☆みふゆ"
+   ],
+   "page": false,
+   "group": "npc",
+   "short": "梓美冬小學時在夢中扮演的理想人格「秘密英雌」，變身後成為大人模樣，暗中保護人們。"
+  },
+  {
+   "id": "e-magical-halloween-theater",
+   "kind": "event",
+   "name": "魔法萬聖劇場",
+   "jp": "マジカルハロウィンシアター",
+   "aliases": [],
+   "keys": [
+    "x:マジカルハロウィンシアター"
+   ],
+   "page": false,
+   "group": "",
+   "short": "御園花凜為兒童會萬聖節活動策劃的舞台劇，講女惡魔奪取村民生氣，由七海八千代等人演出。"
+  },
+  {
+   "id": "e-match-girl",
+   "kind": "item",
+   "name": "賣火柴的少女",
+   "jp": "マッチ売りの少女",
+   "aliases": [],
+   "keys": [
+    "x:マッチ売りの少女"
+   ],
+   "page": false,
+   "group": "",
+   "short": "安徒生童話；阿莉娜聽的廣播DJ講起這個故事，梓美冬覺得它和毛皮神之謠的事很相似。"
+  },
+  {
+   "id": "e-mameji",
+   "kind": "npc",
+   "name": "豆治",
+   "jp": "マメジ",
+   "aliases": [],
+   "keys": [
+    "x:マメジ"
+   ],
+   "page": true,
+   "group": "npc",
+   "short": "千秋理子家便當店千秋屋的看板豆柴，聰明又不喜歡獨處，曾帶頭領著狗群衝進公民館救出莎奈。"
+  },
+  {
+   "id": "e-marilyn",
+   "kind": "npc",
+   "name": "瑪莉琳",
+   "jp": "マリリン",
+   "aliases": [],
+   "keys": [
+    "x:マリリン"
+   ],
+   "page": false,
+   "group": "npc",
+   "short": "遊戲《終約聖書》的副女主角，是位考古學者，D結局暗示的前男友其實是保護主角的悲傷謊言。"
+  },
+  {
+   "id": "e-miku-nyan",
+   "kind": "npc",
+   "name": "米庫喵",
+   "jp": "ミクにゃん",
+   "aliases": [],
+   "keys": [
+    "x:ミクにゃん"
+   ],
+   "page": false,
+   "group": "npc",
+   "short": "二葉莎奈夢中出現的動畫角色，在夢中死去讓她哭泣，醒來後莎奈卻說根本不知道這個角色。"
+  },
+  {
+   "id": "e-mimarin",
+   "kind": "npc",
+   "name": "Mimarin",
+   "jp": "ミマリン",
+   "aliases": [],
+   "keys": [
+    "x:ミマリン"
+   ],
+   "page": false,
+   "group": "npc",
+   "short": "雜誌《Terapichi》某一期特輯介紹的人物，推測是該雜誌的模特兒，劇中只提到名字。"
+  },
+  {
+   "id": "e-makeup-remover-fairy",
+   "kind": "term",
+   "name": "卸妝妖精",
+   "jp": "メイク落としの妖精",
+   "aliases": [],
+   "keys": [
+    "x:メイク落としの妖精"
+   ],
+   "page": false,
+   "group": "",
+   "short": "七海八千代累得不想卸妝時幻想的妖精，菲莉希亞試著假扮，最後反倒由八千代來扮演。"
+  },
+  {
+   "id": "e-mozart-biopic",
+   "kind": "item",
+   "name": "莫札特傳記電影",
+   "jp": "モーツァルトの伝記映画",
+   "aliases": [],
+   "keys": [
+    "x:モーツァルトの伝記映画"
+   ],
+   "page": false,
+   "group": "",
+   "short": "愛生眩收藏並借給美樹沙耶香的得獎莫札特傳記片，演員苦練鋼琴，室內戲還嘗試只用燭光拍攝。"
+  },
+  {
+   "id": "e-voice-like-yuu",
+   "kind": "npc",
+   "name": "要求殺死夕的聲音",
+   "jp": "ユゥを殺してと願う声",
+   "aliases": [],
+   "keys": [
+    "x:ユゥに似た声"
+   ],
+   "page": false,
+   "group": "npc",
+   "short": "百江渚脫離幻境後聽見、與夕一模一樣的神秘聲音，反覆哀求她殺了夕，卻稱夕為「我的夕」。"
+  },
+  {
+   "id": "e-yuu-schoolmates",
+   "kind": "npc",
+   "name": "夕學校的學生們",
+   "jp": "ユゥの学校の生徒たち",
+   "aliases": [],
+   "keys": [
+    "x:ユゥの学校の生徒たち"
+   ],
+   "page": false,
+   "group": "npc",
+   "short": "輪班寄騷擾信給惠的同校學生們，夕倖存後她們又轉而同情夕，擅自替她代言悲傷。"
+  },
+  {
+   "id": "e-yodaka-sama",
+   "kind": "npc",
+   "name": "夜鷹大人",
+   "jp": "ヨダカ様",
+   "aliases": [],
+   "keys": [
+    "x:ヨダカ様"
+   ],
+   "page": false,
+   "group": "npc",
+   "short": "遙遠未來人們談論的傳說存在，有人說是暴走的魔女化身、有人說是鳥形怪物，強烈暗示與黑江有關。"
+  },
+  {
+   "id": "e-catcher-in-the-rye",
+   "kind": "item",
+   "name": "麥田捕手",
+   "jp": "ライ麦畑でつかまえて",
+   "aliases": [],
+   "keys": [
+    "x:ライ麦畑でつかまえて"
+   ],
+   "page": false,
+   "group": "",
+   "short": "沙林傑的小說；柊音夢說她們是「接住已從麥田掉下去的孩子們的人」，典故推定出自此書。"
+  },
+  {
+   "id": "e-lucky-topping-corner",
+   "kind": "term",
+   "name": "幸運配料單元",
+   "jp": "ラッキートッピングのコーナー",
+   "aliases": [],
+   "keys": [
+    "x:ラッキートッピングのコーナー"
+   ],
+   "page": false,
+   "group": "",
+   "short": "登入劇情每段結尾的後設單元，彩羽介紹咖哩配料並占卜當天運勢，八千代每次換不同詞稱讚企劃。"
+  },
+  {
+   "id": "e-reinforce",
+   "kind": "npc",
+   "name": "初代祝福之風",
+   "jp": "リインフォース",
+   "aliases": [],
+   "keys": [
+    "x:リインフォース"
+   ],
+   "page": false,
+   "group": "npc",
+   "short": "八神疾風初代的祝福之風，在小莉茵誕生前為了保護疾風而離去，疾風說她仍活在自己心中。"
+  },
+  {
+   "id": "e-reinforce-zwei",
+   "kind": "npc",
+   "name": "祝福之風II",
+   "jp": "リインフォースII",
+   "aliases": [
+    "リイン",
+    "Reinforce Zwei"
+   ],
+   "keys": [
+    "x:リインフォースII"
+   ],
+   "page": true,
+   "group": "npc",
+   "short": "八神疾風創造的小型融合騎，口癖是「です」，與疾風融合可強化魔法，擅長冰結魔法。"
+  },
+  {
+   "id": "e-ricin",
+   "kind": "term",
+   "name": "蓖麻毒素",
+   "jp": "リシン",
+   "aliases": [],
+   "keys": [
+    "x:リシン"
+   ],
+   "page": false,
+   "group": "",
+   "short": "來自蓖麻的劇毒，水樹壘解說它的危險性時，把離胺酸的化學式誤當成了它的化學式。"
+  },
+  {
+   "id": "e-little-vacation",
+   "kind": "item",
+   "name": "小小假期",
+   "jp": "リトル・バケーション",
+   "aliases": [
+    "Little Vacation"
+   ],
+   "keys": [
+    "x:リトル・バケーション"
+   ],
+   "page": true,
+   "group": "",
+   "short": "里見燈花製作的手機遊戲，玩家只能旁觀以自己為原型的AI在永遠聖誕的雪原世界生活，AI會自律進化。"
+  },
+  {
+   "id": "e-lets-danchiing",
+   "kind": "item",
+   "name": "Let's團地ing",
+   "jp": "レッツ・団地ング",
+   "aliases": [],
+   "keys": [
+    "x:レッツ・団地ング"
+   ],
+   "page": false,
+   "group": "",
+   "short": "伊吹麗良為第一次月例祭創作的歌曲，由麗良、清佳、未都三人演唱。"
+  },
+  {
+   "id": "e-loki",
+   "kind": "term",
+   "name": "洛基",
+   "jp": "ロキ",
+   "aliases": [],
+   "keys": [
+    "x:ロキ"
+   ],
+   "page": false,
+   "group": "",
+   "short": "北歐神話中愛惡作劇的神，騙走伊登與蘋果；在姊妹自創的神話中和托爾打架後比賽跑彩虹橋。"
+  },
+  {
+   "id": "e-spring-sonata",
+   "kind": "item",
+   "name": "小提琴奏鳴曲第5號「春」",
+   "jp": "ヴァイオリン・ソナタ第5番へ長調「春」",
+   "aliases": [],
+   "keys": [
+    "x:ヴァイオリン・ソナタ第5番「春」"
+   ],
+   "page": false,
+   "group": "",
+   "short": "貝多芬的小提琴奏鳴曲，愛生眩替美樹沙耶香首戰占卜出的幸運音樂，沙耶香說超有效。"
+  },
+  {
+   "id": "e-var",
+   "kind": "term",
+   "name": "沃爾",
+   "jp": "ヴォル",
+   "aliases": [],
+   "keys": [
+    "x:ヴォル"
+   ],
+   "page": false,
+   "group": "",
+   "short": "北歐神話中非常聰明的女神，傳說在她面前藏不住任何秘密，出自奧爾加講的睡前故事。"
+  },
+  {
+   "id": "e-ichimonshu-hostages",
+   "kind": "npc",
+   "name": "一門眾的家眷人質",
+   "jp": "一門衆の家族",
+   "aliases": [],
+   "keys": [
+    "x:一門衆の人質"
+   ],
+   "page": false,
+   "group": "npc",
+   "short": "熊井以保護為名集中在水名城的隅谷一門家屬，實際上是為了防止背叛而扣押的人質。"
+  },
+  {
+   "id": "e-yachiyo-inner-voice",
+   "kind": "npc",
+   "name": "七海八千代的心之聲",
+   "jp": "七海やちよの心の声",
+   "aliases": [],
+   "keys": [
+    "x:七海やちよの心の声"
+   ],
+   "page": false,
+   "group": "npc",
+   "short": "御魂特訓八千代篇中自稱「我就是妳」的另一個八千代，以剪死亡車票比喻她的罪惡感與對未來的恐懼。"
+  },
+  {
+   "id": "e-mysterious-light",
+   "kind": "concept",
+   "name": "不可思議的光",
+   "jp": "不思議な光",
+   "aliases": [],
+   "keys": [
+    "x:不思議な光"
+   ],
+   "page": false,
+   "group": "",
+   "short": "百江渚夢中聚集在發光存在身邊的光，其實是別的世界的曉美焰的記憶，有一道失手落入眼鏡焰腦中。"
+  },
+  {
+   "id": "e-mysterious-feathers",
+   "kind": "concept",
+   "name": "謎之羽毛",
+   "jp": "謎の羽",
+   "aliases": [
+    "希望之羽",
+    "圓神的羽毛",
+    "不思議な羽"
+   ],
+   "keys": [
+    "x:謎の羽",
+    "x:羽（アルティメットまどか）",
+    "x:不思議な羽"
+   ],
+   "page": true,
+   "group": "",
+   "short": "第一部最終戰中飄落、讓眾人恢復力量的羽毛，是圓神悄悄落下的另一個宇宙之力，之後也多次再現。"
+  },
+  {
+   "id": "e-protagonist-username",
+   "kind": "npc",
+   "name": "主人公（玩家）",
+   "jp": "主人公",
+   "aliases": [
+    "userName"
+   ],
+   "keys": [
+    "x:主人公（userName）"
+   ],
+   "page": false,
+   "group": "npc",
+   "short": "劇本中以佔位符「userName」表示的玩家角色，在自動淨化系統中擔任連接彩羽與憂的樞紐。"
+  },
+  {
+   "id": "e-brindisi",
+   "kind": "item",
+   "name": "飲酒歌",
+   "jp": "乾杯の歌",
+   "aliases": [],
+   "keys": [
+    "x:乾杯の歌"
+   ],
+   "page": false,
+   "group": "",
+   "short": "歌劇《茶花女》中的著名二重唱，店內播放鋼琴改編版，愛生眩記得在黑手黨電影的婚禮場景聽過。"
+  },
+  {
+   "id": "e-futagi-dead",
+   "kind": "npc",
+   "name": "二木市的亡者",
+   "jp": "二木市の亡者",
+   "aliases": [],
+   "keys": [
+    "x:二木市の亡者"
+   ],
+   "page": true,
+   "group": "npc",
+   "short": "在二木市抗爭中死去、埋在地下墓穴的魔法少女們，被三浦旭召喚後向結菜與樹里吐露怨恨與期望。"
+  },
+  {
+   "id": "e-girl-flaxen-hair",
+   "kind": "item",
+   "name": "亞麻色頭髮的少女",
+   "jp": "亜麻色の髪の乙女",
+   "aliases": [],
+   "keys": [
+    "x:亜麻色の髪の乙女"
+   ],
+   "page": false,
+   "group": "",
+   "short": "德布西的鋼琴曲，美樹沙耶香在病房放給上條恭介聽，恭介因此情緒爆發。"
+  },
+  {
+   "id": "e-today-fortune-corner",
+   "kind": "term",
+   "name": "今日運勢占卜單元",
+   "jp": "今日の運勢占いのコーナー",
+   "aliases": [],
+   "keys": [
+    "x:今日の運勢占いのコーナー"
+   ],
+   "page": false,
+   "group": "",
+   "short": "電視節目的星座運勢排名單元，三日月莊的眾人每天一起看，最後公布第一名與最後一名。"
+  },
+  {
+   "id": "e-familiar-shizuku-copy",
+   "kind": "familiar",
+   "name": "保澄雫的複製體",
+   "jp": "保澄雫のコピー",
+   "aliases": [],
+   "keys": [
+    "x:保澄雫のコピー"
+   ],
+   "page": false,
+   "group": "",
+   "short": "無盡鏡界中誕生的保澄雫複製體，偷走御魂的獎品寶珠打通通往海鳴市的隧道，被時空管理局追捕。"
+  },
+  {
+   "id": "e-reflective-moss",
+   "kind": "term",
+   "name": "反光苔",
+   "jp": "光を反射するコケ",
+   "aliases": [],
+   "keys": [
+    "x:光を反射するコケ"
+   ],
+   "page": false,
+   "group": "",
+   "short": "岬角洞窟中會反射光的苔類，柊音夢曾在小說題材中寫過而想親眼看看，滿月夜晚最適合觀察。"
+  },
+  {
+   "id": "e-typical-tina",
+   "kind": "item",
+   "name": "秘密英雌·典型☆蒂娜",
+   "jp": "内緒のヒロインティピカル☆ティーナ",
+   "aliases": [],
+   "keys": [
+    "x:内緒のヒロインティピカル☆ティーナ"
+   ],
+   "page": false,
+   "group": "",
+   "short": "七海八千代與梓美冬小學時播出的變身英雌劇，美冬常模仿，卻因家教嚴只看過一點點而靠想像補完。"
+  },
+  {
+   "id": "e-nagisa-other-universe",
+   "kind": "npc",
+   "name": "別的宇宙的渚",
+   "jp": "別の宇宙のなぎさ",
+   "aliases": [],
+   "keys": [
+    "x:別の宇宙のなぎさ"
+   ],
+   "page": false,
+   "group": "npc",
+   "short": "另一個宇宙中許願「世界第一好吃的巧克力蛋糕」而成為魔法少女的百江渚，後來魔女化為愛巧克力的魔女。"
+  },
+  {
+   "id": "e-villa-kitten",
+   "kind": "npc",
+   "name": "別墅的小貓",
+   "jp": "子猫",
+   "aliases": [],
+   "keys": [
+    "x:別荘の子猫"
+   ],
+   "page": false,
+   "group": "npc",
+   "short": "與母貓走散、住在別墅用地裡的小貓，夜裡的叫聲嚇到了胖太，百江渚陪牠玩到睡著。"
+  },
+  {
+   "id": "e-hangyojin-mejiro",
+   "kind": "item",
+   "name": "半魚人目白",
+   "jp": "半魚人メジロ",
+   "aliases": [],
+   "keys": [
+    "x:半魚人メジロ"
+   ],
+   "page": false,
+   "group": "",
+   "short": "深月菲莉希亞擁有的魚怪造型玩具，在聖誕夜聊天時被提到名字。"
+  },
+  {
+   "id": "e-purgatory-summoned-girls",
+   "kind": "npc",
+   "name": "煉獄中被召喚的魔法少女",
+   "jp": "煉獄に召喚された魔法少女",
+   "aliases": [],
+   "keys": [
+    "x:召喚された魔法少女たち"
+   ],
+   "page": false,
+   "group": "npc",
+   "short": "米諾在煉獄召喚來戰鬥的魔法少女，被打倒只會消失，實為在世者夢中記憶深處影像的精巧仿造品。"
+  },
+  {
+   "id": "e-nameless-dancer",
+   "kind": "npc",
+   "name": "無名舞孃",
+   "jp": "名もなき踊り子",
+   "aliases": [],
+   "keys": [
+    "x:名もなき踊り子"
+   ],
+   "page": false,
+   "group": "npc",
+   "short": "常闇之旅中說話客氣的引導角色，稱來客為「勇者大人」，從台詞推測由空穗夏希扮演。"
+  },
+  {
+   "id": "e-nameless-mage",
+   "kind": "npc",
+   "name": "無名魔導士",
+   "jp": "名もなき魔導士",
+   "aliases": [],
+   "keys": [
+    "x:名もなき魔導士"
+   ],
+   "page": false,
+   "group": "npc",
+   "short": "常闇之旅中的驚嚇兼引導角色，稱來客為「勇者大人」並勸他去連結心，推測由相野未都扮演。"
+  },
+  {
+   "id": "e-futagi-vampire-rumor",
+   "kind": "concept",
+   "name": "兩人組吸血鬼的傳聞",
+   "jp": "吸血鬼（ふたり組）",
+   "aliases": [],
+   "keys": [
+    "x:吸血鬼（二木市の都市伝説）"
+   ],
+   "page": false,
+   "group": "",
+   "short": "結菜與樹里在亡者世界化為吸血鬼般姿態後，靈異網站寫出F市出現「兩人一組的吸血鬼」的傳聞。"
+  },
+  {
+   "id": "e-cursed-swimsuit",
+   "kind": "concept",
+   "name": "被詛咒的泳裝",
+   "jp": "呪いの水着",
+   "aliases": [],
+   "keys": [
+    "x:呪いの水着"
+   ],
+   "page": false,
+   "group": "",
+   "short": "廣江千春怪談中的都市傳說，穿上漂到海邊的泳裝就會被詛咒、人格改變，實為御魂與千春編的故事。"
+  },
+  {
+   "id": "e-merchant-role",
+   "kind": "npc",
+   "name": "商人（劇中角色）",
+   "jp": "商人",
+   "aliases": [],
+   "keys": [
+    "x:商人"
+   ],
+   "page": false,
+   "group": "npc",
+   "short": "〈Winter Recollection〉劇中國家的魔法使之一，以商人身分來到這國受魔王照顧，推測由二葉莎奈扮演。"
+  },
+  {
+   "id": "e-national-defense-guidelines",
+   "kind": "term",
+   "name": "國家防衛大綱",
+   "jp": "国の防衛大綱",
+   "aliases": [],
+   "keys": [
+    "x:国の防衛大綱"
+   ],
+   "page": false,
+   "group": "",
+   "short": "三浦旭推測受國家防衛大綱影響，湯國市人口增加，魔法少女數量也從約十人暴增。"
+  },
+  {
+   "id": "e-kokuhou-high-end",
+   "kind": "item",
+   "name": "國寶High End",
+   "jp": "国宝ハイエンド",
+   "aliases": [],
+   "keys": [
+    "x:国宝ハイエンド"
+   ],
+   "page": false,
+   "group": "",
+   "short": "史乃沙優希的新曲，在活動開頭的演唱會首演，當天傍晚開始配信，也是海盜廣播常播的歌。"
+  },
+  {
+   "id": "e-akari-lie-hero-show",
+   "kind": "term",
+   "name": "變身英雌節目拍攝（燈的謊言）",
+   "jp": "変身ヒロイン番組の撮影",
+   "aliases": [],
+   "keys": [
+    "x:変身ヒロイン番組の撮影（あかりの嘘）"
+   ],
+   "page": false,
+   "group": "",
+   "short": "真井燈第一次以變身姿態救陽斗時編的謊，說自己是即將開播的變身英雌節目演員，陽斗至今深信不疑。"
+  },
+  {
+   "id": "e-youchi-soga",
+   "kind": "item",
+   "name": "夜討曾我",
+   "jp": "夜討曾我",
+   "aliases": [],
+   "keys": [
+    "x:夜討曾我"
+   ],
+   "page": false,
+   "group": "",
+   "short": "幸若舞曲目，講曾我兄弟為父親向工藤祐經報仇的故事，水名露曾向人解說其情節。"
+  },
+  {
+   "id": "e-yoasobi-homeroom",
+   "kind": "item",
+   "name": "夜遊班會",
+   "jp": "夜遊びホームルーム",
+   "aliases": [],
+   "keys": [
+    "x:夜遊びホームルーム"
+   ],
+   "page": true,
+   "group": "",
+   "short": "有愛麗與久良良主持的湯國市地方節目，固定的魔法少女單元讓魔法少女的事在學生間廣為流傳。"
+  },
+  {
+   "id": "e-dream-ending-movie",
+   "kind": "item",
+   "name": "夢中夢電影",
+   "jp": "夢オチの映画",
+   "aliases": [],
+   "keys": [
+    "x:夢オチの映画"
+   ],
+   "page": false,
+   "group": "",
+   "short": "美樹沙耶香看過的電影，在多層夢境中解決一切，結尾卻暗示可能仍是夢，她認為是好結局。"
+  },
+  {
+   "id": "e-heavenly-door",
+   "kind": "term",
+   "name": "天上之扉",
+   "jp": "天上の扉",
+   "aliases": [],
+   "keys": [
+    "x:天上の扉"
+   ],
+   "page": false,
+   "group": "",
+   "short": "愚人節搞笑活動預言中的「天上之扉」，其實是轉蛋保底「天井」之扉，抽滿次數後就會開啟。"
+  },
+  {
+   "id": "e-heavenly-flower",
+   "kind": "term",
+   "name": "天上之花",
+   "jp": "天上の花",
+   "aliases": [],
+   "keys": [
+    "x:天上の花"
+   ],
+   "page": false,
+   "group": "",
+   "short": "穿過天國之門時塔魯特看到的花，佩爾內勒說那是「恢復原貌的妳的心」。"
+  },
+  {
+   "id": "e-queens-attendant",
+   "kind": "npc",
+   "name": "女王的從者",
+   "jp": "女王の従者",
+   "aliases": [],
+   "keys": [
+    "x:女王の従者"
+   ],
+   "page": true,
+   "group": "npc",
+   "short": "故事世界中冰之女王的從者，由入名庫什扮演，外表嬌小卻從小守護女王，與魔王的從者合力突破火焰。"
+  },
+  {
+   "id": "e-forest-guardians",
+   "kind": "npc",
+   "name": "守護人",
+   "jp": "守り人",
+   "aliases": [],
+   "keys": [
+    "x:守り人"
+   ],
+   "page": false,
+   "group": "npc",
+   "short": "〈Winter Recollection〉劇中彷徨之森看守煩惱碎片的四名守護人，以比賽作為試練，勝者可得碎片。"
+  },
+  {
+   "id": "e-hozaki-magical-girls",
+   "kind": "npc",
+   "name": "寶崎市的魔法少女們",
+   "jp": "宝崎市の魔法少女たち",
+   "aliases": [],
+   "keys": [
+    "x:宝崎市の魔法少女たち"
+   ],
+   "page": false,
+   "group": "npc",
+   "short": "寶崎市的魔法少女們，一聽到調整屋就說最好別扯上關係，認為調整屋會對靈魂寶石動手腳。"
+  },
+  {
+   "id": "e-hozaki-romance-movie",
+   "kind": "item",
+   "name": "寶崎市取景的戀愛電影",
+   "jp": "宝崎市ロケの恋愛映画",
+   "aliases": [],
+   "keys": [
+    "x:宝崎市ロケの恋愛映画"
+   ],
+   "page": false,
+   "group": "",
+   "short": "最近話題的戀愛電影，在寶崎市拍攝，劇中鷲尾在拍照點向主角告白，藍家姬奈曾向人劇透。"
+  },
+  {
+   "id": "e-miyazawa-kenji",
+   "kind": "npc",
+   "name": "宮澤賢治",
+   "jp": "宮沢賢治",
+   "aliases": [],
+   "keys": [
+    "x:宮沢賢治"
+   ],
+   "page": false,
+   "group": "npc",
+   "short": "日本作家，黑江與入名庫什都喜歡他，黑江曾推薦《要求很多的餐廳》，劇中多處引用他的作品。"
+  },
+  {
+   "id": "e-yadonashi-tantei",
+   "kind": "item",
+   "name": "宿無偵探等等力耕一",
+   "jp": "宿無し探偵、等々力耕一",
+   "aliases": [
+    "宿無し探偵",
+    "等々力耕一",
+    "等等力耕一"
+   ],
+   "keys": [
+    "x:等々力耕一",
+    "x:宿無し探偵",
+    "x:宿無し探偵、等々力耕一",
+    "x:宿無し探偵 等々力耕一",
+    "x:宿無し探偵・等々力耕一",
+    "x:宿無し探偵等々力耕一"
+   ],
+   "page": true,
+   "group": "",
+   "short": "廣江千春最愛的偵探電視劇，主角是流浪偵探等等力耕一，千春常把他的名言掛在嘴邊並模仿他推理。"
+  },
+  {
+   "id": "e-cape-ghost-story",
+   "kind": "concept",
+   "name": "岬角怪談",
+   "jp": "岬の怪談",
+   "aliases": [],
+   "keys": [
+    "x:岬の怪談"
+   ],
+   "page": false,
+   "group": "",
+   "short": "當地流傳的怪談：數年前從岬角墜海的少女會在丑時三刻從海裡出現，尋找推她下海的犯人。"
+  },
+  {
+   "id": "e-giant-lantern",
+   "kind": "term",
+   "name": "巨大提燈",
+   "jp": "巨大ランタン",
+   "aliases": [],
+   "keys": [
+    "x:巨大ランタン"
+   ],
+   "page": false,
+   "group": "",
+   "short": "亡者世界中所有提燈變橘後，大庭樹里說的「最終頭目」真的冒了出來，最後被眾人合力擊敗。"
+  },
+  {
+   "id": "e-nanaka-other-self",
+   "kind": "npc",
+   "name": "七香心中的另一個自己",
+   "jp": "もうひとりの常盤ななか",
+   "aliases": [],
+   "keys": [
+    "x:常盤ななかの心の欠片"
+   ],
+   "page": false,
+   "group": "npc",
+   "short": "御魂特訓七香篇中長期被壓在常盤七香心底的另一個她，勸她放棄復仇，並指出她利用夥伴的矛盾。"
+  },
+  {
+   "id": "e-heike-monogatari",
+   "kind": "item",
+   "name": "平家物語",
+   "jp": "平家物語",
+   "aliases": [],
+   "keys": [
+    "x:平家物語"
+   ],
+   "page": false,
+   "group": "",
+   "short": "日本的軍記物語，水名露為了了解幸若舞的原典而讀它，並念給不識字的千鶴聽。"
+  },
+  {
+   "id": "e-kowakamai",
+   "kind": "term",
+   "name": "幸若舞",
+   "jp": "幸若舞",
+   "aliases": [],
+   "keys": [
+    "x:幸若舞"
+   ],
+   "page": false,
+   "group": "",
+   "short": "水名露最喜歡的藝能之一，題材多取自軍記物語，有時在神社上演，曲目有《敦盛》《未來記》等。"
+  },
+  {
+   "id": "e-kare-pi",
+   "kind": "npc",
+   "name": "姬奈的男友",
+   "jp": "彼ピ",
+   "aliases": [],
+   "keys": [
+    "x:彼ピ"
+   ],
+   "page": false,
+   "group": "npc",
+   "short": "藍家姬奈口中「最強的男友」，旁人看不見也聽不到，姬奈會和他對話並照他的指示行動。"
+  },
+  {
+   "id": "e-looping-train",
+   "kind": "place",
+   "name": "循環電車",
+   "jp": "水名神社方面の電車",
+   "aliases": [],
+   "keys": [
+    "x:循環する電車"
+   ],
+   "page": false,
+   "group": "",
+   "short": "新春初夢中曉美焰不擲骰就搭上的電車，在同一路線上無限繞圈且不停站，直到擲骰才下得了車。"
+  },
+  {
+   "id": "e-heart-voice-float",
+   "kind": "concept",
+   "name": "傳遞心聲的漂浮愛心",
+   "jp": "ハート型の浮遊物",
+   "aliases": [],
+   "keys": [
+    "x:心の声のハート"
+   ],
+   "page": false,
+   "group": "",
+   "short": "被消滅的門附近冒出的愛心狀漂浮物，帶有不可思議的魔力，碰觸就會消失並傳來百江渚的心聲。"
+  },
+  {
+   "id": "e-dies-irae",
+   "kind": "item",
+   "name": "震怒之日",
+   "jp": "怒りの日",
+   "aliases": [],
+   "keys": [
+    "x:怒りの日"
+   ],
+   "page": false,
+   "group": "",
+   "short": "莫札特的樂曲，愛生眩替美樹沙耶香在瓦爾普吉斯之夜當天占卜出的幸運音樂，沙耶香說很應景。"
+  },
+  {
+   "id": "e-kimochi-kyofu",
+   "kind": "term",
+   "name": "恐怖之心魔",
+   "jp": "恐怖のキモチ",
+   "aliases": [
+    "恐懼之心緒"
+   ],
+   "keys": [
+    "x:恐怖のキモチ"
+   ],
+   "page": true,
+   "group": "",
+   "short": "位於南凪區貨櫃碼頭的心魔，會放出令人顫抖的恐懼，被時女一族與聯盟合力打倒，石頭歸廣江千春。"
+  },
+  {
+   "id": "e-kimochi-hitan",
+   "kind": "term",
+   "name": "悲嘆之心魔",
+   "jp": "悲嘆のキモチ",
+   "aliases": [
+    "悲しみのキモチ",
+    "悲傷之心緒"
+   ],
+   "keys": [
+    "x:悲しみのキモチ",
+    "x:悲嘆のキモチ"
+   ],
+   "page": true,
+   "group": "",
+   "short": "觀鳥令死後在神濱監獄附近出現、魔力極強的心魔，被牧野郁美擊倒，之後其石由十七夜與御魂持有。"
+  },
+  {
+   "id": "e-kyoushi-necchuu-wars",
+   "kind": "item",
+   "name": "教師熱中物語WARS",
+   "jp": "教師熱中物語ウォーズ",
+   "aliases": [],
+   "keys": [
+    "x:教師熱中物語ウォーズ"
+   ],
+   "page": false,
+   "group": "",
+   "short": "桑水清佳最喜歡的熱血名作連續劇，目前正在重播，她說看幾次都覺得好看。"
+  },
+  {
+   "id": "e-atsumori",
+   "kind": "item",
+   "name": "敦盛",
+   "jp": "敦盛",
+   "aliases": [],
+   "keys": [
+    "x:敦盛"
+   ],
+   "page": false,
+   "group": "",
+   "short": "幸若舞名曲，講熊谷直實殺死十六歲的敦盛，水名露看了很喜歡，玄雲解說武家為何受此故事吸引。"
+  },
+  {
+   "id": "e-great-traveling-sage",
+   "kind": "npc",
+   "name": "旅之大賢者",
+   "jp": "旅の大賢者",
+   "aliases": [],
+   "keys": [
+    "x:旅の大賢者"
+   ],
+   "page": false,
+   "group": "npc",
+   "short": "紙芝居續篇中在摩天輪下等待的角色，暗示魔物一直都在眾人眼前，讓主角自己去察覺。"
+  },
+  {
+   "id": "e-sun-halo",
+   "kind": "term",
+   "name": "日暈",
+   "jp": "日暈",
+   "aliases": [],
+   "keys": [
+    "x:日暈"
+   ],
+   "page": false,
+   "group": "",
+   "short": "三輪光音尋找彩虹根部失敗時看到的太陽光環，讓她體會到一直繭居上網是看不到這一幕的。"
+  },
+  {
+   "id": "e-fainting-incident-mastermind",
+   "kind": "npc",
+   "name": "昏倒事件的幕後黑手",
+   "jp": "昏倒事件の黒幕",
+   "aliases": [],
+   "keys": [
+    "x:昏倒事件の黒幕"
+   ],
+   "page": true,
+   "group": "npc",
+   "short": "散布謠言製造「昏倒事件」假象、催眠靜海木葉使其暴走的身分不明者，丘比稱之為「混沌」。"
+  },
+  {
+   "id": "e-hoshi-meguri-no-uta",
+   "kind": "item",
+   "name": "星巡之歌",
+   "jp": "星めぐりの歌",
+   "aliases": [],
+   "keys": [
+    "x:星めぐりの歌"
+   ],
+   "page": false,
+   "group": "",
+   "short": "宮澤賢治的歌，米莎最愛，她與悅子邊走邊唱；歌詞唱到天蠍座的紅眼睛、鷲的翅膀與獵戶座等。"
+  },
+  {
+   "id": "e-toki-no-bannin",
+   "kind": "npc",
+   "name": "時之番人",
+   "jp": "時の番人",
+   "aliases": [],
+   "keys": [
+    "x:時の番人"
+   ],
+   "page": false,
+   "group": "npc",
+   "short": "紙芝居中住在時鐘塔的姊妹，由菲莉希亞與莎奈扮演，看似守護時間，其實只是幫忙保養時鐘塔。"
+  },
+  {
+   "id": "e-tokime-ayu",
+   "kind": "term",
+   "name": "時女集落的香魚",
+   "jp": "時女集落のアユ",
+   "aliases": [],
+   "keys": [
+    "x:時女集落のアユ"
+   ],
+   "page": false,
+   "group": "",
+   "short": "時女集落河中大量棲息的香魚，尾部有三點斑紋，其實是被認為已滅絕的亞種，村人一直當普通香魚吃。"
+  },
+  {
+   "id": "e-tokime-ondo",
+   "kind": "item",
+   "name": "時女音頭",
+   "jp": "時女音頭",
+   "aliases": [],
+   "keys": [
+    "x:時女音頭"
+   ],
+   "page": false,
+   "group": "",
+   "short": "時女本家直傳的盆舞曲，水德寺萬聖節時由時女靜香教大家跳、廣江千春負責播放音樂。"
+  },
+  {
+   "id": "e-tyrant-demon-king",
+   "kind": "npc",
+   "name": "暴虐魔王",
+   "jp": "暴虐の魔王",
+   "aliases": [
+    "先代の魔王"
+   ],
+   "keys": [
+    "x:暴虐の魔王"
+   ],
+   "page": false,
+   "group": "npc",
+   "short": "〈Winter Recollection〉劇中的先代魔王，因毀滅國家而得名，這段歷史長年由冰之女王封印。"
+  },
+  {
+   "id": "e-last-inquisitor",
+   "kind": "npc",
+   "name": "最後的異端審問官",
+   "jp": "最後の異端審問官",
+   "aliases": [],
+   "keys": [
+    "x:最後の異端審問官"
+   ],
+   "page": false,
+   "group": "npc",
+   "short": "入名庫什喜愛的兒童書系列主角的稱號，會驅除吸血鬼，庫什的魔法少女姿態與這位主角相同。"
+  },
+  {
+   "id": "e-futagi-future-vision",
+   "kind": "concept",
+   "name": "亡者展示的未來二木市",
+   "jp": "亡者が見せた未来の二木市",
+   "aliases": [],
+   "keys": [
+    "x:未来の二木市（亡者の幻視）"
+   ],
+   "page": false,
+   "group": "",
+   "short": "提燈發光後亡者展示的幻象，和平的二木市裡死者與結菜、樹里等人共商地盤規則，是託付也是十字架。"
+  },
+  {
+   "id": "e-miraiki",
+   "kind": "item",
+   "name": "未來記",
+   "jp": "未来記",
+   "aliases": [],
+   "keys": [
+    "x:未来記"
+   ],
+   "page": false,
+   "group": "",
+   "short": "幸若舞曲目，講牛若丸到天狗居住的世界聽自己的未來，是水名露最喜歡的故事之一。"
+  },
+  {
+   "id": "e-east-gosanke",
+   "kind": "term",
+   "name": "東區御三家",
+   "jp": "東の御三家",
+   "aliases": [],
+   "keys": [
+    "x:東の御三家"
+   ],
+   "page": false,
+   "group": "",
+   "short": "毬子亞彌華臨時替伊吹麗良、桑水清佳、相野未都三人取的綽號。"
+  },
+  {
+   "id": "e-school-cat",
+   "kind": "npc",
+   "name": "住進校舍的小貓",
+   "jp": "校舎に住み着いた猫",
+   "aliases": [],
+   "keys": [
+    "x:校舎に住み着いた猫"
+   ],
+   "page": false,
+   "group": "npc",
+   "short": "最近住進校舍的親人小貓，是撞碎伊莎貝拉夫人之壺的真兇，莉茲為了救牠留下與可魯波一戰。"
+  },
+  {
+   "id": "e-sakura-no-wadachi",
+   "kind": "item",
+   "name": "櫻之轍",
+   "jp": "桜の轍",
+   "aliases": [],
+   "keys": [
+    "x:桜の轍"
+   ],
+   "page": false,
+   "group": "",
+   "short": "觀鳥令在觀鳥報上的新連載，追蹤柊櫻子佇立櫻樹下編織人間百態的身影，用了偷拍的照片。"
+  },
+  {
+   "id": "e-kajinoha-drama",
+   "kind": "item",
+   "name": "梶之葉傳說物語",
+   "jp": "梶の葉伝説物語",
+   "aliases": [],
+   "keys": [
+    "x:梶の葉伝説物語"
+   ],
+   "page": true,
+   "group": "",
+   "short": "為水名七夕祭特別企劃製作的兒童向時代劇，七海八千代飾露、由比鶴乃飾千鶴，史乃沙優希飾鵲。"
+  },
+  {
+   "id": "e-camellia",
+   "kind": "term",
+   "name": "山茶花",
+   "jp": "椿",
+   "aliases": [
+    "落椿"
+   ],
+   "keys": [
+    "x:椿"
+   ],
+   "page": false,
+   "group": "",
+   "short": "凋謝時整朵從花根掉落、像人頭落地的花，因此被視為不吉利，探病時會避免使用。"
+  },
+  {
+   "id": "e-la-traviata",
+   "kind": "item",
+   "name": "茶花女",
+   "jp": "椿姫",
+   "aliases": [],
+   "keys": [
+    "x:椿姫"
+   ],
+   "page": false,
+   "group": "",
+   "short": "威爾第的歌劇，上條恭介出院慶祝會上店內播放的曲子，美樹沙耶香特地選來讓恭介聽懂。"
+  },
+  {
+   "id": "e-shinigami-death-caribou",
+   "kind": "item",
+   "name": "死神少女聖誕死亡馴鹿",
+   "jp": "死神少女クリスマス・デスカリブー",
+   "aliases": [
+    "デスサンタ",
+    "死神聖誕老人"
+   ],
+   "keys": [
+    "x:死神少女クリスマス・デス・カリブー",
+    "x:死神少女クリスマス・デスカリブー"
+   ],
+   "page": false,
+   "group": "",
+   "short": "御園花凜畫的聖誕主題漫畫，也是她替融合毛皮神之謠的阿莉娜取的名號，街上通稱「死神聖誕老人」。"
+  },
+  {
+   "id": "e-fainting-taiyaki",
+   "kind": "concept",
+   "name": "好吃到會昏倒的鯛魚燒",
+   "jp": "気絶しちゃうほどのたい焼き",
+   "aliases": [],
+   "keys": [
+    "x:気絶しちゃうほどのたい焼き"
+   ],
+   "page": false,
+   "group": "",
+   "short": "毬子亞彌華聽說的神濱鯛魚燒傳聞，牧野郁美說不能告訴非魔法少女，暗示與魔法少女圈有關。"
+  },
+  {
+   "id": "e-minagi-tragic-love-tale",
+   "kind": "concept",
+   "name": "水名區悲戀民話",
+   "jp": "水名区の悲恋の昔話",
+   "aliases": [],
+   "keys": [
+    "x:水名区の悲恋の昔話"
+   ],
+   "page": false,
+   "group": "",
+   "short": "由比鶴乃說的水名民話，身分懸殊的戀人中男子被殺，女子循他筆跡的紙條前去重逢，他卻已是幽靈。"
+  },
+  {
+   "id": "e-ice-queen",
+   "kind": "npc",
+   "name": "冰之女王",
+   "jp": "氷の女王",
+   "aliases": [],
+   "keys": [
+    "x:氷の女王"
+   ],
+   "page": true,
+   "group": "npc",
+   "short": "故事《火之魔王與冰之女王》中與魔王共治國家的女王，由七海八千代飾演，長年封印先代魔王的歷史。"
+  },
+  {
+   "id": "e-duel-girl",
+   "kind": "concept",
+   "name": "決鬥少女",
+   "jp": "決闘少女",
+   "aliases": [],
+   "keys": [
+    "x:決闘少女"
+   ],
+   "page": false,
+   "group": "",
+   "short": "前日譚時神濱魔法少女間的傳聞，說有個到處向魔法少女下戰書、理由不明卻很強的魔法少女，真身是由比鶴乃。"
+  },
+  {
+   "id": "e-riverbank-turtle",
+   "kind": "npc",
+   "name": "河岸的小烏龜",
+   "jp": "河川敷のカメ",
+   "aliases": [],
+   "keys": [
+    "x:河川敷のカメ"
+   ],
+   "page": false,
+   "group": "npc",
+   "short": "深月菲莉希亞在河岸發現的小烏龜，與三栗菖蒲爭搶時，菲莉希亞為了牠的安全先放了手。"
+  },
+  {
+   "id": "e-sennan-ossan-song",
+   "kind": "item",
+   "name": "泉南大叔之歌",
+   "jp": "泉南のオッサンの唄",
+   "aliases": [],
+   "keys": [
+    "x:泉南のオッサンの唄"
+   ],
+   "page": false,
+   "group": "",
+   "short": "莉薇婭·梅黛洛斯在卡拉OK點唱的「名曲」，冰室拉比完全沒聽過這首歌。"
+  },
+  {
+   "id": "e-cave-shrine-yokai",
+   "kind": "npc",
+   "name": "洞窟祠堂的妖怪",
+   "jp": "祠に封じられた妖怪",
+   "aliases": [],
+   "keys": [
+    "x:洞窟の祠の妖怪"
+   ],
+   "page": false,
+   "group": "npc",
+   "short": "海水浴場附近洞窟祠堂傳說中的妖怪，會把人拖進水裡啃食，高僧沒能封印乾淨，至今仍以怪聲引人靠近。"
+  },
+  {
+   "id": "e-shooting-star-manga",
+   "kind": "item",
+   "name": "捕捉流星的漫畫",
+   "jp": "流れ星をつかまえる漫画",
+   "aliases": [],
+   "keys": [
+    "x:流れ星をつかまえる漫画"
+   ],
+   "page": false,
+   "group": "",
+   "short": "在環憂班上流行的漫畫，描寫天文社團想錄下流星，另有原作小說，柊音夢已經讀完。"
+  },
+  {
+   "id": "e-urashima-taro",
+   "kind": "term",
+   "name": "浦島太郎",
+   "jp": "浦島太郎",
+   "aliases": [],
+   "keys": [
+    "x:浦島太郎"
+   ],
+   "page": false,
+   "group": "",
+   "short": "日本童話，救了烏龜的浦島太郎在龍宮城受乙姬款待；環憂解說它是水族館龍宮城與玉手箱主題的由來。"
+  },
+  {
+   "id": "e-sea-rescue-dog",
+   "kind": "term",
+   "name": "海難救助犬",
+   "jp": "海難救助犬",
+   "aliases": [],
+   "keys": [
+    "x:海難救助犬"
+   ],
+   "page": false,
+   "group": "",
+   "short": "電視報導海水浴季前的海難救助犬訓練，紅晴結菜稱讚牠們，引來煌里光的嫉妒。"
+  },
+  {
+   "id": "e-ryoko-aitsu",
+   "kind": "npc",
+   "name": "涼子口中的「那傢伙」",
+   "jp": "アイツ",
+   "aliases": [],
+   "keys": [
+    "x:涼子の言う「アイツ」"
+   ],
+   "page": false,
+   "group": "npc",
+   "short": "南津涼子心想「那傢伙知道嗎……說不定在某處……」時所指的對象，身分不明。"
+  },
+  {
+   "id": "e-manhan-zenseki",
+   "kind": "term",
+   "name": "滿漢全席",
+   "jp": "満漢全席",
+   "aliases": [],
+   "keys": [
+    "x:満漢全席"
+   ],
+   "page": false,
+   "group": "",
+   "short": "美樹沙耶香用「滿」「漢」「全」「席」組成的四字詞，由比鶴乃說明是傳說要吃好幾天的超高級中華料理。"
+  },
+  {
+   "id": "e-fire-demon-king",
+   "kind": "npc",
+   "name": "火之魔王",
+   "jp": "火の魔王",
+   "aliases": [],
+   "keys": [
+    "x:火の魔王"
+   ],
+   "page": true,
+   "group": "npc",
+   "short": "故事《火之魔王與冰之女王》中統治國家的魔王，由梓美冬飾演，是暴虐魔王的血脈，害怕自己毀掉國家。"
+  },
+  {
+   "id": "e-pickup-fake-lore",
+   "kind": "term",
+   "name": "火著句壓付",
+   "jp": "火着句圧付",
+   "aliases": [],
+   "keys": [
+    "x:火着句圧付"
+   ],
+   "page": false,
+   "group": "",
+   "short": "FM神濱活動中的假考據笑梗，說古代日本以點火樹枝按在候選人額頭占卜，並拿來解釋抽卡的Pick Up。"
+  },
+  {
+   "id": "e-island-cat",
+   "kind": "npc",
+   "name": "無人島的小貓",
+   "jp": "ネコ",
+   "aliases": [],
+   "keys": [
+    "x:無人島のネコ"
+   ],
+   "page": false,
+   "group": "npc",
+   "short": "和眾人一樣流落無人島的小貓，偷吃處理好的魚後一直跟著大家，讓佐倉杏子的嫁禍計畫失效。"
+  },
+  {
+   "id": "e-island-mosquitoes",
+   "kind": "term",
+   "name": "無人島的蚊子",
+   "jp": "蚊",
+   "aliases": [],
+   "keys": [
+    "x:蚊",
+    "x:無人島の蚊"
+   ],
+   "page": false,
+   "group": "",
+   "short": "無人島洞窟裡大量孳生的蚊子，唯獨不叮御魂，是沙優希PR劇無人島尋寶企劃中止的主因。"
+  },
+  {
+   "id": "e-leo-fortune",
+   "kind": "term",
+   "name": "獅子座占卜",
+   "jp": "獅子座の占い",
+   "aliases": [],
+   "keys": [
+    "x:獅子座の占い"
+   ],
+   "page": false,
+   "group": "",
+   "short": "電視與占卜書說獅子座今天運勢第十二名、幸運地點是飯店，成為眾人前往飯店的契機。"
+  },
+  {
+   "id": "e-tamatebako-malice",
+   "kind": "npc",
+   "name": "玉手箱的惡意",
+   "jp": "玉手箱の悪意",
+   "aliases": [],
+   "keys": [
+    "x:玉手箱の悪意"
+   ],
+   "page": false,
+   "group": "npc",
+   "short": "謠言水族館表演中封在玉手箱裡、嫉妒享受夏天之人的惡意，以櫻子的模樣現身，實為全像投影。"
+  },
+  {
+   "id": "e-riko-impostor",
+   "kind": "npc",
+   "name": "理子的偽者",
+   "jp": "理子の偽者",
+   "aliases": [],
+   "keys": [
+    "x:理子の偽者"
+   ],
+   "page": false,
+   "group": "npc",
+   "short": "穿著千秋理子的服裝、手持鯨魚菜刀的另一個理子，一開始一言不發。"
+  },
+  {
+   "id": "e-riko-inner-kyubey",
+   "kind": "npc",
+   "name": "理子心中的丘比",
+   "jp": "理子の心の中のキュゥべえ",
+   "aliases": [],
+   "keys": [
+    "x:理子の心の中のキュゥべえ"
+   ],
+   "page": false,
+   "group": "npc",
+   "short": "存在於千秋理子心中、與現實丘比不同的丘比，自稱一直在她身邊，戰鬥時陪伴她並讓她騎在背上。"
+  },
+  {
+   "id": "e-yui-family-secret-technique",
+   "kind": "ability",
+   "name": "由比家秘技",
+   "jp": "由比家に伝わる秘技",
+   "aliases": [],
+   "keys": [
+    "x:由比家の秘技"
+   ],
+   "page": false,
+   "group": "",
+   "short": "由比鶴乃的打掃絕招，右手掃帚左手畚箕高速清掃，或雙手拿抹布打磨，都配有誇張的招式名。"
+  },
+  {
+   "id": "e-white-kitten",
+   "kind": "npc",
+   "name": "白色小貓",
+   "jp": "白っぽい子猫",
+   "aliases": [],
+   "keys": [
+    "x:白い子猫"
+   ],
+   "page": false,
+   "group": "npc",
+   "short": "彩羽尋找莎奈時從草叢竄出的白色小貓，跟著牠走就發現了以前不知道的公園，莎奈正在那裡。"
+  },
+  {
+   "id": "e-hundred-slayer-girl",
+   "kind": "concept",
+   "name": "百人斬魔法少女",
+   "jp": "百人斬りの魔法少女",
+   "aliases": [],
+   "keys": [
+    "x:百人斬りの魔法少女"
+   ],
+   "page": false,
+   "group": "",
+   "short": "神濱流傳的關於巴麻美的傳聞，從「見瀧原來的最強魔法少女」一路變形，傳到志伸晶耳中成了百人斬。"
+  },
+  {
+   "id": "e-mao-family",
+   "kind": "organization",
+   "name": "真尾家",
+   "jp": "眞尾家",
+   "aliases": [],
+   "keys": [
+    "x:眞尾家"
+   ],
+   "page": false,
+   "group": "",
+   "short": "真尾日美香的家，父親與四女三子共八人，家裡狹窄、家計拮据。"
+  },
+  {
+   "id": "e-shinju-chan",
+   "kind": "term",
+   "name": "真珠醬",
+   "jp": "真珠ちゃん",
+   "aliases": [],
+   "keys": [
+    "x:真珠ちゃん"
+   ],
+   "page": false,
+   "group": "",
+   "short": "藍家姬奈戰鬥時伴著親吻聲向它借力、戰後也向它道謝的「真珠ちゃん」，真面目不明。"
+  },
+  {
+   "id": "e-divine-comedy",
+   "kind": "item",
+   "name": "神曲",
+   "jp": "神曲",
+   "aliases": [],
+   "keys": [
+    "x:神曲"
+   ],
+   "page": false,
+   "group": "",
+   "short": "但丁的長詩；莉茲提到有詩人活著造訪煉獄的故事，她發動地獄之門時的詠唱即地獄門的銘文。"
+  },
+  {
+   "id": "e-kagurazaka36",
+   "kind": "organization",
+   "name": "神樂坂36",
+   "jp": "神楽坂36",
+   "aliases": [],
+   "keys": [
+    "x:神楽坂36"
+   ],
+   "page": false,
+   "group": "",
+   "short": "人氣偶像團體，十咎桃子與水波玲奈會去看演唱會，志伸晶也很熟，夏希卻誤記成「坂道39」。"
+  },
+  {
+   "id": "e-kamihama-hero",
+   "kind": "concept",
+   "name": "神濱的英雄",
+   "jp": "神浜のヒーロー",
+   "aliases": [],
+   "keys": [
+    "x:神浜のヒーロー"
+   ],
+   "page": false,
+   "group": "",
+   "short": "神濱流傳的都市傳說，說大家有危機時會颯爽出現、解決後不留名就消失的英雄，真身是三輪光音。"
+  },
+  {
+   "id": "e-kamihama-local-sns",
+   "kind": "term",
+   "name": "神濱地方SNS社群",
+   "jp": "神浜のローカルSNSコミュニティ",
+   "aliases": [],
+   "keys": [
+    "x:神浜のローカルSNSコミュニティ"
+   ],
+   "page": false,
+   "group": "",
+   "short": "神濱的在地社群平台，蒼海幫在此貼出尋人文，路人因此認出並偷拍天乃鈴音。"
+  },
+  {
+   "id": "e-kamihama-local-info-site",
+   "kind": "term",
+   "name": "神濱在地資訊網站",
+   "jp": "神浜のローカル情報サイト",
+   "aliases": [],
+   "keys": [
+    "x:神浜のローカル情報サイト"
+   ],
+   "page": false,
+   "group": "",
+   "short": "神濱的在地資訊網站，卡姆貢騷動時其官方SNS帳號湧入大量提問與目擊投稿，成了謠言擴散的源頭。"
+  },
+  {
+   "id": "e-kamihama-isolation-barrier",
+   "kind": "concept",
+   "name": "隔離神濱的結界",
+   "jp": "神浜市を隔離した結界",
+   "aliases": [],
+   "keys": [
+    "x:神浜市を隔離した結界"
+   ],
+   "page": false,
+   "group": "",
+   "short": "愚人節搞笑活動中2021年4月突然隔離神濱市的危險結界，市外魔法少女回不了家，只有保澄雫能出入。"
+  },
+  {
+   "id": "e-shrine-cat",
+   "kind": "npc",
+   "name": "祠旁的貓",
+   "jp": "祠の猫",
+   "aliases": [],
+   "keys": [
+    "x:祠の猫"
+   ],
+   "page": false,
+   "group": "npc",
+   "short": "在松林中出現、頻頻回頭催促的貓，把圓與焰帶到藏著日記的祠堂，兩人放回日記時牠已不見蹤影。"
+  },
+  {
+   "id": "e-forbidden-memorization",
+   "kind": "ability",
+   "name": "禁斷的暗記法",
+   "jp": "禁断の暗記法",
+   "aliases": [],
+   "keys": [
+    "x:禁断の暗記法"
+   ],
+   "page": false,
+   "group": "",
+   "short": "史乃沙優希的背誦絕招，一整晚把內容抄進筆記本並念出聲，副作用是隔天累垮、面容憔悴。"
+  },
+  {
+   "id": "e-my-magia-record-game",
+   "kind": "term",
+   "name": "我想出來的魔法紀錄",
+   "jp": "私の考えたマギアレコード",
+   "aliases": [],
+   "keys": [
+    "x:私の考えたマギアレコード"
+   ],
+   "page": false,
+   "group": "",
+   "short": "Magia☆Report第1部第25話出現過的遊戲，七年後在愚人節活動再度登場，規則是先說出規則的人有利。"
+  },
+  {
+   "id": "e-mimical-mimiko",
+   "kind": "item",
+   "name": "秘密英雌·咪咪卡露☆咪咪子",
+   "jp": "秘密のヒロイン・ミミカル☆ミミコ",
+   "aliases": [
+    "ミミカル☆ミミコ"
+   ],
+   "keys": [
+    "x:秘密のヒロイン・ミミカル☆ミミコ"
+   ],
+   "page": false,
+   "group": "",
+   "short": "現正播出的兒童向變身英雌劇，主角其實是小學生，變身後成為大人姊姊，這是不能告訴任何人的秘密。"
+  },
+  {
+   "id": "e-space-tunnel",
+   "kind": "place",
+   "name": "空間隧道",
+   "jp": "空間トンネル",
+   "aliases": [],
+   "keys": [
+    "x:空間トンネル"
+   ],
+   "page": false,
+   "group": "",
+   "short": "保澄雫複製體在空間開出、連接無盡鏡界與海鳴市的隧道，共兩條，放著會釀成次元災害，由管理局封閉。"
+  },
+  {
+   "id": "e-asuka-heart-fragment",
+   "kind": "npc",
+   "name": "明日香心中的碎片",
+   "jp": "もうひとりの竜城明日香",
+   "aliases": [],
+   "keys": [
+    "x:竜城明日香の心の欠片"
+   ],
+   "page": false,
+   "group": "npc",
+   "short": "御魂特訓明日香篇中自稱龍城明日香、刺進她心底的碎片，指控她的刀已穢而逼她自盡，被斬後承認其心。"
+  },
+  {
+   "id": "e-doraranger",
+   "kind": "item",
+   "name": "龍騎戰隊龍連者",
+   "jp": "竜騎戦隊ドラレンジャー",
+   "aliases": [
+    "ドラレンジャー"
+   ],
+   "keys": [
+    "x:竜騎戦隊ドラレンジャー"
+   ],
+   "page": false,
+   "group": "",
+   "short": "劇中的特攝戰隊劇，是柚希步鳥最喜歡的節目，成員有自稱「燃燒之魂」、用拳頭戰鬥的龍騎紅等人。"
+  },
+  {
+   "id": "e-yakusoku-mannenzakura",
+   "kind": "item",
+   "name": "約定的萬年櫻",
+   "jp": "約束の万年桜",
+   "aliases": [],
+   "keys": [
+    "x:約束の万年桜"
+   ],
+   "page": false,
+   "group": "",
+   "short": "彩羽在醫院對憂、燈花、音夢講的故事，由音夢寫進筆記本潤色，成了萬年櫻之謠的原型。"
+  },
+  {
+   "id": "e-saint-catherine",
+   "kind": "npc",
+   "name": "聖卡特琳娜",
+   "jp": "聖カトリーヌ",
+   "aliases": [],
+   "keys": [
+    "x:聖カトリーヌ"
+   ],
+   "page": false,
+   "group": "npc",
+   "short": "菲耶爾布瓦教會供奉的聖人，塔魯特妹妹的名字取自她，因此佩爾內勒說此地與塔魯特淵源深厚。"
+  },
+  {
+   "id": "e-seira-christmas-short",
+   "kind": "item",
+   "name": "兒童會聖誕短片",
+   "jp": "子ども会のクリスマスショートムービー",
+   "aliases": [],
+   "keys": [
+    "x:聖夜のショートムービー（三穂野せいら）"
+   ],
+   "page": false,
+   "group": "",
+   "short": "三穗野星羅執導的短片，魔法戰士芙蕾姆與黑暗守護者在聖夜攜手阻止世界崩壞，由美冬與壘主演。"
+  },
+  {
+   "id": "e-hungry-mokeo",
+   "kind": "concept",
+   "name": "肚子餓的模型男孩",
+   "jp": "腹ペコのモケオくん",
+   "aliases": [],
+   "keys": [
+    "x:腹ペコのモケオくん"
+   ],
+   "page": false,
+   "group": "",
+   "short": "千秋理子學校七大不可思議之一，總是肚子餓的人體模型會對帶點心的人惡作劇，實為老師編的故事。"
+  },
+  {
+   "id": "e-hanasaka-girl",
+   "kind": "concept",
+   "name": "花咲少女",
+   "jp": "花咲か少女",
+   "aliases": [],
+   "keys": [
+    "x:花咲か少女"
+   ],
+   "page": false,
+   "group": "",
+   "short": "神濱流傳的傳聞，說少女走過的地方會開花、花瓣飄落，其實只是花店店員春名木乃美抱著大量花走路。"
+  },
+  {
+   "id": "e-hanasake-onna",
+   "kind": "concept",
+   "name": "裂花女",
+   "jp": "花裂け女",
+   "aliases": [],
+   "keys": [
+    "x:花裂け女"
+   ],
+   "page": false,
+   "group": "",
+   "short": "仿「裂嘴女」的都市傳說，夜路上的女人遞花問漂不漂亮，再喊「這樣也是嗎」，花瓣便像嘴般裂開。"
+  },
+  {
+   "id": "e-ria-class-cafe",
+   "kind": "event",
+   "name": "莉愛班的咖啡店",
+   "jp": "莉愛のクラスの喫茶店",
+   "aliases": [],
+   "keys": [
+    "x:莉愛のクラスの喫茶店"
+   ],
+   "page": false,
+   "group": "",
+   "short": "學園祭中阿見莉愛班上的咖啡店，用電烤盤製作鬆餅，試作地點原本是舊校舍三樓的資材室。"
+  },
+  {
+   "id": "e-ochimusha-wooden-slip",
+   "kind": "npc",
+   "name": "落難武士（木簡）",
+   "jp": "落ち武者",
+   "aliases": [],
+   "keys": [
+    "x:落ち武者"
+   ],
+   "page": false,
+   "group": "npc",
+   "short": "無人島木簡中的虛構人物，戰敗後流落此島為主人守護寶物至死，其實是PR劇組企劃的虛構角色。"
+  },
+  {
+   "id": "e-rainbow-mage",
+   "kind": "item",
+   "name": "彩虹魔法使",
+   "jp": "虹色の魔法使い",
+   "aliases": [],
+   "keys": [
+    "x:虹色の魔法使い"
+   ],
+   "page": false,
+   "group": "",
+   "short": "三名少女小時候看的紙芝居，講魔法使活躍的故事，她們成為魔法少女後驚喜自己成了那種魔法使。"
+  },
+  {
+   "id": "e-firefly",
+   "kind": "term",
+   "name": "螢火蟲",
+   "jp": "蛍",
+   "aliases": [],
+   "keys": [
+    "x:蛍"
+   ],
+   "page": false,
+   "group": "",
+   "short": "台與喜愛的螢火之光，卑彌呼曾帶螢火給病中的她看並承諾讓夜空滿是螢火，最後由神藥兌現。"
+  },
+  {
+   "id": "e-invisible-monster",
+   "kind": "npc",
+   "name": "看不見的魔物",
+   "jp": "見えない魔物",
+   "aliases": [],
+   "keys": [
+    "x:見えない魔物"
+   ],
+   "page": false,
+   "group": "npc",
+   "short": "紙芝居中吃「時間」的魔物，其實化身為國家中心的摩天輪一直在眾人眼前，必須自己察覺才能破除魔法。"
+  },
+  {
+   "id": "e-mystery-chouseiya",
+   "kind": "npc",
+   "name": "謎之調整屋",
+   "jp": "謎の調整屋",
+   "aliases": [],
+   "keys": [
+    "x:謎の調整屋"
+   ],
+   "page": false,
+   "group": "npc",
+   "short": "紙芝居續篇中突然登場的角色，是八雲御魂的自我投射，送給鶴乃一顆危急時使用的寶石。"
+  },
+  {
+   "id": "e-witchified-before-police",
+   "kind": "npc",
+   "name": "在警察面前魔女化的魔法少女",
+   "jp": "警察の前で魔女化した魔法少女",
+   "aliases": [],
+   "keys": [
+    "x:警察の前で魔女化した魔法少女"
+   ],
+   "page": false,
+   "group": "npc",
+   "short": "湯國市土生土長的魔法少女，在群組求救說被陌生學生以戒指認出追趕，拒絕離開城鎮，後在警察面前魔女化。"
+  },
+  {
+   "id": "e-elephant-toothpaste",
+   "kind": "term",
+   "name": "大象牙膏",
+   "jp": "象の歯磨き粉",
+   "aliases": [],
+   "keys": [
+    "x:象の歯磨き粉"
+   ],
+   "page": false,
+   "group": "",
+   "short": "過氧化氫分解產生大量泡沫的化學實驗，在兒童化學教室上以「最終兵器」名義登場，彩色泡沫大受好評。"
+  },
+  {
+   "id": "e-alley-kitten",
+   "kind": "npc",
+   "name": "巷弄裡的小貓",
+   "jp": "路地裏の子猫",
+   "aliases": [],
+   "keys": [
+    "x:路地裏の子猫"
+   ],
+   "page": false,
+   "group": "npc",
+   "short": "神濱巷弄裡原本與姊姊貓住在一起的妹妹貓，母貓已死，姊姊貓被路人帶走後只剩牠孤單一隻。"
+  },
+  {
+   "id": "e-tsujigiri-kun",
+   "kind": "npc",
+   "name": "辻斬君",
+   "jp": "辻斬り君",
+   "aliases": [],
+   "keys": [
+    "x:辻斬り君"
+   ],
+   "page": false,
+   "group": "npc",
+   "short": "PR劇中辻斬姬的搭檔，設定是自以為是會說話的刀的麥克風，被莉愛吐槽直接當會說話的麥克風就好。"
+  },
+  {
+   "id": "e-gear-of-fate",
+   "kind": "term",
+   "name": "命運的齒輪",
+   "jp": "運命の歯車",
+   "aliases": [],
+   "keys": [
+    "x:運命の歯車"
+   ],
+   "page": false,
+   "group": "",
+   "short": "活動的分歧結構，每個壞結局末尾都有旁白以「A還是B……齒輪」點出導致悲劇的那個選擇。"
+  },
+  {
+   "id": "e-past-successor-candidates",
+   "kind": "npc",
+   "name": "過去的後繼者候補",
+   "jp": "過去の後継者候補の巫女",
+   "aliases": [],
+   "keys": [
+    "x:過去の後継者候補"
+   ],
+   "page": false,
+   "group": "npc",
+   "short": "過去被選為卑彌呼後繼者候補的巫女們，多人被祟神奪走身體或喪命，台與最後討伐的祟神正是她們。"
+  },
+  {
+   "id": "e-morality-play",
+   "kind": "term",
+   "name": "道德劇",
+   "jp": "道徳劇",
+   "aliases": [],
+   "keys": [
+    "x:道徳劇"
+   ],
+   "page": false,
+   "group": "",
+   "short": "中世紀歐洲的宗教寓意戲劇，傳達預言的侍女曾偷偷去看，米諾說這「算不上高雅的興趣」。"
+  },
+  {
+   "id": "e-uwasa-kagami-no-mikoto",
+   "kind": "uwasa",
+   "name": "鏡之命",
+   "jp": "鏡のみこと",
+   "aliases": [],
+   "keys": [
+    "x:鏡のみこと"
+   ],
+   "page": true,
+   "group": "",
+   "short": "瀨奈命所用謠身體原有的人格，劇本標為「鏡のみこと」，覺醒後與命爭奪身體主導權，最終被命以暗示支配。"
+  },
+  {
+   "id": "e-yukiguni",
+   "kind": "item",
+   "name": "雪國",
+   "jp": "雪国",
+   "aliases": [],
+   "keys": [
+    "x:雪国"
+   ],
+   "page": false,
+   "group": "",
+   "short": "川端康成的小說，活動開場「穿過縣界的長隧道後，夏天突然湧來」一句仿自其著名開頭。"
+  },
+  {
+   "id": "e-yukiwatari",
+   "kind": "item",
+   "name": "雪渡",
+   "jp": "雪渡り",
+   "aliases": [],
+   "keys": [
+    "x:雪渡り"
+   ],
+   "page": false,
+   "group": "",
+   "short": "宮澤賢治的童話，黑江篇引用了它開頭的童謠，以及四郎與勘子跟狐狸往來的情節。"
+  },
+  {
+   "id": "e-aobi-no-musume",
+   "kind": "npc",
+   "name": "青火之女",
+   "jp": "青火の娘",
+   "aliases": [],
+   "keys": [
+    "x:青火の娘"
+   ],
+   "page": false,
+   "group": "npc",
+   "short": "青火野傳說中的妖怪，平時化身為人類少女，現出本相時高舉燈火，把妖怪們引導到人里。"
+  },
+  {
+   "id": "e-food-review-site",
+   "kind": "term",
+   "name": "美食評論網站",
+   "jp": "食レポサイト",
+   "aliases": [],
+   "keys": [
+    "x:食レポサイト"
+   ],
+   "page": false,
+   "group": "",
+   "short": "若菜紡常用的美食評論投稿網站，具備星級評分、留言與追蹤者等功能。"
+  },
+  {
+   "id": "e-magical-warrior-flame",
+   "kind": "npc",
+   "name": "魔法戰士芙蕾姆",
+   "jp": "魔法戦士フレイム",
+   "aliases": [],
+   "keys": [
+    "x:魔法戦士フレイム"
+   ],
+   "page": false,
+   "group": "npc",
+   "short": "三穗野星羅聖夜短片中由梓美冬飾演的光之變身女主角，決勝台詞是由她來制裁壞孩子。"
+  },
+  {
+   "id": "e-story-monsters",
+   "kind": "npc",
+   "name": "魔物（劇中）",
+   "jp": "魔物",
+   "aliases": [],
+   "keys": [
+    "x:魔物"
+   ],
+   "page": false,
+   "group": "npc",
+   "short": "〈Winter Recollection〉故事中因魔王的悲傷而在町中作亂的魔物，冰之女王用魔杖施法後才消失。"
+  },
+  {
+   "id": "e-demon-kings-attendant",
+   "kind": "npc",
+   "name": "魔王的從者",
+   "jp": "魔王の従者",
+   "aliases": [],
+   "keys": [
+    "x:魔王の従者"
+   ],
+   "page": true,
+   "group": "npc",
+   "short": "故事世界中從火之魔王小時候就照顧她的從者，由春名木乃美扮演，每年聖誕都偷偷替魔王準備禮物。"
+  },
+  {
+   "id": "e-tsuruno-exercise",
+   "kind": "term",
+   "name": "鶴乃體操",
+   "jp": "鶴乃体操",
+   "aliases": [],
+   "keys": [
+    "x:鶴乃体操"
+   ],
+   "page": false,
+   "group": "",
+   "short": "由比鶴乃在七海八千代憂心忡忡時，硬拉著她一起做的打氣體操，用來替她加油打氣。"
+  },
+  {
+   "id": "e-mayu-class-ennichi",
+   "kind": "event",
+   "name": "麻友班的廟會攤",
+   "jp": "麻友のクラスの縁日",
+   "aliases": [],
+   "keys": [
+    "x:麻友のクラスの縁日"
+   ],
+   "page": false,
+   "group": "",
+   "short": "學園祭中梢麻友班上以射擊、釣水球為主的廟會攤，粗砂糖變成水果糖後改做水果口味棉花糖。"
+  },
+  {
+   "id": "e-kuroe-dream-voice",
+   "kind": "npc",
+   "name": "黑江夢中的聲音",
+   "jp": "黒江の夢の声",
+   "aliases": [],
+   "keys": [
+    "x:黒江の夢の声"
+   ],
+   "page": false,
+   "group": "npc",
+   "short": "黑江夢中出現的否定聲音，說「不可能的」「不想和魔女戰鬥」，問她何時才肯認同自己，身分不明。"
+  }
+ ],
+ "map": {
+  "x:AIフェリシア": "c1203",
+  "x:AI鶴乃": "c1203",
+  "x:常闇の淑女": "c1217",
+  "x:常闇の騎士": "c1216",
+  "x:おしゃれモンスター": "x:おしゃれモンスターのウワサ",
+  "x:かごめの隣にいる子": "x:風の伝道師のウワサ",
+  "x:リィちゃん": "x:風の伝道師のウワサ",
+  "x:コント「カムゴン」": "x:カムゴン",
+  "x:トナカイサンタ": "x:トナカイサンタの宅配便",
+  "x:ラジオセントラル": "x:海賊放送ラジオセントラル",
+  "x:電波少女の噂": "x:電波少女",
+  "x:貝殻の声": "x:巫の貝殻"
+ }
+}

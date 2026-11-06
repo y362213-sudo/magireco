@@ -1,0 +1,3386 @@
+uid	kind	name	jp	aliases	w
+b08:e-song-watashi-mo-issho	item	〈#我也一樣、有我陪你〉	#私も一緒、私が一緒		3
+b08:e-hundred-yen-kitchen-knife	item	百圓商店的萬能菜刀	100円ショップの万能包丁		1
+b06:e-1090	place	1090	1090	1090大樓	9
+b06:e-daito-danchi-bldg-12	place	12號棟	12号棟		4
+b02:e-building12-missing-family	npc	12號棟失蹤家庭	12号棟の失踪家族	12号棟の失踪事件/12號棟失蹤事件	7
+b05:e-thirteen-club	organization	13歲俱樂部	13歳クラブ		1
+b10:e-scene0-first-loop	concept	空白的第一輪	1周目	第一輪/１周目	3
+b06:e-amusement-park-memory	place	一年前的遊樂園	1年前にみんなで行った遊園地		1
+b12:e-incident-one-year-ago	event	一年前的那件事	1年前の出来事		2
+b10:e-21cm-line	term	21公分線	21cm線		1
+b08:e-four-girls-and-white-rabbit	item	《四個女孩與白兔》	4人の女の子と白いうさぎ		2
+b06:e-room-515	place	515號室	515号室		1
+b06:e-room-516	place	516號室	516号室		5
+b04:e-witch-room-516	witch	516號室的魔女	516号室の魔女		8
+b12:e-embezzlement-70-million-yen	event	七千萬日圓侵占案	7000万円着服事件		4
+b12:e-event-another-daze	event	Another Daze～魔法少女和美～	Another Daze～魔法少女かずみ～	Another Daze	1
+b08:e-bibi	item	BiBi	BiBi	《BiBi》	7
+b02:e-bibi-editor-in-chief	npc	《BiBi》總編輯	BiBi編集長		2
+b05:e-da	organization	DA	DA	獨立治安維持組織	5
+b01a:e-dj-disco	npc	DJ迪斯可	DJディスコ	Dスコ	5
+b13:e-dotube	term	Dotube	Dotube		3
+b10:e-dotuber	term	Dotuber	Dotuber		1
+b12:e-event-dream-halloween-festa	event	Dream Halloween Festa～阿莉娜前輩！要當好孩子！～	Dream Halloween Festa	Dream Halloween Festa	2
+b05:e-fm-kamihama	organization	FM神濱	FM神浜		1
+b04:e-uwasa-fm-kamihama	uwasa	FM神濱之謠	FM神浜のウワサ		6
+b13:e-fm-kamihama-holy-radio-station	item	FM神濱 Holy Radio Station	FM神浜ホーリーラジオステーション		3
+b08:e-gps-tracker	item	GPS發信器	GPS発信器	小型GPS機器	3
+b10:e-if-world	concept	IF世界	IFの世界	もしもの世界/如果世界	4
+b10:e-if-factor	concept	IF因子	IFファクター		5
+b09:e-ifpedia	item	IF百科	IFペディア		7
+b09:e-i-tracer	item	I追蹤者	Iトレーサー	I(iroha)トレーサー	4
+b05:e-links	organization	LinkS	LinkS		11
+b04:e-witch-links-live	witch	LinkS演唱會會場的魔女	LinkSライブ会場の魔女		1
+b09:e-mouse-effector	item	MOUSE效果器	MOUSE		1
+b12:e-puella-historia	event	Puella Historia	Puella Historia	魔法少女史	2
+b12:e-sakae-halloween-festa	event	SAKAE萬聖節祭	SAKAEハロウィンフェスタ		11
+b03:e-sakae-halloween-students	npc	SAKAE萬聖節祭的學生們	SAKAEハロウィンフェスタの生徒たち	実行委員・生徒たち	3
+b01a:e-sakae-halloween-chair	npc	SAKAE萬聖節祭執行委員長	SAKAEハロウィンフェスタ実行委員長	実行委員長/執行委員長	6
+b08:e-the-sun-video	item	《The Sun》	The Sun		1
+b13:e-water-park-ufo	term	水上樂園的UFO	UFO		5
+b10:e-usn	ability	USN	USN	アンダー スリープ ネゴシエーション/桌下談判	1
+b08:e-vr-gun-shooting-game	item	VR槍戰對戰遊戲	VRガンシューティングゲーム		1
+b08:e-wanted-poster	item	WANTED告示	WANTED張り紙		2
+b05:e-x-for-knight	organization	X for Knight	X for Knight		2
+b02:e-blue-axe	npc	blue_axe	blue_axe		1
+b08:e-scene0-story-tape	item	scene0魔法少女故事（錄影帶）	scene0魔法少女ストーリー		1
+b11:e-hiizuri-dream	concept	月出里的「那一天」之夢	“あの日”の夢		2
+b12:e-message-from-earth-project	event	「來自地球的訊息」計畫	“地球からのメッセージ”プロジェクト		3
+b11:e-special-record	concept	特別的唱片	“特別”なレコード	特別なレコード	6
+b09:e-mirai-e-photo	item	「致未來」的照片	「未来へ」の写真		1
+b12:e-kamihama-tea-ware-exhibition	event	「神濱的茶器」展	「神浜の茶器」展		3
+b08:e-akari-valentine-brownie	item	燈的情人節布朗尼	あかりのバレンタインブラウニー		2
+b00:e-akira-confessor-junior	npc	向晶告白的學妹	あきらに告白した後輩		4
+b04:e-witch-akira-kouhai	witch	擄走晶學妹的魔女	あきらの後輩をさらった魔女		2
+b06:e-ashitaya	place	明日屋	あした屋	明日屋（柑仔店）	49
+b01a:e-ashitaya-stone-boy	npc	在明日屋丟石頭的男孩	あした屋で石を投げた少年	あした屋で石を投げた西の子ども/在明日屋丟石頭的西側孩子	4
+b01a:e-ashitaya-west-adult	npc	明日屋的西側大人	あした屋にいた西の大人	在明日屋的西側大人	1
+b02:e-ashitaya-grandpa	npc	明日屋的爺爺	あした屋のおじいさん	あした屋のジィちゃん	6
+b02:e-ashitaya-grandma	npc	明日屋的奶奶	あした屋のおばあちゃん	あした屋の婆ちゃん/駄菓子屋のおばあさん/バァちゃん/明日屋婆婆/あした屋のバァちゃん/あした屋の店主	48
+b02:e-ashitaya-landlord	npc	明日屋的房東	あした屋の大家		1
+b01a:e-ashitaya-kids	npc	明日屋的孩子們	あした屋の子どもたち	あした屋のガキども/あした屋キッズ探偵団/明日屋少年偵探團	15
+b03:e-ashitaya-regular-boy	npc	明日屋的常客少年	あした屋の常連の少年		2
+b08:e-ashitaya-handdrawn-map	item	明日屋的手繪地圖	あした屋の手書き地図		2
+b02:e-ashitaya-realtor	npc	管理明日屋的不動產業者	あした屋を管理する不動産屋	不動産屋	1
+b04:e-witch-ashitaya	witch	明日屋附近的魔女	あした屋近くの魔女		6
+b12:e-operation-make-asuka-reliable	event	讓明日香變可靠大作戰	あすきゃんをしっかりさせよう大作戦		1
+b06:e-asunaro	place	明日奈市	あすなろ市	明日奈羅市	11
+b04:e-witch-asunaro-pursuer	witch	從明日奈市追來的魔女	あすなろ市から追ってきた魔女		4
+b06:e-asunaro-museum	place	明日奈現代美術館	あすなろ現代美術館		1
+b09:e-atsuko-diary	item	亞津子的日記	あつこの日記	清見の遺品の日記	2
+b10:e-that-hypothesis	concept	那個假說	あの仮説		1
+b10:e-nagisa-that-problem	concept	渚的「那個問題」	あの問題	例の件	1
+b13:e-ayaka-ranger	organization	亞彌華戰隊	あやかレンジャー		2
+b09:e-ayame-treasure-box	item	菖蒲的寶物箱	あやめの宝物箱		1
+b08:e-ayame-finger-puppets	item	菖蒲的手指玩偶	あやめの指人形		2
+b04:e-witch-ayame-story-escaped	witch	菖蒲篇開頭逃走的魔女	あやめの話の冒頭で逃げた魔女		1
+b06:e-candy-town	place	滿是點心的城鎮	あるいはお菓子でいっぱいの町	お菓子の町/糖果之町	3
+b09:e-anpan-vacuum	item	紅豆麵包吸引機	あんぱん吸引機		1
+b03:e-a-chan	npc	小亞	あーちゃん		6
+b10:e-good-dream-charm	concept	好夢咒語	いい夢が見られるおまじない	いい夢を見るおまじない/好夢咒術	12
+b13:e-ikumin-call	term	郁美定番應援	いくみん定番コール	郁美的固定應援口號	4
+b03:e-bullied-jumper-girl	npc	遭霸凌跳樓的少女	いじめを受けて飛び降りた少女		2
+b09:e-prank-gum	item	惡作劇口香糖	いたずらオモチャのガム	ガムと見せかけたいたずらオモチャ	1
+b06:e-usual-park	place	老地方的公園	いつもの公園		1
+b12:e-iroha-ui-welcome-home-party	event	彩羽與憂的歸來派對	いろはとういのお帰りパーティー		4
+b00:e-iroha-classmates	npc	環彩羽的同班同學	いろはのクラスメイト		3
+b13:e-kimochi-iroha-bracelet	term	彩羽手環中的心魔	いろはのブレスレットのキモチ	彩羽手環中的心緒	10
+b09:e-iroha-brooch	item	彩羽胸針	いろはブローチ		1
+b01b:e-ui-phantom	npc	憂的幻影	ういの幻影	序章的神祕少女/？？？（序章の少女）/神浜市に来てと告げた声/邀往神濱的聲音	17
+b12:e-urara-diabolo-playroom	event	麗的扯鈴遊戲室	うららのディアボロプレイルーム		1
+b12:e-urara-farewell-party	event	麗的送別會	うららの送別会		2
+b13:e-urara-rescuers	npc	救了麗的兩名魔法少女	うららを救った二人の魔法少女		5
+b10:e-urara-special	ability	麗特製技	うららスペシャル	有愛麗特製技	1
+b10:e-space-of-uwasa	concept	謠的空間	うわさ空間		1
+b09:e-egao-no-kuni-story	item	笑顏之國的故事	えがおのくにのものがたり		12
+b10:e-oshimai-spell	concept	終結咒語	おしまい	「結束了」	4
+b04:e-uwasa-oshare-monster	uwasa	時髦怪物之謠	おしゃれモンスターのウワサ		2
+b09:e-grandpa-box	item	爺爺寶箱	おじいちゃんボックス		1
+b08:e-rabi-handmade-scarves	item	拉比手織的同款圍巾	おそろいの手作りマフラー		1
+b09:e-osoro-ribbon	item	同款緞帶	おそろのリボン	こんがら廃墟のリボン	5
+b09:e-odango-kun	item	丸子君歷險記	おだんごくんのぼうけん		6
+b13:e-otsukimi-pajako	npc	賞月睡衣子	おつきみパジャ子		1
+b03:e-suitoku-policeman	npc	水德商店街的警察	おまわりさん	水徳商店街のおまわりさん	2
+b12:e-fun-chemistry-experiment-event	event	有趣的化學實驗活動	おもしろ化学実験イベント		2
+b12:e-toy-shop-hanetsuki-event	event	玩具店羽根突活動	おもちゃ屋の羽根突きイベント		1
+b03:e-loan-shark-underling	npc	公園的大哥哥	お兄さん	借金取りの手下	5
+b10:e-otentosama	term	老天爺	お天道様	上天	1
+b02:e-riko-neighbor-sister-husband	npc	理子鄰家姊姊的丈夫	お姉さんの夫	お姉さんのだんなさん/鄰家姊姊的丈夫	1
+b02:e-riko-neighbor-sister-father	npc	理子鄰家姊姊的父親	お姉さんの父	鄰家姊姊的父親	2
+b02:e-riko-neighbor-sister-baby	npc	理子鄰家姊姊的寶寶	お姉さんの赤ちゃん	鄰家姊姊的寶寶	2
+b09:e-onee-chan-shitsuke-bou	item	管教姊姊棒	お姉ちゃんしつけ棒	家電しつけ棒	1
+b09:e-walnuts-kids-lunch	item	胡桃洋食店的兒童餐	お子様ランチ		1
+b09:e-omamori-stones	item	護身石	お守りの石		1
+b12:e-welcome-back-party-east	event	歡迎回來會	お帰りなさい会		4
+b09:e-jun-homemade-bombs	item	潤的自製炸彈	お手製の爆弾	手作り爆弾	2
+b08:e-mikoto-hana-matching-pens	item	命與帆奈的成對筆	お揃いのペン		7
+b09:e-fuwafuwa-osechi	item	鬆軟年菜	お正月限定ふわふわおせち	ふわふわおせち	1
+b09:e-mother-compact	item	媽媽的粉餅盒	お母さんのコンパクト		1
+b10:e-otakiage	term	焚燒供養	お焚き上げ		1
+b09:e-onishime-recipe	item	燉菜食譜	お煮しめのレシピ		1
+b08:e-sugar-skull	item	砂糖骷髏	お砂糖ガイコツ		9
+b03:e-sugar-skull-girl	npc	收到砂糖骷髏的少女	お砂糖ガイコツをもらった少女		1
+b12:e-mifuyu-koto-recital	event	美冬的箏發表會	お箏の発表会		1
+b13:e-okome-no-kamisama	npc	米之神	お米の神様		1
+b01b:e-flower-ring-girl	npc	遺失花戒指的小女孩	お花のゆびわをなくした女の子		1
+b08:e-flower-birthday-cake	item	花朵生日蛋糕	お花のバースデーケーキ		2
+b09:e-okashi-kuji	item	零食抽籤	お菓子くじ		2
+b09:e-okashi-recipe-book	item	點心食譜書	お菓子のレシピ本		1
+b08:e-okashi-no-mura-donguri	item	點心村的橡實	お菓子の村のどんぐり		1
+b04:e-witch-sweets	witch	點心魔女	お菓子の魔女	甜點魔女/元なぎさの魔女/前渚的魔女	54
+b05:e-summer-pop-snack-maker	organization	夏日流行祭主辦廠商	お菓子メーカー		2
+b03:e-candy-store-pr	npc	點心量販店的公關	お菓子量販店の広報担当		1
+b01a:e-wealth-wish-magical-girl	npc	許願變有錢的魔法少女	お金持ちになることを願った魔法少女	お金持ちを願った魔法少女	10
+b04:e-familiar-kaede-copy	familiar	楓的複製體	かえでのコピー		1
+b06:e-kaede-garden	place	楓菜園	かえで菜園		3
+b04:e-witch-hide-and-seek	witch	捉迷藏幻境的魔女	かくれんぼの幻覚を見せる魔女		3
+b10:e-kaguya-hime	term	輝夜姬	かぐや姫		1
+b12:e-kako-neighborhood-mochitsuki	event	佳子町內會搗年糕大會	かこの町内会の餅つき大会		1
+b00:e-kagome-rescued-girl	npc	被佐鳥籠目救下的魔法少女	かごめに助けられた魔法少女		1
+b01a:e-kazumi-classmates	npc	和美的同學	かずみのクラスメイト		1
+b10:e-kazumi-series	concept	和美系列	かずみシリーズ		10
+b13:e-oriko-former-self	npc	過去的織莉子	かつての織莉子		5
+b08:e-kadokko-panda	item	角落熊貓	かどっこパンダ		2
+b09:e-kanae-motorbike	item	加奈惠的機車	かなえのバイク		1
+b01a:e-kanae-kouhai-kidnapper	npc	綁架加奈惠後輩的男子	かなえの後輩を拉致した男	かなえが追った男/加奈惠追查的男子	6
+b09:e-kanae-lyrics-notebook	item	加奈惠的歌詞筆記	かなえの歌詞ノート		1
+b04:e-witch-killed-kanae	witch	害死加奈惠的魔女	かなえを死なせた魔女		2
+b09:e-pumpkin-lanterns	item	南瓜燈	かぼちゃのランタン		3
+b08:e-pumpkin-king	item	《南瓜國王與幽靈從者》	かぼちゃの王様と幽霊従者		8
+b10:e-pumpkin-king-command	ability	南瓜國王的命令	かぼちゃの王様の命令		10
+b08:e-kamihama-fushigi-note	item	神濱不可思議筆記	かみはまふしぎノート		1
+b08:e-kamihamanju	item	神濱饅頭	かみはまんじゅう		1
+b13:e-kanshakudama	item	摔炮	かんしゃく玉		1
+b06:e-kinoko-yaki-kinoko	place	烤蘑菇攤	きのこ焼きのこ	きのこ焼きのこ feat. E.S.K	1
+b09:e-kuma-pendant	item	小熊木雕吊墜	くまちゃんのペンダント	木彫りのペンダント	3
+b01a:e-kurara	npc	久良良	くらら	庫拉拉/庫菈菈	56
+b05:e-kuro-former-teams	organization	小黑曾加入的隊伍	くろがかつて所属したチーム		3
+b01a:e-kuro-rescued-girl	npc	被小黑救下的魔法少女	くろに助けられた魔法少女	被小黑救下的弱小魔法少女	3
+b01a:e-kuro-classmates	npc	小黑的國中同學	くろの中学の同級生		2
+b01a:e-kuro-mistaken-savior-girl	npc	把小黑誤認為恩人的新人魔法少女	くろを恩人と誤認した新人魔法少女		1
+b03:e-ku-chan	npc	小久	くーちゃん		9
+b08:e-kendama	item	劍玉	けん玉		1
+b05:e-chisato-kodomokai	organization	千里參加的兒童會	こども会		2
+b13:e-koneko-no-gorogoro	item	小貓咕嚕咕嚕	こねこのゴロゴロ	ゴロゴロ/咕嚕咕嚕/大長編こねこのゴロゴロ	24
+b06:e-konoha-school	place	木葉三人的學校	このはたちの学校		1
+b06:e-konoha-new-home	place	木葉三人的新家	このはたちの新居		1
+b06:e-konoha-hideout	place	木葉三人的藏身處	このはたちの隠れ家		2
+b12:e-konoha-hallucination	event	木葉的幻覺	このはの幻覚		4
+b13:e-korokoro-tamago-song	item	滾滾蛋之歌	ころころタマゴの歌		3
+b13:e-kongara-ruins-advisor	npc	糾纏廢墟的顧問	こんがら廃墟のアドバイザー		4
+b04:e-uwasa-kongara-ruins	uwasa	糾纏廢墟之謠	こんがら廃墟のウワサ		14
+b13:e-saa-chan	npc	小沙	さぁちゃん		1
+b06:e-sakuya-ramen	place	朔夜愛去的拉麵店	さくやお気に入りのラーメン屋		1
+b13:e-sakuya-class-group-chat	term	朔夜班上的群組聊天	さくやのクラスのグループチャット		5
+b00:e-sakuya-club-junior	npc	鈴鹿朔夜的社團學妹（戀愛諮詢）	さくやの後輩		2
+b00:e-sakuya-track-junior	npc	鈴鹿朔夜的田徑社學妹	さくやの陸上部の後輩		7
+b08:e-sasami-kyuri-umeae	item	雞柳小黃瓜梅肉拌	ささみときゅうりの梅肉和え		1
+b02:e-satopon	npc	さとぽん	さとぽん		4
+b13:e-sana-class-crepe-stall	event	莎奈班的可麗餅屋台	さなのクラスのクレープ屋台		1
+b00:e-sana-class-friend	npc	莎奈的同班朋友	さなのクラスの友達		4
+b08:e-sana-picture-book-wip	item	莎奈創作中的繪本	さなの絵本		2
+b04:e-familiar-sayaka-copy	familiar	沙耶香的複製體	さやかのコピー		5
+b00:e-sayaka-aunt	npc	美樹沙耶香的阿姨	さやかの叔母		6
+b06:e-sayaka-aunt-inn	place	沙耶香叔母的民宿	さやかの叔母の民宿		2
+b01a:e-sayano	npc	沙也乃	さやの	さぁちゃん/小沙	1
+b12:e-sayusayu-survival-date	event	小沙優與你的無人島生存約會	さゆさゆとサバイバルデートin無人島		8
+b13:e-sayuki-fans	npc	沙優希的粉絲	さゆさゆのファン		3
+b03:e-sayusayu-banned-fan	npc	被禁止參加沙優希活動的粉絲	さゆさゆの出禁ファン		3
+b13:e-sayu-tsuji	item	沙優沙優的水名辻斬紀行	さゆさゆの水名辻斬り紀行	さゆ辻	16
+b08:e-sayusayu-signed-tsuba	item	さゆさゆ簽名刀鍔	さゆさゆの銘入り刀鍔		1
+b09:e-sayumi-plush	item	沙由美的布偶	さゆみのぬいぐるみ		2
+b03:e-sayutsuji-producer	npc	《小沙優的水名辻斬紀行》製作人	さゆ辻のプロデューサー	プロデューサー/さゆ辻的製作人	10
+b03:e-sayutsuji-camera-staff	npc	《小沙優的水名辻斬紀行》拍攝人員	さゆ辻の撮影スタッフ	撮影スタッフ/さゆ辻的拍攝工作人員	1
+b13:e-sayonara-no-guuwa	item	再見的寓言	さよならの寓話		4
+b02:e-shinon	npc	詩音	しのん		9
+b02:e-shinon-father	npc	詩音的父親	しのんの父		3
+b02:e-shinon-grandmother	npc	詩音的奶奶	しのんの祖母		2
+b04:e-familiar-shinon	familiar	襲擊詩音的使魔	しのんを襲った使い魔	路地裏の使い魔	4
+b02:e-suzucchi	npc	すずっち	すずっち		2
+b02:e-sumomo	npc	李子	すもも		12
+b02:e-sumomo-mother	npc	李子的母親	すももの母	すもも的母親	2
+b02:e-sumomo-father	npc	李子的父親	すももの父	すもも的父親	5
+b08:e-seira-kaiju-film	item	星羅的短篇怪獸電影	せいらの短編怪獣映画		2
+b12:e-soba-making-experience	event	蕎麥手打體驗	そば打ち体験		1
+b08:e-taiyaki-earrings	item	鯛魚燒耳環	たい焼きのイヤリング		2
+b06:e-taiyaki-gake-no-shita	place	鯛魚燒屋 崖之下	たい焼き屋　崖の下		3
+b09:e-tako-senbei	item	章魚仙貝	たこせんべい		1
+b08:e-tareimimi-usagi-mascot	item	迷糊垂耳兔吉祥物	たれ耳ウサギのマスコット		1
+b08:e-daidaikko	item	橙橙子	だいだいっこ		8
+b08:e-chiisana-deai	item	《小小的相遇》	ちいさなであい		2
+b01b:e-aoba-chika-mother	npc	青葉知花的母親	ちかの母		2
+b01b:e-aoba-chika-father	npc	青葉知花的父親	ちかの父		4
+b01b:e-aoba-chika-father-friend	npc	知花父親的兒時好友	ちかの父の幼馴染		4
+b08:e-chokotto-bar	item	小巧克力棒	ちょこっとバー		1
+b03:e-chi-chan	npc	小千	ちーちゃん		7
+b06:e-tsutsuji-house	place	杜鵑之家	つつじの家		32
+b08:e-tsutsuji-necklaces	item	杜鵑之家的成對項鍊	つつじの家のネックレス		1
+b02:e-tsutsuji-vice-director	npc	杜鵑之家副院長	つつじの家の副院長	副院長	6
+b02:e-tsutsuji-director	npc	杜鵑之家院長	つつじの家の院長	院長先生/院長/つつじの家の院長先生/院長老師/杜鵑之家的院長	30
+b05:e-tsutsuji-sisters	organization	杜鵑姊妹	つつじシスターズ	靜海木葉的隊伍/靜海木葉一家/静海このはのチーム	16
+b08:e-tsuruno-karuta	item	鶴乃歌留多	つるのかるた		3
+b08:e-tetsuhau	item	鐵炮（てつはう）	てつはう		1
+b06:e-toukan-village	place	托坎村	とうかん村	燈貫村	3
+b09:e-tomodachi-circle	item	朋友圈	ともだちサークル	ともサー	4
+b12:e-tomosa-short-movie-project	event	ともサー夏季短片企劃	ともサーの夏のショートムービー企画		7
+b03:e-tomosa-sixth-member	npc	交友App短片企劃的第六名成員	ともサーの小学生	６人目のメンバー	9
+b12:e-acorn-walnut-wars	event	橡實・胡桃大戰	どんぐり・くるみウォーズ		6
+b09:e-donguri-bank	term	橡實銀行	どんぐり銀行		2
+b08:e-phantom-blue-flower	item	能治百病的幻之藍花	どんな病も治す幻の青い花		4
+b02:e-nagitan-fans	npc	なぎたん的粉絲	なぎたんのファン		3
+b13:e-nazotoki-escape-game	event	解謎密室逃脫遊戲	なぞ解き脱出ゲーム		1
+b10:e-nada-no-yobigoe	concept	灘之呼聲	なだのよびごえ		1
+b01a:e-nacchan	npc	小夏	なっちゃん		1
+b04:e-witch-mitama-training-nanaka	witch	七香隊伍交戰的魔女	ななかたちが戦った魔女		1
+b07:e-takamachi-cafe	place	高町家的咖啡店	なのはの両親の喫茶店		1
+b05:e-papa-search-team	organization	那由他爸爸搜索隊	なゆたんパパ捜索隊	パパ捜索隊/搜索隊	4
+b02:e-nuutan	npc	努坦	ぬぅたん		1
+b10:e-nurarihyon	term	滑瓢	ぬらりひょん		1
+b09:e-neko-colored-pencils	item	貓咪牌色鉛筆	ねこさん印の色鉛筆		1
+b08:e-nemu-magazine-interview	item	音夢的雜誌採訪	ねむの雑誌記事		1
+b00:e-hagumu-rescued-woman	npc	育夢契約時救下的女性	はぐむが救った女性		2
+b00:e-hagumu-drama-club-member	npc	育夢的演劇社社員	はぐむの演劇部の部員		1
+b05:e-hamururu	organization	哈姆魯魯	はむるる		1
+b03:e-ha-chun	npc	小遙	はーちゅん		1
+b00:e-hikaru-lacrosse-coach	npc	煌里光的長曲棍球社顧問	ひかるのラクロス部顧問	顧問	5
+b00:e-hikaru-followers	npc	光的手下	ひかるの仲間	二木の魔法少女	2
+b09:e-hikaru-student-handbook	item	光的學生手冊	ひかるの生徒手帳	生徒手帳	1
+b10:e-hikaru-army	ability	光軍團	ひかる軍団	影之軍勢	8
+b12:e-ryo-hit-and-run	event	觀鳥令目擊的肇事逃逸事件	ひき逃げ事件		4
+b03:e-east-girl-died-alone	npc	獨自進入結界身亡的東側魔法少女	ひとりで結界に向かった東の魔法少女	相棒を残して亡くなった東の魔法少女	2
+b06:e-hitoribocchi-saihate	place	孤獨的盡頭	ひとりぼっちの最果て	電波世界	12
+b00:e-hinano-rejecter	npc	拒絕雛乃告白的男生	ひなのが告白した男子		1
+b08:e-hinano-medicine-a-b	item	雛乃的A藥與B藥	ひなののA薬・B薬		1
+b10:e-hina-kunimise	term	雛之國見	ひなの国見せ		1
+b10:e-hinamatsuri	term	女兒節	ひな祭り	桃の節句	3
+b01a:e-hibari	npc	雲雀	ひばり		17
+b02:e-himari	npc	陽葵	ひまり	向日葵	7
+b02:e-himari-parents	npc	陽葵的雙親	ひまりの両親	ひまり的雙親	6
+b13:e-sunflowers-gogh	item	向日葵（梵谷）	ひまわり		1
+b06:e-sunflower-maze	place	向日葵迷宮	ひまわり迷路		1
+b08:e-himena-device	item	姬奈的裝置	ひめなの仕掛け		1
+b06:e-himena-hometown	place	姬奈的故鄉	ひめなの地元		1
+b09:e-hiyoko-circle	item	小雞社團	ひよこサークル		1
+b09:e-futari-ribbon	item	繫住兩人的緞帶	ふたりを繋ぐリボン		1
+b13:e-futagi-vampire-rumor	concept	兩人組吸血鬼的傳聞	ふたり組の吸血鬼		1
+b02:e-fuunii	npc	阿風哥	ふーにい	春日居/浪人哥/フーテンのお兄さん	20
+b08:e-puchiusa	item	小兔兔（ぷちうさ）	ぷちうさ		9
+b13:e-berobero	npc	舔舔	べろべろ		14
+b08:e-himena-broom	item	姬奈的掃帚	ほうき		1
+b01a:e-hotori-classmates	npc	柚希步鳥的同班同學	ほとりのクラスメイト	步鳥的同班同學	2
+b01b:e-yuzuki-sisters-mother	npc	柚希步鳥的母親	ほとりの母		1
+b08:e-aijou-hyougen-100	item	連步鳥都懂的愛情表現100	ほとりんレベルでもわかる愛情表現100		3
+b00:e-homura-collaborator-scene0	npc	曉美焰的協助者（Scene0）	ほむらの協力者	？？？の声	7
+b08:e-homura-bombs	item	曉美焰的自製炸彈	ほむらの爆弾	焰的炸彈	3
+b08:e-homura-shield	item	曉美焰的盾	ほむらの盾	砂時計	4
+b04:e-witch-attacked-homura	witch	襲擊焰的神濱魔女	ほむらを襲った神浜の魔女		7
+b08:e-homu-launcher	item	焰發射器	ほむランチャー		1
+b09:e-mainichi-karin	item	每天花凜	まいにちかりん		1
+b04:e-witch-masara-kokoro-chase	witch	真良與心追捕的魔女	まさらとこころが追った魔女		2
+b09:e-masara-mother-diary	item	真良母親的日記	まさらの母の日記		1
+b06:e-world-without-madoka-iroha	place	沒有圓與彩羽的世界	まどかといろはのいない世界		4
+b08:e-madoka-notebook	item	鹿目圓的筆記本	まどかのノート		1
+b01b:e-kaname-parents	npc	鹿目圓的父母	まどかのパパとママ		3
+b00:e-madoka-fate-chocolate	npc	圓的命運巧克力	まどかの運命チョコ	チョコ	10
+b10:e-madocalibur	ability	圓劍形態	まどカリバー		1
+b10:e-madocannon	ability	圓砲形態	まどキャノン		1
+b10:e-madocancer	ability	圓蟹形態	まどキャンサー		1
+b13:e-manaka-class-stall	event	愛香班的屋台	まなかのクラスの屋台		2
+b08:e-manaka-special	item	愛香特製（暫定）	まなかスペシャル（仮）		1
+b08:e-manaka-special-bento	item	愛香特製便當	まなか特製弁当		1
+b13:e-mabayu-dream-voice	npc	眩夢中的聲音	まばゆの夢の中の声		1
+b06:e-mayakashi-town	place	幻惑町	まやかし町	大東區西町/迷幻町	8
+b09:e-round-sea-glass	item	圓形海玻璃	まん丸なシーグラス		1
+b02:e-mia	npc	美亞	みあ		5
+b08:e-mikage-pendant	item	御影特製墜子	みかげのペンダント		1
+b06:e-mikazuki-villa	place	三日月莊	みかづき荘	水月莊/八千代的家	164
+b12:e-mikazuki-christmas-party	event	三日月莊聖誕會	みかづき荘のクリスマス会		1
+b01a:e-mikazuki-boarder-sister	npc	三日月莊的寄宿姊姊	みかづき荘の下宿のお姉さん	寄宿姊姊	7
+b08:e-mikazuki-milky-way	item	三日月莊的天之川	みかづき荘の天の川		1
+b03:e-mikurun	npc	米庫倫	みくるん		1
+b08:e-mikoto-hana-exchange-diary	item	命與帆奈的交換日記	みことと帆奈の交換日記		7
+b09:e-mikoto-shoes	item	帆奈送命的鞋	みことの靴		1
+b09:e-mitama-camera	item	御魂的相機	みたまのカメラ		1
+b00:e-mitama-teacher	npc	八雲御魂的老師	みたまの先生	先生（みたまの師）/先生	6
+b12:e-event-mitama-training	event	御魂的特訓	みたまの特訓		1
+b08:e-mitama-musubi	item	御魂飯糰	みたまむすび		1
+b00:e-mitama-mizuna-classmate	npc	曾想把御魂推下樓的水名同學	みたまを突き落とそうとした水名の生徒	水名女学園時代のみたまの友人	9
+b10:e-mitama-cooking	concept	御魂美味料理	みたまデリシャス	みたまの料理/御魂的料理/御魂料理	5
+b09:e-mitama-special-orb	item	御魂牌特製寶珠	みたま印のスペシャルオーブ	特製オーブ	3
+b12:e-mitama-thanksgiving-quiz	event	御魂大感謝祭	みたま大感謝祭		4
+b12:e-mitama-cup-fishing	event	御魂杯釣魚大賽	みたま杯フィッシング魔法少女チャンピオン決定戦	御魂杯/神濱釣魚大會/神浜の釣り大会	5
+b09:e-mitama-energy-drink	item	御魂特製能量飲料	みたま特製エナジードリンク		3
+b09:e-mitama-special-osechi	item	御魂特製年菜	みたま特製スペシャルおせち		2
+b01a:e-mitsune-classmate	npc	替三輪光音送講義的同學	みつねの同級生	みつねの同級生（配布物係）	2
+b04:e-familiar-girls-in-the-hood	familiar	襲擊光音的使魔	みつねを襲った使い魔		1
+b00:e-mito-neighbor-woman	npc	未都家附近的婦人	みとの近所の婦人	近所の婦人	3
+b06:e-mifuyu-illusion-world	place	美冬的幻覺世界	みふゆの幻覚	故事世界	8
+b09:e-mimamori-phone	item	兒童守護手機	みまもりスマホ		1
+b02:e-mimine	npc	米米涅	みみね		3
+b09:e-miracle-unmai-bou	item	奇蹟!!美味棒	みらくる!! うんまい棒		2
+b06:e-miracle-illusion-town	place	奇蹟☆幻術之町	みらくる☆イリュージョンの町		1
+b10:e-arrow-made-by-everyone	ability	眾人合力的一矢	みんなで作った一矢		3
+b03:e-mi-kun	npc	小米	みーくん		8
+b06:e-megumi-country	place	恩惠之國	めぐみのくに		2
+b04:e-witch-meguru-first	witch	巡契約後遇到的魔女	めぐるが契約直後に遭遇した魔女		1
+b10:e-another-future	concept	另一個未來	もうひとつの未来		1
+b06:e-another-kamihama	place	另一個神濱市	もうひとつの神浜市		2
+b13:e-felicia-other-self	npc	菲莉希亞的另一個自己	もうひとりのオレ		5
+b13:e-nanaka-other-self	npc	七香心中的另一個自己	もうひとりの常盤ななか		7
+b13:e-kaede-other-self	npc	楓的另一個自己	もうひとりの私		4
+b13:e-asuka-heart-fragment	npc	明日香心中的碎片	もうひとりの竜城明日香		7
+b02:e-mogura	npc	鼴鼠	もぐら		1
+b10:e-world-without-contract	concept	「如果沒成為魔法少女」的世界	もしも魔法少女にならなかった世界		4
+b06:e-most-beautiful-place	place	最美之地	もっとも美しき場所		2
+b13:e-moffumofu-animal-video	item	毛茸茸☆動物影片	もっふもふ☆どうぶつ動画		1
+b11:e-witch-momoko-escaped	witch	桃子沒打到的魔女	ももこが取り逃がした魔女		1
+b00:e-momoko-first-love	npc	十咎桃子的初戀對象	ももこの初恋の相手	ももこが好きになった相手	18
+b00:e-momoko-friend	npc	桃子的女性朋友	ももこの友達	ももこの女友達	1
+b06:e-momoko-relative-cake-shop	place	桃子親戚的蛋糕店	ももこの親戚のケーキ屋	ケーキ屋さん	2
+b09:e-yachiyo-collection	item	八千代醬收藏	やちよちゃんコレクション		2
+b08:e-yachiyo-mifuyu-time-capsule	item	八千代與美冬的時光膠囊	やちよとみふゆのタイムカプセル	時光膠囊（三日月莊）/タイムカプセル	6
+b08:e-yachiyo-mifuyu-letters	item	八千代與美冬的信	やちよとみふゆの手紙		4
+b00:e-yachiyo-manager	npc	七海八千代的經紀人	やちよのマネージャー		11
+b09:e-yachiyo-secret-letter	item	八千代的秘密信	やちよのレターセットの手紙	やちよの秘密の手紙	1
+b00:e-yachiyo-agency-senpai	npc	八千代的事務所前輩	やちよの事務所の先輩		1
+b00:e-yachiyo-college-classmate	npc	八千代的大學同學	やちよの大学の同級生		1
+b11:e-witch-yachiyo-first-battle	witch	八千代初戰的魔女	やちよ初陣の魔女		1
+b04:e-uwasa-yakkami-coward	uwasa	嫉妒膽小鬼之謠	やっかみカワードのウワサ		10
+b01b:e-kaharu-yuna-mother	npc	香春優奈的母親	ゆうなの母		2
+b10:e-yukinko	term	雪童子	ゆきんこ	雪わらし	1
+b08:e-yusurinbou-shogun	item	《抖腳將軍》	ゆすりんぼう将軍		1
+b13:e-yusurinbo-shogun	item	抖腳將軍	ゆすりん坊将軍	勒索坊將軍	11
+b04:e-witch-killed-yuma-parents	witch	殺死由麻父母的魔女	ゆまの両親を殺した魔女		1
+b10:e-yumekawa	term	夢幻可愛	ゆめかわ		1
+b03:e-yuripon	npc	百合朋	ゆりぽん		1
+b09:e-yokubari-sensei	item	貪心老師	よくばり先生		1
+b13:e-yodaka-no-hoshi	item	夜鷹之星	よだかの星		1
+b06:e-ranka-hometown-arcade	place	蘭華家鄉的遊戲中心	らんかの地元のゲーセン		1
+b01a:e-ricchan	npc	小莉	りっちゃん		1
+b06:e-candy-apple-stall	place	蘋果糖攤	りんご飴の屋台		1
+b13:e-ruu-chan	npc	小露（迷路的貓）	るーちゃん		1
+b01a:e-rei-diabolo	npc	玲	れい		4
+b06:e-reira-school	place	麗良三人的學校	れいらたちの学校		4
+b00:e-reira-neighbor-housewife	npc	麗良家附近的主婦	れいらの近所の主婦	近所の主婦	1
+b09:e-ren-diary	item	憐的日記本	れんの日記帳		1
+b09:e-ren-colored-pencils	item	憐的色鉛筆	れんの色鉛筆		1
+b12:e-warashibe-choja-operation	event	稻草富翁作戰	わらしべ長者作戦		1
+b10:e-aaru	term	雅盧	アアル	葦の原野/蘆葦原野	2
+b13:e-ryoko-aitsu	npc	涼子口中的「那傢伙」	アイツ		1
+b01a:e-rena-idol-scout	npc	邀水波玲奈當偶像的人	アイドルスカウト		1
+b12:e-kamihama-idol-fes-miyuri	event	神濱偶像祭	アイドルフェス		1
+b05:e-ikumi-idol-agency	organization	牧野郁美的偶像事務所	アイドル事務所		1
+b06:e-aqua-augusta	place	奧古斯塔水道	アウグスタ水道		1
+b02:e-audofleda	npc	奧多芙蕾妲	アウドフレダ	阿烏德芙蕾妲	7
+b09:e-ao-online-game	item	青玩的線上遊戲	アオが遊ぶオンラインゲーム	アオのゲーム	2
+b00:e-ao-gs-giver	npc	把悲嘆之種讓給青的魔法少女	アオにグリーフシードを譲った魔法少女		2
+b12:e-ao-rebirth	event	青的重生	アオの生まれ直し		4
+b00:e-ao-extorters	npc	勒索青的魔法少女們	アオを搾取した魔法少女たち		4
+b00:e-ryugasaki-girl-fond-of-ao	npc	欣賞青的龍崎魔法少女	アオを気に入った竜ケ崎の魔法少女		1
+b13:e-aoi-picture-book	npc	葵（繪本角色）	アオイ		5
+b12:e-battle-of-actium	event	亞克興海戰	アクティウムの海戦		1
+b10:e-assault-paranoia	ability	突擊妄想	アサルトパラノイア	Assault Paranoia	2
+b09:e-ashley-home-theater	item	阿什莉的家庭劇院	アシュリーのホームシアター		1
+b02:e-ashley-mother	npc	阿什莉的母親	アシュリーの母	マミィ	5
+b02:e-ashley-father	npc	阿什莉的父親	アシュリー・テイラーの父	ダディ/泰勒導演/アシュリーの父/阿什莉·泰勒的父親	18
+b06:e-shigure-hagumu-hideout	place	時雨與育夢的據點	アジト		1
+b12:e-battle-of-agincourt	event	阿金庫爾之戰	アジャンクールの戦い		1
+b03:e-anaximander	npc	阿那克西曼德	アナクシマンドロス		1
+b10:e-anubis	term	阿努比斯	アヌビス		1
+b03:e-aneka	npc	阿妮卡	アネカ	クシュの隣のお姉さん/庫什隔壁的大姊姊	24
+b09:e-aneka-scrunchie	item	阿妮卡的髮圈	アネカのシュシュ		3
+b03:e-aneka-parents	npc	阿妮卡的父母	アネカの両親	アネカの母/アネカの父	4
+b03:e-aneka-sister	npc	阿妮卡的妹妹	アネカの妹		7
+b09:e-anemone	item	銀蓮花	アネモネ	アネモネの花	2
+b10:e-apep	term	阿佩普	アペプ	アぺプ	1
+b06:e-amiens	place	亞眠	アミアン		1
+b10:e-day-for-night	term	美國之夜	アメリカの夜		1
+b09:e-ayu-meshi	item	香魚飯	アユ飯		1
+b12:e-ayu-rice-vs-shioyaki	event	香魚飯派與鹽烤派的對決	アユ飯派と塩焼き派の対決		2
+b12:e-treaty-of-arras	event	阿拉斯和約	アラスの和約		2
+b02:e-duke-of-alencon	npc	阿朗松公	アランソン公		12
+b03:e-aristotle	npc	亞里斯多德	アリストテレス		1
+b04:e-witch-alina-collection	witch	阿莉娜培育的魔女	アリナが育てた魔女	アリナのコレクション/阿莉娜的魔女收藏	10
+b04:e-witch-alina-ai-barrier	witch	藏在愛結界中的阿莉娜魔女	アリナが育てていた魔女		4
+b06:e-alina-conflict-zone	place	阿莉娜到訪的紛爭地區	アリナが訪れた紛争地域		1
+b00:e-nurse-alina-karin	npc	阿莉娜與花凜的護士	アリナとかりんの担当看護師		4
+b01a:e-alina-parents	npc	阿莉娜的父母	アリナの両親		2
+b13:e-arina-inner-being	npc	阿莉娜體內的存在	アリナの中にいる存在		2
+b01a:e-alina-school-teacher	npc	阿莉娜學校的老師	アリナの学校の先生	フールティーチャー	2
+b00:e-alina-homeroom-teacher	npc	阿莉娜的導師	アリナの担任教師	ティーチャー	3
+b13:e-arina-dog	npc	阿莉娜養過的狗	アリナの犬		1
+b10:e-alina-barrier	ability	阿莉娜的結界	アリナの結界		1
+b04:e-witch-alina-tiger-cub	witch	阿莉娜餵養的防衛魔女	アリナの育てた魔女		3
+b04:e-witch-alina-ch6	witch	阿莉娜放出的魔女（第I部第6章）	アリナの魔女		2
+b09:e-alina-magical-girl-drawings	item	阿莉娜的魔法少女畫	アリナ・グレイが描いた魔法少女の絵	アリナの魔法少女の絵	3
+b08:e-alina-past-works	item	阿莉娜·格雷的過去作品	アリナ・グレイの過去作品		1
+b12:e-alina-reform-plan	event	阿莉娜·格雷改心計畫	アリナ・グレイ改心計画	改心計畫	6
+b10:e-alina-gray-evolution-plan	concept	阿莉娜·格雷進化計畫	アリナ・グレイ進化計画		3
+b12:e-alina-civilian-rescue-operation	event	阿莉娜前輩一般人救出作戰	アリナ先輩一般人救出作戦		3
+b13:e-al-chan	npc	阿爾醬	アルちゃん	小阿爾/阿露醬/アマビエアルちゃん/カッパアルちゃん	126
+b09:e-ultimate-dress	item	究極裝甲服	アルティメットドレス		3
+b02:e-richemont	npc	亞瑟·德·里什蒙	アルテュール・ド・リッシュモン	リッシュモン/里什蒙/里奇蒙/里什蒙元帥	16
+b01a:e-arne	npc	阿爾內	アルネ		14
+b03:e-arne-killer-drifter	npc	自稱殺了阿爾內的流浪漢	アルネを仕留めたと言った流れ者		1
+b05:e-armagnac	organization	阿馬尼亞克派	アルマニャック派	阿瑪尼亞克派	2
+b09:e-aluminum-foil	item	鋁箔紙	アルミホイル		2
+b00:e-sasha-confessor	npc	向亞歷山德拉告白的男同學	アレクサンドラに告白した同級生	サーシャに告白した男子	2
+b01a:e-sasha-parents	npc	栗棲亞歷山德拉的父母	アレクサンドラの両親	サーシャの両親	1
+b00:e-sasha-teacher	npc	栗棲亞歷山德拉的初戀老師	アレクサンドラの初恋の先生	声楽部顧問/合唱部の顧問/アレクサンドラの想い人	21
+b00:e-sasha-club-mate	npc	亞歷山德拉的聲樂社同學	アレクサンドラの部活仲間	声楽部の同級生	1
+b06:e-alexandria	place	亞歷山卓	アレクサンドリア		3
+b06:e-angelica-bear-museum	place	安潔莉卡熊博物館	アンジェリカベア博物館		1
+b12:e-anthony-cat-exhibition	event	安東尼貓展	アンソニーキャット展		1
+b13:e-andre-maurois	npc	安德烈·莫洛亞	アンドレ・モーロア		1
+b08:e-ave-maria-cd	item	收錄〈聖母頌〉的CD	アヴェ・マリアのCD		1
+b13:e-aesir	term	阿薩神族	アース神族		1
+b09:e-mizuna-festival-arch	item	學園祭拱門	アーチ		4
+b03:e-arch-repair-student	npc	不想修拱門的學生	アーチ修理を嫌がる生徒	学園祭に消極的な生徒	1
+b10:e-ics-fiele	ability	伊克斯·菲雷	イクス・フィーレ	讀取魔法	1
+b05:e-isabeau-clan	organization	伊莎貝拉一族	イザボーの一族		1
+b05:e-isabeau-maids	organization	伊莎貝拉的侍女	イザボーの侍女	物言わぬ侍女たち/沉默的侍女們	25
+b09:e-isabeau-vase	item	伊莎貝拉夫人的壺	イザボー夫人の壺	イザボー夫人の中世の壺	2
+b03:e-isis-priest	npc	伊西斯的神官	イシスの神官		11
+b05:e-isis-cult	organization	伊西斯教團	イシス教団		6
+b06:e-isvik	place	伊斯維克	イスヴィーク	イスヴォル/伊斯沃爾	12
+b01a:e-isvik-warrior	npc	伊斯維克聚落的戰士	イスヴィークの集落の戦士	集落の戦士	7
+b13:e-idun	term	伊登	イズン		1
+b06:e-italy	place	義大利	イタリア		2
+b08:e-strawberry-risotto	item	草莓燉飯	イチゴリゾット		5
+b04:e-familiar-eve	familiar	胚胎夏娃的使魔	イブの使い魔		4
+b10:e-irregular	concept	異常者	イレギュラー	Irregular	8
+b05:e-dual-monarchy	organization	英法二元王國	イングランド・フランス二重王国		3
+b03:e-english-soldiers	npc	英格蘭兵	イングランド兵		1
+b05:e-english-army	organization	英格蘭軍	イングランド軍		3
+b08:e-intelligent-device	item	智能裝置	インテリジェントデバイス		1
+b09:e-infinite-mega-parfait	item	無限超級特製聖代	インフィニットメガスペシャルパフェ		1
+b09:e-inferno-love-mapo	item	地獄之愛麻婆豆腐	インフェルノ・ラブ・マーボードーフ		1
+b10:e-imperator	term	英白拉多	インペラートル	Imperator	1
+b08:e-miyuri-inline-skates	item	美由利的直排輪	インラインスケート		3
+b06:e-ivry	place	伊夫里	イヴリー		1
+b13:e-shakespeare	npc	莎士比亞	ウィリアム・シェイクスピア		1
+b09:e-wearable-device	item	穿戴式裝置	ウェアラブルデバイス		1
+b06:e-mount-vesuvius	place	維蘇威火山	ウェスウィウス山		2
+b12:e-eruption-of-vesuvius	event	維蘇威火山噴發	ウェスウィウス山の噴火	龐貝的災禍/ポンペイの災禍	8
+b05:e-vestal-virgins	organization	維斯塔的煌乙女	ウェスタの煌乙女	維斯塔貞女	7
+b03:e-vespasian	npc	維斯帕先	ウェスパシアヌス		4
+b08:e-wedding-photo	item	婚紗照	ウェディングフォト		1
+b12:e-wedding-photo-shoot	event	海邊婚紗照拍攝	ウェディングフォト撮影		3
+b13:e-venus	term	維納斯	ウェヌス		1
+b06:e-temple-of-venus	place	維納斯神殿	ウェヌス神殿		2
+b04:e-familiar-venus-temple	familiar	維納斯神殿的使魔	ウェヌス神殿の使い魔		2
+b08:e-mikage-web-news	item	御影的網路新聞	ウェブ新聞		2
+b01a:e-virgil	npc	維吉爾	ウェルギリウス		2
+b06:e-water-park	place	水上樂園	ウォーターパーク		6
+b02:e-walnuts-regulars	npc	Walnuts的常客	ウォールナッツの常連客	核桃店的常客	1
+b08:e-walnuts-cake	item	胡桃蛋糕	ウォールナッツケーキ		3
+b13:e-akari-school-rabbit	npc	燈學校的兔子	ウサギさん		1
+b08:e-ushi-majin	item	牛魔人	ウシ魔人		1
+b10:e-uwasa	concept	謠	ウワサ	うわさ/Uwasa	175
+b04:e-uwasa-kazumi	uwasa	謠和美	ウワサかずみ	偽和美	9
+b04:e-uwasa-herald	uwasa	謠的散播者	ウワサさん	うわさを広める存在/うわさを広めるもの/謠的播報員	12
+b10:e-queens-of-uwasa	concept	謠之女王	ウワサの女王		3
+b08:e-uwasa-book	item	謠之書	ウワサの本	柊音夢的書/うわさの本	9
+b06:e-ryugujo-aquarium	place	謠之水族館·龍宮城	ウワサアクアリウム・竜宮城	謠言水族館	6
+b01a:e-amy	npc	艾咪	エイミー	艾米	54
+b10:e-einherjar	term	英靈戰士	エインヘリャル	Einherjar	2
+b09:e-eternal-smell-kamihama	item	永恆神濱臭	エターナル・スメル・カミハマ	E.S.K	2
+b12:e-hana-x-day	event	帆奈的X日	エックスデー		2
+b01a:e-ebbe	npc	埃貝	エッベ	ブリンジャーの息子エッベ	22
+b03:e-etsuko	npc	悅子	エツコ	エッちゃん	23
+b03:e-edwin-of-mercia	npc	埃德溫	エドウィン	麥西亞伯	2
+b09:e-energy-tank	item	能量槽	エネルギータンク		1
+b10:e-episodio-incrocio	ability	交錯插曲	エピソーディオ・インクローチョ	Episodio Incrocio	1
+b06:e-emily-consultation	place	衣美里的煩惱諮詢所	エミリーのお悩み相談所	お悩み相談所/相談所/エミリーの部屋/エミリーの相談所/ビバ！相談所	41
+b02:e-maid-who-warned-eliza	npc	警告愛麗莎的侍女	エリザに警告した侍女	警告艾麗莎的侍女	1
+b01a:e-rei-rival	npc	玲的天才對手	エントリーナンバー5番の子	れいのライバルの天才少女	1
+b04:e-witch-embryo-eve	witch	胚胎夏娃	エンブリオ・イブ	イブ/夏娃/伊布/伊芙	140
+b01a:e-ovid	npc	奧維德	オウィディウス		2
+b04:e-witch-ougama	witch	奧加馬大人	オウガマ様	大釜大人	10
+b01a:e-octavian	npc	屋大維	オクタウィアヌス		6
+b02:e-oswald-von-wolkenstein	npc	奧斯瓦爾德·馮·沃爾肯施泰因	オスヴァルト・フォン・ヴォルケンシュタイン	ヴォル爺/沃爾爺/ヴォルケンシュタイン/沃爾肯施坦/オスヴァルト・フォンヴォルケンシュタイン/奧斯瓦爾德·馮·沃爾肯施坦	14
+b08:e-otranto-no-umibe-de	item	《在奧特朗托的海邊》	オトラントのうみべで		5
+b13:e-onibaba	npc	鬼婆	オニババ		3
+b13:e-pajama-party-ghost	npc	幽靈（睡衣派對夢世界）	オバケ		9
+b06:e-mizuna-haunted-house	place	水名女學園學園祭鬼屋	オバケ屋敷		2
+b06:e-oplontis	place	奧普隆蒂斯	オプロンティス		1
+b12:e-omurice-festival	event	蛋包飯祭	オムライス祭り		2
+b06:e-oradea	place	奧拉迪亞	オラデア		1
+b04:e-witch-stalking-olga	witch	纏上奧爾加的魔女	オルガをつけ狙う魔女		6
+b10:e-organheim	concept	奧爾加海姆	オルガンヘイム		1
+b06:e-orleans	place	奧爾良	オルレアン		12
+b12:e-siege-of-orleans	event	奧爾良包圍戰	オルレアン包囲戦		4
+b12:e-orleans-recapture-operation	event	奧爾良奪還作戰	オルレアン奪還作戦	奧爾良解放	4
+b06:e-church-near-orleans	place	奧爾良附近的教會	オルレアン近くの教会		1
+b05:e-online-cooking-circle	organization	線上料理社團	オンラインお料理サークル		1
+b06:e-komorebi-cafe	place	木漏日小屋	オーガニックスイーツカフェ木漏れ日の小屋	有機甜點咖啡廳	1
+b06:e-les-augustins	place	奧古斯丁堡	オーギュスタン砦		1
+b13:e-odin	term	奧丁	オーディン		1
+b09:e-befana-ornaments	item	聖誕裝飾球	オーナメント		4
+b13:e-ooparts-wa-kataru	item	歐帕茲如是說	オーパーツは語る		1
+b01a:e-caesarion	npc	凱撒里昂	カエサリオン	托勒密十五世	5
+b09:e-cacao-pod	item	可可莢	カカオポッド		3
+b02:e-cacao-mass-shopkeeper	npc	可可膏店店主	カカオマス屋の店主		4
+b13:e-kasasagi	npc	鵲	カササギ		15
+b03:e-cassandra	npc	卡珊德拉	カサンドラ		1
+b06:e-futatsugi-catacombs	place	二木地下墓地	カタコンベ	二木のカタコンベ/地下墓地	20
+b12:e-futagi-catacomb-halloween-party	event	二木地下墓穴萬聖節派對	カタコンベのハロウィンパーティー		3
+b02:e-magical-girl-of-caffa	npc	卡法的魔法少女	カッファの魔法少女	カッファの少女	4
+b02:e-catherine-tart-sister	npc	卡特琳娜	カトリーヌ	卡特琳	34
+b12:e-cafe-joint-event	event	咖啡店聯合活動	カフェの合同イベント		1
+b06:e-seiotome-cafe-lounge	place	聖乙女學園咖啡廳	カフェラウンジ		2
+b12:e-kamike	event	神濱同人誌即賣會	カミケ	Kamike/夏カミケ/神展	12
+b05:e-kamiha-magica	organization	Kamiha☆Magica	カミハ☆マギカ	神濱☆魔法	7
+b06:e-kamihama-city-game	place	遊戲世界的神濱市	カミハマシティ		1
+b09:e-kamihamash-pot-au-feu	item	神濱蘑菇燉菜	カミハマッシュポトフ		1
+b09:e-kamihamash-mushroom	item	神濱蘑菇	カミハマッシュ茸		1
+b10:e-kamugon	term	卡姆貢	カムゴン	Kamugon	10
+b09:e-kamugon-parfait	item	卡姆貢聖代	カムゴンパフェ		1
+b03:e-wedding-photographer-5193	npc	婚紗攝影師	カメラマン		3
+b04:e-witch-curry	witch	咖哩魔女	カレーの魔女		5
+b04:e-familiar-curry	familiar	咖哩魔女的使魔	カレーの魔女の使い魔		1
+b05:e-coco-ichibanya	organization	CoCo壹番屋	カレーハウスCoCo壱番屋		5
+b05:e-calm-help	organization	卡姆幫手	カームヘルプ	Calm Help	4
+b01a:e-julius-caesar	npc	凱撒	ガイウス・ユリウス・カエサル	カエサル/蓋烏斯·尤利烏斯·凱撒	6
+b04:e-witch-gas-leak	witch	瓦斯外洩事故的魔女	ガス漏れ事故の魔女		5
+b10:e-gacha	term	轉蛋	ガチャ		1
+b09:e-gum-tape	item	膠帶	ガムテープ		1
+b10:e-glass-slipper	concept	玻璃鞋	ガラスの靴		3
+b08:e-kiyomaro-legend	item	《書呆子小和尚·清麻呂傳說》	ガリ勉ボウズ・キヨマロ伝説		5
+b04:e-witch-gunhild	witch	岡希爾德化成的魔女	ガンヒルトの魔女		4
+b09:e-garter-high-socks	item	附吊帶的高筒襪	ガーター付きハイソックス		2
+b08:e-garnet-kimochi-stone	item	石榴石（心魔之石）	ガーネット	ガーネットさん	2
+b10:e-kikkake-seed	item	契機種子	キッカケのタネ		5
+b10:e-kimochi	concept	心魔	キモチ	心緒/Kimochi	186
+b10:e-kimochi-rules	concept	心魔規則	キモチのルール		6
+b08:e-kimochi-map	item	心魔地圖	キモチの地図		1
+b08:e-kimochi-stone	item	心魔之石	キモチの石	イブの欠片/伊布的碎片/心緒之石/心意之石/キモチのブレスレット/夏娃的碎片	110
+b10:e-kimochi-barrier	concept	心魔結界	キモチの結界		4
+b09:e-candy-punishment	item	懲罰糖果	キャンディ		4
+b03:e-campsite-owner	npc	露營場老闆	キャンプ場のオーナー	オーナー	1
+b01a:e-kyubey	npc	丘比	キュゥべえ	インキュベーター/孵化者/QB/ジャータカ様/闍陀伽大人	1242
+b10:e-coexistence-with-kyubey	concept	與丘比共存	キュゥべえとの共存		2
+b02:e-girl-solicited-by-kyubey	npc	被丘比勸誘的少女	キュゥべえに勧誘された少女		2
+b12:e-kyubey-hunt	event	狩獵丘比	キュゥべえ狩り		2
+b02:e-cube	npc	丘布	キューブ	天使様/天使樣/方塊	67
+b09:e-oleander	item	夾竹桃	キョウチクトウ		2
+b10:e-kirisaki-san	concept	切裂小姐	キリサキさん		13
+b06:e-chelation-land	place	螯合樂園	キレーションランド	Kirationland	14
+b04:e-uwasa-chelation-land	uwasa	螯合樂園之謠	キレーションランドのウワサ	Chelation Land之謠	25
+b04:e-uwasa-chelate-big-ferris	uwasa	螯合大摩天輪之謠	キレートビッグフェリスのウワサ	グル/古魯	5
+b04:e-uwasa-chelate-mascot	uwasa	螯合吉祥物之謠	キレートマスコットのウワサ	パカ/帕卡	7
+b06:e-giza	place	吉薩	ギザ		1
+b06:e-gallery-gray	place	格雷畫廊	ギャラリーグレイ		2
+b09:e-gal-megane-machinegun	item	辣妹與眼鏡與機關槍	ギャルと眼鏡とマシンガン		1
+b02:e-gin-chan	npc	阿銀	ギンちゃん		1
+b09:e-queen-trout	item	女王鱒	クイーントラウト		2
+b13:e-kuushinsai-sensei	npc	空心齋老師	クウシンサイ先生	クウシンサイ	3
+b03:e-kukuchihiko	npc	久久智彥	ククチヒコ		8
+b03:e-kukuchihiko-father	npc	久久智彥之父	ククチヒコの父	ククチヒコの父君	7
+b01a:e-kushu-neighbor-sister	npc	入名庫什的鄰家姊姊	クシュの隣のお姉さん	隣のお姉さん	5
+b09:e-whale-knife	item	鯨魚菜刀	クジラさんの包丁		2
+b08:e-kubinashi-usachan	item	《無頭兔兔》	クビナシうさちゃん		1
+b04:e-uwasa-kubinashi-gang	uwasa	無頭暴走族之謠	クビナシ珍走団のウワサ		2
+b13:e-cupid	term	丘比特	クピド		1
+b13:e-kumabachi	term	熊蜂	クマバチ		1
+b13:e-kanoko-class-mushroom-stall	event	鹿乃子班的香菇屋台	クラスで育てたキノコ料理を楽しめる屋台		2
+b02:e-christine-de-pizan	npc	克莉絲汀·德·皮桑	クリスティーヌ・ド・ピザン		3
+b10:e-christmas	term	聖誕節	クリスマス		2
+b09:e-christmas-kizuna	item	聖誕的羈絆	クリスマスのきずな		3
+b10:e-christmas-guardian-spirits	concept	聖誕守護靈	クリスマスの守護霊		2
+b13:e-christmas-spirit	npc	聖誕精靈	クリスマスの精		1
+b12:e-christmas-cosplay-contest	event	聖誕Cosplay大賽	クリスマスコスプレコンテスト		1
+b09:e-christmas-carol	item	聖誕頌歌	クリスマス・キャロル		1
+b05:e-anti-christmas-army	organization	聖誕節反對軍團	クリスマス反対軍団		1
+b08:e-christma-chuka	item	聖誕中華	クリスマ中華		3
+b02:e-kurumi-lycoris	npc	胡桃	クルミ		19
+b03:e-cleopatra-vii	npc	克麗奧佩脫拉七世	クレオパトラ7世フィロパトル	クレオパトラ/クレオパトラ7世/克麗奧佩脫拉	46
+b06:e-crescent-house	place	新月之家	クレセントハウス	シェルター/避難所	10
+b09:e-crane-game-candy	item	夾娃娃機糖果	クレーンゲームのキャンディ		1
+b08:e-clovis-sword	item	克洛維之劍	クロヴィスの剣		4
+b02:e-clovis-i	npc	克洛維一世	クロヴィス１世		4
+b03:e-clone-10	npc	複製10號	クローン10号	偽浅海サキ/偽淺海紗紀	26
+b03:e-clone-2	npc	複製2號	クローン2号	偽神那ニコ/偽神那妮可	24
+b03:e-clone-6	npc	複製6號	クローン6号	偽御崎海香	19
+b03:e-clone-7	npc	複製7號	クローン7号	偽牧カオル/偽牧薰	15
+b02:e-michiru-grandmother	npc	美琪的祖母	グランマ	和紗ミチルの祖母/米琪的祖母	9
+b03:e-grandma-sister	npc	和紗美琪祖母的妹妹	グランマの妹		2
+b08:e-grief-seed	item	悲嘆之種	グリーフシード	悪鬼の魂魄/惡鬼魂魄	188
+b03:e-grief-seed-raider-duo	npc	搶奪悲嘆之種的魔法少女二人組	グリーフシードを奪う魔法少女コンビ	先輩魔法少女の二人組	8
+b09:e-yukuni-group-message	item	湯國市魔法少女群組	グループメッセージ		2
+b10:e-gurokawa	term	獵奇可愛	グロかわ		1
+b10:e-gurokawa-teddy-curse	concept	獵奇可愛泰迪熊的詛咒	グロかわテディベアの呪い		3
+b02:e-kei	npc	惠	ケイ		65
+b02:e-kei-family	npc	惠的家人	ケイの家族		1
+b13:e-chemical-lady	npc	化學淑女	ケミカルレディ		1
+b06:e-chemistry-shooting	place	化學射擊攤	ケミストリー射的		2
+b02:e-chemistry-shooting-booth-owner	npc	化學射擊攤攤主	ケミストリー射的の店主	化學射擊攤的攤主大叔	1
+b02:e-cake-shop-boy	npc	蛋糕店的男孩	ケーキ屋の子	蛋糕店的孩子	4
+b08:e-getemono-sweets	item	獵奇甜點	ゲテモノスイーツ		2
+b09:e-ger	item	蒙古包	ゲル		1
+b10:e-gate	concept	門	ゲート	ヘンな鏡/怪鏡	10
+b06:e-rena-game-center	place	玲奈常去的遊戲中心	ゲームセンター	いつものゲーセン/いつものゲームセンター	3
+b06:e-game-center	place	遊戲中心	ゲームセンター	ゲーセン	2
+b08:e-coin-boy-book	item	《變成硬幣的少年》	コインになった少年		4
+b03:e-cocoichi-other-store-clerk	npc	CoCo壹番屋其他分店的店員	ココイチ別店舗の店員		1
+b03:e-cocoichi-clerk	npc	CoCo壹番屋店員姊姊	ココイチ店員のお姉さん		8
+b03:e-cocoichi-clerk-sister	npc	CoCo壹番屋店員的妹妹	ココイチ店員の妹	店員のお姉さんの妹	5
+b03:e-cocoichi-manager	npc	CoCo壹番屋新店店長	ココイチ店長		1
+b06:e-cocoichi-shinsei	place	CoCo壹新西區新店	ココイチ新西区新店		2
+b03:e-koden	npc	闊端	コデン		7
+b10:e-connect	ability	連結	コネクト	Connect	6
+b01a:e-komaborou	npc	柯馬波洛	コマボロウ		1
+b01a:e-cornelia	npc	科爾涅莉婭	コルネリア	柯爾涅莉亞	69
+b12:e-cornelia-marius-engagement	event	柯爾涅莉亞與馬留斯的婚約	コルネリアとマリウスの婚約		2
+b06:e-cornelia-villa	place	柯爾涅莉亞的宅邸	コルネリアの屋敷		1
+b13:e-corbeau-ally	npc	可魯波的同夥	コルボーの身内		2
+b09:e-cor-maleficus	item	魔女之心	コル・マレフィクス	魔女の心臓/Cor Maleficus	3
+b06:e-minagi-container-terminal	place	南凪貨櫃碼頭	コンテナターミナル	南凪のコンテナターミナル	5
+b09:e-kamihama-urban-legends-1998	item	便利商店MOOK神濱都市傳說合集1998	コンビニムック神浜都市伝説コレクション1998		3
+b06:e-compiegne	place	貢比涅	コンピエーニュ		1
+b12:e-battle-of-compiegne	event	貢比涅之戰	コンピエーニュの戦い		2
+b03:e-coach-father	npc	教練的父親	コーチの父		2
+b06:e-coffee-bean-shop	place	咖啡豆店	コーヒー豆の店		1
+b08:e-gonogonoichi-nikuman	item	五之五之一的究極肉包	ゴノゴノイチの究極肉まん		1
+b09:e-gorilla-lucky-bag	item	大猩猩福袋	ゴリラ福袋		1
+b03:e-gorojiro	npc	呼嚕次郎	ゴロジロー		9
+b13:e-goro-kitten	npc	五郎	ゴロー		4
+b06:e-gauche-burger	place	Gauche漢堡	ゴーシュバーガー		1
+b12:e-psychedelic-youth-anthem	event	迷幻青春讚歌	サイケデリック青春賛歌		3
+b10:e-nanaka-side-business	concept	副業	サイドビジネス		1
+b08:e-sagaribana	item	玉蕊	サガリバナ		2
+b09:e-sagarin	item	吉祥物さがりん	サガリバナのさがりん		2
+b06:e-sazanka	place	山茶花町	サザンカ		1
+b03:e-sachio	npc	幸夫	サチオ		11
+b03:e-soccer-ball-boy	npc	借足球的少年	サッカーボールの少年		1
+b12:e-tsuruno-surprise-tour	event	鶴乃的驚喜之旅計畫	サプライズツアー計画		3
+b13:e-summer-queen	term	夏日女王	サマークイーン		1
+b12:e-summer-pop-festival	event	夏日流行祭	サマーポップフェスティバル	Summer Pop Festival/ポップフェス	8
+b09:e-summer-pop-pamphlet	item	夏日流行祭手冊	サマーポップフェスティバルのパンフレット		1
+b03:e-summer-pop-fes-students	npc	Summer Pop Festival的參加學生們	サマーポップフェスティバルの参加学生	ポップフェスの参加学生たち	4
+b13:e-summer-kun	npc	夏日君	サマー君		3
+b08:e-sarasupa	item	沙拉義大利麵	サラスパ		1
+b10:e-santa-claus-agency	organization	聖誕老人機關	サンタクロース機関		1
+b03:e-xaintrailles	npc	桑特拉伊	サントライユ		3
+b08:e-ryoko-mother-sun-visor	item	涼子母親的遮陽帽	サンバイザー		1
+b12:e-bal-des-ardents	event	聖馬塞爾舞會	サンマルシュの舞踏会	火人舞會	1
+b08:e-circulator	item	循環扇	サーキュレーター		1
+b09:e-circle-check-list	item	社團確認表	サークルチェック表		2
+b01a:e-sasha-relative-uncle	npc	栗棲亞歷山德拉的親戚叔叔	サーシャの親戚のおじさん		2
+b09:e-zakkuzaku-sable	item	酥脆脆餅乾	ザックザクサブレ		1
+b02:e-zafira	npc	薩菲拉	ザフィーラ		1
+b09:e-zarizari-kun	item	沙沙君冰棒	ザリザリくんアイス		1
+b08:e-shii-diary	item	椎的日記	シィの日記		3
+b02:e-shii-mother	npc	椎的母親	シィの母		9
+b02:e-signum	npc	席格諾姆	シグナム		2
+b10:e-system-barrier	concept	系統結界	システムの結界		1
+b06:e-chinon-castle	place	希農城	シノン城		4
+b03:e-shimako	npc	島子	シマコ		7
+b02:e-shamal	npc	夏瑪爾	シャマル		1
+b05:e-dauphin-faction	organization	查理王太子派	シャルル王太子派	王太子派	3
+b02:e-charles-vi	npc	查理六世	シャルル６世	シャルル6世	10
+b02:e-charles-vii	npc	查理七世	シャルル７世	シャルル王太子/查理王太子/王太子查理/夏爾王太子/シャルル理事長代行/查理理事長代行	71
+b12:e-coronation-of-charles-vii	event	查理七世加冕禮	シャルル７世の戴冠式		1
+b08:e-charlotte-cake	item	夏洛特蛋糕	シャルロット		1
+b10:e-shambhala	concept	香巴拉	シャンバラ		4
+b06:e-sugar-plum	place	糖梅	シュガープラム		9
+b08:e-kanoko-mushroom-scrunchie	item	鹿乃子設計的香菇髮圈	シュシュ		2
+b09:e-schwertkreuz	item	十字劍杖	シュベルトクロイツ	Schwertkreuz	1
+b02:e-shou-san	npc	翔先生	ショウさん		5
+b11:e-witch-shopping-center	witch	購物中心的魔女	ショッピングセンターの魔女		2
+b06:e-shopping-mall	place	購物中心	ショッピングモール	ショッピングセンター	7
+b06:e-kamihama-mall-hatsuuri	place	神濱購物中心（初賣）	ショッピングモール		1
+b09:e-mall-croquette	item	購物中心的可樂餅	ショッピングモールのコロッケ		1
+b12:e-mitakihara-robbery	event	見瀧原購物中心搶案	ショッピングモールの強盗事件	強盗事件/強盜事件/購物中心搶案	3
+b04:e-witch-scene0-shopping-mall	witch	購物中心附近的魔女	ショッピングモールの魔女		1
+b06:e-promised-blood-shortcut	place	Promised Blood的捷徑	ショートカット		3
+b09:e-polar-bear-plush	item	白熊布偶	シロクマのぬいぐるみ		1
+b02:e-shin	npc	小信	シン		8
+b03:e-shin-kun	npc	小信	シンくん		2
+b02:e-shin-mother	npc	小信的母親	シンの母		8
+b08:e-shield-machine	item	盾構機	シールドマシン		1
+b03:e-sigismund	npc	西吉斯蒙德	ジギスムント	神聖羅馬皇帝	8
+b11:e-witch-jagigi	witch	菲莉希亞篇的魔女	ジャギギと鳴く魔女		1
+b10:e-jack-o-lantern	term	傑克南瓜燈	ジャック・オー・ランタン	ジャック・オ・ランタン	6
+b02:e-jeannette-granddaughter	npc	盲眼老婆婆的孫女	ジャネット		1
+b02:e-jean-squire	npc	準騎士讓	ジャン	讓	1
+b06:e-junk-city-observatory	place	垃圾城天文台	ジャンクシティ天文台		2
+b08:e-jungle-jaguar-plush	item	叢林霸者美洲豹	ジャングルの覇者ジャガー		1
+b01a:e-jeanne-flamel	npc	珍妮·弗拉梅爾	ジャンヌ・フラメル	トルテ/托爾特	29
+b13:e-jubey	npc	久兵衛	ジュゥべえ	従属するインキュベーター	15
+b10:e-johari-window	term	周哈里窗	ジョハリの窓		2
+b03:e-john	npc	約翰	ジョン		10
+b02:e-john-talbot	npc	約翰·塔爾博特	ジョン・タルボット	タルボット/塔爾博特/約翰·塔爾伯特	8
+b02:e-john-hawkwood	npc	約翰·霍克伍德	ジョン・ホークウッド	白き傭兵/偉大なる白き傭兵/白色傭兵/偉大的白色傭兵	5
+b13:e-john-taro	npc	約翰太郎	ジョン太郎		2
+b02:e-gilles-de-rais	npc	吉爾·德·雷	ジル・ド・レ	レ学年主任/吉爾·德·萊/吉爾·德·萊斯	56
+b13:e-suikawari	term	打西瓜	スイカ割り		1
+b05:e-minagi-scout-company	organization	南凪的星探公司	スカウト会社		1
+b08:e-sukajan	item	限量復刻橫須賀外套	スカジャン		1
+b05:e-scottish-army	organization	蘇格蘭軍	スコットランド軍		2
+b13:e-suzunone	npc	鈴之音	スズノネ	記憶キリサキさん	19
+b09:e-suzuran-colored-pencils	item	鈴蘭色鉛筆組	スズランの色鉛筆セット	スズランの12色色鉛筆セット/12色の色鉛筆セット	4
+b00:e-yachiyo-stylist	npc	八千代拍攝的造型師	スタイリスト		1
+b06:e-stabiae	place	斯塔比伊	スタビアエ		1
+b10:e-sup	term	立槳衝浪	スタンドアップパドルボード	SUP	3
+b12:e-battle-of-stamford-bridge	event	斯坦福橋之戰	スタンフォード・ブリッジの戦い		3
+b10:e-stafnbui	term	船首勇者	スタヴンブーイ		1
+b08:e-step-up-saki-chan	item	《進階吧！咲醬》	ステップアップサキちゃん		4
+b08:e-strike-bar	item	Strike Bar	ストライクバー		1
+b03:e-rabi-stalker	npc	跟蹤冰室拉比的男子	ストーカー	跟蹤狂	7
+b08:e-snowdrop	item	雪花蓮	スノードロップ		5
+b03:e-snow-globe-couple	npc	雪花球中的戀人	スノードームの恋人たち		2
+b06:e-spa-adventure-waikiki	place	SPA冒險威基基	スパアドベンチャーワイキキ		4
+b05:e-space-debris-lab	organization	太空垃圾監視研究所	スペースデブリ監視の研究所		1
+b02:e-slice-akiyama	npc	斯萊斯秋山	スライス秋山		2
+b02:e-pickpocket	npc	扒手	スリの男		1
+b09:e-sling-rifle	item	彈弓步槍	スリングライフル		1
+b10:e-thrall	term	斯雷爾	スレール		4
+b03:e-sue	npc	末	スヱ		7
+b01b:e-expo-supermarket-staff	npc	超市物產展負責人	スーパーの物産展担当者		1
+b08:e-super-alissa	item	《超級亞莉莎》	スーパーアリッサー		1
+b08:e-super-tonakai-san	item	超級馴鹿先生2號	スーパートナカイさん２号	スーパートナカイさん	7
+b09:e-limited-ice-cream	item	超市限定冰淇淋	スーパー限定のアイス	限定アイス	1
+b13:e-little-vacation-security	concept	小小假期的保全系統	セキュリティシステム		4
+b01a:e-livia-sensei	npc	莉薇婭的老師	センセ	リヴィアのセンセ	7
+b08:e-saint-science-14	item	聖科學14號（暫定）	セントサイエンス14号（仮）		2
+b06:e-central-tower-game	place	中央塔（遊戲世界）	セントラルタワー		4
+b08:e-soul-gem	item	靈魂寶石	ソウルジェム		221
+b04:e-witch-no-soulgem-reaction	witch	靈魂寶石沒有反應的魔女	ソウルジェムに反応しない魔女		2
+b12:e-soul-gem-affair	event	靈魂寶石事件	ソウルジェムの件		1
+b10:e-solo-wedding	term	單人婚紗攝影	ソロウェディング		1
+b09:e-zombie-game	item	殭屍遊戲	ゾンビゲーム		2
+b08:e-time-capsule	item	時光膠囊	タイムカプセル	時間膠囊	11
+b13:e-supermarket-time-sale	event	超市限時特賣	タイムセール		1
+b10:e-time-paradox	concept	時間悖論	タイムパラドクス	時の歪み/歴史改変	40
+b04:e-witch-roman-time-paradox	witch	引發時間悖論的魔女（羅馬篇）	タイムパラドクスの原因となった魔女		7
+b02:e-takamine	npc	高峰	タカミネ		6
+b02:e-takamine-wife	npc	高峰的遺孀	タカミネの妻		8
+b02:e-takamine-daughter	npc	高峰的女兒	タカミネの娘		2
+b13:e-takitarou	term	瀧太郎	タキタロウ		1
+b02:e-taxi-driver	npc	計程車司機	タクシーの運転手	タクシー運転手	4
+b01a:e-take	npc	阿竹	タケ	阿武	30
+b09:e-takenoko	item	竹筍	タケノコ		1
+b01a:e-tatsu	npc	阿達	タツ	タツ兄/達哥/阿龍	25
+b05:e-tart-fan-club	organization	塔魯特粉絲俱樂部	タルトのファンクラブ		1
+b02:e-tart-uncle	npc	塔魯特的叔父	タルトの叔父		1
+b02:e-tart-mother	npc	塔魯特的母親	タルトの母		1
+b08:e-meru-tarot	item	梅露的塔羅牌	タロット		1
+b03:e-tanker-driver	npc	油罐車司機	タンクローリーの運転手		1
+b06:e-mirrors-terminal	place	鏡界終點站	ターミナル	終點站/ミラーズのターミナル	8
+b04:e-witch-mirrors-terminal	witch	鏡界總站的魔女	ターミナルの魔女		2
+b13:e-dancing-daddy	npc	舞動老爹	ダンシングダディー		1
+b12:e-coffee-tasting-championship	event	品咖啡冠軍賽	チキチキ！ききコーヒーチャンピオンシップ！		2
+b06:e-tibet	place	西藏	チベット		3
+b11:e-witch-tibet	witch	西藏的魔女	チベットの魔女	增幅憎恨的魔女	8
+b13:e-chunta	npc	啾太	チュン太		13
+b08:e-choco-no-mori-kurumi	item	巧克力森林的胡桃	チョコの森のくるみ		1
+b09:e-choco-jiao-rou-si	item	巧克力青椒肉絲	チョコジャオロース		1
+b09:e-chocolate-assortment	item	巧克力綜合禮盒	チョコレート詰合せ		1
+b04:e-witch-chocolate-loving	witch	愛巧克力的魔女	チョコ好きの魔女	小さな魔女	17
+b05:e-team-nanoha	organization	奈葉隊	チームなのは		2
+b05:e-masara-team	organization	真良隊	チームまさら	チームまさら	1
+b05:e-mikazukiso-team	organization	三日月莊小隊	チームみかづき荘	チームみかづき荘/三日月莊隊/水月莊隊	12
+b10:e-tsutsuji	term	杜鵑花	ツツジ		2
+b10:e-ui-swallows	ability	燕子	ツバメさん		2
+b06:e-inside-tree-space	place	樹中空間	ツリー内空間		6
+b08:e-tsun-maroyaka-pudding	item	濃郁滑順焗布丁	ツンとまろやか焼プリン		3
+b03:e-titus	npc	提圖斯	ティトゥス		16
+b03:e-titus-messenger	npc	提圖斯的使者	ティトゥスの使者	軍の者	2
+b10:e-tiro-finale	ability	終曲射擊	ティロ・フィナーレ	Tiro Finale	9
+b03:e-theophrastus	npc	泰奧弗拉斯托斯	テオフラストス		1
+b12:e-teddy-bear-exhibition	event	泰迪熊展	テディベア展		1
+b13:e-tyr	term	提爾	テュール		1
+b08:e-terapichi	item	Terapichi	テラピチ		8
+b10:e-territory	concept	地盤	テリトリー	ナワバリ/縄張り	20
+b03:e-east-territory-girls	npc	引發地盤問題的東側魔法少女	テリトリー問題を起こした東の魔法少女		3
+b13:e-ternavi-language	term	Ternavi語	テルナヴィ語		1
+b10:e-telepathy	ability	心電感應	テレパシー	念話/心靈感應	20
+b10:e-der-drache-lindwurm	ability	龍·林德蟲	デア・ドラッヘ・リントヴルム	Der Drache Lindwurm	2
+b08:e-diabolo	item	扯鈴	ディアボロ	Diabolo	4
+b12:e-decagon-stamp-rally	event	德卡貢集章活動	デカゴンスタンプラリー		2
+b13:e-decagon-ball	item	德卡貢球	デカゴンボール	十角龍珠	26
+b01a:e-dekyi	npc	德吉	デキー	德琪	11
+b05:e-digital-wings-of-magius	organization	數位瑪吉斯之翼	デジタルマギウスの翼	數位瑪吉烏斯之翼	1
+b10:e-destrudo	term	死亡驅力	デストルドー	Destrudo	1
+b12:e-despair-drawing	event	絕望素描	デスペアドローイング		5
+b06:e-denki-town	place	電器街	デンキ街		4
+b09:e-thukpa	item	藏式湯麵	トゥクパ		1
+b06:e-toulouse	place	土魯斯	トゥールーズ		1
+b06:e-les-tourelles	place	杜雷爾堡	トゥーレル砦		6
+b04:e-witch-tourelles	witch	杜雷爾堡的魔女	トゥーレル砦の魔女		1
+b03:e-tostig	npc	托斯蒂·戈德溫森	トスティ・ゴドウィンソン		6
+b10:e-tocco-del-male	ability	邪惡之觸	トッコ・デル・マーレ	Tocco del Male	2
+b13:e-reindeer-role	npc	馴鹿（劇中角色）	トナカイ		1
+b05:e-reindeer-santa-delivery	organization	麋鹿聖誕老人宅配	トナカイサンタの宅配便		11
+b03:e-toyo-grandfather	npc	台與的爺爺	トヨのじじ様	じじ様	5
+b03:e-toyo-grandmother	npc	台與的奶奶	トヨのばば様	ばば様	3
+b04:e-witch-truck	witch	操控卡車司機的魔女	トラックの運転手を操った魔女		3
+b09:e-trouble-seeds	item	麻煩種子	トラブルのタネ		21
+b04:e-witch-trouble-seed	witch	麻煩種子引出的魔女	トラブルのタネから現れた魔女		3
+b06:e-transylvania	place	特蘭西瓦尼亞	トランシルヴァニア		1
+b09:e-truffle	item	松露	トリュフ		4
+b13:e-truffle-fairy	npc	松露妖精	トリュフの妖精		4
+b12:e-treaty-of-troyes	event	特魯瓦條約	トロワ条約		2
+b08:e-torrone	item	杜隆	トローネ	Torrone	2
+b13:e-thor	term	托爾	トール		1
+b10:e-duat	term	杜阿特	ドゥアト		1
+b09:e-dokidoki-tsuyotsuyo-gakuen	item	心跳強強學園	ドキドキつよつよ学園		1
+b08:e-dogudora	item	ドグドラ跳舞機	ドグドラ		1
+b13:e-dogra-magra	item	腦髓地獄	ドグラ・マグラ		1
+b09:e-dog-drug-reinforcement	item	狗·藥物強化.	ドッグ・ドラッグリインフォースメント.		3
+b10:e-doppel	concept	魔女化身	ドッペル	Doppel	170
+b10:e-doppelganger	term	二重身	ドッペルゲンガー	影の病	1
+b10:e-system-doppel-anime	concept	魔女化身系統	ドッペルシステム	Doppel系統	4
+b10:e-two-platoon-attack	ability	魔女化身雙人合擊	ドッペルツープラトン		1
+b09:e-doppel-release-drug	item	魔女化身解放藥	ドッペル解放薬		2
+b05:e-dragon-order	organization	神聖羅馬帝國龍騎士團	ドラゴン騎士団	神聖ローマ帝国ドラゴン騎士団/龍騎士團	10
+b02:e-dragon-order-soldiers	npc	龍騎士團的士兵	ドラゴン騎士団の兵士	龍騎士團的護衛士兵	3
+b01a:e-dolma	npc	卓瑪	ドルマ	多瑪/多爾瑪	74
+b09:e-dolma-inscriptions	item	多瑪的碑文	ドルマの碑文		1
+b03:e-doroadai	npc	多羅阿岱	ドロアダイ		20
+b09:e-kurumi-drone	item	胡桃的無人機	ドローン		2
+b06:e-domremy	place	棟雷米村	ドンレミ村		11
+b10:e-nightmare	concept	夢魘	ナイトメア	Nightmare	3
+b05:e-pichi-onna	organization	現代年輕活潑少女隊	ナウでヤングなピチピチの女の子	ピチ女	1
+b13:e-nagihamakusa	term	凪濱草	ナギハマクサ		1
+b02:e-riddle-lady	npc	出謎語的婦人	ナゾナゾのご婦人		1
+b08:e-nadeshiko-konomi	item	撫子花	ナデシコ		1
+b13:e-nanashi	term	無名氏	ナナシ		2
+b13:e-nanashi-file	item	無名氏檔案	ナナシファイル		2
+b13:e-nanitozo-sama	term	何卒大人	ナニトゾさま		1
+b08:e-navi-terminal	item	導航終端	ナビ端末		2
+b01b:e-ikumi-delinquents	npc	搭訕郁美的不良二人組	ナンパしてきた不良二人組		7
+b02:e-flirt-man	npc	搭訕男	ナンパ男		1
+b03:e-nigidius	npc	尼吉迪烏斯	ニギディウス		3
+b08:e-nicoteen	item	Nicoteen	ニコティーン		1
+b01a:e-nicolas-flamel	npc	尼可拉·弗拉梅爾	ニコラ・フラメル	尼古拉·弗拉梅爾	34
+b05:e-needle-roller	organization	針滾輪	ニードルローラー		5
+b06:e-nuceria	place	努凱里亞	ヌケリア		1
+b13:e-nukko	npc	努可	ヌッコ		1
+b06:e-neapolis	place	尼亞波利斯	ネアポリス	那不勒斯	3
+b13:e-neo-shishimaine	npc	新獅舞者	ネオシシマイン		1
+b05:e-neo-magius	organization	新瑪吉斯	ネオマギウス	新瑪吉烏斯/新瑪基烏斯/Neo Magius	187
+b04:e-witch-neo-magius-scattered	witch	新瑪吉斯散布的魔女	ネオマギウスがばらまいた魔女		1
+b10:e-neo-magius-password	concept	新瑪吉斯的暗號	ネオマギウスの合言葉		1
+b13:e-island-cat	npc	無人島的小貓	ネコ		6
+b13:e-nene-usa-chan	npc	寧寧兔	ネネうさちゃん		4
+b10:e-name-drawing	term	分鏡草圖	ネーム絵		1
+b12:e-novel-convention-france	event	法國小說大會	ノベルコンベンション		1
+b03:e-duke-of-normandy	npc	諾曼第公爵	ノルマンディー公	諾曼第公	1
+b13:e-noir-guardian	npc	黑暗守護者	ノワール・ガーディアン		1
+b12:e-hiking-quiz-rally	event	健行猜謎拉力賽	ハイキングクイズラリー		5
+b04:e-witch-hiking-course	witch	健行路線上的魔女	ハイキングコースに現れた魔女		3
+b05:e-hyper-at-home	organization	超級居家感	ハイパーアットホーム		2
+b09:e-honey-galette	item	蜂蜜法式薄餅	ハチミツのガレット		1
+b13:e-hatch-octopus	npc	哈奇	ハッチ		4
+b04:e-uwasa-happy-stamp	uwasa	快樂印章之謠	ハッピースタンプのウワサ		10
+b10:e-hatsu-dream	concept	初的夢	ハツの夢		3
+b09:e-honey-cafe-au-lait	item	蜂蜜咖啡歐蕾	ハニーカフェオレ		1
+b10:e-halloween	term	萬聖節	ハロウィン		6
+b12:e-futagi-halloween-volunteer	event	二木市萬聖節地域貢獻活動	ハロウィンの地域貢献活動		2
+b06:e-halloween-castle	place	萬聖節之城	ハロウィンの城		4
+b12:e-harotesu	event	萬聖節變裝比賽	ハロウィンコンテスト	ハロテス	2
+b12:e-halloween-party-play	event	萬聖節派對話劇	ハロウィンパーティーの演劇	吸血鬼與修女	6
+b11:e-witch-halloween-festa-prep	witch	萬聖節祭準備期間的魔女	ハロウィンフェスタ準備中の魔女		1
+b12:e-halloween-feel-contest	event	萬聖節感大賽	ハロウィン感コンテスト		2
+b03:e-harold-ii	npc	哈羅德二世	ハロルド2世	ハロルド・ゴドウィンソン/哈羅德·戈德溫森	7
+b13:e-heart-voice-float	concept	傳遞心聲的漂浮愛心	ハート型の浮遊物		2
+b08:e-herbarium	item	浮游花	ハーバリウム		3
+b03:e-harald-iii	npc	哈拉爾三世	ハーラル3世	苛烈王	16
+b03:e-harald-aide	npc	哈拉爾的側近	ハーラルの側近		1
+b03:e-harald-warriors	npc	哈拉爾軍的戰士	ハーラル軍の戦士		1
+b12:e-bypass-road-plan	event	繞道道路計畫	バイパス道路計画		2
+b08:e-bucket-parfait	item	水桶聖代	バケツパフェ		1
+b12:e-yukuni-bus-crash	event	湯國市巴士墜落事件	バスの転落事件	巴士起火事故	10
+b10:e-butterfly-effect	concept	蝴蝶效應	バタフライ・エフェクト		3
+b02:e-bastard-of-orleans	npc	奧爾良私生子	バタール	巴塔爾/オルレアンの私生児	6
+b08:e-butter-tea	item	酥油茶	バター茶		4
+b13:e-batsu-graffiti	term	叉號塗鴉	バツの落書き		4
+b01a:e-livia-broker-crone	npc	人口仲介的老太婆	ババア	仲介の老女	2
+b08:e-baribari-kun	item	巴里巴里君	バリバリ君		1
+b08:e-bardiche	item	Bardiche	バルディッシュ	閃光戰斧	5
+b02:e-barbara-of-cilli	npc	芭芭拉·采莉斯卡	バルバラ・ツェリスカ	皇帝妃バルバラ/芭芭拉·采莉絲卡	20
+b12:e-valentine-memory-incident	event	情人節那件事	バレンタインの一件		1
+b12:e-valentine-giri-operation	event	情人節義理作戰	バレンタインの義理作戦		2
+b04:e-witch-valentine-self-destruct	witch	雛乃打倒的自爆魔女	バレンタインの魔女		1
+b12:e-valentines-day	event	情人節	バレンタインデー		6
+b13:e-valentine-monster-rumor	term	情人節怪物的傳聞	バレンタインモンスターの噂		3
+b13:e-valentine-monster-buster-rumor	term	情人節怪物剋星的傳聞	バレンタインモンスターバスターの噂		2
+b12:e-ikumi-valentine-party	event	郁美的情人節巧克力交換會	バレンタイン会		1
+b12:e-valentine-wrapping-workshop	event	情人節特別包裝講習會	バレンタイン特別ラッピング講習会		1
+b12:e-valentine-cake-workshop	event	情人節前巧克力蛋糕講習	バレンタイン直前講習		1
+b10:e-pax-romana	term	羅馬和平	パクス・ロマーナ	Pax Romana	2
+b13:e-pacific-hayashi	item	環太平洋·林	パシフィック・林		2
+b12:e-nemu-pajama-party	event	音夢家睡衣派對	パジャマパーティー		4
+b06:e-pillow-dream-world	place	睡衣派對的世界	パジャマパーティーの世界	枕中世界	12
+b04:e-uwasa-puzzle-tile-lock	uwasa	拼圖磁磚鎖之謠	パズルタイルロックのウワサ		1
+b10:e-patchwork	concept	拼布現象	パッチワーク	パッチワーク現象	8
+b06:e-patay	place	帕提	パテー		1
+b12:e-battle-of-patay	event	帕提之戰	パテーの戦い		4
+b08:e-papa-search-party-badge	item	爸爸搜索隊徽章	パパ捜索隊のバッジ	徽章	2
+b13:e-paracelsus-cat	npc	帕拉塞爾蘇斯	パラケルスス	スーちゃん/小蘇	5
+b06:e-paris	place	巴黎	パリ		5
+b03:e-paris-actor	npc	帕里斯	パリス		3
+b06:e-power-spot-waterfall	place	能量景點瀑布	パワースポットの滝		2
+b07:e-mitakihara-pancake	place	見瀧原的鬆餅店	パンケーキのお店		1
+b01a:e-hiko-mother	npc	彥君的母親	ヒコの母		1
+b01a:e-hiko	npc	彥君	ヒコ君	ヒコ/阿彥/比古/日子/ヒコ様/彼ピ	107
+b05:e-historia-team	organization	歷史隊	ヒストリアチーム		2
+b01a:e-himiko	npc	卑彌呼	ヒミコ	卑弥呼/かか様	74
+b09:e-himiko-flint	item	卑彌呼留下的打火石	ヒミコが遺した石		1
+b12:e-himiko-kukuchihiko-elopement	event	卑彌呼與久久智彥的私奔	ヒミコとククチヒコの逃避行		1
+b13:e-himiko-lullaby	item	卑彌呼的搖籃曲	ヒミコの子守歌		1
+b01a:e-himiko-brother	npc	卑彌呼的弟弟	ヒミコの弟		19
+b08:e-hero-strategy-book	item	成為英雄的作戰書	ヒーローになるための作戦書		3
+b09:e-bien-mushroom	item	哇哇菇	ビエーン茸		1
+b11:e-witch-5111-opening	witch	開頭大樓附近的魔女	ビル付近の魔女		1
+b12:e-beach-summer-cooking-contest	event	海灘心跳！夏季創作料理大賽	ビーチでドキドキ！夏の創作料理大会		3
+b03:e-beach-kickball-coach	npc	沙灘踢球隊教練	ビーチキックベースのコーチ	元女子野球日本代表	12
+b12:e-beach-kickball-tournament	event	沙灘踢球大會	ビーチキックベース大会		2
+b10:e-beachcombing	term	海灘拾荒	ビーチコーミング		2
+b12:e-beach-flags	event	海灘搶旗	ビーチ・フラッグス		2
+b12:e-beach-play-campaign	event	海灘遊戲器材出借活動	ビーチ遊びキャンペーン		1
+b02:e-pierre-de-giac	npc	皮埃爾·德·吉亞克	ピエール・ド・ジアック		3
+b10:e-pixel-and-bit	concept	像素與位元	ピクセルとビット	ピクセル/ビット	1
+b06:e-pizza-kamihama	place	神濱披薩	ピザ神浜		1
+b05:e-puella-care	organization	Puella Care	ピュエラケア	旅行調整屋/普艾拉照護	74
+b05:e-puella-magi-holy-quintet	organization	魔法少女神聖五重奏	ピュエラ・マギ・ホーリー・クインテット		2
+b02:e-pink-kyubey	npc	粉紅丘比	ピンクのキュゥべえ		22
+b08:e-pink-medal-chocolate	item	粉紅勳章巧克力	ピンクのメダルチョコ		2
+b05:e-pink-tapir	organization	粉紅貘	ピンク・タピール		3
+b06:e-hazuki-family-restaurant	place	葉月一行聚會的家庭餐廳	ファミリーレストラン		1
+b06:e-fierbois	place	菲耶爾布瓦	フィエルボア		3
+b10:e-fiore-finale	ability	花之終曲	フィオレ・フィナーレ	Fiore Finale	2
+b10:e-fylgja	term	菲爾吉亞	フィルギャ		3
+b10:e-film	concept	底片	フィルム	film	6
+b13:e-familiar-fate-copy	familiar	菲特的複製體	フェイトのコピー		1
+b02:e-fate-sister	npc	菲特的姊姊	フェイトの姉		2
+b02:e-fate-mother	npc	菲特的母親	フェイトの母		1
+b13:e-fes-no-majo	term	祭典魔女（綽號）	フェスの魔女		3
+b04:e-witch-fest-accident	witch	聯歡會事故的魔女	フェストの事故を起こした魔女		7
+b04:e-witch-killed-felicia-parents	witch	殺死菲莉希亞父母的魔女	フェリシアの両親を殺した魔女		3
+b08:e-felicia-cow-plush	item	菲莉希亞的牛布偶	フェリシアの牛のぬいぐるみ		2
+b10:e-fortress-the-wizard	term	堡壘巫師	フォートレス・ザ・ウィザード	Fortress the Wizard	4
+b10:e-formula-system	ability	Formula系統	フォーミュラシステム		2
+b03:e-fuki	npc	風希	フキ		1
+b08:e-fukuro-momonga	item	《蜜袋鼯的憂鬱》	フクロモモンガの憂鬱		1
+b06:e-blossom	place	花店Blossom	フラワーショップ・ブロッサム	ブロッサム/花屋	16
+b06:e-france	place	法國	フランス		1
+b10:e-prophecy-of-france	concept	法國救國預言	フランス救国の予言	フランスの予言/フランスはひとりの女によって滅び、ひとりの少女によって救われる	11
+b05:e-french-army	organization	法國軍	フランス軍	法軍	19
+b12:e-battle-of-fulford	event	福爾福德之戰	フルフォードの戦い		1
+b13:e-freyja	term	芙蕾雅	フレイヤ		1
+b02:e-fleche	npc	弗雷修	フレシュ	矢	14
+b08:e-homura-flowchart	item	焰的作戰流程圖	フローチャート		5
+b04:e-doppel-mami	doppel	芙蘿倫絲	フローレンス	巴麻美的魔女化身/フロちゃん	8
+b13:e-hooded-heads	npc	兜帽頭們	フード頭たち		1
+b09:e-black-card	item	黑卡	ブラックカード		4
+b02:e-john-the-fearless	npc	勃艮第公讓	ブルゴーニュ公ジャン	無畏者約翰	5
+b02:e-philip-the-bold	npc	勃艮第公腓力	ブルゴーニュ公フィリップ		1
+b05:e-burgundy	organization	勃艮第派	ブルゴーニュ派		3
+b06:e-burgundy-gate	place	勃艮第門	ブルゴーニュ門		1
+b13:e-blue-viscount	npc	藍色子爵	ブルーヴァイカウント		2
+b08:e-blend-no-18	item	18號綜合茶	ブレンドの18番		2
+b03:e-blossom-owner	npc	花店Blossom的店主	ブロッサムの店主	ブロッサムの店主のおばさん	4
+b02:e-blossom-manager	npc	Blossom店長	ブロッサムの店長	おばさん/Blossom 店長	8
+b04:e-witch-blossom-manager	witch	操縱Blossom店長的魔女	ブロッサムの店長に口づけした魔女		2
+b10:e-bootstrap-paradox	concept	靴帶悖論	ブートストラップ・パラドクス		1
+b06:e-bourges	place	布爾日	ブールジュ		2
+b09:e-boule-de-neige	item	雪球餅乾	ブール・ド・ネージュ	ブルードネージュ	1
+b05:e-ptolemaic	organization	托勒密王朝	プトレマイオス朝		4
+b03:e-publius-cornelius-annius	npc	普布利烏斯·柯爾涅利烏斯·安尼烏斯	プブリウス・コルネリウス・アンニウス	プブリウス/コルネリアの父/柯爾涅莉亞之父	19
+b10:e-prize-box	concept	獎品盒	プライズボックス		1
+b12:e-praguerie	event	普拉格里之亂	プラグリーの乱		3
+b13:e-pretty-berry	item	Pretty Berry	プリティベリー		1
+b01a:e-pliny-elder	npc	老普林尼	プリニウス	ガイウス・プリニウス・セクンドゥス/普林尼/大普林尼	22
+b03:e-pliny-secretary	npc	普林尼的書記	プリニウスの書記		2
+b03:e-pliny-fleet-officer	npc	普林尼艦隊的副官	プリニウス艦隊の副官		4
+b05:e-pleiades-saints	organization	普雷阿迪斯聖團	プレイアデス聖団	聖団/昴宿星聖團	14
+b09:e-mifuyu-profile-book	item	美冬的個人資料冊	プロフ帳		2
+b05:e-promised-blood	organization	Promised Blood	プロミストブラッド	誓約之血/普羅米斯特布拉德/PB	201
+b12:e-promised-blood-assassination-plot	event	Promised Blood的同步暗殺布局	プロミストブラッドの仕掛け		3
+b13:e-pb-non-selected-members	npc	Promised Blood的選拔外成員	プロミストブラッドの選抜外メンバー		2
+b09:e-hecatoncheir-apocalypse	item	百臂巨人的默示錄	ヘカトンケイルの黙示録		1
+b06:e-heninshura	place	海寧修拉	ヘニンシュラ		2
+b06:e-heliport	place	直升機坪	ヘリポート		5
+b12:e-heliport-battle	event	停機坪之戰	ヘリポートでの戦い		1
+b06:e-helka-dolma-hometown	place	赫露迦與多瑪的故鄉	ヘルカとドルマの故郷		2
+b03:e-helka-grandmother	npc	赫露迦的祖母	ヘルカのおばあちゃん	ヘルカの祖母	6
+b05:e-helka-faith	organization	赫露迦教	ヘルカ教		5
+b06:e-herculaneum	place	赫庫蘭尼姆	ヘルクラネウム		1
+b06:e-helheim	place	赫爾海姆	ヘルヘイム	死者之國	2
+b10:e-hansel-and-gretel	term	糖果屋	ヘンゼルとグレーテル	漢賽爾與葛麗特	1
+b02:e-henry-v	npc	亨利五世	ヘンリー５世	ヘンリー5世	2
+b02:e-henry-vi	npc	亨利六世	ヘンリー６世	ヘンリー6世	2
+b05:e-best-newcomer	organization	最佳新人	ベスト・ニューカマー		3
+b13:e-kagetaro	item	床底下的影太郎	ベッドの下の影太郎		1
+b02:e-duke-of-bedford	npc	貝德福公	ベッドフォード公	貝德福德公	1
+b08:e-baby-moon-snack	item	Baby Moon點心	ベビームーン		1
+b10:e-befana	concept	貝法娜	ベファーナ		6
+b10:e-bella-spina	ability	貝拉·斯皮納	ベラ・スピーナ		1
+b03:e-berenice	npc	貝勒尼基	ベレニケ		2
+b08:e-perenelle-sword	item	佩爾內勒之劍	ペレネルの剣		1
+b08:e-perenelle-firearm	item	佩爾內勒特製火器	ペレネル特製の火器		1
+b13:e-pero-chan	npc	佩羅	ペロちゃん	ぺろちゃん	3
+b08:e-cat-penlight	item	貓用筆燈	ペンライト		1
+b08:e-prison-whistle	item	哨子	ホイッスル		1
+b06:e-hoozuki	place	酸漿市	ホオズキ市	鬼燈市	11
+b05:e-hozuki-team	organization	酸漿市魔法少女隊	ホオズキ市の魔法少女チーム	ホオズキ市の魔法少女	7
+b12:e-hoozuki-serial-murders	event	酸漿市連續殺人事件	ホオズキ市連続殺人事件		4
+b08:e-hoshiika-seijin	item	星魷星人	ホシイカ星人		2
+b02:e-hospice-girl	npc	安寧病房的女孩	ホスピスの少女		12
+b10:e-hotsure	concept	綻線	ホツレ	宇宙のホツレ	7
+b06:e-hotel-feint-hope	place	菲恩特霍普飯店	ホテルフェントホープ	フェントホープ/ホテル・フェントホープ/Feint Hope	65
+b06:e-hotel-minagi-sea	place	南凪海飯店	ホテル・ミナギーシー		1
+b08:e-bone-headdress	item	骨頭造型頭飾	ホネのヘッドドレス		1
+b10:e-white-christmas	term	白色聖誕	ホワイトクリスマス		2
+b10:e-hornet-javelin	ability	黃蜂標槍	ホーネットジャベリン		1
+b05:e-holy-girls	organization	聖夜少女隊	ホーリーガールズ		3
+b10:e-holy-spiral-hope	ability	聖夜螺旋希望	ホーリースパイラルホープ		1
+b04:e-witch-sweets-boss	witch	頭目級點心魔女	ボス級の元なぎさの魔女		7
+b06:e-beaugency	place	博讓西	ボージャンシー		1
+b01a:e-litterer-man	npc	亂丟垃圾的男子	ポイ捨ての男		2
+b08:e-pocket-gourmet-manners	item	《口袋版美食禮儀》	ポケットサイズのグルメなマナー		1
+b13:e-pocket-minion	npc	口袋小嘍囉	ポケットミニオン		1
+b08:e-pottoderu-dog	item	點子蹦出熱狗	ポットデルドッグ		2
+b08:e-pop-cute-parfait	item	波普可愛聖代	ポップキュートパフェ		1
+b06:e-poisson-marche	place	Poisson Marché魚店	ポワソンマルシェ	魚田魚店	1
+b06:e-pontoise	place	蓬圖瓦茲	ポントワーズ		1
+b06:e-pompeii	place	龐貝	ポンペイ		14
+b09:e-ponta	item	胖太	ポン太		17
+b03:e-ponta-enchanter	npc	為胖太施法的魔法少女	ポン太に魔法をかけた魔法少女		1
+b08:e-portable-video-player	item	攜帶型影片播放器	ポータブルビデオプレイヤー		1
+b09:e-myotoxin	item	伏字藥物「マイオト●ン」	マイオト●ン		1
+b13:e-macaron-song	item	馬卡龍（八千代的歌）	マカロン		3
+b13:e-magia-report	item	Magia☆Report	マギア☆レポート	マギレポ/魔法紀錄報告	12
+b09:e-magia-stone	item	Magia石	マギアストーン		1
+b10:e-magia-record	concept	魔法紀錄	マギアレコード	Magia Record/瑪吉亞紀錄	24
+b10:e-magia-record-game	term	魔法紀錄（手機遊戲）	マギアレコード	マギレコ	1
+b05:e-magius	organization	瑪吉斯	マギウス	瑪吉烏斯/瑪基烏斯/Magius/瑪吉斯三人	105
+b12:e-magius-explanation-meeting	event	瑪吉斯所作所為說明會	マギウスがしたことの説明会		2
+b08:e-witch-gathering-device	item	瑪吉斯的魔女收集裝置	マギウスが魔女を集めていた装置		1
+b04:e-familiar-magius-copies	familiar	瑪吉斯的複製體	マギウスのコピー		5
+b05:e-wings-of-magius	organization	瑪吉斯之翼	マギウスの翼	瑪吉烏斯之翼/瑪基烏斯之翼/翼/Wings of Magius	339
+b12:e-magius-trial	event	瑪吉斯審判	マギウスの裁判		10
+b10:e-magica-currency	term	瑪奇卡	マギカ		3
+b08:e-mikazuki-mugs	item	三日月莊的馬克杯	マグカップ		3
+b02:e-masahiko	npc	正彥	マサヒコ		2
+b09:e-magical-triple-cheese	item	魔法三重起司	マジカルトリプルチーズ	超コクうまチーズ菓子マジカルトリプルチーズ	5
+b08:e-magical-nurse-mint	item	魔法護士☆薄荷	マジカルナース☆ミント		3
+b13:e-magical-halloween-theater	event	魔法萬聖劇場	マジカルハロウィンシアター		6
+b12:e-mirrors-paper-sumo	event	魔法紙相撲・鏡場所	マジカル紙相撲鏡場所		3
+b13:e-match-girl	item	賣火柴的少女	マッチ売りの少女		1
+b09:e-mana-cartridge	item	魔力燃料匣	マナカートリッジ		3
+b03:e-manatsu	npc	瑪納茲	マナツ		23
+b03:e-manatsu-sister	npc	瑪納茲的妹妹	マナツの妹		5
+b03:e-manatsu-mother	npc	瑪納茲的母親	マナツの母		12
+b03:e-manatsu-father	npc	瑪納茲的父親	マナツの父		12
+b00:e-mami-rescued-girl	npc	被巴麻美救過的小女孩	マミに助けられた少女		7
+b00:e-mami-rescued-mother-daughter	npc	被巴麻美救下的母女	マミに救われた母娘		1
+b12:e-mami-chocolat-party	event	麻美的巧克力派對	マミのショコラパーティー		3
+b13:e-mameji	npc	豆治	マメジ		28
+b01a:e-marius	npc	馬略	マリウス	馬留斯	32
+b06:e-marius-villa	place	馬留斯的宅邸	マリウスの屋敷		1
+b03:e-marius-father	npc	馬留斯之父	マリウスの父		7
+b09:e-marius-bracelet	item	馬留斯的腕輪	マリウスの腕輪		2
+b03:e-marriage-blue-bride	npc	婚前憂鬱的新娘	マリッジブルーの花嫁		7
+b13:e-marilyn	npc	瑪莉琳	マリリン		1
+b03:e-mark-antony	npc	馬克·安東尼	マルクス・アントニウス	アントニウス/安東尼	8
+b08:e-aimi-delusion-notebook	item	極祕妄想筆記	マル秘妄想ノート	妄想ノート	5
+b12:e-kaede-apartment-construction	event	楓家門前大樓建設計畫	マンション建設計画		2
+b08:e-mandragora-adventure	item	《曼德拉草歷險記》	マンドラゴラの冒険		1
+b08:e-maringi-miracle-swimmer	item	杏鮑菇人魚奇蹟泳裝	マーリンギ・ミラクルスイマー		2
+b03:e-mika	npc	米卡	ミカ		5
+b13:e-miku-nyan	npc	米庫喵	ミクにゃん		1
+b03:e-misa	npc	米莎	ミサ	ミサちゃん	15
+b04:e-uwasa-misery-water	uwasa	悲慘之水之謠	ミザリーウォーターのウワサ	ミザリーウォーター/ミザリーリュトンのウワサ/フクロウ印の給水屋さん/貓頭鷹印給水屋/苦難之水之謠	35
+b04:e-uwasa-misery-water-guard	uwasa	悲慘之水的護衛謠	ミザリーウォーターを守るウワサ		1
+b03:e-mizuki	npc	瑞希	ミズキ		3
+b06:e-misenum	place	米塞努姆	ミセヌム		1
+b08:e-mitakihara-langue-de-chat	item	見瀧原貓舌餅	ミタキハラングドシャ		1
+b09:e-michiru-diary	item	米琪的日記	ミチルの日記		4
+b06:e-midchilda	place	米德契爾達	ミッドチルダ		1
+b10:e-midchilda-style	ability	米德契爾達式	ミッドチルダ式		1
+b06:e-minagi-sea	place	南凪海洋樂園	ミナギーシー	Minagi Sea	8
+b02:e-minagisea-maid	npc	南凪海洋樂園的女僕大姊姊	ミナギーシーのメイドのお姉さん	水凪海岸的女僕大姊姊/南凪海濱的女僕大姊姊	14
+b06:e-minagi-land	place	南凪樂園	ミナギーランド		2
+b13:e-mimarin	npc	Mimarin	ミマリン		1
+b08:e-miyuri-smartphone	item	美由利的手機	ミユリのスマホ		3
+b03:e-miyo	npc	米代	ミヨ	ミヨちゃん	23
+b03:e-miyo-father	npc	米代的父親	ミヨの父		3
+b04:e-familiar-mirrors-copy	familiar	鏡界複製體	ミラーズのコピー	コピー/偽者	46
+b04:e-familiar-mirrors	familiar	鏡界使魔	ミラーズの使い魔	鏡の魔女の使い魔	14
+b10:e-mirrors-illusion	concept	鏡界幻影	ミラーズの幻影		4
+b12:e-mirrors-cup	event	鏡界盃	ミラーズカップ	最強魔法少女隊伍決定戰	7
+b08:e-mirrors-coin	item	鏡界硬幣	ミラーズコイン		7
+b12:e-mirrors-ranking	event	鏡界排名戰	ミラーズランキング		4
+b04:e-witch-mirrors-hidden-room	witch	鏡界隱藏房間的魔女	ミラーズ隠し部屋の魔女		1
+b08:e-moondust-carnation	item	月塵康乃馨	ムーンダスト		1
+b13:e-makeup-remover-fairy	term	卸妝妖精	メイク落としの妖精		1
+b08:e-maid-nagitan	item	《女僕なぎたん》	メイドのなぎたん		3
+b01a:e-kanagi-maid-senior	npc	和泉十七夜的女僕前輩	メイドの先輩	なぎたんのメイドの先輩/女僕前輩	9
+b06:e-maid-cafe-kanagi	place	十七夜打工的女僕咖啡廳	メイドカフェ	メイド喫茶/なぎたんの店	32
+b06:e-maid-cafe-ikumi	place	郁美工作的女僕咖啡廳	メイドカフェ		13
+b06:e-maid-cafe-if	place	十七夜與郁美的女僕咖啡廳	メイドカフェ		1
+b06:e-maid-cafe-picture-book	place	繪本世界的郁美女僕咖啡店	メイドカフェ	くみのお店	1
+b02:e-maid-cafe-landowner	npc	女僕咖啡廳的地主	メイドカフェの土地の持ち主	女僕咖啡廳的土地所有者	1
+b01b:e-kanagi-cafe-manager	npc	女僕咖啡廳店長	メイドカフェの店長	おネェさま/大姊大人/店長（おネェさま）/十七夜打工處的店長/メイド喫茶の店長	36
+b02:e-maid-cafe-juniors	npc	女僕咖啡廳的後輩們	メイドカフェの後輩たち	メイドカフェの後輩ちゃんたち	2
+b03:e-head-maid	npc	女僕長	メイド長	生徒会のメイド	6
+b06:e-summer-pop-main-stage	place	夏日流行祭主舞台	メインステージ		2
+b09:e-mega-uke	item	米果「メガうけ」	メガうけ		1
+b10:e-metamorphoses	ability	變形術	メタモルフォセス	冒充的魔法/轉身的魔法	6
+b09:e-medal-game	item	推幣機	メダルゲーム		5
+b09:e-medal-chocolate	item	金幣巧克力	メダルチョコ		1
+b05:e-meto-clan	organization	梅特一族	メトの一族		30
+b01a:e-meto-clan-soldier	npc	梅特一族的士兵	メトの一族の兵士	兵士（メトの一族）	7
+b03:e-meto-elder	npc	梅特一族的長老	メトの一族の長老	長老	14
+b03:e-meto-defector-elder	npc	脫離梅特一族的老人	メトの一族を抜けた老人		1
+b06:e-met-sanctuary	place	梅特聖地	メトの聖地		2
+b09:e-melissa-grape-juice	item	梅麗莎的自製葡萄汁	メリッサの自家製ぶどうジュース	メリッサのぶどうジュース	1
+b10:e-merry-bad-end	term	幸福的壞結局	メリーバッドエンド	Merry Bad End	1
+b05:e-merry-blood	organization	Merry Blood	メリーブラッド		2
+b06:e-mel-grave	place	梅露的墓	メルのお墓		1
+b01a:e-meru-classmate	npc	安名梅露的同學	メルのクラスメイト	告白する少女	3
+b01a:e-meru-fortune-clients	npc	安名梅露的占卜客人	メルの占いの客		2
+b09:e-mel-fortune-notes	item	梅露的占卜感想	メルの占いの感想		1
+b04:e-witch-blocked-meru-fortune	witch	妨礙梅露占卜的魔女	メルの占いを妨げた魔女		4
+b04:e-witch-meru	witch	梅露化成的魔女	メルの魔女	メルのソウルジェムから生まれた魔女	10
+b04:e-witch-chased-meru	witch	追殺梅露的魔女	メルを追った魔女		3
+b05:e-moka-chan-gakari	organization	萌花照顧係	モカちゃん係	恵萌花さんを囲う会/萌花照顧團	6
+b08:e-mocha-usagi	item	摩卡兔	モカウサギ		10
+b05:e-yachiyo-model-unit	organization	八千代的模特兒組合	モデルユニット	やちよのモデルユニット/模特兒組合	12
+b09:e-new-mongolian-script	term	蒙古新文字	モンゴルの新たな文字		1
+b05:e-mongol-empire	organization	蒙古帝國	モンゴル帝国		9
+b05:e-mongol-army	organization	蒙古軍	モンゴル軍		6
+b08:e-medieval-mont-blanc	item	梅麗莎的蒙布朗	モンブラン		1
+b03:e-morcar	npc	莫卡	モーカ	諾森布里亞伯	2
+b13:e-mozart-biopic	item	莫札特傳記電影	モーツァルトの伝記映画		3
+b06:e-moo-moo-park	place	哞哞樂園	モーモーパーク		2
+b06:e-moo-moo-farm	place	哞哞牧場	モーモーファーム		4
+b02:e-yamada-joey	npc	山田喬伊	ヤマダジョーイ	三穂野星一/三穗野星一/ジョーイ監督/喬伊導演	10
+b04:e-witch-yu-nagisa	witch	夕與渚打倒的魔女	ユゥとなぎさが倒した魔女		1
+b02:e-man-killed-by-yuu	npc	被夕殺害的男子	ユゥに殺された男	ユゥの被害者/被夕殺害的人	1
+b13:e-yuu-schoolmates	npc	夕學校的學生們	ユゥの学校の生徒たち		1
+b09:e-yuu-diary	item	夕的日記	ユゥの日記		3
+b02:e-yuu-mother	npc	夕的母親	ユゥの母		2
+b02:e-yuu-father	npc	夕的父親	ユゥの父		3
+b13:e-voice-like-yuu	npc	要求殺死夕的聲音	ユゥを殺してと願う声		5
+b03:e-yuta	npc	由太	ユウタ		20
+b03:e-yuta-father	npc	由太的父親	ユウタの父		4
+b03:e-yuuri	npc	優莉	ユウリ		2
+b01a:e-junia	npc	尤妮婭	ユニア	優尼亞	36
+b03:e-junia-foster-father	npc	優尼亞的養父	ユニアの義父		11
+b12:e-union-promised-blood-negotiation	event	神濱魔法聯盟與Promised Blood的交涉	ユニオンとプロミストブラッドの交渉		3
+b11:e-witch-unit-hiatus-day	witch	組合停止活動當日的魔女	ユニット活動休止の日の魔女		1
+b09:e-yumemi-kagami	item	夢見鏡	ユメミカガミ		3
+b04:e-uwasa-yumemi-kagami	uwasa	夢見鏡之謠	ユメミカガミのウワサ		12
+b04:e-witch-yurayura-sama	witch	搖曳大人	ユラユラサマ		11
+b02:e-yuuno-scrya	npc	尤諾·斯克萊亞	ユーノ・スクライア	ユーノ/尤諾	4
+b13:e-yodaka-sama	npc	夜鷹大人	ヨダカ様		4
+b08:e-yossha-men	item	好耶麵	ヨッシャー麺		5
+b00:e-yozuru-ex-partner	npc	篠目夜鶴的前搭檔	ヨヅルの元パートナー		4
+b02:e-yolande-of-aragon	npc	阿拉貢的約蘭德	ヨランド・ダラゴン	アンジュー公妃ヨランド/安茹公妃約蘭德	2
+b10:e-yowamushi-heart	concept	膽小之心	ヨワムシハート		5
+b06:e-york	place	約克	ヨーク		1
+b09:e-rusty-lighter	item	生鏽打火機	ライター		1
+b13:e-catcher-in-the-rye	item	麥田捕手	ライ麦畑でつかまえて		1
+b06:e-raunyan	place	勞尼揚	ラウニャン		1
+b10:e-rakshasi	concept	羅剎女	ラクシャーシー		22
+b10:e-rakshasi-rite	event	羅剎女之儀	ラクシャーシーの儀		4
+b03:e-ragna	npc	拉格娜	ラグナ		4
+b13:e-lucky-topping-corner	term	幸運配料單元	ラッキートッピングのコーナー		2
+b10:e-lucky-music	concept	幸運音樂	ラッキーミュージック		2
+b06:e-rabbie-land	place	拉比樂園	ラビーランド		1
+b02:e-lapin-maid	npc	拉皮努的侍女	ラピヌの侍女		12
+b04:e-witch-lapin	witch	拉皮努化成的魔女	ラピヌの魔女		3
+b02:e-rapunzel-occult-site	npc	長髮公主	ラプンツェル		8
+b10:e-rapunzel-syndrome	term	長髮公主症候群	ラプンツェル症候群		1
+b01a:e-nunnery-lama	npc	尼僧院的喇嘛	ラマ	尼僧院長/院長/元ラマ	25
+b02:e-lame	npc	拉姆	ラム	刃	6
+b08:e-ramune	item	彈珠汽水	ラムネ		4
+b10:e-ranking-record	term	排名紀錄	ランキングレコード		1
+b06:e-reims	place	蘭斯	ランス	蘭斯聖母大教堂	6
+b02:e-la-hire	npc	拉·伊爾	ラ・イル	エティエンヌ・ド・ヴィニョル/艾蒂安·德·維尼奧勒/ラ・イル先生	75
+b02:e-la-tremoille	npc	拉·特雷穆瓦耶	ラ・トレモイユ	ラ・トレモイユ教頭/拉·特雷穆瓦耶教頭	8
+b10:e-la-lumiere	ability	光芒	ラ・リュミエール	La Lumière	7
+b04:e-witch-la-reine	witch	女王的黃昏	ラ・レーヌの黄昏	女王の黄昏	35
+b12:e-ria-festival	event	莉愛祭	リアフェスティバル	夏祭り	7
+b12:e-real-labyrinth-event	event	真實迷宮活動	リアル迷宮イベント		5
+b13:e-reinforce	npc	初代祝福之風	リインフォース		3
+b13:e-reinforce-zwei	npc	祝福之風II	リインフォースII	リイン/Reinforce Zwei	11
+b05:e-lycoris	organization	莉可麗絲	リコリス	Lycoris	8
+b06:e-recycle-shop	place	回收店（前古書店）	リサイクルショップ		2
+b13:e-ricin	term	蓖麻毒素	リシン		1
+b02:e-girls-liz-met	npc	莉茲旅途中遇見的少女們	リズが旅で出会った少女たち		3
+b04:e-witch-liz-former-companion	witch	莉茲昔日同伴化成的魔女	リズのかつての仲間の魔女	記憶の結界の魔女	8
+b09:e-resort-cheesecake	item	度假村限定起司蛋糕	リゾート限定チーズケーキ		1
+b13:e-little-vacation	item	小小假期	リトル・バケーション	Little Vacation	25
+b02:e-linith	npc	莉妮絲	リニス		2
+b08:e-hachamecha-life-game	item	改版亂七八糟人生遊戲	リニューアル版ハチャメチャ人生遊戯		3
+b06:e-apple-crepe-shop	place	蘋果可麗餅店	リンゴのクレープ屋さん		1
+b02:e-lindy	npc	琳蒂	リンディ		1
+b01a:e-livia-adjusted-girl	npc	被莉薇婭調整過的魔法少女	リヴィアが調整した魔法少女		1
+b01a:e-livia-guardian	npc	莉薇婭的監護人	リヴィアの後見人		1
+b08:e-livia-ring	item	莉薇婭的戒指	リヴィアの指輪		1
+b01a:e-livia-mother	npc	莉薇婭的母親	リヴィアの母		2
+b01a:e-livia-father	npc	莉薇婭的父親	リヴィアの父	おとん	3
+b10:e-limiti-esterni	ability	極限外界	リーミティ・エステールニ	Limiti Esterni	3
+b02:e-louis-of-orleans	npc	王弟路易	ルイ	路易	7
+b03:e-dauphin-louis	npc	路易王太子	ルイ王太子	ルイ王子/ルイ11世/路易十一世	10
+b08:e-ludus	item	盧杜斯	ルドゥス		4
+b06:e-rouen	place	盧昂	ルーアン		6
+b01b:e-rarity-girl	npc	自稱提升稀有度的魔法少女	レアリティーを上げる魔法少女		1
+b04:e-uwasa-rarity-star	uwasa	稀有度之星之謠	レアリティースターのウワサ		2
+b08:e-raising-heart	item	不屈之心	レイジングハート	Raising Heart	10
+b06:e-reitouko	place	冷凍庫	レイトウコ		9
+b04:e-witch-reitouko	witch	冷凍庫孵化的魔女群	レイトウコの魔女たち		2
+b06:e-recompense	place	勒孔龐斯	レコンパンス	Récompense/咲笑の店	32
+b10:e-record-worldline	concept	紀錄	レコード	唱片/世界線	4
+b13:e-lets-danchiing	item	Let's團地ing	レッツ・団地ング		1
+b02:e-letty	npc	蕾蒂本部長	レティ本部長		2
+b00:e-rena-bully	npc	霸凌水波玲奈的同學	レナの同級生		1
+b06:e-lepa-machuka	place	雷帕·馬丘卡	レパ・マチュカ	カフェ・レパ・マチュカ	5
+b08:e-rental-slasher-movie	item	租片殺人魔電影	レンタルビデオ殺人鬼の映画		1
+b13:e-loki	term	洛基	ロキ		1
+b06:e-loches-castle	place	洛什城	ロッシュ城		3
+b04:e-witch-loches-castle	witch	洛什城的魔女	ロッシュ城の魔女		3
+b08:e-rone-brand	item	Rone	ロネ		1
+b03:e-isabelle-romee	npc	羅梅	ロメ	貞德之母	2
+b12:e-loire-campaign	event	羅亞爾作戰	ロワール作戦		2
+b06:e-loire	place	羅亞爾河	ロワール川		2
+b12:e-local-idol-gathering	event	地方偶像大集合祭典	ローカルアイドル大集合のお祭り企画		1
+b10:e-roman-citizenship	term	羅馬市民權	ローマ市民権		2
+b08:e-wild-dress-kanoko	item	狂野禮服‧鹿乃子特別版‧自然之夏	ワイルドドレスかのこスペシャルイン・サマー・オブ・ネイチャー		1
+b08:e-wakkuru	item	瓦庫魯鬆餅	ワックル		1
+b10:e-valkyrie	term	女武神	ワルキューレ	瓦爾基麗	2
+b04:e-witch-walpurgisnacht	witch	瓦爾普吉斯之夜	ワルプルギスの夜	魔女之夜/瓦夜/ワルプルギス	133
+b04:e-familiar-walpurgisnacht	familiar	瓦爾普吉斯之夜的使魔	ワルプルギスの夜の使い魔		1
+b08:e-walpurgis-countermeasure-weapons	item	對抗瓦爾普吉斯之夜的兵器	ワルプルギスの夜対策の兵器		4
+b13:e-spring-sonata	item	小提琴奏鳴曲第5號「春」	ヴァイオリン・ソナタ第5番へ長調「春」		1
+b10:e-viking	term	維京人	ヴァイキング		1
+b06:e-valhalla	place	英靈殿	ヴァルハラ	瓦爾哈拉	4
+b05:e-visconti	organization	維斯康提家	ヴィスコンティ家		3
+b10:e-hanna-villain	concept	反派	ヴィラン	惡棍	1
+b02:e-vita	npc	維塔	ヴィータ		1
+b06:e-verneuil	place	韋爾訥伊	ヴェルヌイユ		1
+b12:e-battle-of-verneuil	event	韋爾訥伊之戰	ヴェルヌイユの戦い		2
+b02:e-verneuil-magical-girl	npc	韋爾訥伊的魔法少女	ヴェルヌイユの魔法少女	韋爾訥伊的王太子派魔法少女	8
+b13:e-var	term	沃爾	ヴォル		1
+b06:e-vaucouleurs	place	沃庫勒爾	ヴォークルール		3
+b02:e-vaucouleurs-lord	npc	沃庫勒爾城主	ヴォークルールの城主	ヴォークルール城主	1
+b10:e-yachiyo-vow	concept	一年前的誓言	一年前の誓い		2
+b13:e-ichimonshu-hostages	npc	一門眾的家眷人質	一門衆の家族		2
+b12:e-festival-seven-wonders	event	祭典七不思議	七不思議		4
+b01a:e-seven-wonders-girl	npc	調查七大不可思議的女孩	七不思議を調べる少女		8
+b01a:e-seven-wonders-girl-mother	npc	調查七大不可思議女孩的母親	七不思議を調べる少女の母		2
+b10:e-tanabata	term	七夕	七夕	七夕伝説/織女與牛郎	2
+b05:e-yachiyo-old-team	organization	七海八千代的舊隊伍	七海やちよのチーム	八千代的舊隊伍/やちよたちのチーム	7
+b13:e-yachiyo-inner-voice	npc	七海八千代的心之聲	七海やちよの心の声		3
+b00:e-yachiyo-benefactor	npc	八千代的模特兒恩人	七海やちよの恩人	やちよの恩人	2
+b00:e-yachiyo-mother	npc	七海八千代的母親	七海やちよの母	やちよの母	8
+b00:e-yachiyo-father	npc	七海八千代的父親	七海やちよの父	やちよの父	7
+b00:e-yachiyo-grandmother	npc	七海八千代的祖母	七海やちよの祖母	やちよの祖母/みかづき荘のおばあさん/八千代的奶奶	77
+b00:e-yachiyo-grandfather	npc	七海八千代的祖父	七海やちよの祖父	やちよのおじいちゃん	1
+b08:e-banbanzai-okamochi-box	item	萬萬歲魔法外送箱	万々歳マジカルオカモチBOX		8
+b03:e-manju-sanemon	npc	萬守山右衛門	万守山右衛門	万守 山右衛門	41
+b06:e-eternal-sakura-meadow	place	萬年櫻草原	万年桜の草原	万年桜/萬年櫻（地點）	2
+b08:e-senpai-fountain-pen	item	前輩的萬年筆	万年筆		1
+b12:e-three-nation-economic-dialogue	event	三國經濟對話	三カ国経済対話		3
+b05:e-promised-blood-sisters	organization	Promised Blood三姊妹	三姉妹	三姊妹（Promised Blood）	2
+b05:e-miki-family	organization	三木家	三木家		2
+b01a:e-asahi-grandfather	npc	三浦旭的祖父	三浦旭の祖父	旭の祖父	4
+b06:e-asahi-village	place	三浦旭的集落	三浦旭の集落		1
+b02:e-mihono-seiji	npc	三穗野星二	三穂野 星二	三穂野星二	9
+b01a:e-seira-mother	npc	三穗野星羅的母親	三穂野せいらの母	せいらの母/星羅的母親	2
+b10:e-three-sages	concept	三賢者	三賢者		7
+b04:e-doppel-mitsune	doppel	三輪光音的魔女化身	三輪みつねのドッペル		2
+b01a:e-mitsune-mother	npc	三輪光音的母親	三輪みつねの母	みつねの母/光音的母親	3
+b01a:e-mitsune-father	npc	三輪光音的父親	三輪みつねの父	みつねの父/光音的父親	1
+b06:e-sango	place	三鄉	三郷		2
+b03:e-misato-peasants	npc	三郷的農民	三郷の農民		6
+b03:e-misato-lord	npc	三郷的領主	三郷の領主		11
+b10:e-overwrite-magic	ability	覆寫魔法	上書きの魔法		11
+b01a:e-kamijo-kyosuke	npc	上條恭介	上条恭介	上条 恭介/恭介	99
+b12:e-kyosuke-discharge-party	event	上條恭介的出院慶祝會	上条恭介の退院祝い		1
+b02:e-kamigiri	npc	上桐	上桐		11
+b09:e-kamigiri-uchigatana	item	上桐的打刀	上桐の打刀		5
+b10:e-geten	term	下天	下天		1
+b03:e-mikazuki-boarders	npc	三日月莊的寄宿姊姊們	下宿のお姉さんたち		11
+b02:e-daito-danchi-suspicious-person	npc	大東團地的可疑人物	不審者	神浜大東団地の不審者/團地的可疑人物	4
+b13:e-mysterious-light	concept	不可思議的光	不思議な光		2
+b09:e-mysterious-diary	item	不可思議的日記	不思議な日記		7
+b00:e-iroha-careless	npc	粗心彩羽	不用心いろは	変死体いろは/思念体いろは/粗心伊呂波/變死體伊呂波/思念體伊呂波	1
+b03:e-delinquent-group-yukuni	npc	不良少年集團	不良少年グループ		3
+b10:e-world-constants	concept	世界常數	世界の定数		2
+b10:e-evil-will-of-the-world	concept	世界的惡之意志	世界の悪しき意志	世界的惡意（暫稱）	2
+b10:e-world-end-little-vacation	place	世界盡頭	世界の果て		6
+b10:e-homecoming-world-end	concept	世界終結	世界の終わり		3
+b08:e-worlds-best-cheesecake	item	世界第一的起司蛋糕	世界一のチーズケーキ		3
+b10:e-pre-world	concept	世界未滿	世界未満		1
+b05:e-world-hakoniwa-committee	organization	世界箱庭委員會	世界箱庭委員会		2
+b06:e-hill-shrine	place	山丘之祠	丘の祠		4
+b12:e-nikaido-kaharu-dinner	event	兩家聯誼餐會	両家の親睦を深める食事会		1
+b06:e-sakae-namiki	place	榮區林蔭大道	並木通り		3
+b10:e-chuunibyou	term	中二病	中二病		1
+b06:e-chuo-ward	place	中央區	中央区	神濱市中央區	36
+b06:e-chuo-sweets-shop	place	中央區的甜點店	中央区のスイーツ屋さん		1
+b02:e-chuo-ward-magical-girls	npc	中央區的魔法少女們	中央区の魔法少女	中央区の魔法少女たち	3
+b06:e-central-library	place	中央圖書館	中央図書館		6
+b12:e-chuo-summer-festival	event	中央夏日祭典	中央夏祭り		1
+b06:e-chuo-gakuen	place	中央學園	中央学園	神浜市立中央学園	10
+b02:e-nakazawa	npc	中澤	中沢		2
+b06:e-neutral-zone	place	中立地帶	中立地帯	中央區禁區	4
+b08:e-chuka-osechi	item	中華年菜	中華おせち		1
+b06:e-banbanzai	place	萬萬歲	中華飯店万々歳	中華飯店 萬萬歲/万々歳	101
+b09:e-career-research-book	item	中高生的職業研究	中高生の職業研究		2
+b13:e-protagonist-username	npc	主人公（玩家）	主人公	userName	1
+b01a:e-museum-chief	npc	神濱現代美術館的主任	主任さん	主任	8
+b06:e-yamatai-main-sanctuary	place	主祭殿	主祭殿		1
+b10:e-kyubei-sama	concept	久兵衛大人	久兵衛様		4
+b03:e-kubo-kazuyo	npc	久寶和代	久宝かずよ	久宝 かずよ	7
+b10:e-kuon-no-yumeji	term	久遠的夢路	久遠の夢路		1
+b08:e-otome-picture	item	古書中的乙女插畫	乙女の絵		5
+b01b:e-pucelle-rumor-speaker	npc	談論乙女的神祕人物	乙女を噂する人物		2
+b13:e-brindisi	item	飲酒歌	乾杯の歌		1
+b11:e-crack-divination	ability	裂紋占卜	亀裂	亀裂（占い）	2
+b02:e-maid-who-relayed-prophecy	npc	傳達預言的侍女	予言を伝えた侍女		2
+b08:e-arasoi-no-nai-kanseihin	item	《沒有紛爭的完成品》	争いのない完成品		1
+b10:e-fact-disguise-magic	ability	偽裝事實的魔法	事実を偽装する魔法		2
+b02:e-second-water-vendor	npc	第二代給水屋	二代目給水屋	新おっちゃん	5
+b08:e-mirror-to-futagi	item	通往二木的鏡子	二木に繋がる鏡		1
+b06:e-futatsugi	place	二木市	二木市		99
+b13:e-futagi-dead	npc	二木市的亡者	二木市の亡者		23
+b12:e-futagi-nightmare	event	二木市的惡夢	二木市の悪夢		2
+b07:e-futagi-hospital	place	二木市的醫院	二木市の病院		4
+b01a:e-futagi-hospital-girl	npc	二木市醫院的女孩	二木市の病院の少女		15
+b01a:e-futagi-hospital-girl-grandmother	npc	二木市醫院女孩的祖母	二木市の病院の少女の祖母		2
+b11:e-witch-futagi-hospital	witch	二木市醫院的魔女	二木市の病院の魔女		2
+b12:e-futagi-road-widening	event	二木市道路拓寬工程	二木市の道路拡張工事		3
+b12:e-futagi-witch-disappearance	event	二木市魔女失蹤	二木市の魔女失踪		5
+b12:e-futagi-station-pincer	event	二木市站挾擊作戰	二木市駅での挟撃		1
+b00:e-sana-elder-stepbrother	npc	二葉莎奈的哥哥	二葉さなの兄	さなの兄	5
+b00:e-sana-younger-stepbrother	npc	二葉莎奈的弟弟	二葉さなの弟	さなの弟	5
+b00:e-sana-mother	npc	二葉莎奈的母親	二葉さなの母	さなの母	10
+b00:e-sana-stepfather	npc	二葉莎奈的繼父	二葉さなの父	さなの父/二葉家当主	10
+b08:e-sana-picture-book-tiger	item	老虎、烏龜與小鳥的繪本	二葉さなの絵本	二葉莎奈的第二本繪本/さなの絵本（トラ・トリ・カメ）	15
+b02:e-nikaido-haruto	npc	二階堂陽斗	二階堂 陽斗	陽斗お兄さん/陽斗哥哥	71
+b05:e-nikaido-group	organization	二階堂集團	二階堂グループ		4
+b12:e-nikaido-kaharu-engagement	event	二階堂家與香春家的婚約	二階堂家と香春家の縁談		5
+b03:e-nikaido-haruto-mother	npc	二階堂陽斗的母親	二階堂陽斗の母	二階堂のおば様/陽斗の母	3
+b03:e-nikaido-haruto-father	npc	二階堂陽斗的父親	二階堂陽斗の父	二階堂のおじ様/陽斗の父	12
+b05:e-takarazaki-mutual-aid	organization	寶崎市的互助組織	互助組織		1
+b00:e-ren-parents	npc	五十鈴憐的父母	五十鈴れんの両親		2
+b00:e-ren-mother	npc	五十鈴憐的母親	五十鈴れんの母	れんの母	2
+b13:e-girl-flaxen-hair	item	亞麻色頭髮的少女	亜麻色の髪の乙女		1
+b03:e-west-girl-died-friend	npc	已故的西側魔法少女	亡くなった西の魔法少女		2
+b06:e-peaceful-futatsugi	place	亡者創造的和平二木市	亡者が作った平和な二木市		11
+b13:e-futagi-future-vision	concept	亡者展示的未來二木市	亡者が見せた未来の二木市		2
+b10:e-dead-disguise	ability	亡者變裝	亡者に紛れ込むための変装		3
+b09:e-lanterns-of-the-dead	item	亡者的提燈	亡者のランタン	ランタン	6
+b09:e-hito-wa-makeru	item	人不是為失敗而生的	人は負けるためにつくられていない		2
+b02:e-rickshaw-puller	npc	人力車車夫	人力車の車夫	人力車のお兄さん	1
+b10:e-humanoid-witch	concept	人型魔女	人型の魔女		2
+b12:e-compatibility-challenge	event	默契挑戰	人生相談相性チャレンジ		3
+b05:e-livia-traffickers	organization	販賣莉薇婭的犯罪集團	人身売買の組織		3
+b10:e-hitomi-goku	term	人身御供	人身御供	活人獻祭	1
+b10:e-mermaid-form	ability	人魚姿態	人魚の姿		2
+b06:e-mermaid-rocks	place	人魚傳說岩場	人魚伝説の岩場		2
+b13:e-today-fortune-corner	term	今日運勢占卜單元	今日の運勢占いのコーナー		2
+b10:e-butsuriki	term	佛力	仏力		1
+b10:e-buppatsu	term	佛罰	仏罰		1
+b03:e-trap-designer-staff	npc	設計陷阱的工作人員	仕掛けを考えたスタッフ		3
+b10:e-literary-agent-system	term	作家經紀人制度	代理人制度		1
+b09:e-rei-ikumi-farewell-gifts	item	令與郁美的餞別	令と郁美の餞別		5
+b08:e-rei-smartphone	item	觀鳥令的手機	令のスマホ		1
+b05:e-masked-sisters	organization	假面三姊妹	仮面の三姉妹	仮面の魔法少女/假面魔法少女	15
+b12:e-operation-nakayoshi	event	和睦大作戰	仲良し大作戦		4
+b05:e-nakayoshi-sisters-team	organization	相親相愛姊妹隊	仲良し姉妹		1
+b11:e-witch-infighting-trap	witch	挑撥內鬨的魔女	仲間割れの罠の魔女	偽鶴乃の罠	3
+b03:e-inami-mitsuru-mother	npc	伊並滿的母親	伊並満の母	伊並満の母親	7
+b04:e-witch-stalking-mitsuru	witch	追殺伊並滿的魔女	伊並満を狙う魔女		9
+b02:e-isezaki-hayato	npc	伊勢崎隼人	伊勢崎 隼人	隼人/隼人くん/伊勢崎/隼人君	52
+b00:e-reira-classmates	npc	伊吹麗良的同學	伊吹れいらの同級生	れいらの同級生	3
+b00:e-reira-mother	npc	伊吹麗良的母親	伊吹れいらの母	れいらの母	9
+b00:e-reira-father	npc	伊吹麗良的父親	伊吹れいらの父	れいらの父	1
+b02:e-itsumi-inui	npc	伊津見尹縫	伊津見 尹縫	イツミ イヌイ	18
+b04:e-witch-nagisa-wish-hospital	witch	伊津見尹縫化成的魔女	伊津見尹縫の魔女		2
+b12:e-homura-mami-truce	event	焰與麻美的休戰協定	休戦協定		2
+b02:e-ryugasaki-meeting-girls	npc	參加會合的龍崎魔法少女們	会合に集まった竜ケ崎の魔法少女たち	会合の竜ケ崎の魔法少女たち/會合的龍崎魔法少女們	4
+b03:e-legendary-kannagi	npc	傳說中的巫	伝承の巫	海辺の巫	34
+b12:e-event-tart-3	event	傳說的終章，光輝的盡頭	伝説の終わり、光の果て		1
+b08:e-suitokuji-sunglasses	item	水德寺住持的太陽眼鏡	住職のサングラス		2
+b02:e-sakura-momo	npc	佐倉桃	佐倉 モモ	モモ/佐倉モモ	11
+b06:e-sakura-family-church	place	佐倉家的教會	佐倉家の教会		3
+b04:e-doppel-kyoko	doppel	佐倉杏子的魔女化身	佐倉杏子のドッペル		8
+b00:e-kyoko-family	npc	佐倉杏子的家人	佐倉杏子の家族	杏子の家族	5
+b00:e-kyoko-father	npc	佐倉杏子的父親	佐倉杏子の父	佐倉先生/佐倉神父	20
+b00:e-sudachi-parents	npc	佐和月出里的父母	佐和月出里の両親	月出里の両親	3
+b12:e-hideri-classroom-hostage-incident	event	佐和月出里班級挾持事件	佐和月出里の学級立てこもり事件	教室槍擊事件	11
+b00:e-sudachi-mother	npc	佐和月出里的母親	佐和月出里の母	月出里の母	6
+b00:e-sudachi-father	npc	佐和月出里的父親	佐和月出里の父	月出里の父	3
+b06:e-mizuna-gym	place	水名女學園體育館	体育館		4
+b09:e-mask-of-nobody	item	成為誰也不是的面具	何者でもなくなるための仮面		1
+b04:e-familiar	concept	使魔	使い魔	手下/悪鬼の子分	65
+b11:e-witch-grown-from-familiar-5114	witch	由使魔成長而成的魔女	使い魔から成長した魔女		2
+b12:e-familiar-disguised-as-magical-girl	event	使魔化身魔法少女事件	使い魔が魔法少女に化けた事件		2
+b06:e-hozumi-kissaten	place	保澄家的純喫茶	保澄家の純喫茶	保澄家の喫茶店	6
+b13:e-familiar-shizuku-copy	familiar	保澄雫的複製體	保澄雫のコピー		6
+b01b:e-shizuku-inner-girl	npc	雫意識深處的少女	保澄雫の心の中の少女		5
+b02:e-shizuku-father	npc	保澄雫的父親	保澄雫の父	雫の父/雫的父親	17
+b06:e-seaside-lodge	place	海邊保養所	保養所		1
+b02:e-satomi-resort-manager	npc	里見集團保養所管理人	保養所の管理人	管理人/保養所管理人	3
+b12:e-sasha-school-trip	event	亞歷山德拉學校的修學旅行	修学旅行		1
+b10:e-correction-effect	concept	修正作用	修正作用		3
+b03:e-collapsed-man	npc	倒下的大叔	倒れたおじさん		1
+b12:e-wakoku-tairan	event	倭國大亂	倭国大乱		1
+b06:e-false-hospital	place	虛假的醫院	偽りの病院		1
+b06:e-false-mitakihara	place	偽見瀧原	偽りの見滝原		3
+b03:e-counterfeiter	npc	同人展偽鈔詐騙犯	偽札詐欺犯	偽札詐欺の犯人/カミケ偽鈔詐騙犯	1
+b04:e-familiar-false-town-children	familiar	偽街之子	偽街の子供たち		1
+b12:e-fake-magical-girl-rumor	event	偽魔法少女傳聞	偽魔法少女の噂		4
+b05:e-fake-mahou-shoujo-investigators	organization	偽魔法少女調查隊	偽魔法少女調査隊		3
+b06:e-gallery-of-the-dead	place	傍聽席	傍聴席		2
+b11:e-mercenary	concept	魔法少女傭兵	傭兵	傭兵をやっている魔法少女	5
+b08:e-tokime-ritual-costume	item	時女儀式衣裝	儀式の衣装		3
+b09:e-hatsu-sword	item	儀式用劍	儀式用の剣	ハツの剣	6
+b08:e-yasashii-koudou-memo	item	溫柔行動筆記	優しい行動のメモ		2
+b02:e-yuu-chan-ayaka	npc	小優	優ちゃん		10
+b12:e-ozoni-event	event	元旦兒童雜煮活動	元旦限定！集まれキッズ！☆お雑煮イベント☆		4
+b02:e-former-monzenbashi-member	npc	前門前橋成員	元門前橋のメンバー		6
+b02:e-former-head-maid	npc	前任女僕長	先代メイド長		2
+b10:e-light-orbs	concept	光球	光の球		1
+b13:e-reflective-moss	term	反光苔	光を反射するコケ		1
+b06:e-hikarizuka	place	光塚	光塚		6
+b08:e-mitsuzuka-no-shinkou	item	《光塚的信仰》	光塚の信仰		1
+b07:e-hikarizuka-community-center	place	光塚公民館	光塚の公民館	公民館/寶崎市公民館/宝崎市の公民館	8
+b12:e-mitsuzuka-fire-festival	event	光塚火祭	光塚の火祭り	火祭	33
+b06:e-hikarizuka-shrine	place	光塚神社	光塚神社		3
+b01b:e-mitsuzuka-shrine-priest	npc	光塚神社的神主	光塚神社の神主	神主	6
+b05:e-mitsuzuka-youth-association	organization	光塚青年會	光塚青年会	光塚の青年会/青年会	24
+b01b:e-mitsuzuka-youth-chairman	npc	光塚青年會會長	光塚青年会の会長	會長	12
+b10:e-mabayu-optical-camouflage	ability	光學迷彩	光学迷彩		1
+b10:e-ghost-license-suspension	concept	停照	免停		2
+b10:e-child-protection-program	concept	新兒童保護計畫	児童保護プログラム	改定プログラム	2
+b04:e-uwasa-irekawari-street	uwasa	替換大道之謠	入れ替わり通りのウワサ		8
+b09:e-zenryoku-ozoni	item	全力投入雜煮	全力投入お雑煮		2
+b08:e-kamihama-cafe-feature	item	全國雜誌的神濱咖啡特集	全国誌の神浜カフェ特集		1
+b12:e-zenshin-festival	event	全神祭	全神祭		8
+b12:e-zenshin-fireworks	event	全神祭花火大會	全神祭の花火大会		6
+b03:e-zenshinsai-reporter	npc	全神祭直播記者	全神祭中継のレポーター		2
+b12:e-ruin-everything-plan	event	「把一切搞砸」計畫	全部台なしにするぞ計画		5
+b10:e-iroha-ification-plan	concept	全魔法少女環彩羽化計畫	全魔法少女環いろは化計画		1
+b06:e-hachinoji-hall	place	八字廳	八の字ホール		1
+b00:e-rabi-greengrocer	npc	拉比常去的蔬果店老闆	八百屋		2
+b13:e-familiar-hayate-copy	familiar	疾風的複製體	八神はやてのコピー		2
+b05:e-yagami-family	organization	八神家	八神家		1
+b00:e-mikage-homeroom-teacher	npc	八雲御影的導師	八雲みかげの担任教師	みかげの担任の先生	13
+b00:e-yakumo-mother	npc	八雲姊妹的母親	八雲みかげの母	みかげの母/みたまの母/れーちゃん	36
+b00:e-yakumo-maternal-grandmother	npc	八雲姊妹的外婆	八雲みかげの母方の祖母	みかげの祖母（母方）	13
+b00:e-yakumo-maternal-grandfather	npc	八雲姊妹的外公	八雲みかげの母方の祖父	みかげの祖父（母方）	12
+b00:e-yakumo-father	npc	八雲姊妹的父親	八雲みかげの父	みかげの父/みたまの父	11
+b01a:e-yakumo-parents	npc	八雲家的父母	八雲家の両親		1
+b10:e-yakumo-christmas-rules	concept	八雲家聖誕特別規則	八雲家クリスマス特別ルール		7
+b01a:e-park-brothers	npc	公園裡玩劍玉的兄弟	公園の兄弟		5
+b11:e-witch-theater-show-day	witch	公演當天的魔女	公演当日の魔女		3
+b01a:e-play-soldier	npc	聖誕劇中的士兵	兵士		1
+b13:e-typical-tina	item	秘密英雌·典型☆蒂娜	内緒のヒロインティピカル☆ティーナ		2
+b13:e-magical-mifuyu	npc	魔法☆美冬	内緒のヒロインマジカル☆みふゆ		2
+b10:e-law-of-cycles	concept	圓環之理	円環の理		39
+b10:e-envoy-of-law-of-cycles	concept	圓環之理的使者	円環の理の使者		4
+b12:e-isabeau-advent-ritual	event	再臨儀式	再臨の儀式		1
+b12:e-daito-redevelopment-opposition	event	大東團地再開發反對運動	再開発反対運動		3
+b09:e-birthday-album	item	送給祖母的相簿	写真のアルバム		1
+b02:e-photographer-2106	npc	攝影師大姊姊	写真家のお姉さん		15
+b12:e-winter-game-tournament	event	冬季遊戲大會	冬のゲーム大会		2
+b12:e-cold-pasta-endless-battle	event	冷製義大利麵無限大胃王戰	冷製パスタエンドレスバトル		6
+b12:e-kite-flying-contest	event	放風箏大會	凧揚げ大会		2
+b06:e-nagitsu	place	凪津	凪津		3
+b06:e-village-meeting-parting	place	相遇與離別之村	出会いと別れの村		4
+b06:e-mobile-chouseiya	place	出差調整屋	出張調整屋	ケアトレーラー/照護拖車/移動調整屋/トレーラーハウス	25
+b09:e-touken-taizen	item	刀劍大全 其歷史	刀剣大全その歴史		2
+b03:e-train-boy	npc	列車上的少年	列車の少年		4
+b04:e-witch-new-year-sale	witch	明日香與紗紗羅放走的魔女	初売りの日に現れた魔女		3
+b10:e-hatsuyume	term	初夢	初夢		2
+b08:e-hatsukoi-milky-way	item	《初戀是銀河》	初恋はミルキーウェイ		1
+b03:e-elementary-kids-sakae	npc	初等部的孩子們	初等部の子どもたち		2
+b13:e-nagisa-other-universe	npc	別的宇宙的渚	別の宇宙のなぎさ		5
+b02:e-villa-manager	npc	別墅管理人	別荘の管理人	管理人	1
+b02:e-stabbed-soukaiban-member	npc	被刺傷的蒼海幫成員	刺された蒼海幇の仲間	被刺的蒼海幫夥伴	4
+b10:e-past-life-hypothesis	concept	前世假說	前世仮説		2
+b09:e-sword-crest	item	劍之紋章	剣の紋章		5
+b02:e-taxidermist	npc	剝製師	剥製屋		9
+b05:e-livia-circus	organization	莉薇婭待過的劇團	劇団		5
+b01a:e-livia-troupe-partner	npc	莉薇婭在劇團的搭檔	劇団のパートナー		2
+b01a:e-livia-troupe-leader	npc	莉薇婭所屬劇團的團長	劇団の団長		1
+b01a:e-livia-troupe-boy	npc	劇團的少年	劇団の少年		1
+b00:e-masara-mother	npc	加賀見真良的母親	加賀見まさらの母	まさらの母	20
+b00:e-masara-mothers-ex	npc	真良母親的前戀人	加賀見まさらの母の元恋人	まさらの母の元恋人	3
+b00:e-masara-swim-junior	npc	加賀見真良的水泳社學妹	加賀見まさらの水泳部の後輩		8
+b00:e-masara-father	npc	加賀見真良的父親	加賀見まさらの父	まさらの父	10
+b12:e-mikazuki-study-camp	event	三日月莊讀書集訓	勉強合宿		2
+b12:e-survival-quiz	event	淘汰制生存問答	勝ち抜きサバイバルクイズ		3
+b12:e-hinano-chemistry-class	event	雛乃的化學實驗教室	化学実験教室	兒童科學教室/子ども向け科学教室	3
+b12:e-chemistry-room-accident-if	event	化學教室事故	化学室の事故		1
+b05:e-minagi-chemistry-club	organization	南凪自由學園化學部	化学部	化學部	5
+b02:e-chemistry-club-advisor	npc	化學社顧問	化学部の顧問	化學部顧問	1
+b06:e-northern-nunnery	place	北方尼僧院	北の尼僧院		5
+b01a:e-north-nunnery-rakshasi	npc	北方尼僧院的羅剎女	北の尼僧院のラクシャーシー		2
+b10:e-norse-mythology	term	北歐神話	北欧神話		4
+b06:e-hokuyou-old	place	北養（古地名）	北養		5
+b06:e-hokuyou-ward	place	北養區	北養区		24
+b06:e-hokuyou-omurice	place	北養區的蛋包飯店	北養区のオムライスの店		1
+b04:e-witch-hokuyo-mountain-kushu	witch	北養區山中的魔女（入名庫什篇）	北養区の山の魔女		2
+b11:e-witch-hokuyo-shop	witch	北養區店家附近的魔女	北養区の店の近くの魔女		1
+b04:e-witch-hokuyo-mountain	witch	北養區山中的魔女	北養区山中の魔女	マギウスの置き土産	7
+b04:e-familiar-hokuyo-mountain	familiar	北養區山中魔女的使魔	北養区山中の魔女の使い魔		2
+b12:e-ward-comedy-contest	event	區內搞笑比賽	区内お笑いコンテスト		1
+b05:e-npc-black-feather-anonymous	npc	匿名希望的黑羽根	匿名希望	黒羽根（匿名希望）/黑羽根（匿名希望）	20
+b00:e-kanagi-late-east-girl	npc	曾與十七夜同行的東側魔法少女	十七夜といた東の魔法少女		2
+b11:e-witch-parasite-kanagi	witch	寄生十七夜的魔女	十七夜に寄生した魔女		7
+b10:e-jugoya-custom	term	十五夜偷團子習俗	十五夜の風習		1
+b05:e-momoko-team	organization	十咎桃子小隊	十咎ももこのチーム	チームももこ/桃子隊/かもれトライアングル	9
+b09:e-senryobako	item	千兩箱	千両箱		4
+b01a:e-yuma-mother	npc	千歲由麻的母親	千歳ゆまの母	ゆまの母	3
+b01a:e-yuma-father	npc	千歲由麻的父親	千歳ゆまの父	ゆまの父	1
+b06:e-chiakiya	place	千秋屋	千秋屋		21
+b01b:e-riko-classmate	npc	千秋理子的同學	千秋理子の同級生		1
+b00:e-riko-teacher	npc	千秋理子的老師	千秋理子の学校の先生	理子の学校の先生/カルタ部顧問	4
+b01a:e-riko-mother	npc	千秋理子的母親	千秋理子の母	理子の母/理子的母親	16
+b01a:e-riko-father	npc	千秋理子的父親	千秋理子の父	理子の父/理子的父親	18
+b04:e-witch-attacked-riko	witch	襲擊千秋理子的魔女	千秋理子を襲った魔女		5
+b06:e-senri-jigoku	place	千里地獄	千里地獄		5
+b03:e-chizuru-role-actress	npc	原定飾演千鶴的劇團演員	千鶴役の劇団員		1
+b05:e-folklore	organization	午夜零時的民間傳說	午前０時のフォークロア	フォークロア/午前0時のフォークロア/午前零時的民間傳說	59
+b05:e-hangure	organization	半灰集團	半グレ		1
+b10:e-half-witch	concept	半魔女	半魔女		2
+b13:e-hangyojin-mejiro	item	半魚人目白	半魚人メジロ		1
+b04:e-witch-scene0-south-bridge	witch	南方大橋的魔女	南の大橋の魔女		1
+b02:e-south-fort-lord	npc	南方要塞的城主	南の砦の城主	南方砦的城主	3
+b02:e-south-fort-lord-daughter	npc	南方要塞城主之女	南の砦の城主の娘	城主の娘/南方砦城主之女	3
+b04:e-witch-minaminagi-rika-hinano	witch	梨花與雛乃在南凪打倒的魔女	南凪で梨花とひなのが倒した魔女		1
+b06:e-minagi-aquarium	place	南凪的水族館	南凪にある水族館		1
+b03:e-minagi-fisherman	npc	南凪的漁夫	南凪の漁師	海にいた漁師さん	1
+b06:e-minagi-ward	place	南凪區	南凪区	南凪	27
+b06:e-minagi-beach	place	南凪區海水浴場	南凪区の海水浴場		3
+b12:e-minagi-port-incident	event	南凪港事件	南凪区の港の事件		4
+b06:e-minagi-seaside-park	place	南凪海濱公園	南凪海浜公園	南凪区の海浜公園	9
+b02:e-minagi-ex-detectives	npc	南凪署的前刑警們	南凪署の元刑事たち		7
+b06:e-minagi-free-academy	place	南凪自由學園	南凪自由学園		12
+b01a:e-minagi-teacher	npc	南凪自由學園的老師	南凪自由学園の教師		1
+b06:e-southern-resort	place	南國度假村	南国のリゾート		2
+b09:e-antarctic-witch-book	item	南極的魔女	南極の魔女		1
+b06:e-nanshin-hanten	place	南神飯店	南神飯店		2
+b08:e-naturalis-historia	item	《博物誌》	博物誌		2
+b03:e-fortune-regular	npc	占卜的常客	占いの常連客		1
+b10:e-meru-fortune-enforcement	ability	占卜的強制成立	占いの強制的な成立		7
+b06:e-sankyo-sakura	place	參京櫻樹	参京の桜	大先輩/大前輩	12
+b03:e-sankyo-elderly-couple	npc	參京的老夫婦	参京の老夫婦	お爺さんとお婆さん	13
+b06:e-sankyo-ward	place	參京區	参京区		30
+b06:e-sankyo-radio-station	place	參京區的廣播電台	参京区のラジオ局		1
+b06:e-sankyo-shop	place	參京區的店	参京区の店		1
+b06:e-sankyo-bookstore	place	參京區的大書店	参京区の本屋		1
+b11:e-witch-sankyo-alley	witch	參京區巷弄的魔女	参京区の路地裏の魔女		1
+b11:e-witch-sankyo-mass-suicide	witch	參京區集體自殺事件的魔女	参京区の魔女		2
+b06:e-sankyoya-honpo	place	參京屋本舖	参京屋本舗		1
+b06:e-sankyoin	place	參京院教育學園	参京院教育学園	参京院/参京院中学	11
+b10:e-tomochoco	term	友情巧克力	友チョコ		1
+b02:e-yuki-yumi	npc	友杞由美	友杞 ゆみ	ゆみ/友杞ゆみ/友杞	23
+b06:e-twin-mountains	place	雙子山	双子の山		1
+b03:e-soju-ayase	npc	雙樹彩瀨	双樹あやせ	双樹 あやせ	8
+b03:e-soju-ruka	npc	雙樹琉香	双樹ルカ	双樹 ルカ	3
+b05:e-shitaiya-gang	organization	追查死體屋的反社會勢力	反社会勢力		5
+b05:e-anti-social-election-group	organization	選舉妨害集團	反社会的勢力のグループ		6
+b08:e-kagome-interview-records	item	佐鳥籠目的取材記錄	取材記録	佐鳥かごめの手記/籠目的手記/採訪紀錄	23
+b04:e-uwasa-receiver-pendant	uwasa	接收墜飾之謠	受信ペンダントのウワサ	受信ペンダント/接收項鍊之謠	13
+b09:e-shigure-receiver	item	時雨的接收器	受信機	時雨の受信機	1
+b09:e-kuchiyose-omamori	item	口寄護身符	口寄せのお守り		1
+b04:e-uwasa-kuchiyose-shrine	uwasa	口寄神社之謠	口寄せ神社のウワサ	口寄せ神社/マチビト馬のウワサ/待人馬之謠	60
+b10:e-kuchisake-onna	term	裂嘴女	口裂け女		1
+b01b:e-ancient-magical-girl	npc	遠古的魔法少女	古代の魔法少女		4
+b10:e-ancient-belka-style	ability	古代貝爾卡式	古代ベルカ式		1
+b09:e-ancient-roman-cheesecake	item	古羅馬起司蛋糕	古代ローマのチーズケーキ		2
+b10:e-koken	term	古劍	古剣	大和古剣	1
+b02:e-furuyashiki-daihachiro	npc	古屋敷大八郎	古屋敷 大八郎		3
+b08:e-hihou-komonjo	item	藏寶古文書	古文書		2
+b02:e-used-bookstore-man	npc	舊書店的男子	古本屋の男	古本屋的男子	1
+b11:e-witch-vintage-clothing-event	witch	古著活動的魔女	古着イベントの魔女		2
+b12:e-vintage-coordinate-contest	event	古著穿搭比賽	古着コーデコンテスト		2
+b10:e-purgatory-summoning	ability	召喚術	召喚術		2
+b00:e-iroha-possibility	npc	想知道自己可能性的彩羽	可能性を知りたいいろは	「私の可能性を知りたい」と願ったいろは/許願想知道自己可能性的伊呂波	2
+b12:e-unscripted-drama	event	沒有劇本的連續劇	台本のないドラマ		4
+b01b:e-sayuki-fan-futagi-girl	npc	沙優希粉絲的二木魔法少女	史乃沙優希のファンである二木の魔法少女		8
+b12:e-sayuki-year-end-live	event	史乃沙優希的年末演唱會	史乃沙優希の年末ライブ		1
+b03:e-kagome-librarian	npc	圖書館員	司書		1
+b10:e-awasekagami	concept	對鏡	合わせ鏡		6
+b12:e-emiri-group-date	event	衣美里辦的聯誼	合コン		1
+b03:e-choir-members	npc	合唱部社員	合唱部の部員		2
+b10:e-himena-synthesis	ability	合成	合成		4
+b10:e-synthetic-magical-girl	concept	合成魔法少女	合成魔法少女		2
+b12:e-quiz-sekigahara	event	合戰☆猜謎關原	合戦☆クイズ関ケ原		3
+b06:e-kissho-ryokan	place	吉祥旅館	吉祥旅館		1
+b12:e-doujin-event-miyuri	event	同人誌即賣會	同人即売会		2
+b13:e-nameless-dancer	npc	無名舞孃	名もなき踊り子		1
+b13:e-nameless-mage	npc	無名魔導士	名もなき魔導士		1
+b09:e-meitou-urigiri	item	名刀瓜切	名刀瓜切		1
+b04:e-uwasa-name-less-ai	uwasa	無名人工智慧之謠	名無し人工知能のウワサ	アイ/愛/小愛/名無しさん/ひとりぼっちの最果てのウワサ/孤獨的最果之謠	115
+b04:e-familiar-name-less-ai	familiar	無名人工智慧之謠的使魔	名無し人工知能のウワサの使い魔		2
+b13:e-cursed-swimsuit	concept	被詛咒的泳裝	呪いの水着		1
+b10:e-juin	term	咒印	呪印	悪鬼の呪印	5
+b00:e-kanagi-anniversary-girl	npc	總在忌日來找十七夜的少女	命日に十七夜を訪ねてくる少女		1
+b03:e-waki-tamie-father	npc	和喜會長	和喜	和喜（たみえの父）/民江之父	9
+b03:e-waki-tamie	npc	和喜民江	和喜たみえ	和喜 たみえ/女剣士のたみえ	11
+b05:e-waki-real-estate	organization	和喜不動產	和喜不動産		1
+b09:e-taiko	item	和太鼓	和太鼓		1
+b02:e-izumi-sogetsu	npc	和泉壯月	和泉 壮月	壮月/壯月/和泉壮月	76
+b00:e-kanagi-mother	npc	和泉十七夜的母親	和泉十七夜の母	十七夜の母	7
+b00:e-kanagi-father	npc	和泉十七夜的父親	和泉十七夜の父	十七夜の父	19
+b02:e-kazusa-michiru	npc	和紗美琪	和紗 ミチル	ミチル/米琪/和紗ミチル	84
+b12:e-amane-bamboo-competition	event	天音竹工房品評會	品評会		1
+b13:e-merchant-role	npc	商人（劇中角色）	商人		1
+b06:e-sugoroku-start-street	place	雙六起點的商店街	商店街		1
+b06:e-shopping-street	place	商店街	商店街		1
+b02:e-shopping-street-auntie	npc	商店街的大嬸	商店街のおばちゃん		1
+b01a:e-himuro-customer-housewife	npc	冰室家顧客的主婦	商店街の主婦	商店街の主婦（氷室家の顧客）	2
+b12:e-shopping-street-lottery	event	商店街抽獎大會	商店街の福引大会		2
+b10:e-akunin-shoki	term	善人尚能往生，何況惡人	善人なおもて往生をとぐ、いわんや悪人をや		1
+b06:e-cafe-lycoreco	place	莉可莉可咖啡廳	喫茶リコリコ	LycoReco	11
+b12:e-lycoreco-mikazuki-swap	event	莉可莉可與三日月莊互換事件	喫茶リコリコとみかづき荘の入れ替わり		4
+b06:e-hana-mikoto-cafe	place	帆奈與命的喫茶店	喫茶店		2
+b00:e-mikoto-cafe-master	npc	咖啡店店長（謠命篇）	喫茶店のマスター		8
+b10:e-rumor	term	傳聞	噂		2
+b08:e-prisoner-game	item	囚犯遊戲機	囚人ゲーム		3
+b09:e-four-leaf-clover	item	四葉幸運草	四つ葉のクローバー		2
+b10:e-four-gods	term	四神	四神		3
+b10:e-karma	concept	因果	因果		3
+b03:e-danchi-noodle-shop-owner	npc	團地乾麵店的店主	団地の乾麺屋の店主	乾麺屋の店主	2
+b07:e-daito-danchi-park	place	團地公園	団地の公園		4
+b07:e-daito-danchi-rooftop	place	團地屋頂	団地の屋上		2
+b03:e-danchi-builder	npc	團地的工務店老闆	団地の工務店		1
+b03:e-danchi-plumber	npc	團地的水道業者	団地の水道事業店		1
+b03:e-danchi-general-store-owner	npc	團地雜貨店的老闆	団地の雑貨店の店主	雑貨店のおじさん	1
+b12:e-danchi-cafe	event	團地咖啡	団地カフェ		1
+b06:e-danchi-central-street	place	團地中央商店街	団地中央商店街		4
+b09:e-book-voucher	item	圖書券	図書券		1
+b07:e-secret-archive	place	圖書室秘密書庫	図書室の秘密の書庫		1
+b02:e-library-children	npc	圖書館的孩子們	図書館の子どもたち		2
+b06:e-library-town	place	圖書館之町	図書館の町		3
+b10:e-innate-magic	concept	固有魔法	固有魔法		1
+b13:e-national-defense-guidelines	term	國家防衛大綱	国の防衛大綱		1
+b03:e-diet-member-granddaughter	npc	國會議員的孫女	国会議員の孫娘		1
+b13:e-kokuhou-high-end	item	國寶High End	国宝ハイエンド		1
+b12:e-international-high-school-art-exhibition	event	國際高中美術展	国際高等学校美術展		1
+b01a:e-art-exhibition-visitor	npc	國際高中美術展的觀眾	国際高等学校美術展の観客	観客	1
+b12:e-kubee-kagura	event	國兵衛神樂	國兵衛神楽		3
+b10:e-out-of-service	term	收不到訊號	圏外		1
+b06:e-waterpark-dagashi	place	園內限定粗點心店	園内限定の駄菓子ショップ		1
+b00:e-sunao-mother	npc	土岐沙緒的母親	土岐すなおの母	すなおの母	8
+b00:e-sunao-father	npc	土岐沙緒的父親	土岐すなおの父	すなおの父	7
+b05:e-toki-family	organization	土岐家	土岐家		8
+b03:e-sankyo-land-sharks	npc	收地業者	地上げ屋	地上げ屋（参京区）	3
+b05:e-jiage-brokers	organization	地上業者	地上げ業者	強收土地業者	6
+b12:e-kamihama-land-grab	event	神濱強行收購土地騷動	地上げ騒動	土地收購騷動	2
+b06:e-fenthope-sanctuary	place	地下聖堂	地下の聖堂	イブの聖堂/夏娃的聖堂	5
+b06:e-sankyo-underground-waterway	place	參京區的地下水路	地下水路		1
+b06:e-subway-ruins	place	地下鐵遺跡	地下鉄跡		7
+b12:e-subway-ruins-battle	event	地下鐵遺址之戰	地下鉄跡の戦い		1
+b12:e-promise-to-tour-the-map	event	走遍地圖的約定	地図を巡る約束		1
+b01a:e-futagi-elderly	npc	地域貢獻活動拜訪的長者們	地域貢献活動で訪問した高齢者	高齢者の方々	3
+b12:e-hell-boot-camp	event	地獄新兵訓練營	地獄のブートキャンプ		3
+b10:e-gate-of-hell	ability	地獄之門	地獄の門		2
+b09:e-buried-koban	item	埋藏金小判	埋蔵金	小判	2
+b02:e-halloween-castle-lord	npc	城主大人	城主様		1
+b03:e-two-dead-girls-castle	npc	談論城主的兩名死者	城主様を語る二人の死者		2
+b04:e-witch-scene0-wharf-factory	witch	碼頭附近工廠的魔女	埠頭近くの工場の魔女		1
+b07:e-military-base	place	軍事基地	基地		1
+b12:e-press-photo-exhibition	event	新聞攝影展	報道写真展		1
+b02:e-rui-classmates	npc	壘的同班同學	塁のクラスメイト	塁的同班同學	3
+b02:e-rui-childhood-friend	npc	壘的兒時朋友	塁の昔の友だち	塁小時候的朋友	5
+b02:e-rui-mother	npc	壘的母親	塁の母	塁的母親	1
+b06:e-shioya-salt-shop	place	鹽屋家的鹽專賣店	塩の専門店		2
+b02:e-shioya-harumi	npc	鹽屋晴海	塩屋 晴海	塩屋晴海	37
+b01a:e-mitsune-rescued-child	npc	被三輪光音救下的補習班孩子	塾帰りの子ども	みつねに助けられた塾帰りの子ども	1
+b03:e-no-grave-visit-girl	npc	不掃墓的少女	墓参りをしない少女		3
+b04:e-uwasa-hakaba-no-utage	uwasa	墓場之宴之謠	墓場の宴のウワサ		22
+b10:e-mohism	term	墨家	墨家		1
+b03:e-sougetsu-friends	npc	壯月的朋友們	壮月の友人	大東の同級生	2
+b05:e-yunohana-choir	organization	湯之花國際聲樂部	声楽部	聲樂部	6
+b03:e-uriko-questioner	npc	詢問同人攤位用語的人	売り子の質問者	詢問「売り子」的人	1
+b13:e-akari-lie-hero-show	term	變身英雌節目拍攝（燈的謊言）	変身ヒロイン番組の撮影		2
+b06:e-substation	place	變電所	変電所		1
+b12:e-summer-territory-battle	event	夏之陣地爭奪戰	夏の陣取り合戦		3
+b00:e-kako-mother	npc	夏目佳子的母親	夏目かこの母	かこの母	1
+b00:e-kako-father	npc	夏目佳子的父親	夏目かこの父	かこの父	15
+b06:e-natsume-shobo	place	夏目書房	夏目書房	夏目家の古本屋	29
+b02:e-natsume-shobo-arsonist	npc	夏目書房縱火犯	夏目書房に火を放った男	夏目書房放火犯	4
+b12:e-natsume-shobo-arson	event	夏目書房縱火事件	夏目書房放火事件		1
+b04:e-witch-natsume-shobo-ruins	witch	夏目書房火場遺址的魔女	夏目書房焼け跡の魔女		2
+b12:e-kamihama-summer-festival-kuroe	event	神濱的夏日祭典	夏祭り		1
+b10:e-outsider-magical-girls	term	外地魔法少女	外の魔法少女	外から来た魔法少女/外部の魔法少女	2
+b09:e-sunken-trade-ship	item	外國貿易船	外国の貿易船	沈没船	2
+b10:e-outsider-romance-ban	concept	禁止與外人戀愛的村規	外部の人との恋愛禁止		5
+b10:e-multiverse	concept	多元宇宙論	多元宇宙論	マルチバース	1
+b05:e-wolkenritter	organization	夜天的守護騎士	夜天の守護騎士	守護騎士	3
+b08:e-book-of-darkness	item	夜天之書	夜天の書		4
+b13:e-youchi-soga	item	夜討曾我	夜討曾我		1
+b13:e-yoasobi-homeroom	item	夜遊班會	夜遊びホームルーム		8
+b09:e-yakouka	item	夜香花	夜香花		3
+b06:e-between-dream-reality	place	夢與現實的夾縫	夢と現の狭間		1
+b06:e-dream-france	place	夢之法國	夢のフランス	塔魯特的夢	15
+b13:e-dream-ending-movie	item	夢中夢電影	夢オチの映画		1
+b10:e-dream-divination	ability	夢占卜	夢占い	初夢占い	3
+b09:e-yumemi-drug	item	夢見之藥	夢見の薬		1
+b10:e-sleepwalking-ghost	concept	夢遊亡靈	夢遊の亡霊		3
+b06:e-great-hall	place	施工中的大廳	大ホール		1
+b05:e-six-time-champion-team	organization	六連霸隊伍	大会６連覇中のチーム		3
+b06:e-daichi-no-yurikago	place	大地搖籃	大地のゆりかご	大地のゆりかご湯国温泉	18
+b09:e-daichi-maou-sora-joou	item	大地之魔王與天空女王	大地の魔王と空の女王		1
+b06:e-university-library	place	大學圖書館	大学の図書館		2
+b00:e-juri-father	npc	大庭樹里的父親	大庭樹里の父	樹里の父/樹里の親父	11
+b06:e-daito-shrine	place	大東區的神社	大東のとある神社		2
+b12:e-daito-charity-bazaar	event	大東慈善義賣會	大東のチャリティバザー		2
+b06:e-daito-cemetery	place	大東共同墓地	大東の共同墓地	共同墓地	2
+b06:e-daito-ward	place	大東區	大東区	大東	52
+b04:e-witch-drifted-from-daito	witch	從大東區流竄而來的魔女	大東区から流れてきた魔女		2
+b06:e-daito-gakuin	place	大東學院	大東学院		11
+b09:e-mitama-slr	item	御魂的特價單眼相機	大特価の激レア一眼レフ		2
+b06:e-tokime-great-shrine	place	大神殿	大神殿		3
+b12:e-great-blank	event	大空白	大空白		4
+b02:e-otake	npc	大竹	大竹		19
+b08:e-daikoku-hon-shimeji	item	大黑本占地菇	大黒本しめじ		2
+b13:e-heavenly-door	term	天上之扉	天上の扉		3
+b13:e-heavenly-flower	term	天上之花	天上の花		1
+b01a:e-suzune-parents	npc	天乃鈴音的父母	天乃鈴音の両親		3
+b10:e-angels-little-vacation	concept	天使	天使		4
+b10:e-world-of-angels	concept	天使們的世界	天使たちの世界		3
+b08:e-angel-banner	item	天使大人軍旗	天使様の軍旗		1
+b06:e-gate-of-heaven	place	天國之門	天国の扉	ラ・ポルトゥ・ドゥ・パラディ	7
+b10:e-amano-iwato	term	天岩戶	天岩戸		1
+b07:e-observatory	place	天文台	天文台		4
+b07:e-amanohashidate	place	天橋立	天橋立		1
+b07:e-hikiya	place	天疋屋	天疋屋		1
+b10:e-tenpen	concept	頂點	天辺		2
+b10:e-tenmongan	ability	天門眼	天門眼		6
+b08:e-amane-sisters-exchange-diary	item	天音姊妹的交換日記	天音姉妹の交換日記		1
+b00:e-amane-mother	npc	天音姊妹的母親	天音姉妹の母	月夜の母	4
+b00:e-amane-father	npc	天音姊妹的父親	天音姉妹の父	月咲の父/おやっさん/天音竹工房の親方	28
+b07:e-amane-sisters-shrine	place	天音姊妹取名的神社	天音姉妹の神社		2
+b00:e-tsukuyo-grandmother	npc	天音月夜的祖母	天音月夜の祖母	月夜の祖母/明槻家の家長	5
+b07:e-amane-bamboo-workshop	place	天音竹工房	天音竹工房	天音家の工房/天音家工房/天音竹工坊	18
+b01a:e-amane-workshop-apprentices	npc	天音竹工房的弟子們	天音竹工房のお弟子さん	天音竹工房の弟子	2
+b00:e-sana-rescued-man	npc	被莎奈救下的失戀男子	失恋した男性	さなが救った男性	3
+b02:e-missing-family-girl	npc	失蹤家庭的少女	失踪家族の少女		7
+b01a:e-haruka-parents	npc	奏遙香的父母	奏遥香の両親		1
+b01a:e-haruka-sister	npc	奏遙香的姊姊	奏遥香の姉		9
+b10:e-contract	concept	契約	契約	魔法少女の契約	5
+b10:e-womens-hardball	term	女子硬式棒球	女子硬式野球		1
+b03:e-himiko-lady-in-waiting	npc	卑彌呼的女官	女官	ヒミコの側付き	4
+b02:e-female-reporter	npc	女記者	女性記者		1
+b13:e-queens-attendant	npc	女王的從者	女王の従者		8
+b05:e-queendom	organization	女王國	女王国		1
+b07:e-goddess-secret-room	place	女神的秘密房間	女神さまの秘密の部屋		2
+b12:e-goddess-challenge	event	女神挑戰	女神チャレンジ		3
+b09:e-youtou-suikawari	item	妖刀西瓜割	妖刀西瓜割		2
+b07:e-fairy-tree	place	妖精之樹	妖精の樹		3
+b04:e-youma	concept	妖魔	妖魔		12
+b03:e-danchi-obstructor	npc	妨害者	妨害者	大東団地の魔法少女	8
+b01a:e-haruka-story-younger-sister	npc	奏遙香劇情中的妹妹	姉妹の妹	姉妹の妹（奏遥香ストーリー）	4
+b01a:e-haruka-story-elder-sister	npc	奏遙香劇情中的姊姊	姉妹の姉	姉妹の姉（奏遥香ストーリー）	5
+b05:e-sisters-war-band	organization	姊妹戰士團	姉妹の戦士団	熊の爪の戦士団/熊爪戰士團	9
+b05:e-kodomokai	organization	兒童會	子ども会		3
+b05:e-futagi-kodomokai	organization	二木市兒童會	子ども会		2
+b13:e-seira-christmas-short	item	兒童會聖誕短片	子ども会のクリスマスショートムービー		2
+b09:e-kodomokai-short-film	item	兒童會短片	子ども会の短編映画		1
+b12:e-christmas-kids-chemistry-show	event	聖誕兒童化學教室	子ども化学教室		6
+b13:e-villa-kitten	npc	別墅的小貓	子猫		2
+b03:e-kitten-seeking-girl	npc	找小貓的女孩	子猫を探す女の子		2
+b10:e-existence-affirmation	ability	存在肯定	存在肯定		5
+b05:e-mizuna-festival-committee	organization	水名女學園學園祭執行委員會	学園祭実行委員会		5
+b03:e-mizuna-festival-chair	npc	學園祭執行委員長	学園祭実行委員長		10
+b03:e-mizuna-principal	npc	水名女學園學園長	学園長		2
+b09:e-school-site-bbs	item	學校網站留言板	学校のサイトの掲示板	学校サイトの掲示板	1
+b04:e-witch-valentine2-school	witch	學校附近出現的魔女	学校の近くに現れた魔女		1
+b12:e-student-picture-book-contest	event	學生繪本比賽	学生向けの絵本コンクール		1
+b07:e-gakudo	place	學童保育	学童保育	學童/課後托育	5
+b01a:e-gakudo-staff	npc	學童保育職員	学童保育の職員	学童保育の方	1
+b03:e-usagi-satomi	npc	宇佐木里美	宇佐木里美	宇佐木 里美	5
+b10:e-cosmic-energy	concept	宇宙能量	宇宙のエネルギー	エントロピー	1
+b12:e-universe-reconstruction	event	宇宙再編	宇宙の再編		3
+b10:e-will-of-the-universe	concept	宇宙的意志	宇宙の意思	宇宙意志/自淨作用	32
+b09:e-best-chocolate-cake	item	宇宙第一的巧克力蛋糕	宇宙一のチョコレートケーキ		8
+b09:e-uchuu-genshi-souron	item	宇宙原始總論	宇宙原始総論		1
+b13:e-forest-guardians	npc	守護人	守り人		7
+b01a:e-meru-mother	npc	安名梅露的母親	安名メルの母	メルの母/梅露的母親	11
+b00:e-hagumu-mother	npc	安積育夢的母親	安積はぐむの母	はぐむの母	1
+b09:e-random-lucky-bag	item	完全隨機特別福袋	完全ランダムスペシャル福袋		1
+b08:e-homura-lottery	item	曉美焰記下的彩券號碼	宝くじ		1
+b02:e-lottery-clerk	npc	彩券行店員	宝くじ売り場の店員	店員	1
+b09:e-treasure-map	item	藏寶圖	宝の地図	財宝のありかを記した地図	4
+b04:e-witch-hosaki-alley	witch	寶崎小巷的魔女	宝崎で時雨たちが遭遇した魔女		1
+b07:e-takarazaki-pastry-shop	place	寶崎的西點店	宝崎の洋菓子店		2
+b12:e-takarazaki-anomaly	event	寶崎異變	宝崎の異変		4
+b07:e-takarazaki	place	寶崎市	宝崎市	寶崎/宝崎	53
+b04:e-witch-hosaki-hidden-presence	witch	寶崎市擅長隱藏氣息的魔女	宝崎市の気配を隠す魔女		3
+b04:e-witch-hosaki-meat-grilling	witch	一直在烤肉的寶崎魔女	宝崎市の魔女		7
+b13:e-hozaki-magical-girls	npc	寶崎市的魔法少女們	宝崎市の魔法少女たち		6
+b12:e-takarazaki-magical-girl-assembly	event	寶崎市魔法少女集會	宝崎市の魔法少女集会		1
+b13:e-hozaki-romance-movie	item	寶崎市取景的戀愛電影	宝崎市ロケの恋愛映画		1
+b05:e-takarazaki-emergency-network	organization	寶崎市魔法少女緊急聯絡網	宝崎市魔法少女の緊急連絡網		1
+b07:e-takarazaki-daiichiji-station	place	寶崎第一次站	宝崎第一次駅		3
+b07:e-takarazaki-station	place	寶崎站	宝崎駅		2
+b12:e-treasure-orienteering	event	尋寶定向越野	宝探しオリエンテーリング		1
+b01a:e-pompeii-jeweler	npc	寶石商	宝石商		1
+b03:e-jewelry-store-family	npc	寶石店父子	宝石店の親子		3
+b09:e-mikoto-treasure-box	item	命的寶箱	宝箱		1
+b07:e-indoor-pool	place	室內泳池	室内プール		1
+b00:e-shigure-classmates	npc	宮尾時雨的同學	宮尾時雨のクラスメイト	時雨のクラスメイト	3
+b00:e-shigure-mother	npc	宮尾時雨的母親	宮尾時雨の母	時雨の母	9
+b00:e-shigure-grandfather	npc	宮尾時雨的祖父	宮尾時雨の祖父	時雨の祖父/じいじ	7
+b13:e-miyazawa-kenji	npc	宮澤賢治	宮沢賢治		5
+b10:e-family-little-vacation	concept	家族	家族		2
+b13:e-yadonashi-tantei	item	宿無偵探等等力耕一	宿無し探偵、等々力耕一	宿無し探偵/等々力耕一/等等力耕一	28
+b05:e-scene0-smugglers	organization	走私集團（Scene0）	密輸グループ		2
+b05:e-minagi-smugglers	organization	南凪走私組織	密輸組織		2
+b03:e-kakizome-head-judge	npc	試筆拉力賽評審長	審査員長		1
+b02:e-acorn-war-judge-chair	npc	審查委員長	審査委員長		5
+b10:e-target-change	ability	對象變更	対象変更		6
+b08:e-small-stone	item	小石頭	小さな石		3
+b01a:e-pliny-younger	npc	小普林尼	小プリニウス	ガイウス/蓋烏斯	9
+b01a:e-amane-pediatrician	npc	天音姊妹的小兒科醫師	小児科の先生	天音姉妹の小児科医	2
+b04:e-witch-elementary-science-room	witch	小學理科室的魔女	小学校の理科室の魔女		4
+b12:e-elementary-school-hostage-if	event	小學挾持事件	小学校の立てこもり事件		3
+b04:e-witch-mixed-summer	witch	對小學生施下魔女之吻的魔女	小学生に口づけした魔女		3
+b07:e-island-path	place	通往小島的一本道	小島への一本道		2
+b02:e-kobayashi	npc	小林	小林		2
+b10:e-girl-monks	term	少女僧	少女僧		5
+b10:e-girl-vampire-rumor	concept	少女吸血鬼的傳聞	少女吸血鬼の噂	吸血鬼の噂	5
+b03:e-girl-l	npc	少女L	少女Ｌ	保護対象の少女	32
+b03:e-girl-l-guardian	npc	少女L的「那個人」	少女Ｌの「あの人」	あの人/養育少女L的恐怖分子	6
+b03:e-girl-m	npc	少女M	少女Ｍ		23
+b03:e-girl-m-senpai	npc	少女M的先輩	少女Ｍの先輩		7
+b07:e-helca-nunnery	place	赫露迦的尼僧院	尼僧院		10
+b10:e-ibasho	concept	歸屬之所	居場所		1
+b02:e-woman-on-rooftop	npc	差點從頂樓跳下的女性	屋上から飛び降りようとした女性	差點從屋頂跳下的女性	1
+b01b:e-yuguni-rooftop-woman	npc	湯國屋頂上獲救的女性	屋上で倒れていた女性		2
+b01a:e-rooftop-witness	npc	撞見屋頂一幕的學生	屋上を目撃した生徒		1
+b07:e-observation-deck	place	城裡最高的展望台	展望台		1
+b04:e-witch-observatory	witch	展望台的魔女	展望台に現れた魔女		2
+b12:e-observatory-parking-ceremony	event	展望停車場和解典禮	展望駐車場のセレモニー		3
+b07:e-mountain-hut	place	山中小屋	山小屋		1
+b08:e-sangetsuki	item	《山月記》	山月記		2
+b01a:e-yamada-grandpa	npc	山田爺爺	山田のじっちゃん		1
+b02:e-okamiya	npc	岡宮	岡宮		4
+b02:e-okamiya-wife	npc	岡宮的遺孀	岡宮の妻		2
+b07:e-cape	place	岬角	岬		4
+b07:e-cape-abandoned-lighthouse	place	岬角廢燈塔	岬の廃灯台		3
+b13:e-cape-ghost-story	concept	岬角怪談	岬の怪談		2
+b01a:e-kawano-grandpa	npc	川野爺爺	川野のじっちゃん		1
+b07:e-kosho-junk-city	place	工匠廢品城	工匠ジャンクシティ	工匠Junk City	4
+b07:e-kosho-ward	place	工匠區	工匠区		17
+b12:e-takumi-riverbank-drowning	event	工匠區河岸集體投河騷動	工匠区河川敷の入水騒動		5
+b07:e-kosho-gakusha	place	工匠學舍	工匠学舎		14
+b03:e-kosho-fifth-grader	npc	工匠學舍的小五生	工匠学舎の小学5年生		1
+b07:e-kosho-gakusha-hokora	place	工匠學舍校舍後的祠	工匠学舎の校舎裏の祠		1
+b02:e-kosho-history-teacher	npc	工匠學舍的歷史老師	工匠学舎の歴史の先生		2
+b07:e-kosho-gakusha-kofun	place	工匠學舍後山古墳	工匠学舎の裏山	工匠學舍後山	7
+b05:e-kousha-student-council	organization	工匠學舍學生會	工匠学舎生徒会		1
+b00:e-scene0-factory-owner	npc	小工廠老闆（Scene0）	工場の男	小さな工場の経営者	2
+b12:e-mitakihara-factory-tour	event	見瀧原中學工廠參觀	工場見学		1
+b01a:e-tsuruno-factory-manager	npc	工廠廠長	工場長		2
+b01b:e-hilarus	npc	左撇子希拉魯斯	左利きのヒラルス	ヒラルス/希拉魯斯	15
+b05:e-kousei	organization	巧生	巧生		13
+b03:e-kosei-general	npc	巧生的將領	巧生の将		4
+b08:e-giant-mirror-minagi	item	南凪的巨大鏡子	巨大な鏡		4
+b13:e-giant-lantern	term	巨大提燈	巨大ランタン		3
+b10:e-kannagi	concept	巫	巫	かんなぎ	40
+b10:e-kannagi-and-sailor-legend	concept	巫與船夫的傳說	巫と船乗りの伝承		3
+b12:e-kannagi-no-gi	event	巫之儀	巫の儀		2
+b02:e-otherworld-village-miko	npc	異界信仰之村的巫女	巫女	村中巫女	8
+b09:e-miko-hanakanzashi	item	巫女的花簪	巫女の花かんざし		1
+b00:e-mami-parents	npc	巴麻美的雙親	巴マミの両親	マミの両親	2
+b07:e-mami-home	place	巴麻美的家	巴マミの家		7
+b10:e-iroha-rewind	ability	倒轉	巻戻し		2
+b02:e-outside-wings-feathers	npc	市外加入的瑪吉斯之翼羽根	市外から加わったマギウスの翼の羽根	從市外加入的瑪吉斯之翼羽根	12
+b07:e-city-univ-library	place	市立大學圖書館	市立大の図書館		1
+b02:e-city-councilor	npc	與教授同期的市議員	市議会議員	市議員	2
+b01b:e-mayor-family-setting	npc	市長（家族設定）	市長		1
+b01b:e-mayoral-candidate	npc	市長選候選人	市長選の立候補者		1
+b00:e-hanna-rescued-student	npc	帆奈救過的學生	帆奈が助けた生徒		2
+b04:e-witch-hanna-confidant	witch	聽帆奈講述過去的魔女	帆奈が過去を語った魔女		3
+b07:e-kanna-facility	place	帆奈被寄養的設施	帆奈が預けられた施設		1
+b04:e-witch-hanna-pets	witch	帆奈的寵物魔女	帆奈のペットの魔女		2
+b00:e-hanna-bullies	npc	霸凌帆奈的學生們	帆奈をいじめた生徒たち	帆奈をいじめた同級生	4
+b05:e-seiotome-kitaku-club	organization	歸宅部	帰宅部		1
+b07:e-tokoyo-no-kuni	place	常夜之國	常夜の国	夜之國	5
+b12:e-event-tart-2	event	常夜之國的叛亂者	常夜の国の叛乱者		1
+b05:e-nanaka-team	organization	常盤七香小隊	常盤ななかのチーム	盟約/チームななか/常盤ななかの同盟/七香隊	26
+b00:e-nanaka-father	npc	常盤七香的父親	常盤ななかの父	ななかの父	12
+b05:e-tokiwa-family	organization	常盤家	常盤家		2
+b02:e-tokiwa-disciple	npc	常盤家的門人	常盤家の門弟		2
+b12:e-tokoyami-tour	event	常闇之旅	常闇ツアー		6
+b10:e-interference-blocking-field	concept	干涉遮斷力場	干渉遮断フィールド		3
+b10:e-heike-fugitive-legend	concept	平家落人傳說	平家の落人伝説		3
+b13:e-heike-monogatari	item	平家物語	平家物語		1
+b10:e-parallel-world	concept	平行世界	平行世界	別の宇宙/他の宇宙	9
+b09:e-toshi-no-sa	item	跨越年齡差距！	年の差なんて飛び越えて！		1
+b12:e-asuka-year-end-training	event	明日香的年末特訓	年末特訓		1
+b10:e-toshikoshi-soba	term	年越蕎麥麵	年越しそば		1
+b04:e-uwasa-shiawase-suzuran	uwasa	幸福鈴蘭之謠	幸せスズランのウワサ		13
+b07:e-suzuran-illusion-world	place	幸福鈴蘭之謠的幻之世界	幸せスズランのウワサの幻の世界	幻之世界	9
+b09:e-happy-prince	item	快樂王子	幸福な王子		1
+b04:e-witch-happiness	witch	幸福的魔女	幸福の魔女		2
+b13:e-kowakamai	term	幸若舞	幸若舞		3
+b03:e-phantom-world-captives	npc	被困在幻之世界的一般人	幻の世界に囚われた一般人	幻の世界に囚われた人々	2
+b04:e-witch-illusion-world	witch	幻之世界中守花的魔女	幻の世界の魔女		4
+b07:e-phantom-underpass	place	幻之地下道	幻の地下道		2
+b04:e-witch-kindergarten-bus	witch	幼稚園巴士的魔女	幼稚園バスの魔女		2
+b10:e-ghost	concept	幽靈	幽霊		12
+b09:e-ghost-license	item	幽靈執照	幽霊の免許		2
+b10:e-ghost-magical-girl	concept	幽靈魔法少女	幽霊の魔法少女		4
+b07:e-ghost-cafe	place	幽靈專用咖啡廳	幽霊専用カフェ		2
+b04:e-familiar-ghost-knight	familiar	幽靈騎士	幽霊騎士		5
+b00:e-chiharu-aunt	npc	廣江千春的姑姑	広江ちはるの叔母	ちはるの叔母	4
+b00:e-chiharu-uncle	npc	廣江千春的姑丈	広江ちはるの叔父	ちはるの叔父	2
+b00:e-chiharu-cousin	npc	廣江千春的表兄弟	広江ちはるの従兄弟	ちはるの従兄弟	1
+b00:e-chiharu-mother	npc	廣江千春的母親	広江ちはるの母	ちはるの母	53
+b05:e-hiroe-family	organization	廣江家	広江家		6
+b04:e-witch-prologue	witch	序章的魔女	序章の魔女	電線上の魔女	3
+b02:e-shop-clerk-5056	npc	某店的店員	店員	ある店の店員	1
+b03:e-white-hill-abbot	npc	白丘教團座主	座主	白い丘の教団の座主	10
+b07:e-shinsei-abandoned-building	place	新西區的廢棄大樓	廃ビル		1
+b04:e-witch-abandoned-building	witch	廢棄大樓的魔女	廃ビルの魔女		1
+b07:e-aquarium-meetup-ruins	place	謠之水族館集合地的廢墟	廃墟		1
+b06:e-abandoned-school-drama	place	拍攝用的廢校	廃校		3
+b04:e-witch-abandoned-school	witch	廢校的魔女	廃校の魔女		3
+b03:e-lighthouse-delinquents	npc	廢燈塔的不良少年少女	廃灯台の不良たち		4
+b07:e-abandoned-merry-go-round	place	廢棄遊樂園的旋轉木馬	廃遊園地のメリーゴーランド		3
+b07:e-nobesoragi	place	延空木	延空木		1
+b07:e-abandoned-construction-site	place	建設放棄地	建設放棄地	廢棄工地	2
+b10:e-tomurai	concept	弔唁	弔い		3
+b10:e-kobo-proverb	term	弘法不擇筆	弘法筆を選ばず		1
+b10:e-minu-compulsion-magic	ability	強制魔法	強制の魔法		1
+b07:e-shadow-prison	place	影之牢獄	影の牢獄		1
+b07:e-wandering-forest	place	彷徨之森	彷徨いの森		2
+b13:e-kare-pi	npc	姬奈的男友	彼ピ		2
+b03:e-dumped-magical-girl	npc	被男友甩掉的魔法少女	彼氏にフラれた魔法少女		1
+b12:e-mizuna-after-party	event	水名女學園後夜祭	後夜祭		4
+b00:e-karin-mother	npc	御園花凜的母親	御園かりんの母	かりんの母	1
+b08:e-karin-treasure-island-manga	item	花凜的無人島尋寶漫畫	御園かりんの無人島宝探し漫画		3
+b00:e-karin-father	npc	御園花凜的父親	御園かりんの父	かりんの父	1
+b00:e-karin-grandmother	npc	御園花凜的祖母	御園かりんの祖母	かりんの祖母/かりんのおばあちゃん	20
+b09:e-umika-novel	item	御崎海香的小說	御崎海香の小説		1
+b07:e-misaki-mansion	place	御崎宅	御崎邸		2
+b10:e-mikura-restoration	ability	復元	復元		2
+b10:e-tokusei	term	德政	徳政		4
+b12:e-heart-essay-contest	event	心之散文比賽	心のエッセイコンクール		1
+b10:e-mito-heart-link	ability	連結心靈的力量	心を繋げる力		2
+b10:e-kanagi-mind-reading	ability	讀心能力	心を読む能力		1
+b08:e-rei-last-video	item	觀鳥令的遺言影片	必ず再生してください		1
+b00:e-akira-father	npc	志伸晶的父親	志伸あきらの父	あきらの父	3
+b07:e-shinobu-dojo	place	志伸道場	志伸道場		2
+b01b:e-shizuki-hitomi	npc	志筑仁美	志筑 仁美	仁美/志筑仁美	60
+b09:e-boukyaku-rondo-film	item	忘卻的輪舞曲永眠於久遠	忘却の輪舞曲は久遠に睡る		4
+b13:e-dies-irae	item	震怒之日	怒りの日		1
+b12:e-memory-photo-rally	event	回憶照片拉力賽	思い出写真ラリー		3
+b10:e-seizensetsu	term	性善說	性善説		2
+b08:e-magical-kirin	item	《怪盜少女魔法麒麟》	怪盗少女マジカルきりん	マジきり/マジカルきりん/魔法麒麟	35
+b12:e-aohino-ghost-story-uproar	event	青火野怪談騷動	怪談騒ぎ		6
+b08:e-ars-amatoria	item	《愛的藝術》	恋の技法	Ars Amatoria	3
+b13:e-kimochi-kyofu	term	恐怖之心魔	恐怖のキモチ	恐懼之心緒	6
+b00:e-kyosuke-nurse	npc	恭介病房的護士	恭介の病院の看護師	看護師	1
+b09:e-nayami-fragments	item	煩惱碎片	悩みの欠片		3
+b09:e-yuu-list	item	夕的壞人名單	悪い人のリスト	ユゥのリスト/悪い人リスト/リスト	6
+b02:e-villain-rank-3	npc	惡黨序列第3位	悪党序列３位		3
+b08:e-nightmare-device	item	惡夢裝置	悪夢の仕掛け		4
+b11:e-curse-of-endless-dream	concept	醒不來的夢之詛咒	悪夢を見続ける呪い	魔女の呪い/夢の呪い/持續做惡夢的詛咒	12
+b02:e-shady-scout	npc	惡質星探	悪徳スカウトマン		1
+b10:e-malice-hanna	concept	惡意	悪意		2
+b04:e-witch-malice	witch	惡意的魔女	悪意の魔女		3
+b10:e-akki	term	惡鬼	悪鬼		8
+b09:e-demon-summoning-book	item	惡魔召喚之書	悪魔召喚の書		1
+b13:e-kimochi-hitan	term	悲嘆之心魔	悲嘆のキモチ	悲しみのキモチ/悲傷之心緒	12
+b03:e-info-site-reporter	npc	資訊網站記者	情報サイトの記者		1
+b06:e-kanagi-former-deli	place	十七夜之前打工的熟食區	惣菜コーナー		2
+b07:e-ark-of-thoughts	place	思念方舟	想いの箱舟		10
+b09:e-omoi-crystals	item	心意結晶	想いの結晶		6
+b09:e-ikensho	item	意見書	意見書		2
+b02:e-gurokawa-warori	npc	愚路川和路璃	愚路川和路璃		3
+b01b:e-aio-emi	npc	愛生咲笑	愛生 咲笑	咲笑/愛生咲笑	101
+b00:e-mabayu-mother	npc	愛生眩的母親	愛生まばゆの母	まばゆの母	39
+b00:e-mabayu-father	npc	愛生眩的父親	愛生まばゆの父	まばゆの父	3
+b09:e-emotion-fragments	item	感情碎片	感情の欠片		3
+b00:e-iroha-emotionless	npc	沒有感情的彩羽	感情の無いいろは	沒有感情的伊呂波	1
+b10:e-emotional-energy	concept	感情能量	感情エネルギー	感情の落差が生むエネルギー	9
+b04:e-doppel-madoka-senpai-iroha-chan	doppel	慈悲與沉默的魔女化身	慈悲と沈黙のドッペル		1
+b11:e-yuna-creed	concept	結菜的信條	憎まず、嫉まず、利己的にならず		1
+b07:e-war-memorial	place	戰爭慰靈碑	戦争の慰霊碑		1
+b10:e-ikusamiko	concept	戰神子	戦神子		18
+b10:e-chariot-race	term	戰車競賽	戦車競走		2
+b12:e-chouseiya-temaki-party	event	調整屋手卷壽司會	手巻き寿司の会		1
+b11:e-letter-exchange	concept	交換信件	手紙の交換	遺書	4
+b12:e-stone-throwing-incident	event	投石事件	投石事件	選舉演說投石事件	6
+b08:e-newspaper-insert-flyer	item	報紙夾頁傳單	折り込みチラシ		1
+b02:e-pushy-salesman	npc	強迫推銷的男子	押し売りの男	強迫推銷的大叔	1
+b08:e-maneki-neko-waltz	item	《招財貓的華爾滋》	招き猫のワルツ		2
+b09:e-mirror-mansion-invitation	item	鏡屋敷招待狀	招待状		2
+b06:e-rabi-group-base	place	拉比一行的據點	拠点		1
+b01b:e-instructor-monks	npc	指導僧	指導僧		2
+b11:e-identifying-magical-girls	concept	用戒指辨識魔法少女	指輪による魔法少女の見分け方		1
+b06:e-chika-hut	place	知花的小屋	掘っ立て小屋		3
+b09:e-maid-detective-mee-chan	item	偵探少女女僕小咩	探偵少女メイドのメーちゃん	偵探少女女僕小梅	4
+b05:e-bokumetsu-ha	organization	撲滅派	撲滅派	魔法少女撲滅派	44
+b12:e-exterminationist-shooting	event	撲滅派槍擊事件	撲滅派の銃撃		1
+b05:e-yogo-ha	organization	擁護派	擁護派	魔法少女を擁護する人たち	14
+b11:e-witch-reads-attacks	witch	能讀穿攻擊的魔女	攻撃を読む魔女		1
+b12:e-water-spray-live	event	放水演唱會	放水ライブ		1
+b07:e-empty-classroom	place	放學後的空教室	放課後の空き教室		5
+b05:e-minagi-broadcast-club	organization	南凪自由學園放送部	放送部		2
+b11:e-salvation	concept	救世	救世		2
+b02:e-rescuers-scene0	npc	Scene0的救難人員	救助に来た大人たち	救助隊/救難人員	1
+b02:e-female-paramedic	npc	女性救護人員	救急隊員の女性	救護人員女性	4
+b07:e-church-village	place	有教會的村莊	教会のある村		2
+b13:e-kyoushi-necchuu-wars	item	教師熱中物語WARS	教師熱中物語ウォーズ		2
+b03:e-yukuni-education-planning-chief	npc	教育企畫室室長	教育企画室の室長		1
+b13:e-atsumori	item	敦盛	敦盛		2
+b12:e-takumi-culture-festival	event	工匠學舍文化祭	文化祭		1
+b05:e-mizuna-culture-clubs	organization	文化系社團	文化部		2
+b03:e-mizuna-culture-club-rep	npc	文化社團代表	文化部の代表		7
+b07:e-new-mayor-ryotei	place	新市長會食的料亭	料亭		2
+b06:e-hokuyou-campsite	place	北養區的露營場	新しく開業したキャンプ場		3
+b12:e-new-couple-welcome	event	新情侶歡迎光臨	新カップルさんいらっしゃい		1
+b02:e-rookie-cat-maid	npc	新人貓咪女僕	新人ネコメイド	新人メイド	2
+b09:e-walnuts-new-omurice	item	胡桃洋食店新作蛋包飯	新作オムライス		1
+b12:e-new-year-hanetsuki-dream	event	新春羽根毽大會	新春羽根つき大会		3
+b11:e-new-moon	term	新月	新月		1
+b07:e-mizuna-new-building	place	水名女學園新校舍	新校舎		1
+b05:e-shinbun-club	organization	新聞部	新聞部	ゴシップ部/八卦社	4
+b07:e-shinsei-chuo-station	place	新西中央站	新西中央駅		1
+b07:e-shinsei-ward	place	新西區	新西区		19
+b11:e-witch-shinsei-abandoned-building	witch	新西區廢棄大樓的魔女	新西区の廃ビルの魔女		2
+b07:e-new-train-depot	place	新車輛基地	新車両基地		1
+b06:e-livia-childhood-facility	place	莉薇婭待過的兒童設施	施設		2
+b13:e-great-traveling-sage	npc	旅之大賢者	旅の大賢者		1
+b11:e-hinomoto	term	日之本	日の本		2
+b02:e-hinata-kagari	npc	日向華華莉	日向 華々莉	カガリ/華々莉/日向華々莉/篝/茉莉的雙胞胎姊姊	68
+b01b:e-hinata-mother	npc	日向姊妹的母親	日向姉妹の母		2
+b01b:e-hinata-father	npc	日向姊妹的父親	日向姉妹の父		3
+b13:e-sun-halo	term	日暈	日暈		1
+b11:e-japanese-doll-ghost-story	concept	日本人偶怪談	日本人形の怪談		1
+b12:e-japan-survival-trip	event	日本列島生存之旅	日本列島サバイバルの旅		1
+b07:e-drought-village	place	旱災村	日照りのムラ	南方的村子	6
+b03:e-drought-village-residents	npc	旱災村的村民	日照りのムラの住民		4
+b09:e-library-town-diaries	item	圖書館之町的日記	日記		4
+b08:e-old-500-yen-coin	item	舊版500日圓硬幣	旧500円玉		1
+b07:e-tsukikihiko-mansion	place	舊月木彥邸	旧・月木彦邸	資料館	3
+b04:e-witch-old-school-building	witch	舊校舍的魔女	旧校舎の魔女		7
+b04:e-familiar-old-school-building	familiar	舊校舍魔女的使魔	旧校舎の魔女の使い魔		1
+b07:e-old-train-depot	place	舊車輛基地	旧車両基地		8
+b01b:e-saotome-kazuko	npc	早乙女和子	早乙女 和子	早乙女老師/早乙女先生/和子	33
+b12:e-asahi-urara-video	event	旭與麗的影片	旭とうららの動画		1
+b03:e-asahi-mother	npc	旭的母親	旭の母		1
+b03:e-asahi-father	npc	旭的父親	旭の父		3
+b03:e-asahi-grandmother	npc	旭的祖母	旭の祖母	三浦旭の祖母	3
+b05:e-akitsuki-family	organization	明槻家	明槻家		6
+b13:e-fainting-incident-mastermind	npc	昏倒事件的幕後黑手	昏倒事件の黒幕		10
+b02:e-otherworld-village-twin-girls	npc	昔日的雙胞胎魔法少女	昔の双子の魔法少女		7
+b13:e-hoshi-meguri-no-uta	item	星巡之歌	星めぐりの歌		2
+b09:e-star-light	item	星形燈	星型のライト		1
+b04:e-uwasa-hoshikuzu-time-viewer	uwasa	星屑時間觀測器之謠	星屑タイムビューワのウワサ		4
+b04:e-familiar-star2-shadows	familiar	★2魔法少女之影	星２魔法少女の影		1
+b00:e-konomi-aunt	npc	春名木乃美的阿姨	春名このみのおばさん	このみのおばさん	2
+b11:e-ripple-of-time	concept	時間的漣漪	時のさざ波	遙遠未來的漣漪	2
+b13:e-toki-no-bannin	npc	時之番人	時の番人		1
+b12:e-event-tart-1	event	超越時空的鐘聲	時を超えて鳴らす鐘		1
+b08:e-time-crossing-mirror	item	穿越時間之鏡	時を越える鏡		3
+b11:e-jimasutohomu	term	時萬壽徒法夢	時万寿徒法夢	じますとほうむ	3
+b05:e-tokime-ki-democracy	organization	時女ki民主	時女kiデモクラシー		1
+b09:e-tokime-katana	item	時女之刀	時女の刀	虎の子の一振り	4
+b08:e-tokime-roster	item	時女神社的名冊	時女の名簿		3
+b09:e-tokime-family-tree	item	時女家系圖	時女の家系図		2
+b07:e-tokime-shrine	place	時女集落的神社	時女の神社	久兵衛様を祀る神社	6
+b03:e-tokime-hatsu	npc	時女初	時女ハツ	時女 ハツ/おハツちゃん	13
+b11:e-tokime-isshin-ryu	ability	時女一心流	時女一心流		12
+b05:e-tokime-clan	organization	時女一族	時女一族		236
+b12:e-tokime-dress-up-show	event	時女一族打扮秀	時女一族おめかしショー		1
+b01b:e-tokime-scout	npc	時女一族的偵察者	時女一族の偵察者		7
+b05:e-tokime-branch-families	organization	時女一族分家	時女一族の分家	時女の分家/分家	7
+b07:e-tokime-branch-village	place	時女分家的海邊村莊	時女分家の村		15
+b03:e-branch-village-elder	npc	時女分家村子的長老	時女分家の村の長老	長老	17
+b11:e-tokime-four-gods-legend	concept	時女四神傳說	時女四神伝説		7
+b11:e-tokime-hawaiian-ninpo	ability	時女式夏威夷忍法・波諾波諾冥想	時女式ハワイアン忍法ポノポノメディテーション		2
+b12:e-tokime-products-fair	event	時女物產展	時女物産展		2
+b07:e-tokime-village	place	時女集落	時女集落	時女の集落/時女一族の集落/時女本家の集落/時女聚落	63
+b13:e-tokime-ayu	term	時女集落的香魚	時女集落のアユ		2
+b03:e-tokime-village-residents	npc	時女集落的居民	時女集落の住民	集落の人たち	9
+b07:e-tokime-onsen	place	時女集落溫泉	時女集落の温泉		1
+b00:e-shizuka-mother	npc	時女靜香的母親	時女静香の母	静香の母	64
+b00:e-shizuka-father	npc	時女靜香的父親	時女静香の父	静香の父	1
+b13:e-tokime-ondo	item	時女音頭	時女音頭		1
+b07:e-rift-of-spacetime	place	時空狹縫	時空の狭間	時間悖論空間	3
+b11:e-power-to-connect-spacetime	ability	連結時空的力量	時空を繋ぐ力		3
+b08:e-spacetime-door	item	穿越時空的門	時空を超えるドア		1
+b05:e-time-space-administration-bureau	organization	時空管理局	時空管理局		3
+b11:e-time-stop	ability	時間停止	時間停止	時停	26
+b11:e-time-travel	concept	時間旅行	時間旅行		5
+b11:e-time-rewind	ability	時間回溯	時間遡行	時間の巻き戻し/輪迴/周回	29
+b03:e-harumi-sister	npc	晴海的妹妹	晴海の妹		6
+b03:e-harumi-mother	npc	晴海的母親	晴海の母		3
+b03:e-harumi-father	npc	晴海的父親	晴海の父		3
+b02:e-haregi-uncle	npc	送晴着的大叔	晴着をくれたおじさん		1
+b05:e-dawn-war-band	organization	曉之戰士團	暁の戦士団		2
+b00:e-homura-doctor	npc	曉美焰的主治醫師	暁美ほむらの主治医	医師	2
+b07:e-homura-room	place	曉美焰的房間	暁美ほむらの部屋		1
+b04:e-witch-homura	witch	曉美焰的魔女	暁美ほむらの魔女		2
+b11:e-suggestion-magic	ability	暗示魔法	暗示の魔法	暗示/言うことを聞かせる魔法	29
+b03:e-dark-magician-x	npc	暗黑魔術師X	暗黒魔術師X		1
+b05:e-sokaihei-framers	organization	陷害蒼海幫的暴力團	暴力団		5
+b02:e-thug-tsukihiko	npc	暴徒	暴漢		1
+b13:e-tyrant-demon-king	npc	暴虐魔王	暴虐の魔王	先代の魔王	3
+b12:e-shoko-no-gi	event	曙光之儀	曙光の儀	元旦儀式	9
+b00:e-hanna-parents	npc	更紗帆奈的父母	更紗帆奈の両親		2
+b12:e-hana-mysterious-death	event	更紗帆奈怪死事件	更紗帆奈の怪死事件		3
+b00:e-hanna-mother	npc	更紗帆奈的母親	更紗帆奈の母	帆奈の母親	10
+b00:e-hanna-father	npc	更紗帆奈的父親	更紗帆奈の父	帆奈の父親	10
+b03:e-kakizome-rally-kids	npc	試筆拉力賽的孩子們	書き初めラリーの子供たち		2
+b08:e-saikyou-jouju	item	最強成就	最強成就		1
+b00:e-iroha-last	npc	最後的彩羽	最後のいろは	最後的伊呂波	1
+b13:e-last-inquisitor	npc	最後的異端審問官	最後の異端審問官		1
+b04:e-witch-worst	witch	最惡魔女	最悪の魔女		3
+b09:e-final-script	item	最終版劇本	最終版の脚本		2
+b08:e-amane-moon-keychain	item	天音姊妹的月形鑰匙圈	月のキーホルダー		1
+b12:e-daito-monthly-festival	event	月例祭	月例祭		4
+b00:e-sudachi-classmate-father	npc	月出里同學的父親	月出里の同級生の父	洋菓子店の店主	5
+b00:e-sudachi-homeroom-teacher	npc	佐和月出里的導師	月出里の担任	月出里の担任教師	3
+b00:e-sudachi-rescuer	npc	救了月出里的魔法少女	月出里を助けた魔法少女		1
+b00:e-pb-girl-questioning-sudachi	npc	質問月出里的Promised Blood魔法少女	月出里を問い詰めたプロミストブラッドの魔法少女		5
+b00:e-tsukasa-classmate	npc	天音月咲的同學	月咲の同級生		2
+b11:e-witch-lured-tsukasa	witch	引誘月咲入湖的魔女	月咲を誘った魔女		1
+b00:e-tsukuyo-koto-junior	npc	月夜的箏曲社學妹	月夜の箏曲部の後輩		3
+b02:e-tsukihiko	npc	月木彥	月木彦		29
+b02:e-tsukihiko-sisters	npc	月木彥的妹妹們	月木彦の妹	月木彥的妹妹	2
+b02:e-tsukihiko-childhood-friend	npc	月木彥的兒時玩伴	月木彦の幼なじみ		4
+b09:e-tsukihiko-diary	item	月木彥的日記	月木彦の日記		3
+b12:e-month-end-market	event	月末市集	月末市		1
+b03:e-famous-violinist	npc	知名小提琴家	有名バイオリニスト		1
+b00:e-urara-manager	npc	有愛麗的經紀人	有愛うららのマネージャー	うららのマネージャー	7
+b00:e-urara-family	npc	有愛麗的家人	有愛うららの家族	うららの家族	1
+b03:e-urara-siblings	npc	有愛麗的弟妹	有愛家の弟妹	うららの弟妹	1
+b08:e-limited-candy-can	item	期間限定罐裝糖果	期間限定の飴		1
+b03:e-woodcutter	npc	樵夫	木こり		1
+b00:e-emiri-class-boy	npc	衣美里班上的男生	木崎衣美里のクラスの男子	衣美里のクラスの男子	1
+b00:e-emiri-classmates	npc	衣美里的同班同學	木崎衣美里のクラスメイト	衣美里のクラスメイト	2
+b04:e-doppel-emiri	doppel	木崎衣美里的魔女化身	木崎衣美里のドッペル		3
+b02:e-lumber-mill-uncle	npc	木材加工廠的大叔	木材加工場のおっちゃん	かのこの近所の木材加工場のおっちゃん/鹿乃子鄰居木材加工廠的大叔	1
+b07:e-komorebi-no-oka	place	木漏日之丘	木漏れ日の丘	木漏れ日の丘	1
+b09:e-mokkan	item	木簡	木簡		8
+b00:e-iroha-unfinished	npc	未完成的彩羽	未完成のいろは	未完成的伊呂波	2
+b07:e-unfinished-condo	place	未完工分讓大樓遺址	未完成の分譲マンション跡	落武者墓遺址	2
+b00:e-iroha-unapproved	npc	未承認彩羽	未承認いろはちゃん	未承認伊呂波	2
+b12:e-future-idol-challenge	event	未來偶像挑戰	未来のアイドルチャレンジ		3
+b03:e-future-magical-girl	npc	未來的魔法少女	未来の魔法少女		7
+b11:e-envoy-to-the-future	concept	未來的使者	未来への使者	未来のヒストリア	6
+b11:e-future-buddha	term	未來佛	未来仏		1
+b11:e-future-country	term	未來國	未来国		2
+b11:e-future-sight	ability	未來視	未来視	未来視（愛生まばゆ）	16
+b13:e-miraiki	item	未來記	未来記		2
+b05:e-toki-branch	organization	朱鷺	朱鷺		1
+b07:e-toki-village	place	朱鷺集落	朱鷺集落	三浦旭的集落	2
+b08:e-banbanzai-almond-tofu	item	萬萬歲的杏仁豆腐	杏仁豆腐		1
+b00:e-kyoko-crying-child	npc	杏子搭話的孩子	杏子が声をかけた子供		1
+b04:e-witch-mitama-training-kyoko-felicia	witch	杏子與菲莉希亞遭遇的魔女	杏子とフェリシアが遭遇した魔女		2
+b04:e-witch-gekidou-village	witch	村中魔女（壞結局）	村に現れた魔女		2
+b02:e-otherworld-village-auntie	npc	異界信仰之村的大嬸	村のおばさん	村中大嬸	1
+b11:e-village-curse	concept	村之詛咒	村の呪い		2
+b03:e-ikai-village-youth	npc	異界信仰之村的青年	村の青年	お兄さん	1
+b01b:e-murakoshi	npc	村越家	村越さん		1
+b07:e-kamihama-east	place	神濱東部	東	東側	2
+b05:e-east-candidate-office	organization	東區候選人選舉事務所	東の候補の事務所		2
+b03:e-east-veteran-girl	npc	東側古參魔法少女	東の古参魔法少女		5
+b13:e-east-gosanke	term	東區御三家	東の御三家		1
+b05:e-east-magical-girls	organization	東側魔法少女共同體	東の魔法少女	東側の共同体/東側共同體/東の魔法少女たち/東區魔法少女	16
+b07:e-higashi-no-mizuumi	place	東之湖	東ノ湖		2
+b07:e-tohoku	place	東北地方	東北地方		2
+b07:e-higashi-ogi-bridge	place	東扇橋	東扇橋		2
+b11:e-three-wise-men-east	term	東方三賢者	東方の三賢者		2
+b11:e-east-west-rumor	concept	東西傳聞	東西の噂		2
+b12:e-east-west-division-rumor	event	分化東西的傳聞	東西を分断する噂		2
+b07:e-pine-grove	place	松林	松林	海岸松林	2
+b02:e-chef-hayashi	npc	林主廚	林シェフ		3
+b07:e-hatenashi-mirrors	place	無盡鏡界	果てなしのミラーズ	ミラーズ/鏡界/無盡的鏡界	179
+b04:e-uwasa-hatenashi-kagami	uwasa	無盡之鏡之謠	果てなし鏡のうわさ		6
+b04:e-uwasa-hatenashi-kagami-minions	uwasa	無盡之鏡之謠的手下	果てなし鏡のうわさの手下		5
+b00:e-nemu-brother	npc	柊音夢的弟弟	柊ねむの弟	ねむの弟/まーくん/小真	5
+b00:e-nemu-mother	npc	柊音夢的母親	柊ねむの母	ねむの母	15
+b01b:e-hiiragi-family-child	npc	柊家的小孩	柊家の子ども		1
+b02:e-yuzuki-sisters-mother	npc	柚希姊妹的母親	柚希姉妹の母	りおんの母/ほとりの母	1
+b02:e-yanagi-yoriko	npc	柳賴子	柳 頼子	柳頼子	13
+b07:e-sakae-domain	place	榮（相磨國）	栄		1
+b07:e-sakae-ward	place	榮區	栄区	栄區	21
+b07:e-sakae-ice-cream	place	榮區的話題冰店	栄区の話題のアイス屋		1
+b07:e-sakae-sogo	place	榮總合學園	栄総合学園	榮綜合學園/栄総合	23
+b07:e-mizuna-schoolyard	place	水名女學園校庭	校庭		3
+b13:e-school-cat	npc	住進校舍的小貓	校舎に住み着いた猫		5
+b01b:e-yuguni-school-principal	npc	湯國市學校的校長	校長先生		2
+b04:e-witch-kabuwake-mirrors	witch	分株鏡界	株分けのミラーズ	株分けの魔女/分株魔女/分株之魔女	53
+b04:e-witch-kabuwake-subway	witch	地下鐵遺址的分株鏡之魔女	株分けのミラーズの魔女		4
+b04:e-witch-kabuwake-al-chan	witch	分株之魔女（小阿魯警報篇）	株分けの魔女		11
+b04:e-familiar-kabuwake-al-chan	familiar	分株之魔女的使魔（小阿魯警報篇）	株分けの魔女の使い魔		3
+b04:e-witch-roman-offshoots	witch	時間悖論魔女的分株（羅馬篇）	株分けの魔女・使い魔		4
+b03:e-futagi-guide-ghost	npc	引路人	案内役	二木市の亡者	11
+b01b:e-another-sae	npc	另一個紗枝	桐野 紗枝？	桐野紗枝？	19
+b03:e-kirino-sayumi	npc	桐野沙由美	桐野さゆみ	桐野 さゆみ	7
+b00:e-seika-classmate	npc	桑水清佳的同學	桑水せいかの同級生	せいかの同級生	2
+b00:e-seika-mother	npc	桑水清佳的母親	桑水せいかの母	せいかの母	3
+b08:e-sakura-coasters	item	櫻花杯墊	桜のコースター	杯墊	5
+b13:e-sakura-no-wadachi	item	櫻之轍	桜の轍		3
+b09:e-sakura-biscuit	item	櫻花香餅乾	桜の香りがするビスケット		2
+b11:e-ouka	ability	櫻花	桜花		1
+b00:e-mifuyu-parents	npc	梓美冬的父母	梓みふゆの両親	みふゆの両親	3
+b00:e-mifuyu-mother	npc	梓美冬的母親	梓みふゆの母	みふゆの母	22
+b00:e-mifuyu-fiance	npc	梓美冬的未婚夫	梓みふゆの許嫁	みふゆの許嫁	4
+b05:e-azusa-family	organization	梓家	梓家		7
+b04:e-witch-rika-ren	witch	梨花與憐打倒的魔女	梨花とれんが倒した魔女		1
+b01b:e-rika-crush-boyfriend	npc	梨花心上人的男友	梨花の想い人の彼氏		5
+b01b:e-ayano-rika-mother	npc	綾野梨花的母親	梨花の母		3
+b11:e-kaji-no-ha-legend	concept	梶之葉傳說	梶の葉伝説	梶葉傳說	7
+b07:e-kajinoha-shrine	place	梶之葉傳說的祠	梶の葉伝説の祠		2
+b13:e-kajinoha-drama	item	梶之葉傳說物語	梶の葉伝説物語		11
+b01b:e-kajinoha-director	npc	《梶之葉傳說物語》導演	梶の葉伝説物語の監督		8
+b03:e-kajinoha-playwright	npc	梶之葉傳說舞台劇的腳本家	梶の葉伝説物語の脚本家	脚本家兼時代考証担当の先生	3
+b09:e-forest-witch-picture-book	item	森林魔女的繪本	森の魔女の絵本	村と狼と森の魔女の絵本	3
+b13:e-camellia	term	山茶花	椿	落椿	2
+b13:e-la-traviata	item	茶花女	椿姫		1
+b01b:e-kaede-neighborhood-kids	npc	楓家附近的孩子們	楓の近所の子どもたち		1
+b03:e-kusunoki	npc	楠木	楠木	楠木司令	1
+b01a:e-instrument-shop-girl	npc	樂器店的女兒	楽器店の娘	商店街の楽器店の娘	1
+b03:e-music-store-owner	npc	樂器行老闆	楽器店主		1
+b11:e-concept-enhancement	ability	概念強化	概念強化		5
+b09:e-mitsuru-manga	item	樹里在看的連載漫畫	樹里が読んでいる連載作品	ミツルの漫画	1
+b12:e-juri-yuna-duel	event	樹里與結菜的決鬥	樹里と結菜のタイマン		1
+b00:e-toraya-girl-killed-by-juri	npc	被樹里誤殺的虎屋町魔法少女	樹里に殺された虎屋町の魔法少女		8
+b00:e-juri-teacher	npc	大庭樹里的老師	樹里の学校の教師	樹里の教師	1
+b11:e-righteous-one	term	正直之人	正しき者		2
+b09:e-seishi-fragments	item	正史斷章	正史の断章		13
+b11:e-prophetic-dream	concept	應驗之夢	正夢	預知夢	3
+b08:e-new-year-date-feature	item	正月約會晴着魅力舉止特輯	正月デートでキメる晴着モテしぐさ特集		1
+b07:e-footbridge	place	天橋	歩道橋		1
+b05:e-kamihama-history-club	organization	工匠學舍歷史研究部	歴史研究部	歷史研究部	19
+b03:e-history-club-advisor	npc	歷史研究部的顧問	歴史研究部の顧問		1
+b11:e-history-a-and-b	concept	歷史A與歷史B	歴史Ａ／歴史Ｂ	歴史Aと歴史B	5
+b11:e-danse-macabre	ability	死之舞蹈	死の舞踏	ラ・ダンス・マカブル	4
+b11:e-corpse-dealer	term	屍體販子	死体屋		1
+b13:e-shinigami-death-caribou	item	死神少女聖誕死亡馴鹿	死神少女クリスマス・デスカリブー	デスサンタ/死神聖誕老人	7
+b11:e-day-of-the-dead	term	亡靈節	死者の日	死者之日	2
+b04:e-witch-poison-gas	witch	毒氣魔女	毒ガスを作らせる魔女		4
+b04:e-uwasa-kegawa-gami	uwasa	毛皮神之謠	毛皮神のウワサ		16
+b11:e-folklore-studies	term	民俗學	民俗学		1
+b07:e-minagi-minshuku	place	南凪的民宿	民宿		1
+b02:e-inn-twins	npc	民宿的雙胞胎	民宿の双子		10
+b13:e-fainting-taiyaki	concept	好吃到會昏倒的鯛魚燒	気絶しちゃうほどのたい焼き		1
+b01b:e-mizuna-masatsuna	npc	水名正綱	水名 正綱	水名露的父親/水名城主/水名露の父	52
+b08:e-mizuna-sacred-tree	place	水名的御神木	水名のご神木		10
+b12:e-mizuna-tanabata-festival	event	水名七夕祭	水名の七夕祭り		6
+b03:e-mizuna-kimono-shop-girl	npc	水名吳服店的女孩	水名の呉服屋の娘	水名の呉服屋の泣き虫な子	1
+b01b:e-mizuna-retainers	npc	水名家的家臣	水名の家臣		6
+b01b:e-water-dispute-farmers	npc	水源糾紛的農民	水名の農民と外の農民		6
+b07:e-mizuna-hotel-sanbankan	place	水名飯店參番館	水名ホテル参番館		3
+b01a:e-sanbankan-collapsed-person	npc	參番館結界中倒地的人	水名ホテル参番館の結界で倒れていた人	参番館で倒れていた人	1
+b04:e-witch-mizuna-hotel-sanbankan	witch	水名飯店參番館的魔女	水名ホテル参番館の魔女		4
+b07:e-mizuna-ward	place	水名區	水名区	水名	31
+b04:e-familiar-mizuna-ward	familiar	水名區的使魔	水名区の使い魔		4
+b13:e-minagi-tragic-love-tale	concept	水名區悲戀民話	水名区の悲恋の昔話		2
+b07:e-mizuna-branch-office	place	水名區支所	水名区の支所		1
+b05:e-mizuna-town-committee	organization	水名區振興委員會	水名区町おこし委員会		1
+b12:e-mizuna-matchmaking-stamp-rally	event	水名區結緣集章活動	水名区縁結びスタンプラリー		5
+b07:e-mizuna-castle	place	水名城	水名城		11
+b07:e-mizuna-bridge	place	水名大橋	水名大橋		2
+b08:e-mizuna-ofuda	item	水名大神札	水名大神札		1
+b07:e-mizuna-girls-school	place	水名女學園	水名女学園		46
+b12:e-lilianna-mizuna-exchange	event	聖莉莉安娜與水名女學園交流會	水名女学園との交流会		3
+b12:e-mizuna-school-festival	event	水名女學園學園祭	水名女学園の学園祭		6
+b03:e-mizuna-teachers	npc	水名女學園的老師們	水名女学園の教師	水名女学園の先生	4
+b08:e-mizuna-literary-magazine	item	水名女學園文藝誌	水名女学園の文芸誌		2
+b07:e-mizuna-old-building	place	水名女學園舊校舍	水名女学園の旧校舎	舊校舍	12
+b01b:e-mizuna-academy-students	npc	水名女學園的學生	水名女学園の生徒たち		1
+b02:e-mizuna-student-council-president	npc	水名女學園學生會長	水名女学園の生徒会長	生徒会長	8
+b12:e-mizuna-seaside-school	event	水名女學園臨海學校	水名女学園の臨海学校		3
+b02:e-mizuna-tea-ceremony-head	npc	水名女學園茶道社社長	水名女学園の茶道部長	水名女學園茶道部長	1
+b02:e-mizuna-ikebana-head	npc	水名女學園華道社社長	水名女学園の華道部長	水名女學園華道部長	1
+b05:e-mizuna-clan	organization	水名家	水名家		19
+b09:e-masatsuna-secret-letter	item	水名正綱的密書	水名正綱の密書		3
+b12:e-mizuna-swimsuit-collection	event	水名泳裝秀	水名水着コレクション		2
+b07:e-mizuna-shrine	place	水名神社	水名神社		53
+b02:e-girl-collapsed-mizuna-shrine	npc	在水名神社昏倒的少女	水名神社で倒れた少女		4
+b01b:e-mizuna-shrine-staff	npc	水名神社的工作人員	水名神社の係員		1
+b02:e-mizuna-shrine-miko	npc	水名神社的巫女	水名神社の巫女		2
+b03:e-mizuna-shrine-miko-leader	npc	水名神社的巫女領隊	水名神社の巫女リーダー	水名神社の巫女のお姉さん	5
+b11:e-mizuna-shrine-deity	concept	水名神社的神明	水名神社の神様		2
+b12:e-mizuna-shrine-hanetsuki	event	水名神社羽根突大賽	水名神社の羽根突き大会		5
+b04:e-witch-mizuna-shrine-kite	witch	水名神社附近的魔女	水名神社付近の魔女		4
+b13:e-looping-train	place	循環電車	水名神社方面の電車		1
+b09:e-tsuyu-diary	item	水名露的日記	水名露の日記		2
+b12:e-suitoku-gourmet-festa	event	水德美食節	水徳おいしいものフェスタ		1
+b07:e-suitoku-3chome	place	水德三丁目	水徳三丁目		1
+b07:e-suitoku-shopping-street	place	水德商店街	水徳商店街		13
+b12:e-suitoku-year-end-lottery	event	水德商店街年末抽獎大會	水徳商店街年末福引大会		2
+b07:e-suitoku-station	place	水德商店街站	水徳商店街駅		1
+b07:e-suitokuji	place	水德寺	水徳寺	時女一族の寺	70
+b01b:e-suitokuji-head-priest	npc	水德寺住持	水徳寺の住職	水德寺住職/住持	38
+b03:e-suitokuji-warrior-monks	npc	水德寺的僧兵	水徳寺の僧兵		6
+b09:e-suitokuji-kishoumon	item	水德寺的起請文	水徳寺の起請文		2
+b07:e-aquarium	place	水族館	水族館		2
+b00:e-rena-family	npc	水波玲奈的家人	水波レナの家族	水波家	3
+b00:e-rena-brother	npc	水波玲奈的弟弟	水波レナの弟	レナの弟	4
+b12:e-swimsuit-adjustment-campaign	event	泳裝調整活動	水着調整キャンペーン		1
+b07:e-drought-village-waterway	place	旱災村的蜿蜒水路	水路		2
+b11:e-story-reflected-on-water	concept	映在水面的魔法少女物語	水面に映る魔法少女の物語		4
+b13:e-ice-queen	npc	冰之女王	氷の女王		13
+b08:e-ice-flower	item	冰之花	氷の花		3
+b07:e-rabi-family-inn	place	冰室拉比老家的旅館	氷室ラビの実家の宿		1
+b00:e-rabi-mother	npc	冰室拉比的母親	氷室ラビの母	ラビの母	11
+b00:e-rabi-father	npc	冰室拉比的父親	氷室ラビの父	ラビの父	9
+b00:e-rabi-grandfather	npc	冰室拉比的祖父	氷室ラビの祖父	ラビの祖父	7
+b09:e-sweaty-rabbit	item	流汗兔	汗かきウサギ		1
+b13:e-edo-lullaby	item	江戶搖籃曲	江戸子守唄	ねんねんころりよ	1
+b09:e-minuit-mask	item	決意的面具	決意の仮面		1
+b13:e-duel-girl	concept	決鬥少女	決闘少女		1
+b04:e-witch-offshore-storm	witch	外海暴風雨的魔女	沖の嵐の魔女		2
+b07:e-offshore-islet	place	外海小島	沖合の小島		1
+b01b:e-sayuki-manager	npc	沙優希的經紀人	沙優希のマネージャー	史乃沙優希的經紀人	33
+b01b:e-sayuki-costar	npc	沙優希的共演偶像	沙優希の共演者		1
+b01b:e-sayuki-mother	npc	沙優希的母親	沙優希の母		2
+b07:e-riverbank	place	河川敷	河川敷	河岸地	3
+b13:e-riverbank-turtle	npc	河岸的小烏龜	河川敷のカメ		2
+b11:e-witch-riverbank	witch	河川敷的魔女	河川敷の魔女		3
+b13:e-sennan-ossan-song	item	泉南大叔之歌	泉南のオッサンの唄		1
+b11:e-voice-between-waves	concept	波間之聲	波間の声		6
+b05:e-taito	organization	泰黨	泰党		35
+b09:e-taitou-letter	item	泰黨所傳的書狀	泰党に伝わる書状		2
+b01b:e-taito-former-kidnapper	npc	前泰黨成員的人口販子	泰党の元構成員の人さらい		5
+b03:e-taito-soldiers	npc	泰黨的士兵	泰党の兵		4
+b01b:e-taito-retainers	npc	泰黨的家臣	泰党の家臣		3
+b07:e-dream-clothing-store	place	服飾店（夢中）	洋服店		1
+b06:e-walnuts	place	洋食Walnuts	洋食ウォールナッツ	ウォールナッツ/胡桃亭	67
+b07:e-yoshoku-peanuts	place	洋食花生	洋食ピーナッツ	洋食Peanuts	1
+b11:e-brainwashing	concept	洗腦	洗脳		5
+b07:e-seaside-cave	place	海邊洞窟	洞窟		4
+b08:e-shooting-star-prince	item	《乘著流星的王子》	流れ星に乗った王子様		1
+b13:e-shooting-star-manga	item	捕捉流星的漫畫	流れ星をつかまえる漫画		1
+b11:e-purifying-flame	ability	淨化之炎	浄化の炎		1
+b07:e-joanji	place	淨安寺	浄安寺		5
+b03:e-asami-saki	npc	淺海紗紀	浅海サキ	浅海 サキ	6
+b13:e-urashima-taro	term	浦島太郎	浦島太郎		1
+b07:e-sea-yamatai	place	海（邪馬台國篇）	海		2
+b04:e-witch-drifted-ashore	witch	漂流到海邊的魔女	海に流れ着いた魔女		12
+b07:e-umi-no-ie	place	海之家	海の家		8
+b07:e-octopus-umi-no-ie	place	章魚招牌的海之家	海の家		4
+b07:e-walnuts-umi-no-ie	place	Walnuts聯名海之家	海の家		3
+b02:e-beach-house-uncle	npc	海之家的大叔	海の家のおじさん		1
+b03:e-beach-house-clerk	npc	海之家的店員	海の家の店員		2
+b09:e-broken-bench	item	海之家旁的壞長椅	海の家近くのベンチ		2
+b07:e-sea-hokora	place	海之祠	海の祠		2
+b12:e-seaside-overnight-trip	event	海邊過夜旅行	海へのお泊り旅行		1
+b12:e-sea-calming-god-ceremony	event	迎請鎮海之神的儀式	海を鎮める神さまを招く式典		1
+b07:e-beach-amane-holiday	place	海水浴場（天音姊妹的休假）	海水浴場		5
+b04:e-witch-beach-contest	witch	海灘會場的魔女	海水浴場の魔女		1
+b11:e-sea-god	concept	海神	海神		2
+b05:e-pirate-radio-central	organization	海盜廣播 Radio Central	海賊放送ラジオセントラル	ラジオセントラル	6
+b07:e-seaside-5193	place	海邊（心與真良）	海辺		1
+b07:e-seaside-villa	place	海邊別墅	海辺の別荘		3
+b03:e-seaside-engaged-couple	npc	海邊的訂婚情侶	海辺の婚約カップル		4
+b11:e-witch-seaside-kagome	witch	海邊的魔女（籠目之夢）	海辺の魔女		1
+b13:e-sea-rescue-dog	term	海難救助犬	海難救助犬		1
+b07:e-uminari-city	place	海鳴市	海鳴市		1
+b02:e-keshigomu	npc	橡皮擦	消しゴム		1
+b01b:e-ryoko-mother	npc	南津涼子的母親	涼子の母		16
+b08:e-ryoko-mother-tops	item	涼子母親遺留的上衣	涼子の母の形見のトップス		2
+b01b:e-ryoko-father	npc	南津涼子的父親	涼子の父		2
+b01b:e-ryoko-grandfather	npc	南津涼子的祖父	涼子の祖父	淨安寺住持/浄安寺のじーちゃん	15
+b00:e-felicia-parents	npc	深月菲莉希亞的父母	深月フェリシアの両親	フェリシアの両親/フェリシアの父ちゃんと母ちゃん	26
+b00:e-felicia-mother	npc	深月菲莉希亞的母親	深月フェリシアの母	フェリシアの母/フェリシアの母ちゃん	4
+b00:e-felicia-father	npc	深月菲莉希亞的父親	深月フェリシアの父	フェリシアの父	4
+b07:e-mitsuki-old-house	place	深月家舊宅	深月家の旧宅		3
+b04:e-uwasa-chaos-villain	uwasa	混沌惡棍之謠	混沌のヴィランのウワサ		7
+b03:e-kiyomi-elder	npc	清見老人	清見		10
+b03:e-kiyomi-atsuko	npc	清見亞津子	清見あつこ	清見 あつこ	15
+b12:e-beach-best-combi-contest	event	海灘最佳搭檔大賽	渚のベストコンビコンテスト		3
+b04:e-witch-higashi-lake	witch	湖之魔女	湖の魔女		6
+b07:e-yunohana-kokusai	place	湯之花國際	湯の花国際		1
+b07:e-yukuni	place	湯國市	湯国市	湯國	61
+b03:e-yukuni-remaining-three	npc	湯國市殘存的三名魔法少女	湯国市に残った３人の魔法少女	湯国市に残った魔法少女たち	10
+b12:e-yukuni-tragedy	event	湯國市事件	湯国市の事件	湯國市的悲劇	16
+b01b:e-yuguni-associate-professor	npc	湯國市大學的副教授	湯国市の大学の准教授	准教授/湯國大學准教授	15
+b05:e-yukuni-students	organization	湯國市的學生們	湯国市の学生たち		4
+b12:e-yukuni-avalanche	event	湯國市雪崩與土石流	湯国市の雪崩と土砂崩れ		2
+b04:e-witch-yukuni-city	witch	湯國市的魔女	湯国市の魔女		5
+b12:e-yukuni-all-star-fest	event	湯國市全明星祭	湯国市オールスターフェスト	聯歡會	6
+b05:e-yukuni-board-of-education	organization	湯國市教育委員會	湯国市教育委員会		3
+b07:e-yukuni-folk-museum	place	湯國市立民俗資料館	湯国市立民俗資料館	湯国の民俗資料館	2
+b03:e-yukuni-folk-museum-director	npc	湯國市立民俗資料館館長	湯国市立民俗資料館の館長		1
+b05:e-yukuni-tourism-union	organization	湯國市觀光組合	湯国市観光組合		1
+b07:e-yukuni-onsen-town	place	湯國溫泉鄉	湯国温泉郷		2
+b07:e-bayside-area	place	灣岸地區	湾岸エリア		1
+b13:e-manhan-zenseki	term	滿漢全席	満漢全席		1
+b11:e-tide-of-ruin	concept	毀滅的潮流	滅びの潮流		1
+b03:e-waterfall-woman	npc	瀑布帶路的女性	滝の女性	滝で道案内してくれた女性	2
+b07:e-tokime-waterfall-basin	place	時女集落的瀑布潭	滝壺	例の滝壺	4
+b12:e-waterfall-training-tour	event	瀑布修行體驗團	滝行体験ツアー		1
+b11:e-drift-bottle	item	漂流瓶	漂流ビン		1
+b05:e-mizuna-drama-club	organization	水名女學園演劇部	演劇部		1
+b05:e-hagumu-drama-club	organization	安積育夢的演劇部	演劇部		4
+b02:e-hagumu-drama-senpai	npc	育夢的戲劇社學姊	演劇部の先輩	はぐむの演劇部の先輩/演劇部的學姊/育夢的演劇社學姊	2
+b12:e-urashima-parody-play	event	演劇部的浦島太郎模仿劇	演劇部の浦島太郎パロディ劇		3
+b03:e-acting-coach	npc	演技指導老師	演技指導の先生		1
+b09:e-jun-yoyo	item	潤的溜溜球	潤のヨーヨー	飾利潤のヨーヨー	2
+b11:e-encouragement	ability	激勵	激励		1
+b07:e-spicy-mapo-shop	place	激辣麻婆豆腐店	激辛麻婆豆腐の店		1
+b00:e-mikoto-fake-family	npc	被瀨奈命施暗示的團地夫婦	瀬奈みことが暗示をかけた団地の夫婦	みことの偽りの家族	10
+b00:e-mikoto-classmates	npc	瀨奈命的同學	瀬奈みことのクラスメイト		2
+b06:e-mikoto-school	place	命的學校	瀬奈みことの学校		2
+b08:e-mikoto-diary	item	瀨奈命的日記	瀬奈みことの日記		3
+b00:e-mikoto-mother	npc	瀨奈命的母親	瀬奈みことの母	みことの母親	35
+b00:e-mikoto-father	npc	瀨奈命的父親	瀬奈みことの父	みことの父親/あの人	19
+b13:e-fire-demon-king	npc	火之魔王	火の魔王		16
+b09:e-fire-demon-ice-queen	item	火之魔王與冰之女王	火の魔王と氷の女王	火の魔王と氷の女王の脚本	16
+b07:e-fire-ice-kingdom	place	火之魔王與冰之女王統治的國度	火の魔王と氷の女王が治める国		4
+b09:e-old-building-fire-alarm	item	舊校舍的火災偵測器	火災感知器		3
+b13:e-pickup-fake-lore	term	火著句壓付	火着句圧付		1
+b07:e-lighthouse	place	燈塔	灯台		1
+b08:e-touka-hospital-song	item	燈花住院時聽到的歌	灯花が病院で聞いた歌		4
+b08:e-touka-nemu-bracelets	item	燈花與音夢的腕輪	灯花とねむの腕輪		5
+b08:e-touka-server	item	燈花的伺服器	灯花のサーバー		6
+b09:e-touka-smartphone	item	燈花的智慧型手機	灯花のスマートフォン		1
+b00:e-touka-servant	npc	燈花家的使用人	灯花の家の使用人		1
+b00:e-touka-teacher	npc	燈花的老師	灯花の担任	灯花の先生	1
+b08:e-touka-speech-video	item	燈花的演說影片	灯花の演説動画		6
+b00:e-touka-junior-pupil	npc	燈花班上的低年級生	灯花の班の下級生	縦割り授業の下級生	1
+b07:e-toka-hospital-room	place	燈花的病房	灯花の病室		1
+b09:e-touka-ai-archive	item	燈花的資料整理AI系統	灯花の資料整理AIシステム	灯花の資料整理AI	8
+b01b:e-haitani	npc	灰谷	灰谷		30
+b09:e-calamity-cup	item	招災之盃	災いを呼ぶ盃	災厄を封じた盃	7
+b09:e-calamity-proxy-accessories	item	災厄替身裝身具	災厄の身代わりになる装身具		1
+b11:e-enkan-zanbu	ability	炎扇斬舞	炎扇斬舞		2
+b11:e-enbu-suzune	ability	炎舞	炎舞		1
+b07:e-uninhabited-island	place	無人島	無人島		13
+b12:e-desert-island-treasure-hunt	event	無人島尋寶企劃	無人島で宝探し		7
+b03:e-island-manager	npc	無人島的管理者	無人島の管理者		3
+b04:e-witch-ch2-kaede	witch	第2章楓遭遇的魔女	無名の魔女		3
+b03:e-maximus-charioteer	npc	無敵的馬克西穆斯	無敵のマクシムス		5
+b11:e-infinite-scorching-dragon-wave	ability	無限灼熱火炎龍擊波	無限灼熱火炎龍撃波		1
+b08:e-yakiimo-maker	item	烤番薯機	焼き芋メーカー		2
+b07:e-purgatory	place	煉獄	煉獄		9
+b13:e-purgatory-summoned-girls	npc	煉獄中被召喚的魔法少女	煉獄に召喚された魔法少女		1
+b11:e-curse-of-purgatory	concept	煉獄詛咒	煉獄の呪い	煉獄的詛咒	5
+b00:e-hikaru-parents	npc	煌里光的父母	煌里ひかるの両親	ひかるの父/ひかるの母	3
+b08:e-kumanosuke	item	熊乃介	熊乃介	グロかわなテディベア	14
+b01b:e-kumai	npc	熊井	熊井		27
+b12:e-kumai-genun-conspiracy	event	熊井與玄雲的陰謀	熊井と玄雲の陰謀		6
+b11:e-second-law-of-thermodynamics	term	熱力學第二定律	熱力学第二法則		1
+b11:e-witch-akari-hotaru	witch	燈與螢討伐的魔女	燈と蛍が退治した魔女		1
+b02:e-bomber	npc	炸彈客	爆弾魔	炸彈犯	3
+b05:e-futagi-parents-association	organization	結菜學校的家長會	父母会	家長會	5
+b11:e-voice-into-objects	ability	注聲於物的能力	物に声を込める能力		2
+b01b:e-expo-customers	npc	物產展的客人	物産展の客		3
+b03:e-learned-slave-elder	npc	博學的奴隸老爺爺	物知りな奴隷仲間のおじいさん		2
+b08:e-monogatari-no-tsukurikata	item	《故事的寫法》	物語のつくりかた		1
+b11:e-giant-sugoroku	concept	特大雙六	特大すごろく		21
+b11:e-singularity	concept	特異點	特異点		3
+b08:e-hinano-dish-soap	item	特製洗碗精	特製の食器用洗剤		1
+b09:e-special-prize-lodging	item	特賞住宿券	特賞の宿泊券		1
+b08:e-dog-reincarnation-movie	item	狗不斷轉生的電影	犬が生まれ変わる映画		1
+b04:e-witch-dog-like	witch	像狗一樣的魔女	犬のような魔女		2
+b09:e-crime-map	item	犯罪情報地圖	犯罪情報マップ		1
+b07:e-kunu-koku	place	狗奴國	狗奴国		4
+b03:e-kuna-soldiers	npc	狗奴國兵	狗奴国兵		3
+b03:e-kuna-soldier-chief	npc	狗奴國兵頭目	狗奴国兵の頭	狗奴国兵（頭）	7
+b07:e-cat-goods-shop	place	貓咪雜貨店	猫グッズの雑貨屋		1
+b13:e-leo-fortune	term	獅子座占卜	獅子座の占い		1
+b11:e-shishimai	term	舞獅	獅子舞		2
+b01b:e-genun	npc	玄雲	玄雲		50
+b09:e-tamatebako	item	玉手箱	玉手箱		3
+b13:e-tamatebako-malice	npc	玉手箱的惡意	玉手箱の悪意		3
+b03:e-dauphine-marie	npc	王太子妃	王太子妃		1
+b11:e-king-game	term	國王遊戲	王様ゲーム		1
+b09:e-coral-necklace	item	珊瑚項鍊	珊瑚の首飾り		4
+b11:e-arahitogami	concept	現人神	現人神		2
+b04:e-witch-riko-story	witch	理子打倒的魔女	理子が戦った魔女		1
+b13:e-riko-impostor	npc	理子的偽者	理子の偽者		4
+b13:e-riko-inner-kyubey	npc	理子心中的丘比	理子の心の中のキュゥべえ		5
+b11:e-understander	concept	理解者	理解者		2
+b03:e-ruri	npc	瑠璃	瑠璃		31
+b03:e-ruri-classmates	npc	瑠璃的同學	瑠璃の同級生		1
+b03:e-ruri-granduncle	npc	瑠璃的大伯父	瑠璃の大伯父		3
+b09:e-ruri-novel	item	瑠璃的小說	瑠璃の小説		2
+b03:e-ruri-distant-relatives	npc	瑠璃的遠親	瑠璃の遠縁		2
+b00:e-iroha-parents	npc	環彩羽的父母	環いろはの両親	いろはの両親	14
+b11:e-possibilities-of-iroha	organization	環彩羽的可能性	環いろはの可能性		4
+b09:e-iroha-book	item	環彩羽的書	環いろはの本	お姉さんの記録	9
+b11:e-concept-of-iroha	concept	環彩羽的概念	環いろはの概念	概念碎片/概念の欠片	15
+b00:e-iroha-mother	npc	環彩羽的母親	環いろはの母	いろはの母/いろはのお母さん/伊呂波的母親	38
+b00:e-iroha-father	npc	環彩羽的父親	環いろはの父	いろはの父/いろはのお父さん/伊呂波的父親	32
+b12:e-plan-to-kill-iroha	event	殺害環彩羽計畫	環いろは殺害計画		1
+b00:e-ui-homeroom-teacher	npc	環憂的導師	環ういの担任の先生		8
+b07:e-tamaki-takarazaki-house	place	環家寶崎老家	環家の宝崎の家	環家/環家の宝崎の家	3
+b09:e-tamaki-gate	item	環門	環門		2
+b02:e-bottle-boy	npc	撿到瓶子的少年	瓶を拾った少年	少年	2
+b05:e-mizuna-student-council	organization	水名女學園學生會	生徒会		1
+b05:e-yuna-student-council	organization	結菜學校的學生會	生徒会		3
+b12:e-student-council-lunch-exchange	event	學生會交流餐會	生徒会交流会		1
+b02:e-student-council-ojousama	npc	學生會幹部大小姐	生徒会役員のお嬢様		12
+b01b:e-tabata-grandma	npc	田畑奶奶	田畑のおばあちゃん		3
+b05:e-yui-family	organization	由比家	由比家		7
+b13:e-yui-family-secret-technique	ability	由比家秘技	由比家に伝わる秘技		1
+b00:e-tsuruno-sister	npc	由比鶴乃的姊姊	由比鶴乃の姉	鶴乃のお姉ちゃん	5
+b00:e-tsuruno-great-grandmother	npc	由比鶴乃的曾祖母	由比鶴乃の曽祖母	鶴乃のひいおばあちゃん	1
+b00:e-tsuruno-father	npc	由比鶴乃的父親	由比鶴乃の父	鶴乃の父/萬萬歲的老闆	62
+b00:e-tsuruno-grandfather	npc	由比鶴乃的祖父	由比鶴乃の祖父	鶴乃のお爺ちゃん	6
+b02:e-hotaru-classmates	npc	由良螢的同學們	由良蛍のクラスメイト	蛍のクラスメイト/由良螢的同學	4
+b02:e-hotaru-family	npc	由良螢的家人	由良蛍の家族	蛍の母・父・上の姉・下の姉	2
+b09:e-hotaru-pillow	item	螢的枕頭	由良蛍の枕	蛍の枕	6
+b08:e-hotaru-painting	item	由良螢的畫	由良蛍の絵		1
+b02:e-village-uncle-works-in-town	npc	在鎮上工作的集落大叔	町で働く集落のおじさん	集落のおじさん/在鎮上工作的村中大叔	2
+b08:e-town-building-game	item	手機建城遊戲	町作りゲーム		1
+b05:e-daito-chonaikai	organization	大東町內會	町内会	町內會	1
+b11:e-rooftop-to-another-world-rumor	concept	通往異世界的屋頂傳聞	異世界に繋がる屋上の噂		5
+b04:e-uwasa-isekai-phone	uwasa	異世界電話之謠	異世界電話のウワサ		3
+b11:e-otherworld	concept	異界	異界		2
+b12:e-otherworld-faith-ceremony	event	異界信仰的式典	異界信仰の式典		4
+b07:e-otherworld-village	place	異界信仰的海邊村莊	異界信仰の村		6
+b03:e-ikai-village-elder	npc	異界信仰之村的長老	異界信仰の村の長老	長老	6
+b11:e-witch-otherworld-village	witch	異界信仰之村的魔女	異界信仰の村の魔女	海邊村莊的魔女	3
+b12:e-trial-of-joan	event	異端審判	異端裁判	復權審判	3
+b07:e-mabayu-mother-hospital	place	眩母親住的醫院	病院		1
+b07:e-former-hospital-facility	place	曾是醫院的設施	病院だった場所		1
+b12:e-hospital-valentine-charity	event	醫院情人節慈善活動	病院のバレンタインチャリティイベント		4
+b03:e-hospital-children	npc	醫院的孩子們	病院の子どもたち		1
+b04:e-familiar-hospital-front	familiar	醫院前的使魔	病院前の使い魔		3
+b11:e-healing-prayer	concept	治癒的祈禱	癒やしの祈り		1
+b09:e-white-taiyaki	item	白色鯛魚燒	白いたい焼き		1
+b05:e-white-hill-order	organization	白丘教團	白い丘の教団		4
+b13:e-white-kitten	npc	白色小貓	白っぽい子猫		1
+b11:e-daydream	concept	白晝夢	白昼夢		9
+b09:e-blank-prophecy-book	item	白紙的預言書	白紙の予言書	環ういのスマホ	36
+b07:e-shiraha-girls	place	白羽女學院	白羽女学院		1
+b05:e-white-feather	organization	白羽根	白羽根	白翼	45
+b05:e-npc-feather-protecting-friend	npc	想保護摯友的羽根	白羽根	借穿白羽根長袍的黑羽根	7
+b05:e-npc-white-feather-daito	npc	大東出身的白羽根	白羽根		5
+b05:e-npc-white-feather-mifuyu-guard	npc	看守美冬的白羽根	白羽根		2
+b02:e-white-feather-onee-sama	npc	白羽根大姊姊	白羽根のお姉さま	白羽根的大姊姊/白羽根姊姊	13
+b09:e-tsukuyo-white-robe	item	月夜的白羽根長袍	白羽根のローブ	月夜の白羽根のローブ	2
+b02:e-lab-coat-onee-san	npc	白袍大姊姊	白衣のお姉さん		1
+b01b:e-shirogane	npc	白金	白金		45
+b13:e-hundred-slayer-girl	concept	百人斬魔法少女	百人斬りの魔法少女		1
+b12:e-hundred-years-war	event	百年戰爭	百年戦争		3
+b00:e-nagisa-teacher	npc	百江渚的導師	百江なぎさの担任	なぎさの先生	1
+b00:e-nagisa-mother	npc	百江渚的母親	百江なぎさの母	なぎさの母	19
+b06:e-nagisa-mother-hospital	place	渚母親住院的醫院	百江なぎさの母が入院する病院		2
+b00:e-nagisa-father	npc	百江渚的父親	百江なぎさの父	なぎさの父	3
+b11:e-power-to-steal	ability	偷竊之力	盗む力		1
+b11:e-kugatachi	ability	盟神抉槍	盟神抉槍		1
+b02:e-blind-old-woman	npc	盲眼老婆婆	目の見えないおばあさん	盲目の老婆	4
+b03:e-rival-team-coach	npc	對手隊教練	相手チームのコーチ		4
+b03:e-east-girl-lost-partner	npc	失去搭檔的東側魔法少女	相棒を亡くした東の魔法少女		2
+b07:e-soma-province	place	相磨國	相磨の国	相磨之國	13
+b12:e-soma-famine	event	相磨大飢荒	相磨の飢饉	飢荒	7
+b11:e-witch-near-consultation-office	witch	相談所附近的魔女	相談所付近の魔女		5
+b11:e-phase-transition-energy	concept	相轉移能量	相転移エネルギー		5
+b00:e-mito-classmate	npc	相野未都的同學	相野みとの同級生	みとの同級生	2
+b00:e-mito-mother	npc	相野未都的母親	相野みとの母	みとの母	6
+b00:e-mito-father	npc	相野未都的父親	相野みとの父	みとの父	1
+b00:e-nurse-misc	npc	無名護士	看護師		3
+b01b:e-kenren-chairman	npc	縣連會長	県連の会長		1
+b00:e-himika-sister	npc	真尾日美香的妹妹	眞尾ひみかの妹	ひみかの妹	6
+b00:e-himika-brother	npc	真尾日美香的弟弟	眞尾ひみかの弟	ひみかの弟	11
+b00:e-himika-siblings	npc	真尾日美香的弟妹	眞尾ひみかの弟妹	ひみかの弟妹/ひみお/ひみみ/ひみじ/ひめか	13
+b00:e-himika-father	npc	真尾日美香的父親	眞尾ひみかの父	ひみかの父	6
+b13:e-mao-family	organization	真尾家	眞尾家		3
+b02:e-himika-neighbors	npc	真尾家的鄰居	眞尾家の隣人		3
+b11:e-true-hero	concept	真正的英雄	真の英雄		2
+b03:e-makuiin-sensei	npc	真九位院老師	真九位院先生		9
+b01b:e-mai-akari-classmate	npc	真井燈的同學	真井あかりのクラスメイト		2
+b01a:e-akari-mother	npc	真井燈的母親	真井あかりの母	あかりの母/燈的母親	4
+b01b:e-mai-akari-father	npc	真井燈的父親	真井あかりの父		4
+b13:e-shinju-chan	term	真珠醬	真珠ちゃん		1
+b09:e-pearl-hair-ornament	item	珍珠髮飾	真珠の髪飾り		2
+b01b:e-yuki-maria-mother	npc	由貴真里愛的母親	真里愛の母		3
+b01b:e-yuki-maria-father	npc	由貴真里愛的父親	真里愛の父		1
+b09:e-kaede-brass-rings	item	楓手作的黃銅戒指	真鍮のリング		1
+b11:e-illusion-magic-kyoko	ability	眩惑魔法	眩惑の魔法		7
+b12:e-glasses-magical-girl-meeting	event	眼鏡魔法少女定例會	眼鏡魔法少女定例会		1
+b07:e-kitsuke-class	place	和服著裝體驗教室	着付け体験教室	著付體驗教室	3
+b02:e-kimono-shop-owner	npc	和服店店主	着物屋の店主		9
+b11:e-hitomi-awase	ability	瞳合	瞳合わせ	伝心、瞳合わせ/對眼	9
+b00:e-kanoko-classmates	npc	矢宵鹿乃子的同學	矢宵かのこのクラスメイト	かのこのクラスメイト	1
+b00:e-kanoko-mother	npc	矢宵鹿乃子的母親	矢宵かのこの母	かのこの母	1
+b00:e-kanoko-father	npc	矢宵鹿乃子的父親	矢宵かのこの父	かのこの父	11
+b11:e-yayoi-collection	ability	矢宵Collection	矢宵コレクション		1
+b07:e-yayoi-sheet-metal	place	矢宵板金	矢宵板金	矢宵家の工場/矢宵家的町工廠	6
+b09:e-unknown-record	concept	不認識的唱片	知らないレコード	“特別”なレコード/特別なレコード	10
+b07:e-chocolaya	place	知古辣屋	知古辣屋		7
+b02:e-chikora-ya-owner	npc	知古辣屋的店主	知古辣屋の店主	知古辣屋のおじさん/知古辣屋的大叔店主	3
+b04:e-uwasa-chocolate-shop-zero	uwasa	知古辣屋零號店之謠	知古辣屋零号店のウワサ		14
+b11:e-tanzaku	term	短冊	短冊		1
+b07:e-stone-mound	place	石塚	石塚		2
+b04:e-witch-sandbox	witch	沙坑魔女	砂場の魔女	砂場魔女	8
+b04:e-witch-sand-play	witch	玩沙的魔女	砂遊びの魔女		5
+b02:e-fort-lord-tart	npc	要塞的城主	砦の城主	砦的城主	4
+b07:e-chapel-kimochi	place	禮拜堂（心魔結界）	礼拝堂		1
+b01b:e-sae-tutee	npc	社長千金（紗枝的家教學生）	社長令嬢		5
+b02:e-president-daughter-mother	npc	社長千金的母親	社長令嬢の母		2
+b09:e-prayer-wand	item	祈禱能傳達的魔法杖	祈りが届く魔法のステッキ		8
+b11:e-power-of-prayer	ability	祈禱之力	祈りの力		5
+b11:e-petals-of-prayer	concept	祈禱花瓣	祈りの花びら		8
+b11:e-exorcist-miko	concept	祓除巫女	祓い巫女		1
+b11:e-song-of-blessing	concept	祝福之歌	祝福の歌		2
+b08:e-kamikiri-sword	item	神切	神切		1
+b11:e-miko-of-kamihama	term	神子	神子		1
+b01b:e-kamikoshiba	npc	神子柴	神子柴	集落の長/聚落之長	96
+b09:e-mikoshiba-old-documents	item	神子柴遺留的古文書	神子柴が残した古文書		2
+b09:e-mikoshiba-book	item	神子柴之書	神子柴の書		3
+b11:e-kamigakari	term	神懸	神懸かり	神靈附身	2
+b13:e-divine-comedy	item	神曲	神曲		1
+b13:e-kagurazaka36	organization	神樂坂36	神楽坂36		1
+b07:e-kagura-stage	place	神樂舞台	神楽舞台		1
+b12:e-mabayu-divine-oracle	event	愛生眩的假神諭	神様のお告げ		2
+b12:e-kamihama-cheese-party	event	神濱☆起司派對	神浜☆チーズパーリィ		4
+b08:e-kamihama-rumor-file	item	神濱傳聞檔案	神浜うわさファイル	神濱謠言檔案	15
+b12:e-kamihama-happiness-delivery	event	神濱幸福宅配便	神浜しあわせ宅配便		7
+b09:e-kamihama-chocolate-girls	item	神濱巧克力少女	神浜ちよこれーとがーるず		1
+b07:e-kamihama-taiyaki	place	神濱的鯛魚燒店	神浜のたい焼き屋		2
+b13:e-kamihama-hero	concept	神濱的英雄	神浜のヒーロー		4
+b13:e-kamihama-local-sns	term	神濱地方SNS社群	神浜のローカルSNSコミュニティ		2
+b13:e-kamihama-local-info-site	term	神濱在地資訊網站	神浜のローカル情報サイト		1
+b08:e-ui-kamihama-map	item	憂、燈花與音夢的神濱地圖	神浜の地図		4
+b07:e-outside-town	place	神濱以外的城鎮	神浜の外の町		2
+b07:e-night-view-tower	place	神濱夜景最美的塔	神浜の夜景のタワー		1
+b12:e-kamihama-blackout	event	神濱大停電	神浜の大停電		1
+b07:e-hinano-elementary	place	雛乃辦實驗教室的小學	神浜の小学校		1
+b01b:e-kamihama-strong-girl	npc	救下黑江與彩羽的神濱魔法少女	神浜の強い魔法少女		3
+b04:e-witch-kamihama-strong-madoka	witch	神濱的強大魔女（鹿目圓篇）	神浜の強力な魔女		1
+b05:e-kamihama-villains	organization	神濱的壞人組織	神浜の悪の組織		1
+b11:e-kamihama-east-west	concept	神濱東西問題	神浜の東西問題	神濱東西對立/東西問題/神浜の東西対立/神浜市の東西問題/東と西の問題	66
+b02:e-kamihama-mad-dog	npc	神濱狂犬	神浜の狂犬		2
+b07:e-kamihama-tea-shop	place	神濱的紅茶店	神浜の紅茶店		2
+b04:e-witch-kamihama-generic	witch	神濱的魔女	神浜の魔女		6
+b12:e-wings-annihilation-of-kamihama	event	神濱魔法少女殲滅作戰	神浜の魔法少女殲滅	殲滅作戰	7
+b12:e-himena-kill-all-plan	event	殺光神濱魔法少女計畫	神浜の魔法少女皆殺し計画		1
+b11:e-come-to-kamihama-rumor	concept	「來神濱魔法少女就能得救」	神浜へ来れば魔法少女は救われる	神浜市に行けば魔法少女は救われる/來神濱就能讓魔法少女得救	11
+b02:e-mysterious-girl-inviting-homura	npc	引誘焰前往神濱的神祕少女	神浜へ誘う不思議な少女	引誘焰去神濱的神祕少女	2
+b12:e-kamifes-2020	event	神Fes 神濱偶像祭	神浜アイドルフェスティバル	神Fes	2
+b12:e-kamihama-winter-fashion-contest	event	神濱冬季時裝大賽	神浜ウインターファッションコンテスト		1
+b09:e-kamihama-journal	item	神濱日誌	神浜ジャーナル		1
+b12:e-kamihama-sweets-contest	event	神濱甜點大賽	神浜スイーツコンテスト		9
+b12:e-event-kamihama-spa-adventure	event	神濱SPA大冒險	神浜スパアドベンチャー		1
+b07:e-kamihama-central-tower	place	神濱中央塔	神浜セントラルタワー		1
+b05:e-kamihama-magia-union	organization	神濱魔法聯盟	神浜マギアユニオン	ユニオン/マギアユニオン/聯盟/神濱Magia聯盟/Magia Union	162
+b12:e-union-halloween-party	event	神濱魔法聯盟萬聖節派對	神浜マギアユニオンのハロウィンパーティー		4
+b07:e-kamihama-university	place	神濱大學	神浜大学		1
+b07:e-kamihama-daito-danchi	place	神濱大東團地	神浜大東団地	大東團地/大東団地	48
+b12:e-daito-treasure-hunt	event	神濱大東團地寶藏大搜索	神浜大東団地お宝大捜索		2
+b04:e-familiar-daito-danchi	familiar	神濱大東團地的使魔	神浜大東団地の使い魔		3
+b12:e-daito-redevelopment-plan	event	神濱大東團地再開發計畫	神浜大東団地の再開発計画		7
+b12:e-daito-summer-event	event	神濱大東團地暑假活動	神浜大東団地の夏休みイベント		3
+b05:e-daito-danchi-association	organization	神濱大東團地自治會	神浜大東団地自治会		5
+b12:e-kamihama-sports-festival	event	神濱大運動會	神浜大運動会		11
+b05:e-kamihama-student-council	organization	神濱學生會議	神浜学生会議	神浜市の未来を作る学生会議/創造神濱市未來的學生會議/學生會議/東西學生會議	27
+b07:e-kamihama	place	神濱市	神浜市	神濱	323
+b12:e-kamihama-serial-disappearances	event	神濱市連續失蹤事件	神浜市で相次ぐ失踪事件		1
+b12:e-kamihama-great-disaster	event	神濱市大災害	神浜市の大災害	神濱市暴風雨	3
+b13:e-kamihama-isolation-barrier	concept	隔離神濱的結界	神浜市を隔離した結界		2
+b04:e-witch-outside-kamihama-strong	witch	神濱市外的強大魔女	神浜市外の強力な魔女		1
+b07:e-kamihama-city-hall	place	神濱市政府	神浜市役所	神濱市役所	4
+b11:e-suggestion-on-kamihama-citizens	event	對神濱市民的暗示	神浜市民への暗示	集體攝食障礙異變/飲食暗示/飲食の暗示	12
+b07:e-kamihama-civic-hall	place	神濱市民會館	神浜市民会館	市民ホール/市民會館	6
+b02:e-kamihama-city-univ-professor	npc	神濱市立大學的教授	神浜市立大の教授		7
+b07:e-kamihama-city-univ	place	神濱市立大學	神浜市立大学	市立大	3
+b07:e-city-univ-affiliated-school	place	神濱市立大附屬學校	神浜市立大附属学校	市立大附屬/市立大附/神浜市立大附属中学校/神浜市立大附属小学校/神浜市立大学附属学校	15
+b12:e-kamihama-serial-thefts	event	神濱市連續盜竊事件	神浜市連続盗難事件		3
+b07:e-suburb-seaside-park	place	神濱郊外海濱公園	神浜市郊外の海浜公園		4
+b01b:e-kamihama-mayor	npc	神濱市長	神浜市長	新市長/市長	18
+b12:e-kamihama-mayoral-election	event	神濱市長選舉	神浜市長選挙	神濱市長選	33
+b07:e-kamihama-station	place	神濱市站	神浜市駅		2
+b08:e-nagisa-kamihama-diary	item	神濱日記	神浜日記		2
+b12:e-kamihama-kakizome-rally	event	神濱新春試筆拉力賽	神浜書き初めラリー		8
+b07:e-kamihama-mirai-academy	place	神濱未來學院	神浜未来アカデミー		1
+b07:e-kamihama-aquarium	place	神濱水族館	神浜水族館		2
+b07:e-kamihama-fishing	place	神濱溪流釣場	神浜渓流釣場		1
+b12:e-kamihama-feature-shoot	event	神濱特輯拍攝	神浜特集の撮影		1
+b07:e-kamihama-modern-art-museum	place	神濱現代美術館	神浜現代美術館	水名美術館	16
+b02:e-kamihama-modern-art-museum-director	npc	神濱現代美術館館長	神浜現代美術館の館長	神浜現代美術館館長/水名美術館の館長/水名美術館館長/館長/美術館の館長/美術館館長	17
+b12:e-kamihama-contemporary-art-award	event	神濱現代藝術賞	神浜現代芸術賞		1
+b01b:e-art-award-judge	npc	神濱現代藝術賞的評審	神浜現代芸術賞の審査員		2
+b09:e-kamihama-life-map	item	神濱生活地圖	神浜生活まっぷ		3
+b07:e-kamihama-prison	place	神濱監獄	神浜監獄		13
+b07:e-kamihama-records-museum	place	神濱記錄博物館	神浜記録博物館	記錄博物館/廢博物館/記憶博物館	11
+b08:e-kamihama-urban-legend-dictionary	item	神濱都市傳說辭典	神浜都市伝説辞典		4
+b12:e-kamihama-music-festival	event	神濱音樂祭	神浜音楽祭		3
+b03:e-music-festival-judge	npc	神濱音樂祭評審	神浜音楽祭の審査員	新人発掘オーディションの審査員	1
+b12:e-kamihama-magic-president-election	event	神濱魔法總統選舉	神浜魔法大統領選挙		1
+b09:e-shrine-bell	item	神社參拜鈴	神社の鈴		1
+b07:e-holy-roman-empire	place	神聖羅馬帝國	神聖ローマ帝国		2
+b09:e-himiko-shinyaku	item	神藥	神薬		3
+b03:e-kanna-niko	npc	神那妮可	神那ニコ	神那 ニコ	4
+b12:e-daito-kamikakushi	event	大東區神隱事件	神隠し事件		2
+b11:e-tatarigami	concept	祟神	祟り神	作祟之神	4
+b11:e-child-of-tatarigami	concept	祟神之子	祟り神の子		2
+b11:e-witch-tatarigami	witch	讓稻作枯死的祟神魔女	祟り神の魔女	祟神	6
+b07:e-hokora-seaside	place	祠（海邊）	祠		3
+b13:e-cave-shrine-yokai	npc	洞窟祠堂的妖怪	祠に封じられた妖怪		3
+b13:e-shrine-cat	npc	祠旁的貓	祠の猫		1
+b08:e-mikoto-festival-mirror	item	祭典的小手鏡	祭りの手鏡		3
+b13:e-forbidden-memorization	ability	禁斷的暗記法	禁断の暗記法		1
+b07:e-misogi-falls	place	淨身瀑布	禊の滝		2
+b11:e-seed-of-calamity	concept	禍之種	禍の種		1
+b13:e-my-magia-record-game	term	我想出來的魔法紀錄	私の考えたマギアレコード		2
+b07:e-seisho-elementary	place	私立聖祥大附屬小學	私立聖祥大附属小学校		1
+b00:e-kaede-parents	npc	秋野楓的父母	秋野かえでの両親	かえでの両親	6
+b00:e-kaede-father	npc	秋野楓的父親	秋野かえでの父	かえでの父	1
+b09:e-ryushinkan-secret-scroll	item	龍真館秘傳書	秘伝書	竜真館の秘伝書	1
+b13:e-mimical-mimiko	item	秘密英雌·咪咪卡露☆咪咪子	秘密のヒロイン・ミミカル☆ミミコ	ミミカル☆ミミコ	4
+b11:e-transplant-magic	ability	移植魔法	移植の魔法	人格移植/人格の移植	7
+b11:e-kegare	concept	污穢	穢れ	穢/穢氣	10
+b04:e-witch-dependence-blue	witch	吸聚穢氣的寶崎魔女	穢れを吸い寄せた魔女	寶崎的新魔女/操縱光塚青年會的魔女/青年会を操った魔女	13
+b08:e-kyuukyoku-omikuji	item	究極神籤	究極のおみくじ		5
+b09:e-ultimate-kyoho-ice	item	究極巨峰冰棒	究極の巨峰アイスキャンディー		1
+b08:e-floating-mirrors	item	浮在空中的小鏡子	空に浮かぶ鏡		2
+b00:e-natsuki-jhs-teacher	npc	空穗夏希國中的老師	空穂夏希の中学の先生	夏希の中学の先生	1
+b00:e-natsuki-brother	npc	空穗夏希的哥哥	空穂夏希の兄	夏希の兄	12
+b00:e-natsuki-father	npc	空穗夏希的父親	空穂夏希の父	夏希の父	1
+b11:e-spatial-distortion	concept	空間歪曲	空間の歪み		2
+b13:e-space-tunnel	place	空間隧道	空間トンネル		1
+b11:e-spatial-connection	ability	空間結合	空間結合		4
+b12:e-sudden-abnormal-weather	event	突發性異常氣象	突発的異常気象		4
+b01b:e-hostage-taker	npc	人質事件犯人	立てこもり犯		4
+b07:e-restricted-zone	place	立入禁止區域	立入禁止区域	禁止進入區域	5
+b02:e-tachibana	npc	立花	立花	立花さん	7
+b03:e-tachibana	npc	立花先生	立花さん		1
+b07:e-ryugasaki	place	龍崎	竜ケ崎		30
+b02:e-ryugasaki-first-year-girl	npc	龍崎的國一魔法少女	竜ケ崎の中1の魔法少女	龍崎的國一魔法少女	4
+b07:e-ryugasaki-base	place	龍崎據點	竜ケ崎の拠点		1
+b00:e-ryugasaki-negotiator	npc	龍崎的魔法少女（談判者）	竜ケ崎の魔法少女		1
+b07:e-tatsuki-house	place	龍城家	竜城家		7
+b09:e-tatsuki-mallet	item	龍城家的小槌	竜城家の小槌		4
+b12:e-tatsuki-new-year-ritual	event	龍城家新年儀式	竜城家の年始の儀式		5
+b00:e-asuka-aunt	npc	龍城明日香的阿姨	竜城明日香の叔母	明日香の叔母	2
+b00:e-asuka-uncle	npc	龍城明日香的叔父	竜城明日香の叔父	明日香の叔父/叔父上様	6
+b00:e-asuka-cousin	npc	龍城明日香的表哥	竜城明日香の従兄弟	明日香の従兄弟/従兄弟殿	17
+b00:e-asuka-little-cousins	npc	龍城明日香的表妹們	竜城明日香の従姉妹	明日香の従姉妹	3
+b00:e-asuka-mother	npc	龍城明日香的母親	竜城明日香の母	明日香の母/母上	6
+b00:e-asuka-father	npc	龍城明日香的父親	竜城明日香の父	明日香の父/父上	7
+b05:e-ryushin-ryu	organization	龍真流	竜真流	竜真流/竜真流薙刀術	6
+b07:e-ryushinkan	place	龍真館	竜真館	竜城明日香の道場/明日香的道場	19
+b03:e-ryushinkan-disciples	npc	龍真館的門生	竜真館の門下生		7
+b13:e-doraranger	item	龍騎戰隊龍連者	竜騎戦隊ドラレンジャー	ドラレンジャー	8
+b04:e-witch-nursery-rhyme	witch	唱童謠的魔女	童唄を唄う魔女		5
+b07:e-bamboo-house	place	竹屋	竹でできたお家		1
+b07:e-land-of-smiles	place	笑顏之國	笑顔の国		3
+b11:e-flute-flower-resonance	ability	笛花共鳴	笛花共鳴		11
+b00:e-ao-mother	npc	笠音青的母親	笠音アオの母	アオの母	1
+b11:e-witch-sankyo-part1-ch4	witch	參京區的魔女（第I部第4章）	第4章の参京区の魔女		1
+b12:e-first-taito-expedition	event	第一次泰黨征討	第一次泰党攻め		3
+b12:e-second-taito-expedition	event	第二次泰黨征討	第二次泰党攻め		2
+b03:e-sasao	npc	笹尾	笹尾		6
+b02:e-sujita	npc	筋田	筋田		2
+b11:e-answer-checking	concept	對答案	答え合わせ	可能性	3
+b05:e-mizuna-koto-club	organization	水名女學園箏曲部	筝曲部	箏曲社	1
+b00:e-yozuru-mother	npc	篠目夜鶴的母親	篠目ヨヅルの母	ヨヅルの母	15
+b00:e-yozuru-father	npc	篠目夜鶴的父親	篠目ヨヅルの父	ヨヅルの父	2
+b08:e-amane-shinobue	item	天音姊妹的篠笛	篠笛		5
+b00:e-kokoro-parents	npc	粟根心的父母	粟根こころの両親	こころの両親/粟根こころの家族	4
+b00:e-kokoro-mother	npc	粟根心的母親	粟根こころの母	こころの母	34
+b00:e-kokoro-father	npc	粟根心的父親	粟根こころの父	こころの父	26
+b13:e-yakusoku-mannenzakura	item	約定的萬年櫻	約束の万年桜		1
+b00:e-yuna-senpai	npc	紅晴結菜的前輩	紅晴結菜の先輩	結菜の先輩/先輩	47
+b07:e-yuna-villa	place	紅晴結菜的別墅	紅晴結菜の別荘		1
+b07:e-yuna-house	place	紅晴結菜的家	紅晴結菜の家	結菜の家	2
+b00:e-yuna-father	npc	紅晴結菜的父親	紅晴結菜の父	結菜の父	10
+b12:e-yuna-student-council-election	event	紅晴結菜的學生會長選舉	紅晴結菜の生徒会長選挙		1
+b09:e-kouhaku-kamaboko	item	紅白魚板	紅白かまぼこ		1
+b09:e-endless-teapot	item	無限湧出紅茶的魔法茶壺	紅茶が無限に湧き出る魔法のティーポット	紅茶が湧き出るティーポット	4
+b12:e-chouseiya-summer-thanksgiving	event	納涼大感謝祭	納涼大感謝祭		1
+b05:e-meiyu-family	organization	純美雨的家人	純美雨の家族		3
+b00:e-meiyu-father	npc	純美雨的父親	純美雨の父	美雨の父	5
+b00:e-meiyu-grandfather	npc	純美雨的祖父	純美雨の祖父	美雨の祖父	1
+b01b:e-sae-sister	npc	紗枝的妹妹	紗枝の妹		5
+b01b:e-sae-brothers	npc	紗枝的弟弟	紗枝の弟		13
+b01b:e-sae-mother	npc	紗枝的母親	紗枝の母		8
+b01b:e-sae-father	npc	紗枝的父親	紗枝の父		13
+b01b:e-sae-playwright-friend	npc	紗枝的劇作家摯友	紗枝の親友の劇作家		11
+b04:e-witch-attacked-sae	witch	襲擊紗枝的魔女	紗枝を襲った魔女		5
+b09:e-hatsuyume-origami	item	能做美好初夢的折紙	素敵な初夢が見られる折り紙	調整屋特製！素敵な初夢が見られる折り紙	6
+b11:e-sakubei	term	索餅	索餅		1
+b08:e-shuuyaku-seisho	item	《終約聖書》系列	終約聖書シリーズ		6
+b11:e-marriage	term	結婚	結婚		3
+b08:e-kekkai-anzen-omamori	item	結界安全御守	結界安全のお守り		2
+b11:e-barrier-creation-alina	ability	結界生成	結界生成		1
+b08:e-yuna-handkerchief	item	結菜的手帕	結菜のハンカチ		2
+b07:e-yuna-school	place	結菜與光就讀的學校	結菜の学校		7
+b00:e-yuna-student-council-member	npc	結菜學校的學生會成員	結菜の学校の生徒会役員		1
+b00:e-yuna-rival-candidate	npc	結菜的學生會長對立候選人	結菜の対立候補	生徒会長候補	4
+b09:e-ui-picture-diary	item	憂的繪日記	絵日記帳	ういの絵日記	1
+b08:e-kuchiyose-ema	item	繪馬	絵馬		1
+b11:e-zekko-charm	concept	絕交咒語	絶交のおまじない		2
+b02:e-girl-breakup-charm	npc	念絕交咒語的少女	絶交のおまじないをしていた少女	階段でおまじないを唱えていた少女/在樓梯念絕交咒語的少女	1
+b04:e-uwasa-zekkou-rule	uwasa	絕交規則之謠	絶交ルールのウワサ	絶交ルール/絶交階段のウワサ/絕交階梯之謠/階段さん	52
+b04:e-witch-zekkou-reinvestigation	witch	絕交規則再調查回程遇到的魔女	絶交ルール再調査の帰りに遭遇した魔女		1
+b11:e-absolute-evil	ability	絕對惡	絶対悪		1
+b10:e-legend-of-hope	concept	「即使被絕望吞沒」的傳說	絶望に呑まれたとしても祈れば希望を未来に届けてくれる伝説		1
+b00:e-rika-crush	npc	綾野梨花的心上人	綾野梨花の想い人	梨花の想い人	21
+b07:e-ryokuchi-park	place	綠地公園	緑地公園		1
+b08:e-enmusubi-omamori	item	結緣御守	縁結びのお守り		1
+b12:e-mixed-age-class	event	縱割授業	縦割り授業		1
+b01b:e-downtown-girls	npc	繁華街的少女們	繁華街の仲間		2
+b03:e-oda-nobunaga	npc	織田信長	織田信長		1
+b04:e-witch-hatched-by-oriko	witch	織莉子以悲嘆之種孵出的魔女	織莉子がグリーフシードから孵した魔女		2
+b04:e-witch-attacked-oriko	witch	襲擊織莉子的魔女	織莉子を襲った魔女		1
+b00:e-sasara-father	npc	美凪紗紗羅的父親	美凪ささらの父	ささらの父	10
+b01a:e-kanae-kouhai	npc	雪野加奈惠的後輩	美化委員の後輩	かなえの後輩/加奈惠的美化委員會後輩	3
+b02:e-mikuni-hisaomi	npc	美國久臣	美国 久臣	美国久臣	19
+b02:e-mikuni-yurako	npc	美國由良子	美国 由良子	由良子	6
+b05:e-mikuni-family	organization	美國家	美国家		2
+b01b:e-oriko-uncle	npc	美國織莉子的伯父	美国織莉子の伯父		1
+b01b:e-oriko-grandfather	npc	美國織莉子的祖父	美国織莉子の祖父		3
+b04:e-doppel-sayaka	doppel	美樹沙耶香的魔女化身	美樹さやかのドッペル		2
+b11:e-witch-sayaka-scene0	witch	沙耶香化成的魔女	美樹さやかの魔女		1
+b02:e-tsubaki-parents	npc	美琴椿的雙親	美琴椿の両親		2
+b03:e-bikyakushin-venus	npc	美腳神美奈諏	美脚神美奈諏	びーなす	2
+b03:e-miranda-sensei	npc	美蘭蛇老師	美蘭蛇先生		8
+b01b:e-art-club-advisor	npc	美術社顧問（社會科老師）	美術部顧問の先生		3
+b04:e-witch-art-museum	witch	美術館的魔女	美術館の魔女		1
+b01b:e-miu-inner-voice	npc	美雨內心的聲音	美雨の内なる声		5
+b09:e-mizuna-gunin	item	群印	群印		2
+b11:e-gi-wo-mite	term	見義不為，無勇也	義を見てせざるは勇無きなり		1
+b11:e-eclosion	concept	羽化	羽化		1
+b05:e-hane	organization	羽根	羽根	ネオマギウスの羽根/新瑪吉斯的羽根	18
+b07:e-hagoromo-slider	place	羽衣滑水道	羽衣スライダー		1
+b09:e-jade-bracelet	item	翡翠手環	翡翠の腕輪		3
+b03:e-sankyo-couple-daughter	npc	參京老夫婦的女兒	老夫婦の娘		2
+b03:e-sankyo-baby-sakurako	npc	櫻子（參京老夫婦的孫女）	老夫婦の孫・桜子		3
+b03:e-sankyo-couple-neighbor	npc	老夫婦的鄰居朋友	老夫婦の近所の友人	老夫婦のご近所の友人	2
+b13:e-saint-catherine	npc	聖卡特琳娜	聖カトリーヌ		1
+b07:e-st-catherine-church	place	聖卡特琳娜教會	聖カトリーヌ教会		2
+b07:e-st-lilianna	place	聖莉莉安娜學園	聖リリアンナ学園		14
+b02:e-st-lilianna-ojousama	npc	聖莉莉安娜學園的千金	聖リリアンナ学園のお嬢様	お嬢様	2
+b07:e-st-la-pucelle	place	聖乙女學園	聖乙女学園	サンラピュセル/Lycée International Saint La Pucelle	12
+b07:e-st-la-pucelle-chapel	place	聖乙女學園御堂	聖乙女学園のお御堂		1
+b03:e-seiotome-former-chairman	npc	聖乙女學園前理事長	聖乙女学園の前理事長	聖乙女学園６代目理事長	1
+b05:e-seiotome-student-council	organization	聖乙女學園學生會	聖乙女学園生徒会	仮面生徒会/假面學生會	8
+b08:e-consecrated-bell	item	聖別之鐘	聖別された鐘		8
+b07:e-holy-cross-cathedral	place	聖十字架大教堂	聖十字架大聖堂		6
+b04:e-uwasa-seijo	uwasa	聖女之謠	聖女のウワサ	聖女のうわさ/神浜聖女のウワサ/神濱聖女之謠	11
+b05:e-seiotome-bible-club	organization	聖書研究會	聖書研究会		2
+b08:e-growth-medicine	item	長高藥	背伸び薬		4
+b00:e-manaka-classmates	npc	胡桃愛香的同學	胡桃まなかのクラスメイト	まなかのクラスメイト	3
+b00:e-manaka-father	npc	胡桃愛香的父親	胡桃まなかの父	まなかの父	28
+b09:e-mizuna-threat-letter	item	學園祭脅迫信	脅迫状		3
+b03:e-blackmail-culprit	npc	脅迫信犯人	脅迫状の犯人	水名女学園に転校してきた高校３年生の魔法少女	51
+b04:e-doppel-threat-letter-culprit	doppel	脅迫信犯人的魔女化身	脅迫状の犯人のドッペル		6
+b13:e-hungry-mokeo	concept	肚子餓的模型男孩	腹ペコのモケオくん		7
+b01b:e-kanagi-inner-voice	npc	十七夜心中的另一個自己	自分の中の自分		2
+b11:e-auto-purification	concept	自動淨化系統	自動浄化システム	自動浄化システム（マギアレコード）	199
+b07:e-car-factory	place	汽車工廠	自動車工場		5
+b11:e-witch-car-factory	witch	汽車工廠的魔女	自動車工場の魔女	工場の魔女	4
+b05:e-shii-seminar-facility	organization	自我覺醒研討會設施	自我の覚醒セミナー施設	シィを育てた施設/撫養椎的機構	7
+b02:e-daito-danchi-association-head	npc	大東團地自治會長	自治会長	神浜大東団地の自治会長/自治會長	4
+b07:e-nature-center	place	自然中心	自然センター		1
+b04:e-witch-nature-center	witch	自然中心森林的魔女	自然センターの森の魔女		1
+b12:e-hospital-free-assignment	event	自由課題	自由課題		1
+b03:e-vigilante-man	npc	自警團大叔	自警団のおじさん		4
+b02:e-girl-fell-off-bike	npc	騎腳踏車摔倒的女孩	自転車で転んだ少女	転んだ少女/騎自行車摔倒的女孩	3
+b09:e-bicycle-bell	item	腳踏車鈴	自転車のベル		1
+b00:e-supreme-iroha	npc	至高彩羽	至高いろは	至高（シュプリーム）いろは/シュプリームいろは	7
+b05:e-koshinjo	organization	徵信社	興信所		2
+b05:e-maino-ichiza	organization	舞之一座	舞の一座		3
+b05:e-maibito	organization	舞人	舞人		8
+b11:e-stage-direction	ability	舞台演出	舞台演出		3
+b07:e-backstage	place	舞台後台	舞台裏		1
+b11:e-backstage-corner	concept	幕後單元	舞台裏コーナー		1
+b11:e-kokushu-kyuken	term	刻舟求劍	船に刻みて剣を求む		1
+b03:e-boatman-villager	npc	出船的村民大叔	船を出した村の男		2
+b03:e-kannagi-sailor	npc	船乘人	船乗り		13
+b13:e-hanasaka-girl	concept	花咲少女	花咲か少女		2
+b04:e-witch-bride	witch	對新娘下魔女之吻的魔女	花嫁に口づけした魔女		5
+b03:e-bride-fiance	npc	新娘的未婚夫	花嫁の婚約者		2
+b03:e-florist-clerk	npc	花店店員	花屋の店員		1
+b12:e-water-park-fireworks-show	event	水上樂園花火秀	花火ショー		1
+b03:e-fireworks-master	npc	花火職人	花火職人	職人爺爺	10
+b03:e-fireworks-apprentice	npc	花火職人的弟子	花火職人の弟子		1
+b13:e-hanasake-onna	concept	裂花女	花裂け女		2
+b05:e-sakae-performing-arts	organization	榮總合學園藝能科	芸能科		1
+b07:e-ikumi-performing-school	place	郁美轉入的藝能科學校	芸能科がある学校		2
+b12:e-arts-culture-festival	event	藝術文化祭	芸術文化祭		1
+b03:e-sakae-art-committee-member	npc	芸術科的執行委員	芸術科の実行委員		5
+b04:e-witch-young-women-disappearances	witch	年輕女性失蹤事件的魔女	若い女性の失踪事件の魔女		6
+b03:e-wakaba-mirai	npc	若葉未來	若葉みらい	若葉 みらい/みらい	3
+b05:e-seiotome-tea-faction	organization	紅茶派	英国紅茶派		1
+b02:e-mone-sensei	npc	茂根老師	茂根先生		1
+b09:e-mone-postcard	item	茂根老師親筆繪葉書	茂根先生直筆の絵葉書		1
+b03:e-kayano	npc	茅野	茅野		8
+b07:e-akanegasaki-jhs	place	茜咲中學	茜ヶ咲中学校	茜ヶ咲中/茜之咲中學	4
+b09:e-akaneiro-classroom	item	染上茜色的教室	茜色に染まる教室		2
+b05:e-mizuna-tea-club	organization	水名女學園茶道部	茶道部	茶道社	1
+b02:e-teahouse-owner	npc	茶館店主	茶館の店主		6
+b11:e-araiso-doppel-special	ability	荒磯魔女化身一本釣特別版	荒磯ドッペル一本釣りスペシャル		1
+b11:e-witch-ria-330102	witch	莉愛等人交戰的魔女	莉愛たちが戦った魔女		1
+b13:e-ria-class-cafe	event	莉愛班的咖啡店	莉愛のクラスの喫茶店		1
+b05:e-kashin-ryu	organization	華心流	華心流		16
+b02:e-kashin-ryu-senior-disciple	npc	華心流的高徒	華心流の高弟	偽りの家元/假家元/華心流的高弟	3
+b01b:e-moka-school-friend	npc	惠萌花的學校朋友	萌花の学校の友人		1
+b04:e-witch-attacked-moeka	witch	襲擊萌花的魔女	萌花を襲った魔女		1
+b13:e-ochimusha-wooden-slip	npc	落難武士（木簡）	落ち武者		1
+b11:e-ochimusha-treasure	concept	落難武士的財寶	落ち武者が残した財宝		1
+b11:e-ochimusha-ghost-story	concept	落難武士怪談	落ち武者の怪談	落武者怪談	3
+b05:e-sokaihei	organization	蒼海幫	蒼海幇	そうかいへい	64
+b02:e-soukaiban-members	npc	蒼海幫成員	蒼海幇の構成員		4
+b02:e-soukaiban-elder	npc	蒼海幫長老	蒼海幇の長老		1
+b11:e-soheki-fist	ability	蒼碧拳	蒼碧拳		4
+b04:e-witch-rose-garden	witch	薔薇園的魔女	薔薇園の魔女		3
+b01b:e-pharmacist-daughter	npc	藥師之女	薬師の娘		3
+b00:e-himena-mother	npc	藍家姬奈的母親	藍家ひめなの母	ひめなの母/ひめなのママ	12
+b07:e-toraya-cho	place	虎屋町	虎屋町		33
+b02:e-torayacho-grief-seed-thief	npc	在虎屋町偷悲嘆之種的少女	虎屋町でグリーフシードを盗んだ少女		3
+b03:e-toraya-girls	npc	虎屋町的魔法少女	虎屋町の魔法少女		1
+b07:e-sea-of-nothingness	place	虛無之海	虚無の海		2
+b13:e-rainbow-mage	item	彩虹魔法使	虹色の魔法使い		1
+b13:e-island-mosquitoes	term	無人島的蚊子	蚊		4
+b05:e-hebinomiya	organization	蛇之宮	蛇の宮		31
+b07:e-hebinomiya-base	place	蛇之宮據點	蛇の宮の拠点		2
+b13:e-firefly	term	螢火蟲	蛍		1
+b02:e-hotaru-sisters	npc	由良螢的姊姊們	蛍の姉たち	由良蛍の姉/蛍の上の姉/蛍の下の姉/蛍の上の姉・蛍の下の姉/由良螢的兩位姐姐	7
+b11:e-spiders-thread	term	蜘蛛之絲	蜘蛛の糸		1
+b11:e-unison-device	concept	融合騎	融合騎		1
+b12:e-bloody-tragedy-of-futagi	event	血之慘劇	血の惨劇	二木血之慘劇	36
+b11:e-blood-pact	concept	血之盟約	血の盟約		1
+b11:e-blood-oath	concept	血之誓約	血の誓い		1
+b05:e-highway-raiders	organization	街道盜賊	街道荒らし		1
+b11:e-witch-emiri-asuka-sasara	witch	衣美里等人擊敗的魔女	衣美里たちが倒した魔女		1
+b00:e-emiri-admired-girl	npc	衣美里憧憬的大姊姊	衣美里の憧れのお姉ちゃん	近所のお姉ちゃん	7
+b08:e-kanoko-costume-revision	item	鹿乃子的衣裝修改案	衣装の修正案		2
+b11:e-membrane	concept	被膜	被膜	包覆神濱的被膜/神濱市的障壁/神浜を包む被膜/神浜市の障壁	17
+b03:e-tsune-san	npc	後面的阿常	裏のツネさん		1
+b07:e-urayama-hokora	place	後山的祠	裏山の祠		3
+b12:e-mogi-no-gi	event	裳著之儀	裳着の儀	成人儀式	9
+b00:e-fake-attacker-girl	npc	扮演襲擊者的魔法少女	襲撃役の魔法少女		1
+b11:e-east-west-agreement	concept	東西協定	西と東の協定	西東協定	5
+b03:e-east-girl-lost-west-friend	npc	失去西側朋友的東側魔法少女	西の友を亡くした東の魔法少女		3
+b02:e-nishichu-delinquents	npc	西中的不良集團	西中の不良グループ	西中不良集團	1
+b05:e-west-community	organization	西側魔法少女共同體	西側の共同体	西側共同體	5
+b02:e-west-magical-girls	npc	西側的魔法少女們	西側の魔法少女	西側の魔法少女たち	6
+b07:e-nishi-ogi-bridge	place	西扇橋	西扇橋		2
+b04:e-familiar-manatsu	familiar	看不見的使魔	見えない使い魔		3
+b04:e-witch-manatsu	witch	看不見的魔女	見えない魔女	瑪納茲的魔女/マナツの魔女	10
+b13:e-invisible-monster	npc	看不見的魔物	見えない魔物		1
+b07:e-miharashi-hill	place	見晴之丘	見晴らしが丘	眺望之丘	2
+b04:e-witch-from-mitakihara	witch	從見瀧原來的魔女	見滝原から来た魔女		7
+b04:e-witch-mitakihara-lure	witch	見瀧原引誘人的魔女	見滝原で人を誘い込んだ魔女		1
+b04:e-witch-valentine2-mitakihara	witch	見瀧原的魔女（繽紛情人節2nd）	見滝原に現れた魔女		1
+b07:e-mitakihara-hotel	place	見瀧原的飯店	見滝原のホテル		1
+b07:e-mitakihara-wagashi	place	見瀧原的和菓子店	見滝原の和菓子屋		1
+b07:e-outside-mitakihara	place	見瀧原城外	見滝原の外		1
+b12:e-mitakihara-schoolgirl-murder	event	見瀧原女中學生命案	見滝原の女子中学生殺害事件		3
+b02:e-mitakihara-kindergartners	npc	見瀧原的幼稚園兒	見滝原の幼稚園児たち	幼稚園の子どもたちと引率の先生/見瀧原的幼稚園兒與帶隊老師	6
+b07:e-mitakihara-hospital	place	見瀧原的醫院	見滝原の病院		9
+b12:e-mitakihara-mass-suicide	event	見瀧原集團自殺事件	見滝原の集団自殺騒ぎ		5
+b04:e-witch-mitakihara-cuddly	witch	見瀧原的魔女（The Cuddly Despairs）	見滝原の魔女		1
+b04:e-witch-mitakihara-school-dream	witch	見瀧原中學夢境的魔女	見滝原中学の夢を見せる魔女		3
+b07:e-mitakihara-jhs	place	見瀧原中學	見滝原中学校	見滝原中学	9
+b00:e-scene0-mabayu-teacher	npc	愛生眩的導師（Scene0）	見滝原中学校の先生	先生/まばゆのクラスの先生	5
+b07:e-mitakihara	place	見瀧原市	見滝原市	見瀧原/見滝原	76
+b11:e-discipline-compliance	ability	規律遵守	規律遵守		2
+b06:e-ren-school-av-room	place	憐學校的視聽室	視聴覚室		1
+b04:e-uwasa-nozokimi-jokamachi	uwasa	窺視城下町之謠	覗き見城下町のウワサ		2
+b08:e-tsutsuji-oyakodon	item	杜鵑之家的親子丼	親子丼		1
+b03:e-tourism-assoc-staff	npc	觀光協會職員	観光協会の職員	観光協会の者	1
+b02:e-young-man-yachiyo	npc	誤以為被倒追的青年	観光客の青年	逆ナンと誤解した青年/誤以為被倒追的路人	1
+b07:e-audience-seats	place	觀眾席	観客席		2
+b07:e-ferris-wheel-meadow	place	摩天輪草原	観覧車草原	觀覽車草原	2
+b08:e-rei-camera	item	觀鳥令的相機	観鳥令のカメラ		1
+b02:e-rei-old-friend	npc	觀鳥令的舊友	観鳥令の旧友	令の旧友	6
+b02:e-rei-mother	npc	觀鳥令的母親	観鳥令の母	令の母	3
+b02:e-rei-father	npc	觀鳥令的父親	観鳥令の父	令の父	1
+b02:e-rei-neighbor-sister	npc	觀鳥令的鄰家姊姊	観鳥令の隣家のお姉さん	お隣のお嬢さん	2
+b08:e-rei-black-photo	item	觀鳥令的黑色照片	観鳥令の黒い写真		1
+b08:e-kandori-news	item	觀鳥報	観鳥報		9
+b07:e-kantori-grave	place	觀鳥家之墓	観鳥家の墓		1
+b11:e-kotodama	ability	言靈	言霊		3
+b08:e-mifuyu-memory-book	item	美冬的記憶之書	記憶の本		1
+b11:e-memory-inflow	concept	記憶流入	記憶の流入		3
+b11:e-memory-cutting	ability	剪記憶	記憶を切る魔法	記憶消去/記憶刪除/記憶の切断	7
+b04:e-uwasa-memory-museum	uwasa	記憶博物館之謠	記憶ミュージアムのウワサ	記憶ミュージアム/記憶キュレーターのウワサ/記憶策展人之謠	31
+b11:e-setting-rewrite	ability	設定改變（翻桌）	設定改変	ちゃぶ台返し	1
+b01b:e-shion-chisato-mother	npc	詩音千里的母親	詩音千里の母		4
+b01b:e-shion-chisato-father	npc	詩音千里的父親	詩音千里の父		11
+b11:e-cognition-tampering	ability	認識改竄	認識の改竄	認知改寫	4
+b08:e-pledge-document	item	誓約書	誓約書		6
+b04:e-witch-kanae-kidnapping	witch	引發綁架事件的魔女	誘拐事件の魔女		2
+b02:e-female-kidnapper	npc	女綁匪	誘拐犯の女	女綁架犯	4
+b11:e-adjustment	concept	調整	調整	調整（施術）	75
+b07:e-chouseiya	place	調整屋	調整屋	八雲みたまの店	185
+b09:e-chouseiya-ozoni	item	調整屋特製雜煮	調整屋さん特製のお雑煮		3
+b12:e-chouseiya-christmas-event	event	調整屋聖誕活動	調整屋のクリスマスイベント		4
+b12:e-chouseiya-new-year-party	event	調整屋新年會	調整屋の新年会		5
+b12:e-chouseiya-award	event	調整屋大獎	調整屋アワード		1
+b11:e-resignation	concept	諦念	諦念	死心/認命	11
+b01b:e-voice-of-finale	npc	謎之聲（第二部第一章）	謎の声		2
+b01b:e-aobino-mysterious-girl	npc	青火野結界的神祕少女	謎の少女		7
+b13:e-mysterious-feathers	concept	謎之羽毛	謎の羽	希望之羽/圓神的羽毛/不思議な羽	17
+b13:e-mystery-chouseiya	npc	謎之調整屋	謎の調整屋		1
+b12:e-toka-lecture	event	燈花的講義	講義		1
+b03:e-yukuni-police-officer	npc	警察	警官		1
+b13:e-witchified-before-police	npc	在警察面前魔女化的魔法少女	警察の前で魔女化した魔法少女		3
+b01b:e-tanigawa	npc	谷川	谷川さん		2
+b03:e-taniwatari	npc	谷渡	谷渡		5
+b13:e-elephant-toothpaste	term	大象牙膏	象の歯磨き粉		1
+b04:e-witch-symbol	witch	象徵之魔女	象徴の魔女	水名城の魔女/潛伏於水名城的魔女	35
+b04:e-familiar-symbol	familiar	象徵之魔女的使魔	象徴の魔女の使い魔		1
+b09:e-shell-bracelet	item	貝殼手環	貝殻の腕輪		3
+b09:e-palm-leaf-manuscript	item	貝葉寫本	貝葉の写本		2
+b05:e-satomi-foundation	organization	里見家的財團法人	財団法人		1
+b11:e-philosophers-stone	item	賢者之石	賢者の石		9
+b12:e-luxury-day	event	奢侈日	贅沢デイ		1
+b11:e-red-moon	concept	紅月	赤い月		3
+b11:e-red-moon-world	concept	紅月世界	赤い月の世界		6
+b09:e-red-blue-candles	item	紅藍蠟燭	赤と青のロウソク	骨董品のロウソク/乙女の夢に入るロウソク	19
+b11:e-okashi-cola	ability	超碳酸魔法飲料點心可樂	超炭酸魔法飲料オカシコーラ		8
+b12:e-super-reptile-exhibition	event	超爬蟲類展	超爬虫類展		1
+b12:e-super-spicy-curry-challenge	event	超辣咖哩挑戰	超辛カレーチャレンジ		3
+b09:e-hyper-em-radar	item	超電磁波雷達	超電磁波レーダー		1
+b09:e-brand-rice	item	超高級品牌米	超高級ブランド米	ブランド米	1
+b09:e-luxury-scale	item	超高級體重計	超高級体重計		2
+b13:e-alley-kitten	npc	巷弄裡的小貓	路地裏の子猫		4
+b05:e-rojiura-kids-support	organization	巷弄兒童支援	路地裏キッズサポート	NPO法人路地裏キッズサポート	1
+b12:e-ui-field-exam	event	憂的實戰試驗	踏み出せ！最強魔法少女への第一歩！in神浜！	最浜	2
+b04:e-witch-trap-barrier	witch	設陷阱結界的魔女	身動きを封じる結界の魔女		3
+b09:e-shrinking-drug	item	縮小身高的藥	身長を縮める薬		1
+b00:e-fallen-girl-5050	npc	跌倒的少女	転んだ少女		2
+b05:e-kanae-light-music-club	organization	雪野加奈惠的輕音部	軽音部	輕音部	3
+b09:e-palanquin	item	轎子	輿		1
+b12:e-karaintine-day	event	辛情人節	辛インタインデー	辛イデー	6
+b08:e-tsujigiri-princess	item	〈辻斬☆公主〉	辻斬り☆プリンセス		2
+b13:e-tsujigiri-kun	npc	辻斬君	辻斬り君		1
+b07:e-nearby-park	place	學校附近的公園	近くの公園		1
+b02:e-grandpa-forgot-cane	npc	忘了拐杖的爺爺	近所のおじいちゃん	杖を忘れたおじいちゃん/遺忘拐杖的鄰居爺爺	1
+b07:e-nearby-supermarket	place	木葉家附近的超市	近所のスーパー		2
+b08:e-kaeriuchi-innocence	item	〈反殺☆Innocence〉	返り討ち☆イノセンス		2
+b01b:e-stray-cat-owner	npc	迷路貓的飼主	迷い猫の飼い主		4
+b10:e-lost-child-legend	concept	迷路小學生的都市傳說	迷子の小学生があちら側に連れて行かれる都市伝説		2
+b07:e-lost-child-center	place	走失兒童托管處	迷子の預かり所		1
+b04:e-witch-lost	witch	迷路魔女	迷子の魔女		5
+b12:e-lost-child-operation	event	迷路作戰	迷子作戦		3
+b01b:e-lost-dog-owner	npc	走失狗的主人	迷子犬の飼い主		1
+b07:e-maze-town	place	迷宮之町	迷路の町		6
+b08:e-tsuioku-no-kakera	item	追憶碎片	追憶の欠片		1
+b11:e-invisible-man-rumor	concept	透明人傳聞	透明人間の噂		1
+b03:e-hokuyo-slasher	npc	持刀歹徒	通り魔		5
+b12:e-mikoto-hana-street-attacks	event	連續隨機傷人事件	通り魔事件		9
+b02:e-minagi-police-officer	npc	接獲報案的警察	通報を受けた警察官	南凪署の警察官	1
+b07:e-school-route	place	上學路	通学路		1
+b03:e-school-route-girl	npc	上學路上的少女	通学路の少女		1
+b11:e-aedile	term	營造官	造営官	Aedile	1
+b05:e-anglo-coalition	organization	聯合英格蘭陣營	連合イングランド陣営	連合イングランド軍/聯合英格蘭軍	8
+b05:e-kamihama-contact-network	organization	神濱魔法少女聯絡網	連絡網	聯絡網	1
+b04:e-witch-serial-theft	witch	連續盜竊事件的魔女	連続盗難事件の魔女	盗みの魔女	6
+b04:e-familiar-serial-theft	familiar	連續盜竊事件魔女的使魔	連続盗難事件の魔女の使い魔		4
+b11:e-playful-fairy-rumor	concept	會陪人玩的妖精	遊んでくれる妖精さん		2
+b11:e-witch-hazuki-solo	witch	葉月單獨擊破的魔女	遊佐葉月が撃破した魔女		1
+b00:e-hazuki-classmate	npc	遊佐葉月的同班同學	遊佐葉月のクラスメイト		6
+b00:e-miyuri-mother	npc	遊狩美由利的母親	遊狩ミユリの母	ミユリの母	6
+b00:e-miyuri-father	npc	遊狩美由利的父親	遊狩ミユリの父	ミユリの父	13
+b04:e-witch-sports-day	witch	運動之魔女	運動の魔女		5
+b05:e-mizuna-sports-clubs	organization	體育系社團	運動部		1
+b03:e-mizuna-sports-club-rep	npc	運動社團代表	運動部の代表		6
+b05:e-unmei-no-sannin	organization	命運的三人	運命の三人		4
+b13:e-gear-of-fate	term	命運的齒輪	運命の歯車		2
+b08:e-unmei-choco	item	命運巧克力	運命チョコ		6
+b04:e-familiar-fate-chocolate	familiar	搶奪運命巧克力的魔女手下	運命チョコを奪う魔女の手下		3
+b13:e-past-successor-candidates	npc	過去的後繼者候補	過去の後継者候補の巫女		6
+b11:e-erasure-of-past	ability	過去的抹消	過去の抹消		2
+b04:e-witch-past-mitakihara	witch	來自過去見瀧原的魔女	過去の見滝原の魔女		4
+b00:e-iroha-overloaded	npc	超載彩羽	過積載いろは	超載伊呂波	1
+b13:e-morality-play	term	道德劇	道徳劇		1
+b05:e-toraya-ranged-team	organization	遠距離隊	遠距離チーム		4
+b07:e-tono	place	遠野	遠野		1
+b07:e-evacuation-camp	place	避難營	避難キャンプ		1
+b02:e-shelter-father-son	npc	避難所的父子	避難所の親子		3
+b00:e-nayuta-classmates	npc	那由他的同學	那由他のクラスメイト		1
+b07:e-nayuta-school	place	那由他就讀的學校	那由他の学校		1
+b07:e-yamataikoku	place	邪馬台國	邪馬台国		8
+b12:e-yamatai-kuna-war	event	邪馬台國與狗奴國之戰	邪馬台国と狗奴国の戦		3
+b03:e-yamatai-envoy	npc	邪馬台國的使者	邪馬台国の使者	使い	3
+b03:e-yamatai-soldiers	npc	邪馬台國兵	邪馬台国兵		5
+b01b:e-ikumi-volleyball-friend	npc	郁美的排球社朋友	郁美のバレー部の友人		3
+b01b:e-ikumi-teacher	npc	郁美的藝能科老師	郁美の先生		2
+b01b:e-makino-ikumi-mother	npc	牧野郁美的母親	郁美の母		1
+b12:e-ikumi-memorial-event	event	牧野郁美追悼活動	郁美の追悼イベント		1
+b09:e-village-records	item	鄉土史料	郷土史料	村の史料	1
+b07:e-local-history-museum	place	鄉土資料館	郷土資料館		1
+b02:e-local-museum-curator	npc	鄉土資料館的學藝員	郷土資料館の学芸員		5
+b04:e-doppel-hinano	doppel	都雛乃的魔女化身	都ひなののドッペル		4
+b00:e-hinano-crush	npc	都雛乃喜歡的同班男生	都ひなのの想い人		5
+b00:e-hinano-father	npc	都雛乃的父親	都ひなのの父	ひなのの父	1
+b08:e-hinano-perfume	item	雛乃特製香水	都ひなの特製香水		2
+b01b:e-urban-legend-idol	npc	喜愛都市傳說的偶像	都市伝説好きのアイドル		1
+b05:e-pompeii-council	organization	市參事會	都市参事会		3
+b02:e-sakaya-yama	npc	酒行的阿山	酒屋のヤマさん	酒館的山先生	1
+b02:e-foster-girl-tsubaki	npc	美琴椿篇的養女	里子の少女	4036篇中的養女	2
+b01b:e-satomi-tasuke	npc	里見太助	里見 太助	太助/里見教授/教授/學者叔叔/熟知魔法少女的大叔	385
+b01b:e-satomi-camp-lender	npc	里見（合宿所出借人）	里見さん		1
+b05:e-satomi-group	organization	里見集團	里見グループ	里見メディカルグループ/里見醫療集團	4
+b07:e-satomi-group-resort	place	里見集團保養所	里見グループの保養所		3
+b07:e-satomi-hideout	place	里見集團的隱密住所	里見グループの隠れ家		4
+b07:e-satomi-medical-resort	place	里見醫療集團保養所	里見メディカルグループの保養所		2
+b07:e-satomi-medical-center	place	里見醫療中心	里見メディカルセンター		40
+b00:e-nurse-satomi-mc	npc	里見醫療中心的護士	里見メディカルセンターの看護師		2
+b08:e-tasuke-letter	item	里見太助的信	里見太助の手紙		3
+b08:e-tasuke-yukuni-report	item	里見太助在湯國市行動的調查資料	里見太助の湯国市における行動について		2
+b05:e-satomi-family	organization	里見家	里見家		2
+b07:e-satomi-private-beach	place	里見家私人海灘	里見家のプライベートビーチ		1
+b07:e-satomi-vacant-house	place	里見家的空屋	里見家の空き家		1
+b00:e-touka-mother	npc	里見燈花的母親	里見灯花の母	灯花の母	2
+b00:e-touka-father	npc	里見燈花的父親	里見灯花の父	灯花の父/里見メディカルセンターの院長/パパ様/里見醫療中心院長/那由他の伯父	132
+b00:e-nayuta-mother	npc	里見那由他的母親	里見那由他の母	那由他の母	29
+b04:e-witch-tsubaki-foster	witch	對養母女下魔女之吻的魔女	里親と里子に口づけした魔女		6
+b02:e-foster-mother-tsubaki	npc	美琴椿篇的養母	里親の女性	4036篇中的養母	2
+b07:e-outdoor-stage	place	野外舞台	野外ステージ		1
+b12:e-outdoor-stage-eating-contest	event	野外舞台大胃王比賽	野外ステージ大食い競争		1
+b08:e-nojiru	item	野汁	野汁		6
+b05:e-sankyoin-baseball-club	organization	參京院棒球部	野球部		4
+b11:e-pot-of-gold	term	金壺	金の壺	彩虹根部的金壺	1
+b09:e-golden-key	item	金之鑰	金の鍵		1
+b09:e-golden-kagamimochi	item	金鏡餅	金の鏡餅		1
+b09:e-kin-in	item	金印	金印		1
+b01a:e-riko-neighbor-sister	npc	千秋理子的鄰家姊姊	金物屋のお姉さん	理子のお姉さん/お姉さん/五金行的姊姊/理子的姊姊	19
+b08:e-suzu-omamori	item	鈴鐺護身符	鈴のお守り		6
+b09:e-suzu-flower	item	鈴之花	鈴の花		6
+b01b:e-suzune-photographer	npc	在神濱拍下鈴音照片的路人	鈴音の写真を撮った人		1
+b01b:e-suzune-photographers	npc	拍下鈴音的兩名路人	鈴音を撮った少年たち		1
+b00:e-sakuya-form-junior	npc	觀察朔夜跑姿的田徑社學妹	鈴鹿さくやの後輩		3
+b00:e-sakuya-best-friend	npc	鈴鹿朔夜的大親友	鈴鹿さくやの親友		7
+b09:e-sakuya-certificates	item	鈴鹿朔夜的獎狀	鈴鹿さくやの賞状		2
+b00:e-sakuya-track-juniors	npc	鈴鹿朔夜的田徑社學妹們	鈴鹿さくやの陸上部の後輩	さくやの陸上部の後輩たち	2
+b04:e-witch-steel-tower	witch	鐵塔頂端的魔女	鉄塔の上の結界の魔女		3
+b04:e-uwasa-tekkazuka	uwasa	鐵火塚之謠	鉄火塚のウワサ		2
+b11:e-tekkagisho	term	鐵火起請	鉄火起請		5
+b09:e-silver-key	item	銀之鑰	銀の鍵		2
+b09:e-night-on-galactic-railroad	item	銀河鐵道之夜	銀河鉄道の夜		1
+b02:e-recorded-politician	npc	錄音中的政治人物	録音の相手	録音の政治家	4
+b09:e-locked-box	item	上滿鎖的箱子	鍵だらけの箱		1
+b11:e-mirror-channel	concept	鏡子（宇宙的通道）	鏡		1
+b12:e-history-in-the-mirror	event	鏡中映出的歷史	鏡が映す歴史		5
+b13:e-uwasa-kagami-no-mikoto	uwasa	鏡之命	鏡のみこと		12
+b11:e-poems-of-mirror-barrier	concept	鏡界之詩	鏡の結界で聞こえる詩	鏡界中的詩歌/鏡の結界で聞こえる詩	6
+b04:e-witch-mirrors	witch	鏡之魔女	鏡の魔女	ミラーズの魔女/瀨奈命的魔女/鏡界魔女	36
+b07:e-mirror-mansion	place	鏡屋敷	鏡屋敷		16
+b11:e-mirror-layer	concept	鏡層	鏡層	きょうそう	1
+b11:e-kagami-biraki	term	開鏡	鏡開き	鏡開	1
+b03:e-story-world-elder	npc	故事世界的長老	長老	物語の世界の長老/長老	3
+b04:e-witch-bewitched-elder	witch	魅惑長老的魔女	長老を魅入った魔女		4
+b07:e-monzenbashi	place	門前橋	門前橋		7
+b07:e-monzenbashi-group	organization	門前橋（團體）	門前橋		4
+b01b:e-monzenbashi-bat	npc	門前橋的蝙蝠	門前橋の蝙蝠		13
+b07:e-monzenbashi-development	place	門前橋開發地	門前橋の開発地		2
+b11:e-mabiki	concept	間引	間引き	食い扶持減らし	2
+b07:e-kamihama-checkpoint	place	神濱東西關所	関所		2
+b12:e-dark-halloween-party	event	闇色萬聖節派對	闇色ハロウィンパーティー		6
+b08:e-abandoned-school-fire-door	item	廢校的防火門	防火扉		1
+b08:e-disaster-radio	item	防災無線	防災無線		2
+b09:e-security-camera	item	防盜攝影機	防犯カメラ		1
+b08:e-security-camera-footage	item	防盜攝影機影像	防犯カメラの映像		1
+b12:e-defense-ministry-scandal	event	防衛省職員犯罪隱匿事件	防衛省職員による事件		3
+b00:e-ria-manager	npc	阿見莉愛的經紀人	阿見莉愛のマネージャー	莉愛のマネージャー/マネージャー	1
+b00:e-ria-mother	npc	阿見莉愛的母親	阿見莉愛の母	莉愛の母	5
+b07:e-hospital-class	place	院內學級	院内学級		4
+b01b:e-hospital-classmates	npc	院內學級的同學	院内学級のクラスメイト		2
+b01b:e-hospital-class-teacher	npc	院內學級的老師	院内学級の先生		4
+b05:e-kamihama-u-track-club	organization	神濱市立大附屬學校陸上部	陸上部	陸上部	4
+b02:e-haruto-club-manager	npc	陽斗社團的女經理	陽斗の部活のマネージャー		1
+b11:e-kagero-suzune	ability	陽炎	陽炎		1
+b01b:e-sumiya	npc	隅谷	隅谷	先代隅谷	23
+b01b:e-sumiya-son	npc	隅谷之子	隅谷の息子	新任國主隅谷	17
+b02:e-takada-hitoshi	npc	隆田等	隆田 等		1
+b02:e-mizuna-student-fell-stairs	npc	被撞下樓梯的水名學生	階段から落ちた水名女学園の生徒	階段から落ちた水名の生徒/被撞下樓梯的水名女學園學生	4
+b02:e-mizuna-class-rep-bully	npc	水名出身的班長	隣のクラスの委員長	水名出身の委員長	3
+b07:e-neighbor-town-pancake-cafe	place	隔壁城鎮的鬆餅咖啡店	隣町のカフェ		1
+b02:e-suzume-yumiko	npc	雀由美子	雀 由美子		1
+b11:e-collective-unconscious	term	集體無意識	集合的無意識		1
+b11:e-mass-hallucination	concept	集體幻覺	集団幻覚		1
+b11:e-witch-mass-suicide-mitakihara	witch	誘發集體自殺的魔女	集団自殺の魔女		2
+b12:e-factory-gas-mass-suicide-attempt	event	集體自殺未遂事件	集団自殺未遂事件		1
+b02:e-village-guide-uncle	npc	帶路的集落大叔	集落のおじさん	案内のおじさん	3
+b04:e-witch-shuraku-akki	witch	集落的惡鬼	集落の悪鬼	大神殿の悪鬼	9
+b07:e-hanare-sato	place	離里	離れ里	離れ里/偏遠村落	2
+b03:e-hanarezato-residents	npc	離之里的村民	離れ里の住民		2
+b11:e-amagoi	concept	祈雨	雨乞い		1
+b02:e-amagumo	npc	雨雲	雨雲		1
+b13:e-yukiguni	item	雪國	雪国		1
+b13:e-yukiwatari	item	雪渡	雪渡り		1
+b02:e-shizuku-client	npc	委託雫工作的魔法少女	雫に仕事を依頼する魔法少女	雫の依頼人	7
+b02:e-shizuku-peer-black-feather	npc	雫的同期黑羽根	雫の同期の黒羽根		5
+b02:e-shizuku-mother	npc	保澄雫的母親	雫の母	雫的母親	1
+b03:e-zeroro	npc	零郎	零郎	ZERORO	1
+b08:e-denpa-okoshi	item	電波米香	電波おこし		1
+b07:e-inside-radio-waves	place	電波中的空間	電波の中の空間		1
+b07:e-radio-tower	place	電波塔	電波塔	神濱電波塔/中央區電波塔	20
+b01b:e-radio-tower-rescued-student	npc	電波塔獲救的水名女學園學生	電波塔で助けられた水名女学園の生徒		3
+b04:e-witch-radio-tower	witch	電波塔的魔女	電波塔の魔女		5
+b11:e-denpa-shojo	concept	電波少女	電波少女	電波少女（傳聞）	10
+b04:e-uwasa-denpa-shoujo	uwasa	電波少女之謠	電波少女のウワサ	新版電波少女之謠	21
+b07:e-radio-telescope	place	電波望遠鏡	電波望遠鏡	北養區電波望遠鏡	28
+b08:e-banbanzai-phonebook	item	萬萬歲的電話簿	電話帳		1
+b02:e-kasumi-ichika	npc	霞壹華	霞 壱華	霞壱華	11
+b07:e-kirimine-village	place	霧峰村	霧峰村		12
+b07:e-tsuyu-chizuru-beach	place	露與千鶴初遇的海邊	露と千鶴が出会った浜辺		1
+b09:e-tsuyu-seashell	item	露的貝殼	露の貝殻	凪津の貝殻/巫の貝殻	12
+b09:e-blue-poppy	item	青色罌粟花	青いケシ	青いケシの花	6
+b11:e-blue-flame	concept	藍火	青い炎		5
+b08:e-dyed-blue-flowers	item	染藍的花	青く染めた花		3
+b07:e-aoshima	place	青島	青島		1
+b03:e-youth-assoc-brother	npc	青年會的哥哥	青年会のお兄ちゃん		2
+b07:e-seiha-gakuen	place	青波學園	青波学園	湯国青波学園	2
+b13:e-aobi-no-musume	npc	青火之女	青火の娘		4
+b07:e-aohino	place	青火野	青火野		9
+b11:e-aobino-yokai-legend	concept	青火野妖怪傳說	青火野の妖怪伝説		4
+b04:e-witch-aobino	witch	青火野的魔女	青火野の魔女		10
+b08:e-shizukanaru-jinrui	item	《寂靜的人類報酬》	静かなる人類の報酬		2
+b00:e-konoha-mother	npc	靜海木葉的母親	静海このはの母	このはの母	2
+b00:e-konoha-father	npc	靜海木葉的父親	静海このはの父	このはの父	2
+b09:e-stocking-sweets	item	裝在襪子裡的點心禮物	靴下に入ったお菓子のプレゼント		4
+b03:e-shoe-store-manager	npc	鞋店店長	靴屋の店長		1
+b04:e-witch-mitakihara-sturdy	witch	見瀧原的堅硬魔女	頑丈な魔女		3
+b11:e-world-alteration-by-wish	concept	願望造成的世界改寫	願いによる世界改変		4
+b11:e-wishing-star	concept	願星	願い星	願望之星	13
+b04:e-uwasa-kaze-no-dendoushi	uwasa	風之傳道師之謠	風の伝道師のウワサ	リィちゃん/莉醬/柊ねむの最後のウワサ	74
+b07:e-kazamino	place	風見野市	風見野市	風見野	9
+b09:e-wind-chime	item	風鈴	風鈴		2
+b09:e-popup-book	item	立體繪本	飛び出す絵本		1
+b04:e-witch-locust	witch	飛蝗魔女	飛蝗の魔女	飛蝗/人の悪意を操る魔女	16
+b13:e-food-review-site	term	美食評論網站	食レポサイト		2
+b08:e-shizuku-tableware-gift	item	送給雫的餐具組	食器セット		1
+b03:e-grocery-classmate	npc	食品店的同學	食料品店の同級生		1
+b03:e-jun-parents	npc	飾利潤的父母	飾利潤の両親	潤の両親/潤の母/親父	4
+b01a:e-yuuna-father	npc	香春優奈的父親	香春ゆうなの父	ゆうなの父/優奈的父親	9
+b05:e-kaharu-group	organization	香春集團	香春グループ	香春財閥	7
+b02:e-kaharu-servants	npc	香春家的傭人	香春家の使用人	香春家的使用人	7
+b03:e-kaharu-butler	npc	香春家的執事	香春家の執事	香春家に仕える執事	4
+b07:e-kaharu-ryotei	place	香春家的料亭	香春家の料亭		4
+b12:e-dagashi-world	event	駄菓子World	駄菓子ワールド		1
+b07:e-dagashiya-chiharu	place	千春購物路線上的柑仔店	駄菓子屋		1
+b07:e-dagashiya-nagisa	place	渚最近發現的柑仔店	駄菓子屋		1
+b07:e-dagashiya-danchi	place	團地商店街的柑仔店	駄菓子屋		1
+b01b:e-dagashi-grandma	npc	駄菓子店的老奶奶	駄菓子屋のお婆ちゃん		4
+b07:e-station-cafe	place	車站前的咖啡廳	駅前のカフェ		1
+b08:e-sasara-knight-picturebook	item	騎士繪本	騎士の絵本		1
+b07:e-antique-shop	place	古董店	骨董品の店		2
+b03:e-suitoku-antique-dealer	npc	水德商店街的骨董商	骨董商		2
+b12:e-overpass-bomb-scare	event	高架下爆炸騷動	高架下の爆弾騒ぎ	炸彈騷動	3
+b12:e-hana-tag-game	event	更紗帆奈的鬼抓人	鬼ごっこ		3
+b11:e-kido	concept	鬼道	鬼道		8
+b08:e-soul-vessel	item	魂之器	魂の器		9
+b11:e-school-of-souls	concept	靈魂的學舍	魂の学び舎		2
+b11:e-memories-of-the-soul	concept	靈魂的記憶	魂の記憶	那14年	4
+b07:e-wei	place	魏	魏		2
+b11:e-magic-power	concept	魔力	魔力		1
+b08:e-homura-magic-ribbon	item	注入魔力的緞帶	魔力のこもったリボン		1
+b08:e-mana-lump	item	魔力之塊	魔力の塊		1
+b09:e-amplifying-stone	item	增幅魔力之石	魔力を増幅する石		3
+b08:e-pb-mana-stones	item	注入魔力的石頭	魔力を込めた石		3
+b11:e-magic-pattern	concept	魔力模式	魔力パターン	魔力波形	3
+b11:e-magic-light	concept	魔力光	魔力光		1
+b11:e-magic-conversion-aptitude	ability	魔力變換資質	魔力変換資質		1
+b11:e-witch	concept	魔女	魔女	悪鬼	145
+b01b:e-girl-confessed-to-momoko	npc	向桃子懺悔的少女	魔女から助けられた少女		1
+b11:e-nightmare-of-witchification	concept	化為魔女的惡夢	魔女になる悪夢		4
+b11:e-eggs-of-witches	concept	魔女之卵	魔女のタマゴ		2
+b11:e-witchs-kiss	concept	魔女之吻	魔女の口づけ	魔女の口付け/魔女的口吻	76
+b08:e-witch-hand-mirror	item	魔女的手鏡	魔女の手鏡		4
+b11:e-decline-of-witches	concept	魔女減少現象	魔女の減少		4
+b11:e-calamity-of-witches	concept	魔女的災厄	魔女の災厄		2
+b11:e-barrier	concept	魔女結界	魔女の結界	結界	43
+b03:e-kashinryu-mastermind	npc	躲在魔女背後的人物	魔女の背後の人物	魔女の背後に隠れていた人物	2
+b09:e-touka-witch-guidance-system	item	燈花的魔女誘導系統	魔女を誘導するシステム	電波を発信してる装置/灯花の電波発信装置	3
+b02:e-torayacho-witch-tracker	npc	追蹤魔女的虎屋町魔法少女	魔女を追った虎屋町の魔法少女	追查魔女的虎屋町魔法少女	13
+b11:e-witchification	concept	魔女化	魔女化	魔法少女が魔女になる	93
+b03:e-witchified-girl-michiru	npc	在美琪面前魔女化的魔法少女	魔女化した魔法少女		1
+b03:e-near-witch-girls	npc	魔女化前夕的少女們	魔女化寸前の少女たち		3
+b11:e-anti-witch-effect	ability	魔女特效	魔女特効		1
+b11:e-witchhunt	term	獵巫	魔女狩り	魔女狩獵	1
+b09:e-magic-mechanical-pencil	item	魔法自動鉛筆	魔法のシャープペンシル		3
+b11:e-magic-dome	concept	魔法穹頂	魔法のドーム		1
+b08:e-mabayu-scissors	item	魔法剪刀	魔法のハサミ		3
+b08:e-magic-growth-potion	item	魔法成長藥	魔法の成長薬		1
+b11:e-magic-doll	item	魔法人偶	魔法人形		2
+b11:e-magical-girl	concept	魔法少女	魔法少女		42
+b08:e-kibou-to-zetsubou	item	《魔法少女 其希望與絕望》	魔法少女　その希望と絶望	里見太助的著作	14
+b09:e-witch-painting	item	魔法少女化為魔女之畫	魔法少女が魔女になった絵		5
+b12:e-disclosure-of-magical-girls	event	魔法少女存在的公開	魔法少女の存在の公表		4
+b12:e-toka-sns-disclosure-plan	event	燈花的魔法少女發布計畫	魔法少女の存在の発信	SNS擴散計畫	6
+b12:e-magical-girl-training-camp	event	魔法少女強化合宿	魔法少女の強化合宿		1
+b08:e-magical-girl-books	item	魔法少女之書	魔法少女の本		5
+b11:e-erased-history-of-magical-girls	concept	魔法少女歷史的消失	魔法少女の歴史の消失	天の悪戯	4
+b11:e-truth-of-magical-girls	concept	魔法少女的真相	魔法少女の真実		5
+b11:e-aptitude-of-magical-girls	concept	魔法少女的素質	魔法少女の素質		3
+b11:e-circle-spun-by-magical-girls	concept	魔法少女編織的圓	魔法少女の紡ぐ円		2
+b11:e-decline-of-magical-girls	concept	魔法少女的力量衰退	魔法少女の衰え		1
+b11:e-liberation-of-magical-girls	concept	魔法少女的解放	魔法少女の解放	解放/宿命からの解放	39
+b12:e-magical-girl-fainting-incidents	event	魔法少女連續昏倒事件	魔法少女の連続昏倒事件	魔法少女昏倒事件/魔法少女襲擊事件	14
+b11:e-wish	concept	魔法少女的願望	魔法少女の願い	願い/願望	9
+b11:e-oblivion-of-magical-girls	concept	魔法少女被遺忘的現象	魔法少女は忘れられる	魔法少女の忘却	3
+b12:e-yukuni-magical-girl-awareness	event	讓世人認識魔法少女的活動	魔法少女を世間に知ってもらう活動		2
+b11:e-social-cause-of-magical-girls	concept	魔法少女誕生的社會成因	魔法少女を生む一因		1
+b08:e-magical-girl-cake	item	魔法少女蛋糕	魔法少女ケーキ		2
+b05:e-rescue-team	organization	魔法少女救援隊	魔法少女レスキュー隊		1
+b12:e-magical-girl-experience-course	event	魔法少女體驗課程	魔法少女体験コース		1
+b11:e-magical-girl-candidate	concept	魔法少女候補生	魔法少女候補生		1
+b09:e-all-magical-girls-chat	item	魔法少女全體群組	魔法少女全体チャット		3
+b11:e-magical-girl-hunting	concept	魔法少女狩獵	魔法少女狩り	獵殺魔法少女	7
+b11:e-magical-girl-supremacism	concept	魔法少女至上主義	魔法少女至上主義		38
+b13:e-magical-warrior-flame	npc	魔法戰士芙蕾姆	魔法戦士フレイム		1
+b08:e-perenelle-magic-stones	item	魔法石	魔法石		5
+b13:e-story-monsters	npc	魔物（劇中）	魔物		1
+b11:e-majuu	concept	魔獸	魔獣		4
+b13:e-demon-kings-attendant	npc	魔王的從者	魔王の従者		10
+b09:e-fish-statues	item	魚銅像	魚の銅像		2
+b02:e-fishmonger	npc	魚店的大叔	魚屋のおじさん	魚店老闆	2
+b11:e-meigen	ability	鳴弦	鳴弦		2
+b01b:e-tsuruno-inner-voice	npc	鶴乃內心的聲音	鶴乃の内なる声		2
+b13:e-tsuruno-exercise	term	鶴乃體操	鶴乃体操		1
+b01b:e-kaname-tatsuya	npc	鹿目達也	鹿目 タツヤ	タツヤ/達也	9
+b02:e-kaname-tomohisa	npc	鹿目知久	鹿目 知久		7
+b01b:e-kaname-junko	npc	鹿目詢子	鹿目 詢子	詢子/圓的母親	29
+b00:e-iroha-kaname	npc	鹿目彩羽	鹿目いろは	鹿目伊呂波	1
+b11:e-kirin	concept	麒麟	麒麟		2
+b07:e-foothill-village	place	山腳下的村子	麓の村		3
+b13:e-mayu-class-ennichi	event	麻友班的廟會攤	麻友のクラスの縁日		1
+b01b:e-mayu-classmate	npc	麻友的同學（負責下單）	麻友のクラスメイト		1
+b01b:e-kozue-mayu-mother	npc	梢麻友的母親	麻友の母		4
+b01b:e-kozue-mayu-father	npc	梢麻友的父親	麻友の父		11
+b07:e-twilight-world	place	黃昏世界	黄昏の世界		2
+b01a:e-kuchiyose-sleepers	npc	口寄神社之謠中沉睡的人們	黄昏の世界で眠る人々	口寄せ神社のウワサの中で眠る人々	1
+b11:e-mizuna-tragic-love-legend	concept	水名悲戀傳說	黄泉の国から返り再会した悲恋の男女の伝説		2
+b11:e-yomotsu-hirasaka	term	黃泉比良坂	黄泉比良坂		3
+b12:e-black-death	event	黑死病	黒死病	鼠疫/ペスト	4
+b02:e-kuroe-partner-girl	npc	與黑江組隊的魔法少女	黒江とペアを組んだ魔法少女		5
+b03:e-kuroe-rescued-girl	npc	被黑江所救的魔法少女	黒江に助けられた魔法少女	宝崎第一次駅の魔法少女/黒江が助けた新人魔法少女	47
+b01b:e-kuroe-classmate	npc	黑江的同學	黒江のクラスメイト		5
+b01b:e-kuroe-brother	npc	黑江的哥哥	黒江の兄		4
+b01b:e-kuroe-teacher	npc	黑江的老師	黒江の先生		13
+b13:e-kuroe-dream-voice	npc	黑江夢中的聲音	黒江の夢の声		1
+b01b:e-kuroe-family	npc	黑江的家人	黒江の家族		11
+b08:e-kuroe-essay	item	黑江的小論文	黒江の小論文		5
+b01b:e-kuroe-boyfriend	npc	黑江的男友	黒江の彼		16
+b02:e-kuroe-mother	npc	黑江的母親	黒江の母		1
+b07:e-kuroe-jhs	place	黑江就讀的中學	黒江の通う中学校		3
+b01b:e-kuroda	npc	黑田	黒田		51
+b05:e-black-feather	organization	黑羽根	黒羽根		88
+b05:e-npc-black-feather-sister-witch	npc	妹妹魔女化的黑羽根	黒羽根		7
+b05:e-npc-black-feathers-kuroe-colleagues	npc	黑江的黑羽根同伴	黒羽根		3
+b05:e-npc-black-feather-sanctum-guard	npc	死守聖堂前的黑羽根	黒羽根		2
+b04:e-witch-black-cloud	witch	黑雲魔女	黒雲の魔女		9
+b08:e-oriko-father-notebook	item	黑皮手帳	黒革の手帳		3
+b08:e-black-magic-grimoire	item	黑魔術的魔導書	黒魔術の魔導書	魔導書	12
+b11:e-ryujin	concept	龍神	龍神様		4
+b11:e-magic-output-limit	concept	單次魔力釋放上限	１回に放てる魔力の量		1
+b05:e-tv-kamihama	organization	TV神濱	ＴＶ神浜		3
+b12:e-esports-link	event	用電競來連結吧！	ｅスポーツでリンクしよ！		4
