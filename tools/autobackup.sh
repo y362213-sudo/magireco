@@ -4,12 +4,12 @@ cd /home/user/data-wt || exit 1
 while true; do
   cp -u /home/user/notes/*.json notes/ 2>/dev/null
   [ -d /home/user/work/facts ] && mkdir -p work/facts && cp -u /home/user/work/facts/*.md work/facts/ 2>/dev/null
-  for f in keymap.json entities_draft.json char_registry.json units.json apps.json; do [ -f /home/user/work/agg/$f ] && cp -u /home/user/work/agg/$f work/; done
-  [ -d /home/user/magireco/site/content ] && mkdir -p content && cp -ru /home/user/magireco/site/content/. content/ 2>/dev/null
+  mkdir -p work/agg && cp -u /home/user/work/agg/*.json work/agg/ 2>/dev/null
+  [ -d /home/user/work/content ] && mkdir -p content && cp -ru /home/user/work/content/. content/ 2>/dev/null
   git add -A
   if ! git diff --cached --quiet; then
-    n=$(ls notes | wc -l)
-    git -c user.name="Claude" -c user.email="noreply@anthropic.com" commit -q -m "Auto-backup: ${n}/186 notes and intermediate data
+    n=$(ls content/pages 2>/dev/null | wc -l)
+    git -c user.name="Claude" -c user.email="noreply@anthropic.com" commit -q -m "Auto-backup: ${n} pages written, intermediate data
 
 Co-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>
 Claude-Session: https://claude.ai/code/session_0162q2rLTSB5tfqukFKvq97K"

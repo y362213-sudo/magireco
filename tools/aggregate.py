@@ -140,10 +140,10 @@ def digest_cmd():
     sizes = {}
     allids = set(facts) | set(rels) | set(feats) | set(pots)
     for k in allids:
-        lines = [f'# {nm(k)} 事實彙整', '', '欄位：〔來源分塊順序〕〔分類〕事實｜出處｜原文引文｜可信度｜單元性質', '']
+        lines = [f'# {nm(k)} 事實彙整', '', '欄位：[來源分塊] 事實｜出處｜原文引文｜可信度（explicit 省略）｜單元性質（main/character 省略）。分塊 c000–c040 主線、c041–c045 Scene0、c046–c089 角色劇情、c090–c095 服裝劇情、c096–c179 活動、c180–c181 鏡界、c182–c185 登入劇情', '']
         by_cat = collections.defaultdict(list)
         for o, cat, text, src, q, conf, cn in sorted(facts.get(k, [])):
-            by_cat[cat or '其他'].append(f'- {text}｜{src}' + (f'｜「{q}」' if q else '') + (f'｜{conf}' if conf and conf != 'explicit' else '') + (f'｜{cn}' if cn and cn not in ('main', 'character') else ''))
+            by_cat[cat or '其他'].append(f'- [c{o:03d}] {text}｜{src}' + (f'｜「{q}」' if q else '') + (f'｜{conf}' if conf and conf != 'explicit' else '') + (f'｜{cn}' if cn and cn not in ('main', 'character') else ''))
         for cat in sorted(by_cat, key=lambda c: -len(by_cat[c])):
             lines.append(f'## {cat}（{len(by_cat[cat])}）')
             lines.extend(by_cat[cat]); lines.append('')
@@ -151,17 +151,17 @@ def digest_cmd():
             lines.append(f'## 關係（{len(rels[k])}）')
             for o, a, b, ty, text, src in sorted(rels[k]):
                 other = b if a == k else a
-                lines.append(f'- 對象 {nm(other)}｜{ty}｜{text}｜{src}')
+                lines.append(f'- [c{o:03d}] 對象 {nm(other)}｜{ty}｜{text}｜{src}')
             lines.append('')
         if feats.get(k):
             lines.append(f'## 戰力表現（{len(feats[k])}）')
-            lines.extend(f'- {t}｜{s}' for o, t, s in sorted(feats[k])); lines.append('')
+            lines.extend(f'- [c{o:03d}] {t}｜{s}' for o, t, s in sorted(feats[k])); lines.append('')
         if pots.get(k):
             lines.append(f'## 潛在可能（{len(pots[k])}）')
-            lines.extend(f'- {t}｜{s}' for o, t, s in sorted(pots[k])); lines.append('')
+            lines.extend(f'- [c{o:03d}] {t}｜{s}' for o, t, s in sorted(pots[k])); lines.append('')
         if tls.get(k):
             lines.append(f'## 時間線事件（{len(tls[k])}）')
-            lines.extend(f"- [{r['era']}] {r['when']}：{r['event']}｜{r['src']}" for r in sorted(tls[k], key=lambda r: r['o'])); lines.append('')
+            lines.extend(f"- [c{r['o']:03d}] [{r['era']}] {r['when']}：{r['event']}｜{r['src']}" for r in sorted(tls[k], key=lambda r: r['o'])); lines.append('')
         lines.append('## 出現分塊：' + ' '.join(sorted(set(units_of.get(k, [])), key=lambda c: ORDER[c])))
         txt = '\n'.join(lines)
         safe = re.sub(r'[^0-9A-Za-z_\-]', '_', k) if not re.fullmatch(r'[0-9A-Za-z_\-]+', k) else k

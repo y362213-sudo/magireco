@@ -1,0 +1,585 @@
+{
+ "c1001": [
+  "/home/user/corpus_dd/character_story/1001 - 环彩羽（環 いろは）.txt",
+  "/home/user/corpus_dd/costume_story/1001 - 环彩羽（環 いろは）.txt"
+ ],
+ "c1002": [
+  "/home/user/corpus_dd/character_story/1002 - 七海八千代（七海 やちよ）.txt",
+  "/home/user/corpus_dd/costume_story/1002 - 七海八千代（七海 やちよ）.txt"
+ ],
+ "c1003": [
+  "/home/user/corpus_dd/character_story/1003 - 由比鹤乃（由比 鶴乃）.txt",
+  "/home/user/corpus_dd/costume_story/1003 - 由比鹤乃（由比 鶴乃）.txt"
+ ],
+ "c1004": [
+  "/home/user/corpus_dd/character_story/1004 - 二叶莎奈（二葉 さな）.txt",
+  "/home/user/corpus_dd/costume_story/1004 - 二叶莎奈（二葉 さな）.txt"
+ ],
+ "c1005": [
+  "/home/user/corpus_dd/character_story/1005 - 深月菲莉希亚（深月 フェリシア）.txt",
+  "/home/user/corpus_dd/costume_story/1005 - 深月菲莉希亚（深月 フェリシア）.txt"
+ ],
+ "c1006": [
+  "/home/user/corpus_dd/character_story/1006 - 梓美冬（梓 みふゆ）.txt",
+  "/home/user/corpus_dd/costume_story/1006 - 梓美冬（梓 みふゆ）.txt"
+ ],
+ "c1007": [
+  "/home/user/corpus_dd/character_story/1007 - 里见灯花（里見 灯花）.txt",
+  "/home/user/corpus_dd/costume_story/1007 - 里见灯花（里見 灯花）.txt"
+ ],
+ "c1008": [
+  "/home/user/corpus_dd/character_story/1008 - 阿莉娜·格雷（アリナ・グレイ）.txt",
+  "/home/user/corpus_dd/costume_story/1008 - 阿莉娜·格雷（アリナ・グレイ）.txt"
+ ],
+ "c1009": [
+  "/home/user/corpus_dd/character_story/1009 - 水波玲奈（水波 レナ）.txt",
+  "/home/user/corpus_dd/costume_story/1009 - 水波玲奈（水波 レナ）.txt"
+ ],
+ "c1010": [
+  "/home/user/corpus_dd/character_story/1010 - 十咎桃子（十咎 ももこ）.txt",
+  "/home/user/corpus_dd/costume_story/1010 - 十咎桃子（十咎 ももこ）.txt"
+ ],
+ "c1011": [
+  "/home/user/corpus_dd/character_story/1011 - 秋野枫（秋野 かえで）.txt",
+  "/home/user/corpus_dd/costume_story/1011 - 秋野枫（秋野 かえで）.txt"
+ ],
+ "c1012": [
+  "/home/user/corpus_dd/character_story/1012 - 御园花凛（御園 かりん）.txt",
+  "/home/user/corpus_dd/costume_story/1012 - 御园花凛（御園 かりん）.txt"
+ ],
+ "c1013": [
+  "/home/user/corpus_dd/character_story/1013 - 龙城明日香（竜城 明日香）.txt",
+  "/home/user/corpus_dd/costume_story/1013 - 龙城明日香（竜城 明日香）.txt"
+ ],
+ "c1014": [
+  "/home/user/corpus_dd/character_story/1014 - 柊音梦（柊 ねむ）.txt",
+  "/home/user/corpus_dd/costume_story/1014 - 柊音梦（柊 ねむ）.txt"
+ ],
+ "c1015": [
+  "/home/user/corpus_dd/character_story/1015 - 环忧（環 うい）.txt",
+  "/home/user/corpus_dd/costume_story/1015 - 环忧（環 うい）.txt"
+ ],
+ "c1016": [
+  "/home/user/corpus_dd/character_story/1016 - 和泉十七夜（和泉 十七夜）.txt",
+  "/home/user/corpus_dd/costume_story/1016 - 和泉十七夜（和泉 十七夜）.txt"
+ ],
+ "c1017": [
+  "/home/user/corpus_dd/character_story/1017 - 八云御魂（八雲 みたま）.txt",
+  "/home/user/corpus_dd/costume_story/1017 - 八云御魂（八雲 みたま）.txt"
+ ],
+ "c1018": [
+  "/home/user/corpus_dd/character_story/1018 - 天音月夜（天音 月夜）.txt",
+  "/home/user/corpus_dd/costume_story/1018 - 天音月夜（天音 月夜）.txt"
+ ],
+ "c1019": [
+  "/home/user/corpus_dd/character_story/1019 - 天音月咲（天音 月咲）.txt",
+  "/home/user/corpus_dd/costume_story/1019 - 天音月咲（天音 月咲）.txt"
+ ],
+ "c1020": [
+  "/home/user/corpus_dd/character_story/1020 - 佐鸟笼目（佐鳥 かごめ）.txt",
+  "/home/user/corpus_dd/costume_story/1020 - 佐鸟笼目（佐鳥 かごめ）.txt"
+ ],
+ "c1021": [
+  "/home/user/corpus_dd/character_story/1021 - 红晴结菜（紅晴 結菜）.txt",
+  "/home/user/corpus_dd/costume_story/1021 - 红晴结菜（紅晴 結菜）.txt"
+ ],
+ "c1022": [
+  "/home/user/corpus_dd/character_story/1022 - 煌里光（煌里 ひかる）.txt",
+  "/home/user/corpus_dd/costume_story/1022 - 煌里光（煌里 ひかる）.txt"
+ ],
+ "c1023": [
+  "/home/user/corpus_dd/character_story/1023 - 笠音青（笠音 アオ）.txt",
+  "/home/user/corpus_dd/costume_story/1023 - 笠音青（笠音 アオ）.txt"
+ ],
+ "c1024": [
+  "/home/user/corpus_dd/character_story/1024 - 大庭树里（大庭 樹里）.txt",
+  "/home/user/corpus_dd/costume_story/1024 - 大庭树里（大庭 樹里）.txt"
+ ],
+ "c1025": [
+  "/home/user/corpus_dd/character_story/1025 - 时女静香（時女 静香）.txt",
+  "/home/user/corpus_dd/costume_story/1025 - 时女静香（時女 静香）.txt"
+ ],
+ "c1026": [
+  "/home/user/corpus_dd/character_story/1026 - 广江千春（広江 ちはる）.txt",
+  "/home/user/corpus_dd/costume_story/1026 - 广江千春（広江 ちはる）.txt"
+ ],
+ "c1027": [
+  "/home/user/corpus_dd/character_story/1027 - 土岐沙绪（土岐 すなお）.txt",
+  "/home/user/corpus_dd/costume_story/1027 - 土岐沙绪（土岐 すなお）.txt"
+ ],
+ "c1028": [
+  "/home/user/corpus_dd/character_story/1028 - 蓝家姬奈（藍家 ひめな）.txt",
+  "/home/user/corpus_dd/costume_story/1028 - 蓝家姬奈（藍家 ひめな）.txt"
+ ],
+ "c1029": [
+  "/home/user/corpus_dd/character_story/1029 - 宫尾时雨（宮尾 時雨）.txt",
+  "/home/user/corpus_dd/costume_story/1029 - 宫尾时雨（宮尾 時雨）.txt"
+ ],
+ "c1030": [
+  "/home/user/corpus_dd/character_story/1030 - 安积育梦（安積 はぐむ）.txt",
+  "/home/user/corpus_dd/costume_story/1030 - 安积育梦（安積 はぐむ）.txt"
+ ],
+ "c1031": [
+  "/home/user/corpus_dd/character_story/1031 - 神乐灿（神楽 燦）.txt",
+  "/home/user/corpus_dd/costume_story/1031 - 神乐灿（神楽 燦）.txt"
+ ],
+ "c1032": [
+  "/home/user/corpus_dd/character_story/1032 - 游狩美由利（遊狩 ミユリ）.txt",
+  "/home/user/corpus_dd/costume_story/1032 - 游狩美由利（遊狩 ミユリ）.txt"
+ ],
+ "c1033": [
+  "/home/user/corpus_dd/character_story/1033 - 冰室拉比（氷室 ラビ）.txt",
+  "/home/user/corpus_dd/costume_story/1033 - 冰室拉比（氷室 ラビ）.txt"
+ ],
+ "c1034": [
+  "/home/user/corpus_dd/character_story/1034 - 三浦旭（三浦 旭）.txt",
+  "/home/user/corpus_dd/costume_story/1034 - 三浦旭（三浦 旭）.txt"
+ ],
+ "c1035": [
+  "/home/user/corpus_dd/character_story/1035 - 栗栖亚历山德拉（栗栖 アレクサンドラ）.txt",
+  "/home/user/corpus_dd/costume_story/1035 - 栗栖亚历山德拉（栗栖 アレクサンドラ）.txt"
+ ],
+ "c1036": [
+  "/home/user/corpus_dd/character_story/1036 - 有爱丽（有愛 うらら）.txt",
+  "/home/user/corpus_dd/costume_story/1036 - 有爱丽（有愛 うらら）.txt"
+ ],
+ "c1037": [
+  "/home/user/corpus_dd/character_story/1037 - 里见那由他（里見 那由他）.txt"
+ ],
+ "c1038": [
+  "/home/user/corpus_dd/character_story/1038 - 八云御影（八雲 みかげ）.txt",
+  "/home/user/corpus_dd/costume_story/1038 - 八云御影（八雲 みかげ）.txt"
+ ],
+ "c1039": [
+  "/home/user/corpus_dd/character_story/1039 - 佐和月出里（佐和 月出里）.txt",
+  "/home/user/corpus_dd/costume_story/1039 - 佐和月出里（佐和 月出里）.txt"
+ ],
+ "c1040": [
+  "/home/user/corpus_dd/character_story/1040 - 篠目夜鹤（篠目 ヨヅル）.txt",
+  "/home/user/corpus_dd/costume_story/1040 - 篠目夜鹤（篠目 ヨヅル）.txt"
+ ],
+ "c1041": [
+  "/home/user/corpus_dd/character_story/1041 - 莉薇娅·梅黛洛斯（リヴィア・メディロス）.txt"
+ ],
+ "c1042": [
+  "/home/user/corpus_dd/character_story/1042 - 小丘比（小さなキュゥべえ）.txt"
+ ],
+ "c1043": [
+  "/home/user/corpus_dd/character_story/1043 - 黑江（黒江）.txt"
+ ],
+ "c1044": [
+  "/home/user/corpus_dd/character_story/1044 - 濑奈命（瀬奈 みこと）.txt"
+ ],
+ "c1045": [
+  "/home/user/corpus_dd/character_story/1045 - 水名露（水名 露）.txt"
+ ],
+ "c1046": [
+  "/home/user/corpus_dd/character_story/1046 - 千鹤（千鶴）.txt"
+ ],
+ "c1047": [
+  "/home/user/corpus_dd/character_story/1047 - 小黑（くろ）.txt"
+ ],
+ "c1048": [
+  "/home/user/corpus_dd/character_story/1048 - 埃博妮（エボニー）.txt"
+ ],
+ "c1049": [
+  "/home/user/corpus_dd/character_story/1049 - 奥尔加（オルガ）.txt"
+ ],
+ "c1050": [
+  "/home/user/corpus_dd/character_story/1050 - 冈希尔德（ガンヒルト）.txt"
+ ],
+ "c1051": [
+  "/home/user/corpus_dd/character_story/1051 - 赫露迦（ヘルカ）.txt"
+ ],
+ "c1052": [
+  "/home/user/corpus_dd/character_story/1052 - 台与（トヨ）.txt"
+ ],
+ "c1053": [
+  "/home/user/corpus_dd/character_story/1053 - 阿玛琉莉丝（アマリュリス）.txt"
+ ],
+ "c1103": [
+  "/home/user/corpus_dd/character_story/1103 - 谣鹤乃（ウワサの鶴乃）.txt"
+ ],
+ "c1104": [
+  "/home/user/corpus_dd/character_story/1104 - 谣莎奈（ウワサのさな）.txt"
+ ],
+ "c1105": [
+  "/home/user/corpus_dd/character_story/1105 - 小菲莉希亚（深月 フェリシアちゃん）.txt"
+ ],
+ "c1108": [
+  "/home/user/corpus_dd/character_story/1108 - 圣阿莉娜（ホーリーアリナ）.txt"
+ ],
+ "c1109": [],
+ "c1133": [],
+ "c1144": [
+  "/home/user/corpus_dd/character_story/1144 - 谣命（ウワサのみこと）.txt"
+ ],
+ "c1201": [
+  "/home/user/corpus_dd/character_story/1201 - 小彩羽（いろはちゃん）.txt",
+  "/home/user/corpus_dd/costume_story/1201 - 小彩羽（いろはちゃん）.txt"
+ ],
+ "c1601": [
+  "/home/user/corpus_dd/character_story/1601 - ∞彩羽（∞いろは）.txt"
+ ],
+ "c1701": [
+  "/home/user/corpus_dd/character_story/1701 - 无限大小彩羽（無限大いろはちゃん）.txt"
+ ],
+ "c2001": [
+  "/home/user/corpus_dd/character_story/2001 - 鹿目圆（鹿目 まどか）.txt",
+  "/home/user/corpus_dd/costume_story/2001 - 鹿目圆（鹿目 まどか）.txt"
+ ],
+ "c2002": [
+  "/home/user/corpus_dd/character_story/2002 - 晓美焰（暁美 ほむら）.txt"
+ ],
+ "c2003": [],
+ "c2004": [
+  "/home/user/corpus_dd/character_story/2004 - 美树沙耶香（美樹 さやか）.txt",
+  "/home/user/corpus_dd/costume_story/2004 - 美树沙耶香（美樹 さやか）.txt"
+ ],
+ "c2005": [
+  "/home/user/corpus_dd/character_story/2005 - 巴麻美（巴 マミ）.txt",
+  "/home/user/corpus_dd/costume_story/2005 - 巴麻美（巴 マミ）.txt"
+ ],
+ "c2006": [
+  "/home/user/corpus_dd/character_story/2006 - 佐仓杏子（佐倉 杏子）.txt",
+  "/home/user/corpus_dd/costume_story/2006 - 佐仓杏子（佐倉 杏子）.txt"
+ ],
+ "c2007": [
+  "/home/user/corpus_dd/character_story/2007 - 百江渚（百江 なぎさ）.txt",
+  "/home/user/corpus_dd/costume_story/2007 - 百江渚（百江 なぎさ）.txt"
+ ],
+ "c2009": [
+  "/home/user/corpus_dd/character_story/2009 - 爱生眩（愛生 まばゆ）.txt",
+  "/home/user/corpus_dd/costume_story/2009 - 爱生眩（愛生 まばゆ）.txt"
+ ],
+ "c2101": [
+  "/home/user/corpus_dd/character_story/2101 - 圆神（アルティメットまどか）.txt"
+ ],
+ "c2102": [
+  "/home/user/corpus_dd/character_story/2102 - 小圆前辈（まどか先輩）.txt"
+ ],
+ "c2103": [
+  "/home/user/corpus_dd/character_story/2103 - 究极小圆前辈（究極まどか先輩）.txt"
+ ],
+ "c2105": [],
+ "c2201": [
+  "/home/user/corpus_dd/character_story/2201 - 恶魔小焰（悪魔ほむらちゃん）.txt"
+ ],
+ "c2202": [
+  "/home/user/corpus_dd/character_story/2202 - 恶魔焰（悪魔ほむら）.txt"
+ ],
+ "c2301": [],
+ "c2402": [],
+ "c2500": [
+  "/home/user/corpus_dd/character_story/2500 - 圣麻美（ホーリーマミ）.txt"
+ ],
+ "c2503": [],
+ "c2601": [],
+ "c2602": [],
+ "c3001": [
+  "/home/user/corpus_dd/character_story/3001 - 矢宵鹿乃子（矢宵 かのこ）.txt",
+  "/home/user/corpus_dd/costume_story/3001 - 矢宵鹿乃子（矢宵 かのこ）.txt"
+ ],
+ "c3002": [
+  "/home/user/corpus_dd/character_story/3002 - 空穗夏希（空穂 夏希）.txt",
+  "/home/user/corpus_dd/costume_story/3002 - 空穗夏希（空穂 夏希）.txt"
+ ],
+ "c3003": [
+  "/home/user/corpus_dd/character_story/3003 - 都雏乃（都 ひなの）.txt",
+  "/home/user/corpus_dd/costume_story/3003 - 都雏乃（都 ひなの）.txt"
+ ],
+ "c3004": [
+  "/home/user/corpus_dd/character_story/3004 - 美凪纱纱罗（美凪 ささら）.txt",
+  "/home/user/corpus_dd/costume_story/3004 - 美凪纱纱罗（美凪 ささら）.txt"
+ ],
+ "c3005": [
+  "/home/user/corpus_dd/character_story/3005 - 常盘七香（常盤 ななか）.txt",
+  "/home/user/corpus_dd/costume_story/3005 - 常盘七香（常盤 ななか）.txt"
+ ],
+ "c3006": [
+  "/home/user/corpus_dd/character_story/3006 - 木崎衣美里（木崎 衣美里）.txt",
+  "/home/user/corpus_dd/costume_story/3006 - 木崎衣美里（木崎 衣美里）.txt"
+ ],
+ "c3007": [
+  "/home/user/corpus_dd/character_story/3007 - 保澄雫（保澄 雫）.txt",
+  "/home/user/corpus_dd/costume_story/3007 - 保澄雫（保澄 雫）.txt"
+ ],
+ "c3008": [
+  "/home/user/corpus_dd/character_story/3008 - 志伸晶（志伸 あきら）.txt",
+  "/home/user/corpus_dd/costume_story/3008 - 志伸晶（志伸 あきら）.txt"
+ ],
+ "c3009": [
+  "/home/user/corpus_dd/character_story/3009 - 胡桃爱香（胡桃 まなか）.txt",
+  "/home/user/corpus_dd/costume_story/3009 - 胡桃爱香（胡桃 まなか）.txt"
+ ],
+ "c3010": [
+  "/home/user/corpus_dd/character_story/3010 - 阿见莉爱（阿見 莉愛）.txt",
+  "/home/user/corpus_dd/costume_story/3010 - 阿见莉爱（阿見 莉愛）.txt"
+ ],
+ "c3011": [
+  "/home/user/corpus_dd/character_story/3011 - 夏目佳子（夏目 かこ）.txt",
+  "/home/user/corpus_dd/costume_story/3011 - 夏目佳子（夏目 かこ）.txt"
+ ],
+ "c3012": [
+  "/home/user/corpus_dd/character_story/3012 - 纯美雨（純 美雨）.txt",
+  "/home/user/corpus_dd/costume_story/3012 - 纯美雨（純 美雨）.txt"
+ ],
+ "c3013": [
+  "/home/user/corpus_dd/character_story/3013 - 伊吹丽良（伊吹 れいら）.txt",
+  "/home/user/corpus_dd/costume_story/3013 - 伊吹丽良（伊吹 れいら）.txt"
+ ],
+ "c3014": [
+  "/home/user/corpus_dd/character_story/3014 - 桑水清佳（桑水 せいか）.txt"
+ ],
+ "c3015": [
+  "/home/user/corpus_dd/character_story/3015 - 相野未都（相野 みと）.txt",
+  "/home/user/corpus_dd/costume_story/3015 - 相野未都（相野 みと）.txt"
+ ],
+ "c3016": [
+  "/home/user/corpus_dd/character_story/3016 - 粟根心（粟根 こころ）.txt",
+  "/home/user/corpus_dd/costume_story/3016 - 粟根心（粟根 こころ）.txt"
+ ],
+ "c3017": [
+  "/home/user/corpus_dd/character_story/3017 - 七濑幸佳（七瀬 ゆきか）.txt"
+ ],
+ "c3018": [
+  "/home/user/corpus_dd/character_story/3018 - 更纱帆奈（更紗 帆奈）.txt"
+ ],
+ "c3019": [
+  "/home/user/corpus_dd/character_story/3019 - 毬子亚弥华（毬子 あやか）.txt",
+  "/home/user/corpus_dd/costume_story/3019 - 毬子亚弥华（毬子 あやか）.txt"
+ ],
+ "c3020": [
+  "/home/user/corpus_dd/character_story/3020 - 真尾日美香（眞尾 ひみか）.txt"
+ ],
+ "c3021": [
+  "/home/user/corpus_dd/character_story/3021 - 铃鹿朔夜（鈴鹿 さくや）.txt"
+ ],
+ "c3022": [
+  "/home/user/corpus_dd/character_story/3022 - 伊并满（伊並 満）.txt"
+ ],
+ "c3023": [
+  "/home/user/corpus_dd/character_story/3023 - 江利爱实（江利 あいみ）.txt",
+  "/home/user/corpus_dd/costume_story/3023 - 江利爱实（江利 あいみ）.txt"
+ ],
+ "c3024": [
+  "/home/user/corpus_dd/character_story/3024 - 若菜纺（若菜 つむぎ）.txt"
+ ],
+ "c3025": [
+  "/home/user/corpus_dd/character_story/3025 - 五十铃怜（五十鈴 れん）.txt",
+  "/home/user/corpus_dd/costume_story/3025 - 五十铃怜（五十鈴 れん）.txt"
+ ],
+ "c3026": [
+  "/home/user/corpus_dd/character_story/3026 - 静海木叶（静海 このは）.txt"
+ ],
+ "c3027": [
+  "/home/user/corpus_dd/character_story/3027 - 游佐叶月（遊佐 葉月）.txt"
+ ],
+ "c3028": [
+  "/home/user/corpus_dd/character_story/3028 - 三栗菖蒲（三栗 あやめ）.txt",
+  "/home/user/corpus_dd/costume_story/3028 - 三栗菖蒲（三栗 あやめ）.txt"
+ ],
+ "c3029": [
+  "/home/user/corpus_dd/character_story/3029 - 加贺见真良（加賀見 まさら）.txt",
+  "/home/user/corpus_dd/costume_story/3029 - 加贺见真良（加賀見 まさら）.txt"
+ ],
+ "c3030": [
+  "/home/user/corpus_dd/character_story/3030 - 春名木乃美（春名 このみ）.txt",
+  "/home/user/corpus_dd/costume_story/3030 - 春名木乃美（春名 このみ）.txt"
+ ],
+ "c3031": [
+  "/home/user/corpus_dd/character_story/3031 - 绫野梨花（綾野 梨花）.txt",
+  "/home/user/corpus_dd/costume_story/3031 - 绫野梨花（綾野 梨花）.txt"
+ ],
+ "c3032": [
+  "/home/user/corpus_dd/character_story/3032 - 梢麻友（梢 麻友）.txt",
+  "/home/user/corpus_dd/costume_story/3032 - 梢麻友（梢 麻友）.txt"
+ ],
+ "c3033": [
+  "/home/user/corpus_dd/character_story/3033 - 史乃沙优希（史乃 沙優希）.txt",
+  "/home/user/corpus_dd/costume_story/3033 - 史乃沙优希（史乃 沙優希）.txt"
+ ],
+ "c3034": [
+  "/home/user/corpus_dd/character_story/3034 - 惠萌花（恵 萌花）.txt",
+  "/home/user/corpus_dd/costume_story/3034 - 惠萌花（恵 萌花）.txt"
+ ],
+ "c3035": [
+  "/home/user/corpus_dd/character_story/3035 - 千秋理子（千秋 理子）.txt",
+  "/home/user/corpus_dd/costume_story/3035 - 千秋理子（千秋 理子）.txt"
+ ],
+ "c3036": [
+  "/home/user/corpus_dd/character_story/3036 - 由贵真里爱（由貴 真里愛）.txt"
+ ],
+ "c3037": [
+  "/home/user/corpus_dd/character_story/3037 - 安名梅露（安名 メル）.txt",
+  "/home/user/corpus_dd/costume_story/3037 - 安名梅露（安名 メル）.txt"
+ ],
+ "c3038": [
+  "/home/user/corpus_dd/character_story/3038 - 古町美仓（古町 みくら）.txt"
+ ],
+ "c3039": [
+  "/home/user/corpus_dd/character_story/3039 - 三穗野星罗（三穂野 せいら）.txt"
+ ],
+ "c3040": [
+  "/home/user/corpus_dd/character_story/3040 - 吉良手鞠（吉良 てまり）.txt",
+  "/home/user/corpus_dd/costume_story/3040 - 吉良手鞠（吉良 てまり）.txt"
+ ],
+ "c3041": [
+  "/home/user/corpus_dd/character_story/3041 - 柚希步鸟（柚希 ほとり）.txt"
+ ],
+ "c3042": [
+  "/home/user/corpus_dd/character_story/3042 - 枇枇木巡（枇々木 めぐる）.txt"
+ ],
+ "c3043": [
+  "/home/user/corpus_dd/character_story/3043 - 万年樱之谣（万年桜のウワサ）.txt"
+ ],
+ "c3044": [
+  "/home/user/corpus_dd/character_story/3044 - 智珠兰华（智珠 らんか）.txt",
+  "/home/user/corpus_dd/costume_story/3044 - 智珠兰华（智珠 らんか）.txt"
+ ],
+ "c3045": [
+  "/home/user/corpus_dd/character_story/3045 - 柚希理音（柚希 りおん）.txt"
+ ],
+ "c3046": [
+  "/home/user/corpus_dd/character_story/3046 - 观鸟令（観鳥 令）.txt",
+  "/home/user/corpus_dd/costume_story/3046 - 观鸟令（観鳥 令）.txt"
+ ],
+ "c3047": [
+  "/home/user/corpus_dd/character_story/3047 - 青叶知花（青葉 ちか）.txt",
+  "/home/user/corpus_dd/costume_story/3047 - 青叶知花（青葉 ちか）.txt"
+ ],
+ "c3048": [
+  "/home/user/corpus_dd/character_story/3048 - 由良萤（由良 蛍）.txt",
+  "/home/user/corpus_dd/costume_story/3048 - 由良萤（由良 蛍）.txt"
+ ],
+ "c3049": [
+  "/home/user/corpus_dd/character_story/3049 - 雪野加奈惠（雪野 かなえ）.txt",
+  "/home/user/corpus_dd/costume_story/3049 - 雪野加奈惠（雪野 かなえ）.txt"
+ ],
+ "c3050": [
+  "/home/user/corpus_dd/character_story/3050 - 香春优奈（香春 ゆうな）.txt",
+  "/home/user/corpus_dd/costume_story/3050 - 香春优奈（香春 ゆうな）.txt"
+ ],
+ "c3051": [
+  "/home/user/corpus_dd/character_story/3051 - 饰利润（飾利 潤）.txt"
+ ],
+ "c3052": [
+  "/home/user/corpus_dd/character_story/3052 - 阿什莉·泰勒（アシュリー・テイラー）.txt",
+  "/home/user/corpus_dd/costume_story/3052 - 阿什莉·泰勒（アシュリー・テイラー）.txt"
+ ],
+ "c3053": [
+  "/home/user/corpus_dd/character_story/3053 - 牧野郁美（牧野 郁美）.txt",
+  "/home/user/corpus_dd/costume_story/3053 - 牧野郁美（牧野 郁美）.txt"
+ ],
+ "c3054": [
+  "/home/user/corpus_dd/character_story/3054 - 三轮光音（三輪 みつね）.txt"
+ ],
+ "c3055": [
+  "/home/user/corpus_dd/character_story/3055 - 桐野纱枝（桐野 紗枝）.txt"
+ ],
+ "c3056": [
+  "/home/user/corpus_dd/character_story/3056 - 水树垒（水樹 塁）.txt"
+ ],
+ "c3057": [
+  "/home/user/corpus_dd/character_story/3057 - 真井灯（真井 あかり）.txt",
+  "/home/user/corpus_dd/costume_story/3057 - 真井灯（真井 あかり）.txt"
+ ],
+ "c3058": [
+  "/home/user/corpus_dd/character_story/3058 - 南津凉子（南津 涼子）.txt",
+  "/home/user/corpus_dd/costume_story/3058 - 南津凉子（南津 涼子）.txt"
+ ],
+ "c3059": [
+  "/home/user/corpus_dd/character_story/3059 - 入名库什（入名 クシュ）.txt",
+  "/home/user/corpus_dd/costume_story/3059 - 入名库什（入名 クシュ）.txt"
+ ],
+ "c3901": [
+  "/home/user/corpus_dd/character_story/3901 - 夕（ユゥ）.txt"
+ ],
+ "c3902": [
+  "/home/user/corpus_dd/character_story/3902 - 椎（シィ）.txt"
+ ],
+ "c4001": [
+  "/home/user/corpus_dd/character_story/4001 - 美国织莉子（美国 織莉子）.txt"
+ ],
+ "c4002": [
+  "/home/user/corpus_dd/character_story/4002 - 吴纪里香（呉 キリカ）.txt"
+ ],
+ "c4003": [
+  "/home/user/corpus_dd/character_story/4003 - 千岁由麻（千歳 ゆま）.txt"
+ ],
+ "c4004": [],
+ "c4011": [
+  "/home/user/corpus_dd/character_story/4011 - 和美（かずみ）.txt"
+ ],
+ "c4012": [
+  "/home/user/corpus_dd/character_story/4012 - 御崎海香（御崎 海香）.txt"
+ ],
+ "c4013": [
+  "/home/user/corpus_dd/character_story/4013 - 牧薰（牧 カオル）.txt"
+ ],
+ "c4014": [
+  "/home/user/corpus_dd/character_story/4014 - 昴和美（昴 かずみ）.txt"
+ ],
+ "c4021": [
+  "/home/user/corpus_dd/character_story/4021 - 塔鲁特（タルト）.txt"
+ ],
+ "c4022": [
+  "/home/user/corpus_dd/character_story/4022 - 莉兹（リズ）.txt"
+ ],
+ "c4023": [
+  "/home/user/corpus_dd/character_story/4023 - 梅丽莎（メリッサ）.txt"
+ ],
+ "c4024": [
+  "/home/user/corpus_dd/character_story/4024 - 米诺（ミヌゥ）.txt"
+ ],
+ "c4025": [
+  "/home/user/corpus_dd/character_story/4025 - 可鲁波（コルボー）.txt"
+ ],
+ "c4026": [
+  "/home/user/corpus_dd/character_story/4026 - 爱丽莎（エリザ）.txt"
+ ],
+ "c4027": [
+  "/home/user/corpus_dd/character_story/4027 - 拉皮努（ラピヌ）.txt"
+ ],
+ "c4028": [],
+ "c4029": [
+  "/home/user/corpus_dd/character_story/4029 - 佩尔内勒（ペレネル）.txt"
+ ],
+ "c4031": [
+  "/home/user/corpus_dd/character_story/4031 - 天乃铃音（天乃 鈴音）.txt"
+ ],
+ "c4032": [
+  "/home/user/corpus_dd/character_story/4032 - 日向茉莉（日向 茉莉）.txt"
+ ],
+ "c4033": [
+  "/home/user/corpus_dd/character_story/4033 - 成见亚里纱（成見 亜里紗）.txt"
+ ],
+ "c4034": [
+  "/home/user/corpus_dd/character_story/4034 - 诗音千里（詩音 千里）.txt"
+ ],
+ "c4035": [
+  "/home/user/corpus_dd/character_story/4035 - 奏遥香（奏 遥香）.txt"
+ ],
+ "c4036": [
+  "/home/user/corpus_dd/character_story/4036 - 美琴椿（美琴 椿）.txt"
+ ],
+ "c4051": [
+  "/home/user/corpus_dd/character_story/4051 - 高町奈叶（高町 なのは）.txt"
+ ],
+ "c4052": [
+  "/home/user/corpus_dd/character_story/4052 - 菲特（フェイト）.txt"
+ ],
+ "c4053": [
+  "/home/user/corpus_dd/character_story/4053 - 八神疾风（八神 はやて）.txt"
+ ],
+ "c4061": [
+  "/home/user/corpus_dd/character_story/4061 - 锦木千束（錦木 千束）.txt"
+ ],
+ "c4062": [
+  "/home/user/corpus_dd/character_story/4062 - 井之上泷奈（井ノ上 たきな）.txt"
+ ],
+ "c4121": [],
+ "c4122": [
+  "/home/user/corpus_dd/character_story/4122 - 伊莎贝拉（イザボー）.txt"
+ ]
+}
