@@ -13,6 +13,8 @@ for e in ENT:
     ALIAS.add(e['id'])
     for n in [e['name'], e.get('jp', '')] + e.get('aliases', []) + e.get('keys', []):
         if n: ALIAS.add(n.strip()); ALIAS.add(n.replace(' ', '').replace('　', ''))
+# characters that s2t maps elsewhere but are normal in Traditional Chinese (one-to-many cases)
+DUAL = set('吃里郁伙准才床布游蒙干后台系面范只冲志制划凄咸卷采松沈周余朴折托姜斗谷丑表板征致注回向胡出千了夸舍克借困据漂秋御乾拼蔑升吊娘咨杰岩奸姹嫺仿彷佣併并欲慾症痴蘇蕓閑閒裏裡着著麼么樑梁峯峰鉤鈎綫線群羣汙污峽灶竈恆恒啟啓為爲眾衆溫温')
 CHAR_SECS = ['overview', 'wish', 'magic', 'battle', 'story', 'person', 'details', 'power', 'potential']
 BANNED = [(r'——|—', '破折號'), (r'不是[^。！？\n]{1,30}而是', '「不是X而是Y」句式'), (r'值得注意的是', '套話「值得注意的是」'), (r'老實說', '套話「老實說」'),
           (r'<[a-zA-Z/][^>]*>', 'HTML 標籤'), (r'[\U0001F300-\U0001FAFF☀-➿]', '表情符號')]
@@ -21,7 +23,7 @@ def texts(p):
     out += [(f'info:{r[0]}', r[1]) for r in p.get('info', []) if isinstance(r, list) and len(r) == 2]
     out += [(f"sec:{s.get('id')}", s.get('md', '')) for s in p.get('secs', [])]
     out += [(f"rel:{r.get('to')}", r.get('md', '')) for r in p.get('rel', [])]
-    for k in ('intro', 'lede'):
+    for k in ('intro', 'lede', 'md'):
         if p.get(k): out.append((k, p[k]))
     return out
 def strip_jp(t):
@@ -60,7 +62,7 @@ def main():
         plain = strip_jp(t)
         conv = S2T.convert(plain)
         if conv != plain:
-            diff = [a for a, b in zip(plain, conv) if a != b]
+            diff = [a for a, b in zip(plain, conv) if a != b and a not in DUAL]
             simp += diff
         for rx, label in BANNED:
             for m in re.finditer(rx, plain):

@@ -39,3 +39,4 @@
   trig_01JiP17YKTEehysvyhhs7zHS 11/07 13:21
   trig_019KUACmJ8Xk2bpPHpYTkNpD 11/07 18:21
   trig_01M3ScSVs3yYjf7SLEsPaLYd 11/07 23:21
+- 11/06 19:20 撞上限（22:20 重置）；已完成 12 份分段。22:24 重開 6 條主角群工作流（已完成分段跳過）。check_page 加入兩岸通用字白名單。
