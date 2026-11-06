@@ -1,0 +1,33 @@
+{
+ "merge": [
+  {
+   "keep": "b12:e-futagi-station-pincer",
+   "drop": ["b12:e-plan-to-kill-iroha"],
+   "name": "二木市站挾擊作戰",
+   "reason": "同一次行動：AS第II部第3章（2073）樹里質問朔夜「この前、環いろはを殺す計画が失敗した」，朔夜答「二木市駅で挟撃を失敗させたのは七海やちよたちを逃がすため」；主線第II部第3章（1024）結菜命朔夜在店外追趕、駅付近挟み撃ち以一舉葬送みかづき荘一行，事後結菜說「駅付近での挟撃は失敗」。兩條目各只一條事實，都出自 207301-1，描述的是同一次因朔夜洩密與破壞而失敗的 Promised Blood 殺害環彩羽作戰。"
+  },
+  {
+   "keep": "b12:e-east-west-division-rumor",
+   "drop": ["b11:e-east-west-rumor"],
+   "name": "分化東西的傳聞",
+   "reason": "跨批同一傳聞：b12 條目（1025 第II部第4章）是東區開始流傳「東區魔法少女內通 Promised Blood」，桃子與鶴乃判斷發源者不是神濱的人；b11 概念條目（1027 第II部第6章 102701-1）是丘比對莉薇婭說「キミが流し始めた噂の方は広がってる」，內容同為「神浜の東の魔法少女とプロミストブラッドが手を結んだ」，經時雨傳到團地，後變形為令之死是西區救援太慢。即同一則由外來的莉薇婭散播的東西分化傳聞，b11 是它後來的傳播與變形。"
+  }
+ ],
+ "map": {},
+ "fix": {
+  "b12:e-futagi-station-pincer": {"short": "Promised Blood 為殺害環彩羽與環憂，在二木市站挾擊七海八千代一行的作戰；現場統籌的鈴鹿朔夜暗中洩密並刻意讓它失敗。"},
+  "b12:e-east-west-division-rumor": {"short": "第二部中莉薇婭散播的分化東西傳聞：先說東區魔法少女內通 Promised Blood，後在聯盟東側變形為令之死是西區救援太慢。"},
+  "b12:e-valentines-day": {"kind": "term"},
+  "b12:e-tomosa-short-movie-project": {"name": "朋友圈夏季短片企劃", "short": "學生專用社群 App「朋友圈」（ともサー）的夏季短片投稿企劃，條件是六名學生入鏡，影片獲得高評價就可能拿到想要的獎品。"},
+  "b12:e-dagashi-world": {"name": "粗點心World"},
+  "b12:e-union-promised-blood-negotiation": {"name": "神濱Magia聯盟與Promised Blood的交涉"},
+  "b12:e-union-halloween-party": {"name": "神濱Magia聯盟萬聖節派對"},
+  "b12:e-himena-kill-all-plan": {"short": "藍家姬奈排除神濱Magia聯盟等魔法少女的最終手段，和泉十七夜默許，卻在最後關頭阻止。"},
+  "b12:e-magical-girl-fainting-incidents": {"short": "魔法少女接連突然昏倒、長睡不醒的事件，傳聞把矛頭指向靜海木葉三人；幕後黑手是更紗帆奈。"},
+  "b12:e-kamihama-serial-disappearances": {"short": "地方報紙報導神濱接連有人失蹤的事件，實際上是鈴之音吸收了常盤七香隊等魔法少女。"},
+  "b12:e-acorn-walnut-wars": {"short": "神濱每年情人節前的人氣點心論戰，甜點連鎖店「哈姆魯魯」為此舉辦九區官方投票，贏五區者勝。"},
+  "b12:e-omurice-festival": {"short": "若菜紡企劃、在胡桃愛香家的餐廳洋食Walnuts舉辦的集客活動，來客多半是因為阿見莉愛的推薦。"},
+  "b12:e-sayusayu-survival-date": {"short": "史乃沙優希的網路節目《沙優沙優的水名辻斬紀行》夏季特別番外篇的最終企劃，由她與觀眾「你」一起挑戰無人島生存。"},
+  "b12:e-desert-island-treasure-hunt": {"short": "《沙優沙優的水名辻斬紀行》原訂的夏季特別番外篇，讓史乃沙優希在無人島尋找打刀，因洞窟孳生大量蚊子而中止。"}
+ }
+}

@@ -36,16 +36,29 @@ json.dump(scene2story, open(f'{AGG}/scene2story.json', 'w'), ensure_ascii=False)
 # reader summaries
 summ = collections.defaultdict(list)
 meta = {}
+CHUNKCAT = {c['id']: c['cat'] for c in json.load(open('/home/user/chunks/_index.json', encoding='utf-8'))}
+by_code = collections.defaultdict(list)
+for u in units:
+    by_code[(u['cat'], u['code'])].append(u)
+def match_unit(name, chunk):
+    cat = name.split(' / ')[0].strip() if ' / ' in name else CHUNKCAT.get(chunk, '')
+    base = re.sub(r'（第\d+/\d+段）$', '', name.split(' / ')[-1]).strip()
+    m = re.match(r'^(\d+(?:-\d+)?)', base)
+    if m and cat in CATS:
+        c = by_code.get((cat, m.group(1)), [])
+        if len(c) == 1:
+            return c[0]
+    for u in units:
+        if (not cat or u['cat'] == cat) and u['unit'] == base:
+            return u
+    for u in units:
+        if (not cat or u['cat'] == cat) and (u['unit'] == base or base.startswith(u['unit']) or u['unit'].startswith(base[:12])):
+            return u
+    return None
 if os.path.exists(f'{AGG}/units.json'):
     for r in json.load(open(f'{AGG}/units.json', encoding='utf-8')):
         name = r.get('unit', '')
-        # find matching corpus unit
-        best = None
-        base = re.sub(r'（第\d+/\d+段）$', '', name.split(' / ')[-1]).strip()
-        for u in units:
-            if u['unit'] == base or base.startswith(u['unit']) or u['unit'].startswith(base[:12]):
-                if r['chunk'] and best is None:
-                    best = u
+        best = match_unit(name, r.get('chunk', ''))
         if not best:
             continue
         part = re.search(r'第(\d+)/(\d+)段', name)

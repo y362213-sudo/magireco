@@ -1,0 +1,55 @@
+{
+ "merge": [
+  {
+   "keep": "b13:e-yusurinbo-shogun",
+   "drop": [
+    "b08:e-yusurinbou-shogun"
+   ],
+   "name": "抖腳將軍",
+   "reason": "同一部時代劇：兩邊都是廣江千春推薦／最喜歡的作品，戲仿《暴れん坊将軍》；ゆすりんぼう将軍與ゆすりん坊将軍只是寫法不同（第II部第2章與第1、5章同一串劇情）。"
+  },
+  {
+   "keep": "b13:e-seira-christmas-short",
+   "drop": [
+    "b09:e-kodomokai-short-film"
+   ],
+   "name": "兒童會聖誕短片",
+   "reason": "同一部短片：Winter Recollection（5179/5180）中三穗野星羅導演、要在聖誕兒童會播放，梓美冬飾演變身女主角、與水樹壘共演；b09那條只是後續段落提到的同一部片（子ども会の短編映画）。"
+  },
+  {
+   "keep": "b09:e-iroha-book",
+   "drop": [
+    "b08:e-magical-girl-books"
+   ],
+   "reason": "同一種東西：Puella Historia中每個時代各一本、柊音夢寄宿其中、記錄某位魔法少女的書（魔法少女の本：6個時代各一本、維京篇記載奧爾加姊妹），就是邪馬台國篇與羅馬篇中的「環いろはの本」（寫著姊姊記錄、音夢依附、每本追蹤一位對象）。b08條目另提到佐鳥籠目在寫的書，書名本身就取自這套記錄。"
+  }
+ ],
+ "map": {},
+ "fix": {
+  "b08:e-uwasa-book": {
+   "page": true
+  },
+  "b13:e-doraranger": {
+   "page": true
+  },
+  "b08:e-sayusayu-signed-tsuba": {
+   "name": "沙優沙優簽名刀鍔"
+  },
+  "b08:e-tetsuhau": {
+   "name": "鐵炮"
+  },
+  "b08:e-puchiusa": {
+   "name": "小兔兔"
+  },
+  "b08:e-maid-nagitan": {
+   "name": "《女僕凪醬》"
+  }
+ },
+ "rejected": [
+  {
+   "keep": "b08:e-sana-picture-book-tiger",
+   "drop": "b08:e-sana-picture-book-wip",
+   "reason": "不同劇情線：drop 出自支線劇情(AS)第II部第6章（2076），是AS世界中莎奈為救同境遇者、留下アイ而畫、因牧野郁美之死停筆的繪本；keep 是主線第II部第7–9章以電子書發行、以結菜為老虎原型、為喚醒靜香而用的第二本繪本。AS的第II部不是主線第II部，2076中也沒有老虎、烏龜、小鳥的內容，無法證明是同一本。"
+  }
+ ]
+}

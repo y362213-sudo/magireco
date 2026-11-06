@@ -1,0 +1,3522 @@
+[
+{
+"id": "c1001",
+"page": true,
+"base": null,
+"name": "環彩羽",
+"jp": "環 いろは",
+"aliases": [
+"環伊呂波",
+"伊呂波",
+"いろは",
+"環いろは",
+"いろはちゃん",
+"環さん",
+"Iroha"
+],
+"group": "mikazuki",
+"team": "三日月莊",
+"color": "#e5578a",
+"order": 10
+},
+{
+"id": "c1002",
+"page": true,
+"base": null,
+"name": "七海八千代",
+"jp": "七海 やちよ",
+"aliases": [
+"やちよ",
+"七海やちよ",
+"やちよさん",
+"やっちゃん",
+"ししょー",
+"Yachiyo"
+],
+"group": "mikazuki",
+"team": "三日月莊",
+"color": "#3d6fd6",
+"order": 20
+},
+{
+"id": "c1003",
+"page": true,
+"base": null,
+"name": "由比鶴乃",
+"jp": "由比 鶴乃",
+"aliases": [
+"鶴乃",
+"由比鶴乃",
+"つるの",
+"最強の魔法少女",
+"Tsuruno"
+],
+"group": "mikazuki",
+"team": "三日月莊",
+"color": "#c75d14",
+"order": 30
+},
+{
+"id": "c1004",
+"page": true,
+"base": null,
+"name": "二葉莎奈",
+"jp": "二葉 さな",
+"aliases": [
+"さな",
+"二葉さな",
+"さなちゃん",
+"Sana"
+],
+"group": "mikazuki",
+"team": "三日月莊",
+"color": "#4c9e4f",
+"order": 40
+},
+{
+"id": "c1005",
+"page": true,
+"base": null,
+"name": "深月菲莉希亞",
+"jp": "深月 フェリシア",
+"aliases": [
+"フェリシア",
+"深月フェリシア",
+"Felicia"
+],
+"group": "mikazuki",
+"team": "三日月莊",
+"color": "#a4720f",
+"order": 50
+},
+{
+"id": "c1006",
+"page": true,
+"base": null,
+"name": "梓美冬",
+"jp": "梓 みふゆ",
+"aliases": [
+"みふゆ",
+"梓みふゆ",
+"みふゆさん",
+"Mifuyu"
+],
+"group": "magius",
+"team": "瑪吉斯之翼",
+"color": "#8e72c8",
+"order": 40
+},
+{
+"id": "c1007",
+"page": true,
+"base": null,
+"name": "里見燈花",
+"jp": "里見 灯花",
+"aliases": [
+"灯花",
+"里見灯花",
+"燈花",
+"灯花ちゃん",
+"灯花様",
+"Touka"
+],
+"group": "magius",
+"team": "瑪吉斯",
+"color": "#a7701e",
+"order": 10
+},
+{
+"id": "c1008",
+"page": true,
+"base": null,
+"name": "阿莉娜·格雷",
+"jp": "アリナ・グレイ",
+"aliases": [
+"アリナ",
+"アリナ・グレイ",
+"アリナ先輩",
+"阿莉娜",
+"Alina Gray"
+],
+"group": "magius",
+"team": "瑪吉斯",
+"color": "#2e9e6e",
+"order": 30
+},
+{
+"id": "c1009",
+"page": true,
+"base": null,
+"name": "水波玲奈",
+"jp": "水波 レナ",
+"aliases": [
+"レナ",
+"水波レナ",
+"レナちゃん",
+"Rena"
+],
+"group": "kamihama",
+"team": "水波玲奈／十咎桃子／秋野楓小隊",
+"color": "#2f8fbf",
+"order": 40
+},
+{
+"id": "c1010",
+"page": true,
+"base": null,
+"name": "十咎桃子",
+"jp": "十咎 ももこ",
+"aliases": [
+"ももこ",
+"十咎ももこ",
+"ももこさん",
+"Momoko"
+],
+"group": "kamihama",
+"team": "水波玲奈／十咎桃子／秋野楓小隊",
+"color": "#e46a55",
+"order": 30
+},
+{
+"id": "c1011",
+"page": true,
+"base": null,
+"name": "秋野楓",
+"jp": "秋野 かえで",
+"aliases": [
+"かえで",
+"秋野かえで",
+"かえでちゃん",
+"Kaede"
+],
+"group": "kamihama",
+"team": "水波玲奈／十咎桃子／秋野楓小隊",
+"color": "#56892f",
+"order": 50
+},
+{
+"id": "c1012",
+"page": true,
+"base": null,
+"name": "御園花凜",
+"jp": "御園 かりん",
+"aliases": [
+"かりん",
+"御園かりん",
+"かりんちゃん",
+"Karin"
+],
+"group": "kamihama",
+"team": "",
+"color": "#9b59b6",
+"order": 60
+},
+{
+"id": "c1013",
+"page": true,
+"base": null,
+"name": "龍城明日香",
+"jp": "竜城 明日香",
+"aliases": [
+"明日香",
+"竜城明日香",
+"竜城さん",
+"Asuka"
+],
+"group": "kamihama",
+"team": "龍真館",
+"color": "#7b5bb5",
+"order": 70
+},
+{
+"id": "c1014",
+"page": true,
+"base": null,
+"name": "柊音夢",
+"jp": "柊 ねむ",
+"aliases": [
+"ねむ",
+"柊ねむ",
+"ねむちゃん",
+"ねむ様",
+"Nemu"
+],
+"group": "magius",
+"team": "瑪吉斯",
+"color": "#6a6cc4",
+"order": 20
+},
+{
+"id": "c1015",
+"page": true,
+"base": null,
+"name": "環憂",
+"jp": "環 うい",
+"aliases": [
+"うい",
+"環うい",
+"ういちゃん",
+"小憂",
+"Ui"
+],
+"group": "mikazuki",
+"team": "三日月莊",
+"color": "#d465a6",
+"order": 60
+},
+{
+"id": "c1016",
+"page": true,
+"base": null,
+"name": "和泉十七夜",
+"jp": "和泉 十七夜",
+"aliases": [
+"十七夜",
+"和泉十七夜",
+"かなぎ",
+"十七夜さん",
+"Kanagi"
+],
+"group": "kamihama",
+"team": "東區・十七夜派",
+"color": "#637ab7",
+"order": 10
+},
+{
+"id": "c1017",
+"page": true,
+"base": null,
+"name": "八雲御魂",
+"jp": "八雲 みたま",
+"aliases": [
+"みたま",
+"八雲みたま",
+"調整屋さん",
+"Mitama"
+],
+"group": "kamihama",
+"team": "調整屋",
+"color": "#b064b0",
+"order": 20
+},
+{
+"id": "c1018",
+"page": true,
+"base": null,
+"name": "天音月夜",
+"jp": "天音 月夜",
+"aliases": [
+"月夜",
+"天音月夜",
+"つくよ",
+"月夜ちゃん",
+"Tsukuyo"
+],
+"group": "magius",
+"team": "瑪吉斯之翼・白羽根",
+"color": "#7a68cc",
+"order": 50
+},
+{
+"id": "c1019",
+"page": true,
+"base": null,
+"name": "天音月咲",
+"jp": "天音 月咲",
+"aliases": [
+"月咲",
+"天音月咲",
+"つかさ",
+"月咲ちゃん",
+"Tsukasa"
+],
+"group": "magius",
+"team": "瑪吉斯之翼・白羽根",
+"color": "#bd641e",
+"order": 60
+},
+{
+"id": "c1020",
+"page": true,
+"base": null,
+"name": "佐鳥籠目",
+"jp": "佐鳥 かごめ",
+"aliases": [
+"かごめ",
+"佐鳥かごめ",
+"かごめちゃん",
+"Kagome"
+],
+"group": "kamihama",
+"team": "",
+"color": "#c7667b",
+"order": 80
+},
+{
+"id": "c1021",
+"page": true,
+"base": null,
+"name": "紅晴結菜",
+"jp": "紅晴 結菜",
+"aliases": [
+"結菜",
+"紅晴結菜",
+"長女",
+"長女さん",
+"Yuna"
+],
+"group": "futagi",
+"team": "Promised Blood",
+"color": "#c8383a",
+"order": 10
+},
+{
+"id": "c1022",
+"page": true,
+"base": null,
+"name": "煌里光",
+"jp": "煌里 ひかる",
+"aliases": [
+"ひかる",
+"煌里ひかる",
+"Hikaru"
+],
+"group": "futagi",
+"team": "Promised Blood",
+"color": "#977814",
+"order": 40
+},
+{
+"id": "c1023",
+"page": true,
+"base": null,
+"name": "笠音青",
+"jp": "笠音 アオ",
+"aliases": [
+"アオ",
+"笠音アオ",
+"三女",
+"Ao"
+],
+"group": "futagi",
+"team": "Promised Blood",
+"color": "#3a86c8",
+"order": 30
+},
+{
+"id": "c1024",
+"page": true,
+"base": null,
+"name": "大庭樹里",
+"jp": "大庭 樹里",
+"aliases": [
+"樹里",
+"大庭樹里",
+"樹里サマ",
+"次女",
+"Juri"
+],
+"group": "futagi",
+"team": "Promised Blood",
+"color": "#e0601e",
+"order": 20
+},
+{
+"id": "c1025",
+"page": true,
+"base": null,
+"name": "時女靜香",
+"jp": "時女 静香",
+"aliases": [
+"静香",
+"時女静香",
+"静香ちゃん",
+"Shizuka"
+],
+"group": "tokime",
+"team": "時女一族（本家）",
+"color": "#4a84d0",
+"order": 10
+},
+{
+"id": "c1026",
+"page": true,
+"base": null,
+"name": "廣江千春",
+"jp": "広江 ちはる",
+"aliases": [
+"ちはる",
+"広江ちはる",
+"ちゃる",
+"Chiharu"
+],
+"group": "tokime",
+"team": "時女一族",
+"color": "#cf4c81",
+"order": 20
+},
+{
+"id": "c1027",
+"page": true,
+"base": null,
+"name": "土岐沙緒",
+"jp": "土岐 すなお",
+"aliases": [
+"すなお",
+"土岐すなお",
+"Sunao"
+],
+"group": "tokime",
+"team": "時女一族",
+"color": "#8f63b8",
+"order": 30
+},
+{
+"id": "c1028",
+"page": true,
+"base": null,
+"name": "藍家姬奈",
+"jp": "藍家 ひめな",
+"aliases": [
+"ひめな",
+"藍家ひめな",
+"ひめちゃん",
+"Himena"
+],
+"group": "magius",
+"team": "新瑪吉斯",
+"color": "#6774d1",
+"order": 100
+},
+{
+"id": "c1029",
+"page": true,
+"base": null,
+"name": "宮尾時雨",
+"jp": "宮尾 時雨",
+"aliases": [
+"時雨",
+"宮尾時雨",
+"しぐれ",
+"しぐりん",
+"Shigure"
+],
+"group": "magius",
+"team": "新瑪吉斯",
+"color": "#4f8f9a",
+"order": 110
+},
+{
+"id": "c1030",
+"page": true,
+"base": null,
+"name": "安積育夢",
+"jp": "安積 はぐむ",
+"aliases": [
+"はぐむ",
+"安積はぐむ",
+"はぐりん",
+"はぐむん",
+"Hagumu"
+],
+"group": "magius",
+"team": "新瑪吉斯",
+"color": "#5c8740",
+"order": 120
+},
+{
+"id": "c1031",
+"page": true,
+"base": null,
+"name": "神樂燦",
+"jp": "神楽 燦",
+"aliases": [
+"燦",
+"神楽燦",
+"燦様"
+],
+"group": "magius",
+"team": "新瑪吉斯",
+"color": "#d9541e",
+"order": 130
+},
+{
+"id": "c1032",
+"page": true,
+"base": null,
+"name": "遊狩美由利",
+"jp": "遊狩 ミユリ",
+"aliases": [
+"ミユリ",
+"遊狩ミユリ",
+"ミユ",
+"Miyuri"
+],
+"group": "magius",
+"team": "新瑪吉斯",
+"color": "#c45a9e",
+"order": 140
+},
+{
+"id": "c1033",
+"page": true,
+"base": null,
+"name": "冰室拉比",
+"jp": "氷室 ラビ",
+"aliases": [
+"ラビ",
+"氷室ラビ",
+"ラビさん",
+"ラビたん",
+"Rabi"
+],
+"group": "othercity",
+"team": "湯國市",
+"color": "#3384a7",
+"order": 10
+},
+{
+"id": "c1034",
+"page": true,
+"base": null,
+"name": "三浦旭",
+"jp": "三浦 旭",
+"aliases": [
+"旭",
+"三浦旭",
+"Asahi"
+],
+"group": "tokime",
+"team": "時女一族（湯國市出身）",
+"color": "#bc651b",
+"order": 40
+},
+{
+"id": "c1035",
+"page": true,
+"base": null,
+"name": "栗棲亞歷山德拉",
+"jp": "栗栖 アレクサンドラ",
+"aliases": [
+"アレクサンドラ",
+"栗栖アレクサンドラ",
+"栗栖亞歷山德拉",
+"サーシャ",
+"Alexandra"
+],
+"group": "magius",
+"team": "新瑪吉斯（湯國市出身）",
+"color": "#9067c6",
+"order": 150
+},
+{
+"id": "c1036",
+"page": true,
+"base": null,
+"name": "有愛麗",
+"jp": "有愛 うらら",
+"aliases": [
+"うらら",
+"有愛うらら",
+"Urara"
+],
+"group": "futagi",
+"team": "Promised Blood（湯國市出身）",
+"color": "#ad6d1f",
+"order": 70
+},
+{
+"id": "c1037",
+"page": true,
+"base": null,
+"name": "里見那由他",
+"jp": "里見 那由他",
+"aliases": [
+"那由他",
+"里見那由他",
+"なゆた",
+"なゆたん",
+"那由他様",
+"Nayuta"
+],
+"group": "kamihama",
+"team": "",
+"color": "#4d9c8a",
+"order": 90
+},
+{
+"id": "c1038",
+"page": true,
+"base": null,
+"name": "八雲御影",
+"jp": "八雲 みかげ",
+"aliases": [
+"みかげ",
+"八雲みかげ",
+"Mikage"
+],
+"group": "kamihama",
+"team": "",
+"color": "#7f6fd1",
+"order": 100
+},
+{
+"id": "c1039",
+"page": true,
+"base": null,
+"name": "佐和月出里",
+"jp": "佐和 月出里",
+"aliases": [
+"月出里",
+"佐和月出里",
+"すだち",
+"すだちぇる",
+"Sudachi"
+],
+"group": "othercity",
+"team": "Puella Care",
+"color": "#6a8526",
+"order": 30
+},
+{
+"id": "c1040",
+"page": true,
+"base": null,
+"name": "篠目夜鶴",
+"jp": "篠目 ヨヅル",
+"aliases": [
+"ヨヅル",
+"篠目ヨヅル",
+"Yozuru"
+],
+"group": "othercity",
+"team": "Puella Care",
+"color": "#6978b9",
+"order": 40
+},
+{
+"id": "c1041",
+"page": true,
+"base": null,
+"name": "莉薇婭·梅黛洛斯",
+"jp": "リヴィア・メディロス",
+"aliases": [
+"リヴィア",
+"リヴィア・メディロス",
+"Livia"
+],
+"group": "othercity",
+"team": "Puella Care",
+"color": "#b5483f",
+"order": 20
+},
+{
+"id": "c1042",
+"page": true,
+"base": null,
+"name": "小丘比",
+"jp": "小さなキュゥべえ",
+"aliases": [
+"小さなキュゥべえ",
+"小QB"
+],
+"group": "special",
+"team": "",
+"color": "#d46a8c",
+"order": 20
+},
+{
+"id": "c1043",
+"page": true,
+"base": null,
+"name": "黑江",
+"jp": "黒江",
+"aliases": [
+"黒江",
+"くろえ",
+"黒江さん",
+"Kuroe"
+],
+"group": "special",
+"team": "",
+"color": "#8273ad",
+"order": 10
+},
+{
+"id": "c1044",
+"page": true,
+"base": null,
+"name": "瀨奈命",
+"jp": "瀬奈 みこと",
+"aliases": [
+"みこと",
+"瀬奈みこと",
+"瀬奈命",
+"Mikoto"
+],
+"group": "kamihama",
+"team": "更紗帆奈／瀨奈命",
+"color": "#c85d7a",
+"order": 210
+},
+{
+"id": "c1045",
+"page": true,
+"base": null,
+"name": "水名露",
+"jp": "水名 露",
+"aliases": [
+"露",
+"水名露",
+"露姫",
+"Tsuyu"
+],
+"group": "historia",
+"team": "Puella Historia 神濱戰神子篇",
+"color": "#3e849e",
+"order": 10
+},
+{
+"id": "c1046",
+"page": true,
+"base": null,
+"name": "千鶴",
+"jp": "千鶴",
+"aliases": [
+"千鶴",
+"Chizuru"
+],
+"group": "historia",
+"team": "Puella Historia 神濱戰神子篇",
+"color": "#c0504d",
+"order": 20
+},
+{
+"id": "c1047",
+"page": true,
+"base": null,
+"name": "小黑",
+"jp": "くろ",
+"aliases": [
+"くろ",
+"Kuro"
+],
+"group": "othercity",
+"team": "寶崎市",
+"color": "#5f6a8c",
+"order": 50
+},
+{
+"id": "c1048",
+"page": true,
+"base": null,
+"name": "埃博妮",
+"jp": "エボニー",
+"aliases": [
+"エボニー",
+"Ebony"
+],
+"group": "historia",
+"team": "Puella Historia 亞歷山德里亞的蜃樓篇",
+"color": "#8a6a4a",
+"order": 30
+},
+{
+"id": "c1049",
+"page": true,
+"base": null,
+"name": "奧爾加",
+"jp": "オルガ",
+"aliases": [
+"オルガ",
+"Olga"
+],
+"group": "historia",
+"team": "Puella Historia 維京的女武神篇",
+"color": "#5b7fa6",
+"order": 40
+},
+{
+"id": "c1050",
+"page": true,
+"base": null,
+"name": "岡希爾德",
+"jp": "ガンヒルト",
+"aliases": [
+"ガンヒルト"
+],
+"group": "historia",
+"team": "Puella Historia 維京的女武神篇",
+"color": "#b5533c",
+"order": 50
+},
+{
+"id": "c1051",
+"page": true,
+"base": null,
+"name": "赫露迦",
+"jp": "ヘルカ",
+"aliases": [
+"ヘルカ",
+"Helka"
+],
+"group": "historia",
+"team": "Puella Historia 藏地的羅剎女篇",
+"color": "#c75575",
+"order": 60
+},
+{
+"id": "c1052",
+"page": true,
+"base": null,
+"name": "台與",
+"jp": "トヨ",
+"aliases": [
+"トヨ",
+"台与",
+"Toyo"
+],
+"group": "historia",
+"team": "Puella Historia 邪馬台國的後嗣篇",
+"color": "#c75a3a",
+"order": 70
+},
+{
+"id": "c1053",
+"page": true,
+"base": null,
+"name": "阿瑪琉莉絲",
+"jp": "アマリュリス",
+"aliases": [
+"アマリュリス",
+"Amaryllis"
+],
+"group": "historia",
+"team": "Puella Historia 羅馬治世的戀人篇",
+"color": "#d0466a",
+"order": 80
+},
+{
+"id": "c1101",
+"page": false,
+"base": "c1001",
+"name": "環彩羽（泳裝ver.）",
+"jp": "環 いろは（水着ver.）",
+"aliases": [
+"環 いろは（水着ver.）",
+"環いろは（水着ver.）"
+],
+"group": "mikazuki",
+"team": "三日月莊",
+"color": "#e5578a",
+"order": 11
+},
+{
+"id": "c1102",
+"page": false,
+"base": "c1002",
+"name": "八千代·美冬（起始ver.）",
+"jp": "やちよ・みふゆ（始まりver.）",
+"aliases": [
+"やちよ・みふゆ（始まりver.）"
+],
+"group": "mikazuki",
+"team": "三日月莊",
+"color": "#3d6fd6",
+"order": 21
+},
+{
+"id": "c1103",
+"page": true,
+"base": "c1003",
+"name": "謠鶴乃",
+"jp": "ウワサの鶴乃",
+"aliases": [
+"ウワサの鶴乃"
+],
+"group": "special",
+"team": "",
+"color": "#d0522a",
+"order": 30
+},
+{
+"id": "c1104",
+"page": true,
+"base": "c1004",
+"name": "謠莎奈",
+"jp": "ウワサのさな",
+"aliases": [
+"ウワサのさな"
+],
+"group": "special",
+"team": "",
+"color": "#3f9a6a",
+"order": 40
+},
+{
+"id": "c1105",
+"page": true,
+"base": "c1005",
+"name": "小菲莉希亞",
+"jp": "深月 フェリシアちゃん",
+"aliases": [
+"フェリシアちゃん",
+"深月フェリシアちゃん"
+],
+"group": "special",
+"team": "Magia Report",
+"color": "#a4720f",
+"order": 240
+},
+{
+"id": "c1106",
+"page": false,
+"base": "c1006",
+"name": "梓美冬（童話ver.）",
+"jp": "梓 みふゆ（おとぎ話ver.）",
+"aliases": [
+"梓 みふゆ（おとぎ話ver.）",
+"梓みふゆ（おとぎ話ver.）"
+],
+"group": "magius",
+"team": "瑪吉斯之翼",
+"color": "#8e72c8",
+"order": 41
+},
+{
+"id": "c1107",
+"page": false,
+"base": "c1007",
+"name": "燈花·音夢（聖夜ver.）",
+"jp": "灯花・ねむ（聖夜ver.）",
+"aliases": [
+"灯花・ねむ（聖夜ver.）"
+],
+"group": "magius",
+"team": "瑪吉斯",
+"color": "#a7701e",
+"order": 11
+},
+{
+"id": "c1108",
+"page": true,
+"base": "c1008",
+"name": "聖阿莉娜",
+"jp": "ホーリーアリナ",
+"aliases": [
+"ホーリーアリナ",
+"Holy Alina"
+],
+"group": "special",
+"team": "",
+"color": "#288a75",
+"order": 70
+},
+{
+"id": "c1109",
+"page": true,
+"base": "c1009",
+"name": "小玲奈（偶像ver.）",
+"jp": "レナちゃん（アイドルver.）",
+"aliases": [
+"レナちゃん",
+"レナちゃん（アイドルver.）"
+],
+"group": "special",
+"team": "Magia Report",
+"color": "#2f8fbf",
+"order": 250
+},
+{
+"id": "c1110",
+"page": false,
+"base": "c1010",
+"name": "十咎桃子（修女ver.）",
+"jp": "十咎 ももこ（シスターver.）",
+"aliases": [
+"十咎 ももこ（シスターver.）",
+"十咎ももこ（シスターver.）"
+],
+"group": "kamihama",
+"team": "水波玲奈／十咎桃子／秋野楓小隊",
+"color": "#e46a55",
+"order": 31
+},
+{
+"id": "c1112",
+"page": false,
+"base": "c1012",
+"name": "花凜·阿莉娜（萬聖ver.）",
+"jp": "かりん・アリナ（ハロウィンver.）",
+"aliases": [
+"かりん・アリナ（ハロウィンver.）"
+],
+"group": "kamihama",
+"team": "",
+"color": "#9b59b6",
+"order": 61
+},
+{
+"id": "c1113",
+"page": false,
+"base": "c1013",
+"name": "龍城明日香（新春龍神ver.）",
+"jp": "竜城 明日香（新春龍神ver.）",
+"aliases": [
+"竜城 明日香（新春龍神ver.）",
+"竜城明日香（新春龍神ver.）"
+],
+"group": "kamihama",
+"team": "龍真館",
+"color": "#7b5bb5",
+"order": 71
+},
+{
+"id": "c1116",
+"page": false,
+"base": "c1016",
+"name": "和泉十七夜（吸血鬼ver.）",
+"jp": "和泉 十七夜（ヴァンパイアver.）",
+"aliases": [
+"和泉 十七夜（ヴァンパイアver.）",
+"和泉十七夜（ヴァンパイアver.）"
+],
+"group": "kamihama",
+"team": "東區・十七夜派",
+"color": "#637ab7",
+"order": 11
+},
+{
+"id": "c1117",
+"page": false,
+"base": "c1017",
+"name": "八雲御魂（晴着ver.）",
+"jp": "八雲 みたま（晴着ver.）",
+"aliases": [
+"八雲 みたま（晴着ver.）",
+"八雲みたま（晴着ver.）"
+],
+"group": "kamihama",
+"team": "調整屋",
+"color": "#b064b0",
+"order": 21
+},
+{
+"id": "c1118",
+"page": false,
+"base": "c1018",
+"name": "天音姐妹（泳裝ver.）",
+"jp": "天音姉妹（水着ver.）",
+"aliases": [
+"天音姉妹（水着ver.）"
+],
+"group": "magius",
+"team": "瑪吉斯之翼・白羽根",
+"color": "#7a68cc",
+"order": 51
+},
+{
+"id": "c1120",
+"page": false,
+"base": "c1020",
+"name": "佐鳥籠目（百鬼夜行ver.）",
+"jp": "佐鳥 かごめ（百鬼夜行ver.）",
+"aliases": [
+"佐鳥 かごめ（百鬼夜行ver.）",
+"佐鳥かごめ（百鬼夜行ver.）"
+],
+"group": "kamihama",
+"team": "",
+"color": "#c7667b",
+"order": 81
+},
+{
+"id": "c1121",
+"page": false,
+"base": "c1021",
+"name": "結菜·樹里（吸血鬼ver.）",
+"jp": "結菜・樹里（ヴァンパイアver.）",
+"aliases": [
+"結菜・樹里（ヴァンパイアver.）"
+],
+"group": "futagi",
+"team": "Promised Blood",
+"color": "#c8383a",
+"order": 11
+},
+{
+"id": "c1125",
+"page": false,
+"base": "c1025",
+"name": "時女靜香（元旦日出ver.）",
+"jp": "時女 静香（初日の出ver.）",
+"aliases": [
+"時女 静香（初日の出ver.）",
+"時女静香（初日の出ver.）"
+],
+"group": "tokime",
+"team": "時女一族（本家）",
+"color": "#4a84d0",
+"order": 11
+},
+{
+"id": "c1133",
+"page": true,
+"base": "c1033",
+"name": "冰室拉比（心魔ver.）",
+"jp": "氷室 ラビ（キモチver.）",
+"aliases": [
+"氷室ラビ（キモチver.）"
+],
+"group": "special",
+"team": "",
+"color": "#3a8fb4",
+"order": 120
+},
+{
+"id": "c1137",
+"page": false,
+"base": "c1037",
+"name": "那由他·御影（聖誕ver.）",
+"jp": "那由他・みかげ（クリスマスver.）",
+"aliases": [
+"那由他・みかげ（クリスマスver.）"
+],
+"group": "kamihama",
+"team": "",
+"color": "#4d9c8a",
+"order": 91
+},
+{
+"id": "c1139",
+"page": false,
+"base": "c1039",
+"name": "佐和月出里（情人節ver.）",
+"jp": "佐和 月出里（バレンタインver.）",
+"aliases": [
+"佐和 月出里（バレンタインver.）",
+"佐和月出里（バレンタインver.）"
+],
+"group": "othercity",
+"team": "Puella Care",
+"color": "#6a8526",
+"order": 31
+},
+{
+"id": "c1143",
+"page": false,
+"base": "c1043",
+"name": "黑江（泳裝ver.）",
+"jp": "黒江（水着ver.）",
+"aliases": [
+"黒江（水着ver.）"
+],
+"group": "special",
+"team": "",
+"color": "#8273ad",
+"order": 11
+},
+{
+"id": "c1144",
+"page": true,
+"base": "c1044",
+"name": "謠命",
+"jp": "ウワサのみこと",
+"aliases": [
+"ウワサのみこと"
+],
+"group": "special",
+"team": "",
+"color": "#b04f72",
+"order": 60
+},
+{
+"id": "c1201",
+"page": true,
+"base": "c1001",
+"name": "小彩羽",
+"jp": "いろはちゃん",
+"aliases": [
+"いろはちゃん",
+"マギレポのいろは"
+],
+"group": "special",
+"team": "Magia Report",
+"color": "#e5578a",
+"order": 190
+},
+{
+"id": "c1202",
+"page": false,
+"base": "c1002",
+"name": "七海八千代（七夕ver.）",
+"jp": "七海 やちよ（七夕ver.）",
+"aliases": [
+"七海 やちよ（七夕ver.）",
+"七海やちよ（七夕ver.）"
+],
+"group": "mikazuki",
+"team": "三日月莊",
+"color": "#3d6fd6",
+"order": 22
+},
+{
+"id": "c1203",
+"page": false,
+"base": "c1003",
+"name": "鶴乃·菲莉希亞（快遞ver.）",
+"jp": "鶴乃・フェリシア（宅配ver.）",
+"aliases": [
+"鶴乃・フェリシア（宅配ver.）"
+],
+"group": "mikazuki",
+"team": "三日月莊",
+"color": "#c75d14",
+"order": 31
+},
+{
+"id": "c1209",
+"page": false,
+"base": "c1009",
+"name": "玲奈·楓（泳裝ver.）",
+"jp": "レナ・かえで（水着ver.）",
+"aliases": [
+"レナ・かえで（水着ver.）"
+],
+"group": "kamihama",
+"team": "水波玲奈／十咎桃子／秋野楓小隊",
+"color": "#2f8fbf",
+"order": 41
+},
+{
+"id": "c1210",
+"page": false,
+"base": "c1010",
+"name": "桃子·御魂（人魚ver.）",
+"jp": "ももこ・みたま（人魚ver.）",
+"aliases": [
+"ももこ・みたま（人魚ver.）"
+],
+"group": "kamihama",
+"team": "水波玲奈／十咎桃子／秋野楓小隊",
+"color": "#e46a55",
+"order": 32
+},
+{
+"id": "c1216",
+"page": false,
+"base": "c1016",
+"name": "和泉十七夜（常暗ver.）",
+"jp": "和泉 十七夜（常闇ver.）",
+"aliases": [
+"和泉 十七夜（常闇ver.）",
+"和泉十七夜（常闇ver.）"
+],
+"group": "kamihama",
+"team": "東區・十七夜派",
+"color": "#637ab7",
+"order": 12
+},
+{
+"id": "c1217",
+"page": false,
+"base": "c1017",
+"name": "八雲御魂（常暗ver.）",
+"jp": "八雲 みたま（常闇ver.）",
+"aliases": [
+"八雲 みたま（常闇ver.）",
+"八雲みたま（常闇ver.）"
+],
+"group": "kamihama",
+"team": "調整屋",
+"color": "#b064b0",
+"order": 22
+},
+{
+"id": "c1301",
+"page": false,
+"base": "c1001",
+"name": "彩羽·八千代（決戰ver.）",
+"jp": "いろは・やちよ（決戦ver.）",
+"aliases": [
+"いろは・やちよ（決戦ver.）"
+],
+"group": "mikazuki",
+"team": "三日月莊",
+"color": "#e5578a",
+"order": 12
+},
+{
+"id": "c1302",
+"page": false,
+"base": "c1002",
+"name": "七海八千代（動畫ver.）",
+"jp": "七海 やちよ（アニメver.）",
+"aliases": [
+"七海 やちよ（アニメver.）",
+"七海やちよ（アニメver.）"
+],
+"group": "mikazuki",
+"team": "三日月莊",
+"color": "#3d6fd6",
+"order": 23
+},
+{
+"id": "c1303",
+"page": false,
+"base": "c1103",
+"name": "謠鶴乃（動畫ver.）",
+"jp": "ウワサの鶴乃（アニメver.）",
+"aliases": [
+"ウワサの鶴乃（アニメver.）"
+],
+"group": "special",
+"team": "",
+"color": "#d0522a",
+"order": 31
+},
+{
+"id": "c1309",
+"page": false,
+"base": "c1009",
+"name": "水波玲奈（動畫ver.）",
+"jp": "水波 レナ（アニメver.）",
+"aliases": [
+"水波 レナ（アニメver.）",
+"水波レナ（アニメver.）"
+],
+"group": "kamihama",
+"team": "水波玲奈／十咎桃子／秋野楓小隊",
+"color": "#2f8fbf",
+"order": 42
+},
+{
+"id": "c1401",
+"page": false,
+"base": "c1001",
+"name": "彩羽·憂（巫女ver.）",
+"jp": "いろは・うい（巫女ver.）",
+"aliases": [
+"いろは・うい（巫女ver.）"
+],
+"group": "mikazuki",
+"team": "三日月莊",
+"color": "#e5578a",
+"order": 13
+},
+{
+"id": "c1402",
+"page": false,
+"base": "c1002",
+"name": "七海八千代（童話ver.）",
+"jp": "七海 やちよ（おとぎ話ver.）",
+"aliases": [
+"七海 やちよ（おとぎ話ver.）",
+"七海やちよ（おとぎ話ver.）"
+],
+"group": "mikazuki",
+"team": "三日月莊",
+"color": "#3d6fd6",
+"order": 24
+},
+{
+"id": "c1501",
+"page": false,
+"base": "c1001",
+"name": "環彩羽（動畫ver.）",
+"jp": "環 いろは（アニメver.）",
+"aliases": [
+"環 いろは（アニメver.）",
+"環いろは（アニメver.）"
+],
+"group": "mikazuki",
+"team": "三日月莊",
+"color": "#e5578a",
+"order": 14
+},
+{
+"id": "c1502",
+"page": false,
+"base": "c1002",
+"name": "七海八千代（歷史ver.）",
+"jp": "七海 やちよ（ヒストリアver.）",
+"aliases": [
+"七海 やちよ（ヒストリアver.）",
+"七海やちよ（ヒストリアver.）"
+],
+"group": "mikazuki",
+"team": "三日月莊",
+"color": "#3d6fd6",
+"order": 25
+},
+{
+"id": "c1601",
+"page": true,
+"base": "c1001",
+"name": "∞彩羽",
+"jp": "∞いろは",
+"aliases": [
+"∞いろは"
+],
+"group": "special",
+"team": "",
+"color": "#d8478a",
+"order": 110
+},
+{
+"id": "c1701",
+"page": true,
+"base": "c1001",
+"name": "無限大小彩羽",
+"jp": "無限大いろはちゃん",
+"aliases": [
+"無限大いろはちゃん"
+],
+"group": "special",
+"team": "Magia Report",
+"color": "#d8478a",
+"order": 220
+},
+{
+"id": "c1801",
+"page": false,
+"base": "c1001",
+"name": "彩羽·黑江",
+"jp": "いろは・黒江",
+"aliases": [
+"いろは・黒江"
+],
+"group": "mikazuki",
+"team": "三日月莊",
+"color": "#e5578a",
+"order": 15
+},
+{
+"id": "c2001",
+"page": true,
+"base": null,
+"name": "鹿目圓",
+"jp": "鹿目 まどか",
+"aliases": [
+"まどか",
+"鹿目まどか",
+"小圓",
+"鹿目さん",
+"Madoka"
+],
+"group": "mitakihara",
+"team": "見瀧原中學",
+"color": "#e2609c",
+"order": 10
+},
+{
+"id": "c2002",
+"page": true,
+"base": null,
+"name": "曉美焰",
+"jp": "暁美 ほむら",
+"aliases": [
+"ほむら",
+"暁美ほむら",
+"小焰",
+"ほむらちゃん",
+"Homura"
+],
+"group": "mitakihara",
+"team": "見瀧原中學",
+"color": "#8b5ec9",
+"order": 20
+},
+{
+"id": "c2003",
+"page": true,
+"base": "c2002",
+"name": "曉美焰（眼鏡ver.）",
+"jp": "暁美 ほむら（眼鏡ver.）",
+"aliases": [
+"暁美ほむら（眼鏡ver.）",
+"眼鏡ほむら",
+"メガほむ"
+],
+"group": "mitakihara",
+"team": "見瀧原中學",
+"color": "#9a72d0",
+"order": 30
+},
+{
+"id": "c2004",
+"page": true,
+"base": null,
+"name": "美樹沙耶香",
+"jp": "美樹 さやか",
+"aliases": [
+"さやか",
+"美樹さやか",
+"Sayaka"
+],
+"group": "mitakihara",
+"team": "見瀧原中學",
+"color": "#3f7fe0",
+"order": 40
+},
+{
+"id": "c2005",
+"page": true,
+"base": null,
+"name": "巴麻美",
+"jp": "巴 マミ",
+"aliases": [
+"マミ",
+"巴マミ",
+"マミさん",
+"麻美學姊",
+"Mami"
+],
+"group": "mitakihara",
+"team": "見瀧原中學",
+"color": "#9d7514",
+"order": 50
+},
+{
+"id": "c2006",
+"page": true,
+"base": null,
+"name": "佐倉杏子",
+"jp": "佐倉 杏子",
+"aliases": [
+"杏子",
+"佐倉杏子",
+"キョーコ",
+"Kyoko"
+],
+"group": "mitakihara",
+"team": "風見野",
+"color": "#d8342f",
+"order": 60
+},
+{
+"id": "c2007",
+"page": true,
+"base": null,
+"name": "百江渚",
+"jp": "百江 なぎさ",
+"aliases": [
+"なぎさ",
+"百江なぎさ",
+"Nagisa"
+],
+"group": "mitakihara",
+"team": "",
+"color": "#c96f8b",
+"order": 70
+},
+{
+"id": "c2009",
+"page": true,
+"base": null,
+"name": "愛生眩",
+"jp": "愛生 まばゆ",
+"aliases": [
+"まばゆ",
+"愛生まばゆ",
+"Mabayu"
+],
+"group": "scene0",
+"team": "Scene0",
+"color": "#9e7523",
+"order": 80
+},
+{
+"id": "c2100",
+"page": false,
+"base": "c2001",
+"name": "鹿目圓（晴着ver.）",
+"jp": "鹿目 まどか（晴着ver.）",
+"aliases": [
+"鹿目 まどか（晴着ver.）",
+"鹿目まどか（晴着ver.）"
+],
+"group": "mitakihara",
+"team": "見瀧原中學",
+"color": "#e2609c",
+"order": 11
+},
+{
+"id": "c2101",
+"page": true,
+"base": "c2001",
+"name": "圓神",
+"jp": "アルティメットまどか",
+"aliases": [
+"アルティメットまどか",
+"Ultimate Madoka"
+],
+"group": "special",
+"team": "",
+"color": "#d4609a",
+"order": 90
+},
+{
+"id": "c2102",
+"page": true,
+"base": "c2001",
+"name": "小圓前輩",
+"jp": "まどか先輩",
+"aliases": [
+"まどか先輩"
+],
+"group": "special",
+"team": "Magia Report",
+"color": "#e2609c",
+"order": 200
+},
+{
+"id": "c2103",
+"page": true,
+"base": "c2001",
+"name": "究極小圓前輩",
+"jp": "究極まどか先輩",
+"aliases": [
+"究極まどか先輩"
+],
+"group": "special",
+"team": "Magia Report",
+"color": "#d4609a",
+"order": 210
+},
+{
+"id": "c2104",
+"page": false,
+"base": "c2001",
+"name": "圓·彩羽",
+"jp": "まどか・いろは",
+"aliases": [
+"まどか・いろは"
+],
+"group": "mitakihara",
+"team": "見瀧原中學",
+"color": "#e2609c",
+"order": 12
+},
+{
+"id": "c2105",
+"page": true,
+"base": "c2001",
+"name": "鹿目圓（scene0 ver.）",
+"jp": "鹿目 まどか（scene0 ver.）",
+"aliases": [
+"鹿目まどか（scene0 ver.）"
+],
+"group": "scene0",
+"team": "Scene0",
+"color": "#e2609c",
+"order": 10
+},
+{
+"id": "c2106",
+"page": false,
+"base": "c2001",
+"name": "鹿目圓（泳裝ver.）",
+"jp": "鹿目 まどか（水着ver.）",
+"aliases": [
+"鹿目 まどか（水着ver.）",
+"鹿目まどか（水着ver.）"
+],
+"group": "mitakihara",
+"team": "見瀧原中學",
+"color": "#e2609c",
+"order": 13
+},
+{
+"id": "c2107",
+"page": false,
+"base": "c2102",
+"name": "小圓前輩·小彩羽",
+"jp": "まどか先輩・いろはちゃん",
+"aliases": [
+"まどか先輩・いろはちゃん"
+],
+"group": "special",
+"team": "Magia Report",
+"color": "#e2609c",
+"order": 201
+},
+{
+"id": "c2201",
+"page": true,
+"base": "c2002",
+"name": "惡魔小焰",
+"jp": "悪魔ほむらちゃん",
+"aliases": [
+"悪魔ほむらちゃん"
+],
+"group": "special",
+"team": "Magia Report",
+"color": "#906bbc",
+"order": 230
+},
+{
+"id": "c2202",
+"page": true,
+"base": "c2002",
+"name": "惡魔焰",
+"jp": "悪魔ほむら",
+"aliases": [
+"悪魔ほむら",
+"魔焰",
+"Devil Homura"
+],
+"group": "special",
+"team": "",
+"color": "#906bbc",
+"order": 100
+},
+{
+"id": "c2203",
+"page": false,
+"base": "c2002",
+"name": "曉美焰（晴着ver.）",
+"jp": "暁美 ほむら（晴着ver.）",
+"aliases": [
+"暁美 ほむら（晴着ver.）",
+"暁美ほむら（晴着ver.）"
+],
+"group": "mitakihara",
+"team": "見瀧原中學",
+"color": "#8b5ec9",
+"order": 21
+},
+{
+"id": "c2300",
+"page": false,
+"base": "c2002",
+"name": "曉美焰（泳裝ver.）",
+"jp": "暁美 ほむら（水着ver.）",
+"aliases": [
+"暁美 ほむら（水着ver.）",
+"暁美ほむら（水着ver.）"
+],
+"group": "mitakihara",
+"team": "見瀧原中學",
+"color": "#8b5ec9",
+"order": 22
+},
+{
+"id": "c2301",
+"page": true,
+"base": "c2002",
+"name": "曉美焰（scene0 ver.）",
+"jp": "暁美 ほむら（scene0 ver.）",
+"aliases": [
+"暁美ほむら（scene0 ver.）"
+],
+"group": "scene0",
+"team": "Scene0",
+"color": "#8b5ec9",
+"order": 20
+},
+{
+"id": "c2400",
+"page": false,
+"base": "c2004",
+"name": "美樹沙耶香（晴着ver.）",
+"jp": "美樹 さやか（晴着ver.）",
+"aliases": [
+"美樹 さやか（晴着ver.）",
+"美樹さやか（晴着ver.）"
+],
+"group": "mitakihara",
+"team": "見瀧原中學",
+"color": "#3f7fe0",
+"order": 41
+},
+{
+"id": "c2401",
+"page": false,
+"base": "c2004",
+"name": "美樹沙耶香（衝浪ver.）",
+"jp": "美樹 さやか（波乗りver.）",
+"aliases": [
+"美樹 さやか（波乗りver.）",
+"美樹さやか（波乗りver.）"
+],
+"group": "mitakihara",
+"team": "見瀧原中學",
+"color": "#3f7fe0",
+"order": 42
+},
+{
+"id": "c2402",
+"page": true,
+"base": "c2004",
+"name": "美樹沙耶香（scene0 ver.）",
+"jp": "美樹 さやか（scene0 ver.）",
+"aliases": [
+"美樹さやか（scene0 ver.）"
+],
+"group": "scene0",
+"team": "Scene0",
+"color": "#3f7fe0",
+"order": 30
+},
+{
+"id": "c2500",
+"page": true,
+"base": "c2005",
+"name": "聖麻美",
+"jp": "ホーリーマミ",
+"aliases": [
+"ホーリーマミ",
+"Holy Mami"
+],
+"group": "special",
+"team": "",
+"color": "#a47225",
+"order": 80
+},
+{
+"id": "c2501",
+"page": false,
+"base": "c2005",
+"name": "巴麻美（泳裝ver.）",
+"jp": "巴 マミ（水着ver.）",
+"aliases": [
+"巴 マミ（水着ver.）",
+"巴マミ（水着ver.）"
+],
+"group": "mitakihara",
+"team": "見瀧原中學",
+"color": "#9d7514",
+"order": 51
+},
+{
+"id": "c2502",
+"page": false,
+"base": "c2500",
+"name": "聖麻美（動畫ver.）",
+"jp": "ホーリーマミ（アニメver.）",
+"aliases": [
+"ホーリーマミ（アニメver.）"
+],
+"group": "special",
+"team": "",
+"color": "#a47225",
+"order": 81
+},
+{
+"id": "c2503",
+"page": true,
+"base": "c2005",
+"name": "巴麻美（scene0 ver.）",
+"jp": "巴 マミ（scene0 ver.）",
+"aliases": [
+"巴マミ（scene0 ver.）"
+],
+"group": "scene0",
+"team": "Scene0",
+"color": "#9d7514",
+"order": 40
+},
+{
+"id": "c2600",
+"page": false,
+"base": "c2006",
+"name": "佐倉杏子（泳裝ver.）",
+"jp": "佐倉 杏子（水着ver.）",
+"aliases": [
+"佐倉 杏子（水着ver.）",
+"佐倉杏子（水着ver.）"
+],
+"group": "mitakihara",
+"team": "風見野",
+"color": "#d8342f",
+"order": 61
+},
+{
+"id": "c2601",
+"page": true,
+"base": "c2006",
+"name": "佐倉杏子（scene0 ver.）",
+"jp": "佐倉 杏子（scene0 ver.）",
+"aliases": [
+"佐倉杏子（scene0 ver.）"
+],
+"group": "scene0",
+"team": "Scene0",
+"color": "#d8342f",
+"order": 50
+},
+{
+"id": "c2602",
+"page": true,
+"base": "c2006",
+"name": "佐倉杏子（魔女化身ver.）",
+"jp": "佐倉 杏子（ドッペルver.）",
+"aliases": [
+"佐倉杏子（ドッペルver.）"
+],
+"group": "special",
+"team": "",
+"color": "#d54d4d",
+"order": 150
+},
+{
+"id": "c2700",
+"page": false,
+"base": "c2007",
+"name": "百江渚（情人節ver.）",
+"jp": "百江 なぎさ（バレンタインver.）",
+"aliases": [
+"百江 なぎさ（バレンタインver.）",
+"百江なぎさ（バレンタインver.）"
+],
+"group": "mitakihara",
+"team": "",
+"color": "#c96f8b",
+"order": 71
+},
+{
+"id": "c2701",
+"page": false,
+"base": "c2007",
+"name": "百江渚（泳裝ver.）",
+"jp": "百江 なぎさ（水着ver.）",
+"aliases": [
+"百江 なぎさ（水着ver.）",
+"百江なぎさ（水着ver.）"
+],
+"group": "mitakihara",
+"team": "",
+"color": "#c96f8b",
+"order": 72
+},
+{
+"id": "c3001",
+"page": true,
+"base": null,
+"name": "矢宵鹿乃子",
+"jp": "矢宵 かのこ",
+"aliases": [
+"かのこ",
+"矢宵かのこ",
+"Kanoko"
+],
+"group": "kamihama",
+"team": "",
+"color": "#6a9e3f",
+"order": 370
+},
+{
+"id": "c3002",
+"page": true,
+"base": null,
+"name": "空穗夏希",
+"jp": "空穂 夏希",
+"aliases": [
+"夏希",
+"空穂夏希",
+"Natsuki"
+],
+"group": "kamihama",
+"team": "",
+"color": "#bf631a",
+"order": 380
+},
+{
+"id": "c3003",
+"page": true,
+"base": null,
+"name": "都雛乃",
+"jp": "都 ひなの",
+"aliases": [
+"ひなの",
+"都ひなの",
+"ひなのさん",
+"Hinano"
+],
+"group": "kamihama",
+"team": "",
+"color": "#3f9e8f",
+"order": 390
+},
+{
+"id": "c3004",
+"page": true,
+"base": null,
+"name": "美凪紗紗羅",
+"jp": "美凪 ささら",
+"aliases": [
+"ささら",
+"美凪ささら",
+"Sasara"
+],
+"group": "kamihama",
+"team": "",
+"color": "#4a86c0",
+"order": 400
+},
+{
+"id": "c3005",
+"page": true,
+"base": null,
+"name": "常盤七香",
+"jp": "常盤 ななか",
+"aliases": [
+"ななか",
+"常盤ななか",
+"Nanaka"
+],
+"group": "kamihama",
+"team": "常盤七香小隊",
+"color": "#b0476e",
+"order": 110
+},
+{
+"id": "c3006",
+"page": true,
+"base": null,
+"name": "木崎衣美里",
+"jp": "木崎 衣美里",
+"aliases": [
+"衣美里",
+"木崎衣美里",
+"Emiri"
+],
+"group": "kamihama",
+"team": "",
+"color": "#d15426",
+"order": 410
+},
+{
+"id": "c3007",
+"page": true,
+"base": null,
+"name": "保澄雫",
+"jp": "保澄 雫",
+"aliases": [
+"雫",
+"保澄雫",
+"雫ちゃん",
+"Shizuku"
+],
+"group": "kamihama",
+"team": "",
+"color": "#3f8fd0",
+"order": 420
+},
+{
+"id": "c3008",
+"page": true,
+"base": null,
+"name": "志伸晶",
+"jp": "志伸 あきら",
+"aliases": [
+"あきら",
+"志伸あきら",
+"あきらっち",
+"Akira"
+],
+"group": "kamihama",
+"team": "常盤七香小隊",
+"color": "#d4553a",
+"order": 120
+},
+{
+"id": "c3009",
+"page": true,
+"base": null,
+"name": "胡桃愛香",
+"jp": "胡桃 まなか",
+"aliases": [
+"まなか",
+"胡桃まなか",
+"Manaka"
+],
+"group": "kamihama",
+"team": "",
+"color": "#b8671d",
+"order": 430
+},
+{
+"id": "c3010",
+"page": true,
+"base": null,
+"name": "阿見莉愛",
+"jp": "阿見 莉愛",
+"aliases": [
+"莉愛",
+"阿見莉愛",
+"Ria"
+],
+"group": "kamihama",
+"team": "",
+"color": "#c45aa0",
+"order": 440
+},
+{
+"id": "c3011",
+"page": true,
+"base": null,
+"name": "夏目佳子",
+"jp": "夏目 かこ",
+"aliases": [
+"かこ",
+"夏目かこ",
+"かこっち",
+"Kako"
+],
+"group": "kamihama",
+"team": "常盤七香小隊",
+"color": "#5a9a6a",
+"order": 130
+},
+{
+"id": "c3012",
+"page": true,
+"base": null,
+"name": "純美雨",
+"jp": "純 美雨",
+"aliases": [
+"美雨",
+"美雨さん"
+],
+"group": "kamihama",
+"team": "常盤七香小隊・蒼海幫",
+"color": "#c0413a",
+"order": 140
+},
+{
+"id": "c3013",
+"page": true,
+"base": null,
+"name": "伊吹麗良",
+"jp": "伊吹 れいら",
+"aliases": [
+"れいら",
+"伊吹れいら",
+"Reira"
+],
+"group": "kamihama",
+"team": "東區・大東團地",
+"color": "#8a6ac8",
+"order": 170
+},
+{
+"id": "c3014",
+"page": true,
+"base": null,
+"name": "桑水清佳",
+"jp": "桑水 せいか",
+"aliases": [
+"せいか",
+"桑水せいか",
+"Seika"
+],
+"group": "kamihama",
+"team": "東區・大東團地",
+"color": "#6b8527",
+"order": 180
+},
+{
+"id": "c3015",
+"page": true,
+"base": null,
+"name": "相野未都",
+"jp": "相野 みと",
+"aliases": [
+"みと",
+"相野みと",
+"Mito"
+],
+"group": "kamihama",
+"team": "東區・大東團地",
+"color": "#b46a1c",
+"order": 190
+},
+{
+"id": "c3016",
+"page": true,
+"base": null,
+"name": "粟根心",
+"jp": "粟根 こころ",
+"aliases": [
+"こころ",
+"粟根こころ",
+"Kokoro"
+],
+"group": "kamihama",
+"team": "粟根心／加賀見真良",
+"color": "#e0587a",
+"order": 220
+},
+{
+"id": "c3017",
+"page": true,
+"base": null,
+"name": "七瀨幸佳",
+"jp": "七瀬 ゆきか",
+"aliases": [
+"ゆきか",
+"七瀬ゆきか",
+"Yukika"
+],
+"group": "magius",
+"team": "瑪吉斯之翼・黑羽根",
+"color": "#5f8fcc",
+"order": 90
+},
+{
+"id": "c3018",
+"page": true,
+"base": null,
+"name": "更紗帆奈",
+"jp": "更紗 帆奈",
+"aliases": [
+"帆奈",
+"更紗帆奈",
+"帆奈ちゃん",
+"Hanna"
+],
+"group": "kamihama",
+"team": "更紗帆奈／瀨奈命",
+"color": "#8e4fb0",
+"order": 200
+},
+{
+"id": "c3019",
+"page": true,
+"base": null,
+"name": "毬子亞彌華",
+"jp": "毬子 あやか",
+"aliases": [
+"あやか",
+"毬子あやか",
+"Ayaka"
+],
+"group": "kamihama",
+"team": "",
+"color": "#6a7fd0",
+"order": 450
+},
+{
+"id": "c3020",
+"page": true,
+"base": null,
+"name": "真尾日美香",
+"jp": "眞尾 ひみか",
+"aliases": [
+"ひみか",
+"眞尾ひみか",
+"Himika"
+],
+"group": "kamihama",
+"team": "",
+"color": "#d9603a",
+"order": 460
+},
+{
+"id": "c3021",
+"page": true,
+"base": null,
+"name": "鈴鹿朔夜",
+"jp": "鈴鹿 さくや",
+"aliases": [
+"さくや",
+"鈴鹿さくや",
+"Sakuya"
+],
+"group": "futagi",
+"team": "Promised Blood",
+"color": "#5a64c0",
+"order": 60
+},
+{
+"id": "c3022",
+"page": true,
+"base": null,
+"name": "伊並滿",
+"jp": "伊並 満",
+"aliases": [
+"満",
+"伊並満",
+"伊並さん"
+],
+"group": "futagi",
+"team": "虎屋町",
+"color": "#8a8f3a",
+"order": 80
+},
+{
+"id": "c3023",
+"page": true,
+"base": null,
+"name": "江利愛實",
+"jp": "江利 あいみ",
+"aliases": [
+"あいみ",
+"江利あいみ",
+"Aimi"
+],
+"group": "kamihama",
+"team": "",
+"color": "#d06a8a",
+"order": 470
+},
+{
+"id": "c3024",
+"page": true,
+"base": null,
+"name": "若菜紡",
+"jp": "若菜 つむぎ",
+"aliases": [
+"つむぎ",
+"若菜つむぎ",
+"Tsumugi"
+],
+"group": "kamihama",
+"team": "",
+"color": "#4f97ab",
+"order": 480
+},
+{
+"id": "c3025",
+"page": true,
+"base": null,
+"name": "五十鈴憐",
+"jp": "五十鈴 れん",
+"aliases": [
+"れん",
+"五十鈴れん",
+"れんちゃん",
+"Ren"
+],
+"group": "kamihama",
+"team": "綾野梨花／五十鈴憐",
+"color": "#4f73b8",
+"order": 250
+},
+{
+"id": "c3026",
+"page": true,
+"base": null,
+"name": "靜海木葉",
+"jp": "静海 このは",
+"aliases": [
+"このは",
+"静海このは",
+"Konoha"
+],
+"group": "kamihama",
+"team": "靜海木葉／遊佐葉月／三栗菖蒲",
+"color": "#4f9a4a",
+"order": 260
+},
+{
+"id": "c3027",
+"page": true,
+"base": null,
+"name": "遊佐葉月",
+"jp": "遊佐 葉月",
+"aliases": [
+"葉月",
+"遊佐葉月",
+"Hazuki"
+],
+"group": "kamihama",
+"team": "靜海木葉／遊佐葉月／三栗菖蒲",
+"color": "#a07328",
+"order": 270
+},
+{
+"id": "c3028",
+"page": true,
+"base": null,
+"name": "三栗菖蒲",
+"jp": "三栗 あやめ",
+"aliases": [
+"あやめ",
+"三栗あやめ",
+"Ayame"
+],
+"group": "kamihama",
+"team": "靜海木葉／遊佐葉月／三栗菖蒲",
+"color": "#8a5ac8",
+"order": 280
+},
+{
+"id": "c3029",
+"page": true,
+"base": null,
+"name": "加賀見真良",
+"jp": "加賀見 まさら",
+"aliases": [
+"まさら",
+"加賀見まさら",
+"Masara"
+],
+"group": "kamihama",
+"team": "粟根心／加賀見真良",
+"color": "#5a7aa8",
+"order": 230
+},
+{
+"id": "c3030",
+"page": true,
+"base": null,
+"name": "春名木乃美",
+"jp": "春名 このみ",
+"aliases": [
+"このみ",
+"春名このみ",
+"Konomi"
+],
+"group": "kamihama",
+"team": "",
+"color": "#d44874",
+"order": 490
+},
+{
+"id": "c3031",
+"page": true,
+"base": null,
+"name": "綾野梨花",
+"jp": "綾野 梨花",
+"aliases": [
+"梨花",
+"綾野梨花",
+"Rika"
+],
+"group": "kamihama",
+"team": "綾野梨花／五十鈴憐",
+"color": "#d74d3d",
+"order": 240
+},
+{
+"id": "c3032",
+"page": true,
+"base": null,
+"name": "梢麻友",
+"jp": "梢 麻友",
+"aliases": [
+"麻友",
+"梢麻友",
+"Mayu"
+],
+"group": "kamihama",
+"team": "",
+"color": "#b36aa8",
+"order": 500
+},
+{
+"id": "c3033",
+"page": true,
+"base": null,
+"name": "史乃沙優希",
+"jp": "史乃 沙優希",
+"aliases": [
+"沙優希",
+"史乃沙優希",
+"Sayuki"
+],
+"group": "kamihama",
+"team": "",
+"color": "#d0548a",
+"order": 510
+},
+{
+"id": "c3034",
+"page": true,
+"base": null,
+"name": "惠萌花",
+"jp": "恵 萌花",
+"aliases": [
+"萌花",
+"恵萌花",
+"Moeka"
+],
+"group": "kamihama",
+"team": "",
+"color": "#65862e",
+"order": 520
+},
+{
+"id": "c3035",
+"page": true,
+"base": null,
+"name": "千秋理子",
+"jp": "千秋 理子",
+"aliases": [
+"理子",
+"千秋理子",
+"Riko"
+],
+"group": "kamihama",
+"team": "",
+"color": "#4a90c0",
+"order": 530
+},
+{
+"id": "c3036",
+"page": true,
+"base": null,
+"name": "由貴真里愛",
+"jp": "由貴 真里愛",
+"aliases": [
+"真里愛",
+"由貴真里愛",
+"Maria"
+],
+"group": "kamihama",
+"team": "",
+"color": "#b85a8a",
+"order": 540
+},
+{
+"id": "c3037",
+"page": true,
+"base": null,
+"name": "安名梅露",
+"jp": "安名 メル",
+"aliases": [
+"メル",
+"安名メル",
+"Meru"
+],
+"group": "kamihama",
+"team": "七海八千代舊小隊",
+"color": "#34859f",
+"order": 150
+},
+{
+"id": "c3038",
+"page": true,
+"base": null,
+"name": "古町美倉",
+"jp": "古町 みくら",
+"aliases": [
+"みくら",
+"古町みくら",
+"Mikura"
+],
+"group": "kamihama",
+"team": "工匠學舍歷史研究部",
+"color": "#9a6a3a",
+"order": 300
+},
+{
+"id": "c3039",
+"page": true,
+"base": null,
+"name": "三穗野星羅",
+"jp": "三穂野 せいら",
+"aliases": [
+"せいら",
+"三穂野せいら",
+"Seira"
+],
+"group": "kamihama",
+"team": "工匠學舍歷史研究部",
+"color": "#5a8ac8",
+"order": 310
+},
+{
+"id": "c3040",
+"page": true,
+"base": null,
+"name": "吉良手鞠",
+"jp": "吉良 てまり",
+"aliases": [
+"てまり",
+"吉良てまり",
+"Temari"
+],
+"group": "kamihama",
+"team": "工匠學舍歷史研究部",
+"color": "#c05a6a",
+"order": 290
+},
+{
+"id": "c3041",
+"page": true,
+"base": null,
+"name": "柚希步鳥",
+"jp": "柚希 ほとり",
+"aliases": [
+"ほとり",
+"柚希ほとり",
+"ほとりん",
+"Hotori"
+],
+"group": "kamihama",
+"team": "聖莉莉安娜學園",
+"color": "#d44a3a",
+"order": 320
+},
+{
+"id": "c3042",
+"page": true,
+"base": null,
+"name": "枇枇木巡",
+"jp": "枇々木 めぐる",
+"aliases": [
+"めぐる",
+"枇々木めぐる",
+"枇々木巡",
+"Meguru"
+],
+"group": "kamihama",
+"team": "",
+"color": "#5f9a88",
+"order": 550
+},
+{
+"id": "c3043",
+"page": true,
+"base": null,
+"name": "萬年櫻之謠",
+"jp": "万年桜のウワサ",
+"aliases": [
+"万年桜のウワサ",
+"柊桜子",
+"桜子"
+],
+"group": "special",
+"team": "",
+"color": "#d54777",
+"order": 50
+},
+{
+"id": "c3044",
+"page": true,
+"base": null,
+"name": "智珠蘭華",
+"jp": "智珠 らんか",
+"aliases": [
+"らんか",
+"智珠らんか",
+"Ranka"
+],
+"group": "futagi",
+"team": "Promised Blood",
+"color": "#c46a3a",
+"order": 50
+},
+{
+"id": "c3045",
+"page": true,
+"base": null,
+"name": "柚希理音",
+"jp": "柚希 りおん",
+"aliases": [
+"りおん",
+"柚希りおん",
+"Rion"
+],
+"group": "kamihama",
+"team": "聖莉莉安娜學園",
+"color": "#d46aa8",
+"order": 330
+},
+{
+"id": "c3046",
+"page": true,
+"base": null,
+"name": "觀鳥令",
+"jp": "観鳥 令",
+"aliases": [
+"令",
+"観鳥令",
+"観鳥さん",
+"令ちゃん",
+"Rei"
+],
+"group": "magius",
+"team": "瑪吉斯之翼・白羽根",
+"color": "#4a7ab0",
+"order": 70
+},
+{
+"id": "c3047",
+"page": true,
+"base": null,
+"name": "青葉知花",
+"jp": "青葉 ちか",
+"aliases": [
+"ちか",
+"青葉ちか",
+"Chika"
+],
+"group": "tokime",
+"team": "時女一族（分家）",
+"color": "#5a9a3a",
+"order": 50
+},
+{
+"id": "c3048",
+"page": true,
+"base": null,
+"name": "由良螢",
+"jp": "由良 蛍",
+"aliases": [
+"蛍",
+"由良蛍",
+"Hotaru"
+],
+"group": "kamihama",
+"team": "",
+"color": "#76821c",
+"order": 560
+},
+{
+"id": "c3049",
+"page": true,
+"base": null,
+"name": "雪野加奈惠",
+"jp": "雪野 かなえ",
+"aliases": [
+"かなえ",
+"雪野かなえ",
+"Kanae"
+],
+"group": "kamihama",
+"team": "七海八千代舊小隊",
+"color": "#6a8ab0",
+"order": 160
+},
+{
+"id": "c3050",
+"page": true,
+"base": null,
+"name": "香春優奈",
+"jp": "香春 ゆうな",
+"aliases": [
+"ゆうな",
+"香春ゆうな",
+"かはるん",
+"Yuuna"
+],
+"group": "kamihama",
+"team": "聖莉莉安娜學園",
+"color": "#97781a",
+"order": 340
+},
+{
+"id": "c3051",
+"page": true,
+"base": null,
+"name": "飾利潤",
+"jp": "飾利 潤",
+"aliases": [
+"潤",
+"飾利潤",
+"潤姉",
+"Jun"
+],
+"group": "kamihama",
+"team": "三輪光音／飾利潤",
+"color": "#4a9aa0",
+"order": 360
+},
+{
+"id": "c3052",
+"page": true,
+"base": null,
+"name": "阿什莉·泰勒",
+"jp": "アシュリー・テイラー",
+"aliases": [
+"アシュリー",
+"アシュリー・テイラー",
+"Ashley Taylor"
+],
+"group": "kamihama",
+"team": "",
+"color": "#d04a4a",
+"order": 570
+},
+{
+"id": "c3053",
+"page": true,
+"base": null,
+"name": "牧野郁美",
+"jp": "牧野 郁美",
+"aliases": [
+"郁美",
+"牧野郁美",
+"くみ",
+"いくみん",
+"Ikumi"
+],
+"group": "magius",
+"team": "瑪吉斯之翼・黑羽根",
+"color": "#d54680",
+"order": 80
+},
+{
+"id": "c3054",
+"page": true,
+"base": null,
+"name": "三輪光音",
+"jp": "三輪 みつね",
+"aliases": [
+"みつね",
+"三輪みつね",
+"Mitsune"
+],
+"group": "kamihama",
+"team": "三輪光音／飾利潤",
+"color": "#8a6ac0",
+"order": 350
+},
+{
+"id": "c3055",
+"page": true,
+"base": null,
+"name": "桐野紗枝",
+"jp": "桐野 紗枝",
+"aliases": [
+"紗枝",
+"桐野紗枝",
+"Sae"
+],
+"group": "kamihama",
+"team": "",
+"color": "#6a8a6a",
+"order": 580
+},
+{
+"id": "c3056",
+"page": true,
+"base": null,
+"name": "水樹壘",
+"jp": "水樹 塁",
+"aliases": [
+"塁",
+"水樹塁",
+"Rui"
+],
+"group": "kamihama",
+"team": "",
+"color": "#4a8ab8",
+"order": 590
+},
+{
+"id": "c3057",
+"page": true,
+"base": null,
+"name": "真井燈",
+"jp": "真井 あかり",
+"aliases": [
+"あかり",
+"真井あかり",
+"Akari"
+],
+"group": "kamihama",
+"team": "",
+"color": "#b36a1a",
+"order": 600
+},
+{
+"id": "c3058",
+"page": true,
+"base": null,
+"name": "南津涼子",
+"jp": "南津 涼子",
+"aliases": [
+"涼子",
+"南津涼子",
+"Ryoko"
+],
+"group": "tokime",
+"team": "時女一族",
+"color": "#b56920",
+"order": 60
+},
+{
+"id": "c3059",
+"page": true,
+"base": null,
+"name": "入名庫什",
+"jp": "入名 クシュ",
+"aliases": [
+"クシュ",
+"入名クシュ",
+"Kushu"
+],
+"group": "kamihama",
+"team": "",
+"color": "#8a5aa0",
+"order": 610
+},
+{
+"id": "c3501",
+"page": false,
+"base": "c3031",
+"name": "梨花·憐（聖誕ver.）",
+"jp": "梨花・れん（クリスマスver.）",
+"aliases": [
+"梨花・れん（クリスマスver.）"
+],
+"group": "kamihama",
+"team": "綾野梨花／五十鈴憐",
+"color": "#d74d3d",
+"order": 241
+},
+{
+"id": "c3502",
+"page": false,
+"base": "c3043",
+"name": "萬年櫻之謠（泳裝ver.）",
+"jp": "万年桜のウワサ（水着ver.）",
+"aliases": [
+"万年桜のウワサ（水着ver.）"
+],
+"group": "special",
+"team": "",
+"color": "#d54777",
+"order": 51
+},
+{
+"id": "c3503",
+"page": false,
+"base": "c3026",
+"name": "木葉·葉月",
+"jp": "このは・葉月",
+"aliases": [
+"このは・葉月"
+],
+"group": "kamihama",
+"team": "靜海木葉／遊佐葉月／三栗菖蒲",
+"color": "#4f9a4a",
+"order": 261
+},
+{
+"id": "c3504",
+"page": false,
+"base": "c3029",
+"name": "真良·心（花嫁ver.）",
+"jp": "まさら・こころ（花嫁ver.）",
+"aliases": [
+"まさら・こころ（花嫁ver.）"
+],
+"group": "kamihama",
+"team": "粟根心／加賀見真良",
+"color": "#5a7aa8",
+"order": 231
+},
+{
+"id": "c3505",
+"page": false,
+"base": "c3013",
+"name": "麗良·清佳",
+"jp": "れいら・せいか",
+"aliases": [
+"れいら・せいか"
+],
+"group": "kamihama",
+"team": "東區・大東團地",
+"color": "#8a6ac8",
+"order": 171
+},
+{
+"id": "c3901",
+"page": true,
+"base": null,
+"name": "夕",
+"jp": "ユゥ",
+"aliases": [
+"ユゥ"
+],
+"group": "special",
+"team": "",
+"color": "#d07a3a",
+"order": 130
+},
+{
+"id": "c3902",
+"page": true,
+"base": null,
+"name": "椎",
+"jp": "シィ",
+"aliases": [
+"シィ"
+],
+"group": "special",
+"team": "",
+"color": "#4a7ab0",
+"order": 140
+},
+{
+"id": "c4001",
+"page": true,
+"base": null,
+"name": "美國織莉子",
+"jp": "美国 織莉子",
+"aliases": [
+"織莉子",
+"美国織莉子",
+"Oriko"
+],
+"group": "spinoff",
+"team": "魔法少女織莉子",
+"color": "#8f80b8",
+"order": 10
+},
+{
+"id": "c4002",
+"page": true,
+"base": null,
+"name": "吳紀里香",
+"jp": "呉 キリカ",
+"aliases": [
+"キリカ",
+"呉キリカ",
+"Kirika"
+],
+"group": "spinoff",
+"team": "魔法少女織莉子",
+"color": "#8b6db9",
+"order": 20
+},
+{
+"id": "c4003",
+"page": true,
+"base": null,
+"name": "千歲由麻",
+"jp": "千歳 ゆま",
+"aliases": [
+"ゆま",
+"千歳ゆま",
+"Yuma"
+],
+"group": "spinoff",
+"team": "魔法少女織莉子",
+"color": "#5aa04a",
+"order": 30
+},
+{
+"id": "c4004",
+"page": true,
+"base": "c4001",
+"name": "美國織莉子（ver.Final）",
+"jp": "美国 織莉子（ver.Final）",
+"aliases": [
+"美国織莉子（ver.Final）"
+],
+"group": "special",
+"team": "",
+"color": "#8a7ab8",
+"order": 160
+},
+{
+"id": "c4011",
+"page": true,
+"base": null,
+"name": "和美",
+"jp": "かずみ",
+"aliases": [
+"かずみ",
+"Kazumi"
+],
+"group": "spinoff",
+"team": "魔法少女和美",
+"color": "#b05a8a",
+"order": 40
+},
+{
+"id": "c4012",
+"page": true,
+"base": null,
+"name": "御崎海香",
+"jp": "御崎 海香",
+"aliases": [
+"海香",
+"御崎海香",
+"Umika"
+],
+"group": "spinoff",
+"team": "魔法少女和美",
+"color": "#3a7ac0",
+"order": 60
+},
+{
+"id": "c4013",
+"page": true,
+"base": null,
+"name": "牧薰",
+"jp": "牧 カオル",
+"aliases": [
+"カオル",
+"牧カオル",
+"Kaoru"
+],
+"group": "spinoff",
+"team": "魔法少女和美",
+"color": "#be631c",
+"order": 70
+},
+{
+"id": "c4014",
+"page": true,
+"base": "c4011",
+"name": "昴和美",
+"jp": "昴 かずみ",
+"aliases": [
+"昴かずみ",
+"かずみ"
+],
+"group": "spinoff",
+"team": "魔法少女和美",
+"color": "#a45ab0",
+"order": 50
+},
+{
+"id": "c4021",
+"page": true,
+"base": null,
+"name": "塔魯特",
+"jp": "タルト",
+"aliases": [
+"タルト",
+"ジャンヌ・ダルク",
+"貞德",
+"ラ・ピュセル",
+"Tart"
+],
+"group": "spinoff",
+"team": "魔法少女貞德",
+"color": "#a07420",
+"order": 80
+},
+{
+"id": "c4022",
+"page": true,
+"base": null,
+"name": "莉茲",
+"jp": "リズ",
+"aliases": [
+"リズ",
+"リズ・ホークウッド",
+"リズ先輩",
+"Liz Hawkwood"
+],
+"group": "spinoff",
+"team": "魔法少女貞德",
+"color": "#4a7ac8",
+"order": 90
+},
+{
+"id": "c4023",
+"page": true,
+"base": null,
+"name": "梅麗莎",
+"jp": "メリッサ",
+"aliases": [
+"メリッサ",
+"メリッサ・ド・ヴィニョル",
+"Melissa de Vignolles"
+],
+"group": "spinoff",
+"team": "魔法少女貞德",
+"color": "#c04a4a",
+"order": 100
+},
+{
+"id": "c4024",
+"page": true,
+"base": null,
+"name": "米諾",
+"jp": "ミヌゥ",
+"aliases": [
+"ミヌゥ",
+"Minou"
+],
+"group": "spinoff",
+"team": "魔法少女貞德・伊莎貝拉麾下",
+"color": "#d06aa0",
+"order": 130
+},
+{
+"id": "c4025",
+"page": true,
+"base": null,
+"name": "可魯波",
+"jp": "コルボー",
+"aliases": [
+"コルボー",
+"Corbeau"
+],
+"group": "spinoff",
+"team": "魔法少女貞德・伊莎貝拉麾下",
+"color": "#5a6a8a",
+"order": 140
+},
+{
+"id": "c4026",
+"page": true,
+"base": null,
+"name": "愛麗莎",
+"jp": "エリザ",
+"aliases": [
+"エリザ",
+"エリザ・ツェリスカ"
+],
+"group": "spinoff",
+"team": "魔法少女貞德",
+"color": "#4a9a6a",
+"order": 110
+},
+{
+"id": "c4027",
+"page": true,
+"base": null,
+"name": "拉皮努",
+"jp": "ラピヌ",
+"aliases": [
+"ラピヌ",
+"Lapin"
+],
+"group": "spinoff",
+"team": "魔法少女貞德・伊莎貝拉麾下",
+"color": "#c4577f",
+"order": 150
+},
+{
+"id": "c4028",
+"page": true,
+"base": "c4021",
+"name": "塔魯特（ver.Final）",
+"jp": "タルト（ver.Final）",
+"aliases": [
+"タルト（ver.Final）"
+],
+"group": "special",
+"team": "",
+"color": "#a57115",
+"order": 170
+},
+{
+"id": "c4029",
+"page": true,
+"base": null,
+"name": "佩爾內勒",
+"jp": "ペレネル",
+"aliases": [
+"ペレネル",
+"ペレネル・フラメル",
+"Pernelle Flamel"
+],
+"group": "spinoff",
+"team": "魔法少女貞德",
+"color": "#3a9a9a",
+"order": 120
+},
+{
+"id": "c4031",
+"page": true,
+"base": null,
+"name": "天乃鈴音",
+"jp": "天乃 鈴音",
+"aliases": [
+"鈴音",
+"天乃鈴音",
+"スズネ",
+"Suzune"
+],
+"group": "spinoff",
+"team": "魔法少女鈴音",
+"color": "#4a6ac8",
+"order": 170
+},
+{
+"id": "c4032",
+"page": true,
+"base": null,
+"name": "日向茉莉",
+"jp": "日向 茉莉",
+"aliases": [
+"茉莉",
+"日向茉莉",
+"マツリ",
+"Matsuri"
+],
+"group": "spinoff",
+"team": "魔法少女鈴音",
+"color": "#b36a1a",
+"order": 190
+},
+{
+"id": "c4033",
+"page": true,
+"base": null,
+"name": "成見亞里紗",
+"jp": "成見 亜里紗",
+"aliases": [
+"亜里紗",
+"成見亜里紗",
+"Arisa"
+],
+"group": "spinoff",
+"team": "魔法少女鈴音",
+"color": "#c05a8a",
+"order": 200
+},
+{
+"id": "c4034",
+"page": true,
+"base": null,
+"name": "詩音千里",
+"jp": "詩音 千里",
+"aliases": [
+"千里",
+"詩音千里",
+"Chisato"
+],
+"group": "spinoff",
+"team": "魔法少女鈴音",
+"color": "#6a9a5a",
+"order": 210
+},
+{
+"id": "c4035",
+"page": true,
+"base": null,
+"name": "奏遙香",
+"jp": "奏 遥香",
+"aliases": [
+"遥香",
+"奏遥香",
+"Haruka"
+],
+"group": "spinoff",
+"team": "魔法少女鈴音",
+"color": "#8a6ac0",
+"order": 220
+},
+{
+"id": "c4036",
+"page": true,
+"base": null,
+"name": "美琴椿",
+"jp": "美琴 椿",
+"aliases": [
+"椿",
+"美琴椿",
+"ツバキ",
+"Tsubaki"
+],
+"group": "spinoff",
+"team": "魔法少女鈴音",
+"color": "#d34e57",
+"order": 180
+},
+{
+"id": "c4051",
+"page": true,
+"base": null,
+"name": "高町奈葉",
+"jp": "高町 なのは",
+"aliases": [
+"なのは",
+"高町なのは",
+"Nanoha"
+],
+"group": "collab",
+"team": "魔法少女奈葉",
+"color": "#d9578f",
+"order": 10
+},
+{
+"id": "c4052",
+"page": true,
+"base": null,
+"name": "菲特",
+"jp": "フェイト",
+"aliases": [
+"フェイト",
+"フェイト・T・ハラオウン",
+"Fate"
+],
+"group": "collab",
+"team": "魔法少女奈葉",
+"color": "#977814",
+"order": 20
+},
+{
+"id": "c4053",
+"page": true,
+"base": null,
+"name": "八神疾風",
+"jp": "八神 はやて",
+"aliases": [
+"はやて",
+"八神はやて",
+"Hayate"
+],
+"group": "collab",
+"team": "魔法少女奈葉",
+"color": "#6a7ab8",
+"order": 30
+},
+{
+"id": "c4061",
+"page": true,
+"base": null,
+"name": "錦木千束",
+"jp": "錦木 千束",
+"aliases": [
+"千束",
+"錦木千束",
+"Chisato"
+],
+"group": "collab",
+"team": "Lycoris Recoil",
+"color": "#d0302f",
+"order": 40
+},
+{
+"id": "c4062",
+"page": true,
+"base": null,
+"name": "井之上瀧奈",
+"jp": "井ノ上 たきな",
+"aliases": [
+"たきな",
+"井ノ上たきな",
+"Takina"
+],
+"group": "collab",
+"team": "Lycoris Recoil",
+"color": "#3a6ac0",
+"order": 50
+},
+{
+"id": "c4121",
+"page": true,
+"base": "c4122",
+"name": "伊莎貝拉（魔女ver.）",
+"jp": "イザボー（魔女ver.）",
+"aliases": [
+"イザボー（魔女ver.）"
+],
+"group": "special",
+"team": "",
+"color": "#bc5a8c",
+"order": 180
+},
+{
+"id": "c4122",
+"page": true,
+"base": null,
+"name": "伊莎貝拉",
+"jp": "イザボー",
+"aliases": [
+"イザボー",
+"イザボー様",
+"Isabeau"
+],
+"group": "spinoff",
+"team": "魔法少女貞德",
+"color": "#a95ebb",
+"order": 160
+}
+]

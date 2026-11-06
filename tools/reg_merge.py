@@ -104,5 +104,90 @@ def cmd_check():
     json.dump({'entities':ents,'keytarget':k2},open(f'{R}/combined.json','w',encoding='utf-8'),ensure_ascii=False)
     print(f'cross-batch candidate groups={len(cands)} dup ids={len(dupid)}')
     print(' kinds', collections.Counter(e.get('kind') for e in ents).most_common())
-if __name__=='__main__':
-    {'check':cmd_check}[sys.argv[1]]()
+if __name__=='__main__' and sys.argv[1]=='check':
+    cmd_check()
+
+def cmd_final():
+    ents,maps,problems=load()
+    k2,pr=resolve(ents,maps); problems+=pr
+    by={e['uid']:e for e in ents}
+    par={}
+    def find(a):
+        while par.setdefault(a,a)!=a: par[a]=par[par[a]]; a=par[a]
+        return a
+    to_char={}; fixes={}; rename={}; log=[]
+    for p in sorted(glob.glob(f'{R}/recon_*.json')):
+        if 'pre-refute' in p: continue
+        d=json.load(open(p,encoding='utf-8'))
+        for m in d.get('merge',[]):
+            keep=m['keep']
+            if keep not in by: log.append(f'missing keep {keep} in {p}'); continue
+            for dr in m.get('drop',[]):
+                if dr not in by: log.append(f'missing drop {dr} in {p}'); continue
+                par[find(dr)]=find(keep)
+            if m.get('name'): rename[keep]=m['name']
+        for u,cid in d.get('map',{}).items():
+            if u in by and page_of(cid): to_char[u]=page_of(cid)
+            else: log.append(f'bad map {u}->{cid}')
+        for u,fx in d.get('fix',{}).items():
+            if u in by: fixes.setdefault(u,{}).update(fx)
+            else: log.append(f'missing fix {u}')
+    # build final entities
+    groups=collections.defaultdict(list)
+    for e in ents: groups[find(e['uid'])].append(e)
+    final={}; uid2fid={}
+    for root,es in groups.items():
+        keep=by[root]
+        if any(e['uid'] in to_char for e in es):
+            cid=next(to_char[e['uid']] for e in es if e['uid'] in to_char)
+            for e in es: uid2fid[e['uid']]=cid
+            continue
+        f=dict(keep); f.update(fixes.get(root,{}))
+        if root in rename: f['name']=rename[root]
+        keys=[]; aliases=list(f.get('aliases',[]))
+        for e in sorted(es,key=lambda e:e['uid']!=root):
+            for k in e.get('keys',[]):
+                if k not in keys: keys.append(k)
+            if e['uid']!=root:
+                for a in [e.get('name'),e.get('jp')]+e.get('aliases',[]):
+                    if a and a not in aliases and a!=f.get('name') and a!=f.get('jp'): aliases.append(a)
+        f['keys']=keys; f['aliases']=aliases
+        f['merged_from']=[e['uid'] for e in es]
+        f['w']=sum(W.get(k,0) for k in keys)
+        final[root]=f
+        for e in es: uid2fid[e['uid']]=root
+    # unique ids
+    seen=collections.defaultdict(list)
+    for root,f in final.items(): seen[f['id']].append(root)
+    for i,roots in seen.items():
+        if len(roots)>1:
+            roots.sort(key=lambda r:-final[r]['w'])
+            for n,r in enumerate(roots[1:],2):
+                final[r]['id']=f"{i}-{n}"; log.append(f'id collision {i}: {r} -> {final[r]["id"]}')
+    for u,r in list(uid2fid.items()):
+        if r in final: uid2fid[u]=final[r]['id']
+    # keymap
+    km={}
+    for k,t in k2.items():
+        km[k]=t if re.fullmatch(r'c\d{4}',t or '') else uid2fid.get(t,t)
+    for k in list(km):
+        v=km[k]
+        if v and v.startswith('BAD'): log.append(f'bad target {k}->{v}')
+    for r in reg:
+        if not r.get('page') and r.get('base'): km[r['id']]=r['base']
+    out=[]
+    for f in final.values():
+        page=bool(f.get('page')) or f['w']>=8
+        out.append({'id':f['id'],'kind':f.get('kind',''),'name':f.get('name',''),'jp':f.get('jp',''),'aliases':f.get('aliases',[]),
+                    'keys':f['keys'],'page':page,'group':f.get('group','') or ('npc' if f.get('kind')=='npc' else ''),'short':f.get('short',''),'w':f['w']})
+    out.sort(key=lambda e:(e['kind'],-e['w']))
+    json.dump(km,open(f'{AGG}/keymap.json','w',encoding='utf-8'),ensure_ascii=False,indent=0)
+    json.dump(out,open(f'{AGG}/entities_draft.json','w',encoding='utf-8'),ensure_ascii=False,indent=1)
+    open(f'{R}/final_log.txt','w',encoding='utf-8').write('\n'.join(problems+log)+'\n')
+    tochar=sum(1 for k,v in km.items() if k.startswith('x:') and re.fullmatch(r'c\d{4}',v or ''))
+    print(f'final entities={len(out)} pages={sum(e["page"] for e in out)} x->char={tochar} keymap={len(km)} merged_groups={sum(1 for f in final.values() if len(f["merged_from"])>1)} log={len(problems+log)}')
+    print(' pages by kind', collections.Counter(e['kind'] for e in out if e['page']).most_common())
+    for l in (problems+log)[:15]: print('  ',l)
+
+if __name__=='__main__' and sys.argv[1]=='final':
+    cmd_final()

@@ -1,0 +1,157 @@
+{
+ "merge": [
+  {
+   "keep": "b03:e-aneka",
+   "drop": [
+    "b01a:e-kushu-neighbor-sister"
+   ],
+   "reason": "兩者都是入名庫什住在國外時隔壁的魔法少女姊姊：救庫什脫離魔女、告訴她魔法少女的事並引導她簽約；阿妮卡條目的別名即「クシュの隣のお姉さん」（c147/c082）。"
+  },
+  {
+   "keep": "b02:e-yuzuki-sisters-mother",
+   "drop": [
+    "b01b:e-yuzuki-sisters-mother"
+   ],
+   "reason": "同一人：柚希步鳥與柚希理音的母親，與雙胞胎同住、溫和照顧兩人（c078「ほとりの母」、c079「りおんの母／柚希姉妹の母」）。"
+  },
+  {
+   "keep": "b01a:e-sayano",
+   "drop": [
+    "b13:e-saa-chan"
+   ],
+   "reason": "さやの是偶像團體LinkS成員，暱稱「さぁちゃん」，十咎桃子從她出道起就專推（c047）；b13的「さぁちゃん」是桃子去參加握手會、緊張到發抖的偶像（c170），即同一人。"
+  },
+  {
+   "keep": "b01a:e-hiko",
+   "drop": [
+    "b13:e-kare-pi"
+   ],
+   "reason": "「彼ピ」是藍家姬奈對ヒコ君的稱呼（c020：『命中注定的彼ピ』；c021：姬奈稱ヒコ君為「彼ピ」），旁人看不見、姬奈與他對話並照其指示行動，正是住在姬奈腦中的彥君。"
+  },
+  {
+   "keep": "b02:e-shin",
+   "drop": [
+    "b03:e-shin-kun"
+   ],
+   "reason": "同一個男孩：由貴真里愛篇（3036）中真里愛打工學童保育班的小學一年級男孩シン，真里愛叫他「シンくん」；5108中真里愛帶著逛跳蚤市場的也是「シンくん」。"
+  },
+  {
+   "keep": "b02:e-tachibana",
+   "drop": [
+    "b03:e-tachibana"
+   ],
+   "reason": "同一人：明日奈市（あすなろ市）洋食屋「レパ・マチュカ」的店長立花，很寵和美（c085/c148）；b03的「立花さん」是和美熟悉的あすなろ市店家的人，和美想重現他的燉牛肉（c128）。"
+  },
+  {
+   "keep": "b02:e-girl-fell-off-bike",
+   "drop": [
+    "b00:e-fallen-girl-5050"
+   ],
+   "reason": "同一事件5050：情人節騎自行車摔倒、巧克力包裝破掉而大哭，被十七夜與花凜幫忙重新包裝的女孩（c109）；b00條目即同篇後段向兩人道謝離開的「転んだ少女」（c110）。"
+  },
+  {
+   "keep": "b02:e-blossom-manager",
+   "drop": [
+    "b03:e-blossom-owner",
+    "b00:e-konomi-aunt"
+   ],
+   "name": "花店Blossom的店長",
+   "reason": "同一人：花店（フラワーショップ・）ブロッサム的店主阿姨。c075：木乃美小時候她把花插在木乃美頭髮上、後病倒想關店、木乃美許願治好她；c178：曾生病想關店、木乃美的願望治好了她；c183「このみのおばさん」經營Blossom、木乃美在店裡幫忙。"
+  },
+  {
+   "keep": "b02:e-ashitaya-grandma",
+   "drop": [
+    "b01b:e-dagashi-grandma"
+   ],
+   "reason": "「駄菓子屋のお婆ちゃん」（c054，1039月出里篇）是八雲御影常去的駄菓子屋店主、自稱「ワシ」、陪御影和月出里玩；5116中同一家賣ヨッシャー麺的店被八千代稱為「あした屋さん」，明日屋奶奶條目也記載御影與月出里常去她的店（c092）。"
+  },
+  {
+   "keep": "b01b:e-ui-phantom",
+   "drop": [
+    "b02:e-mysterious-girl-inviting-homura"
+   ],
+   "reason": "同一個神祕少女：在焰面前說「來吧」「想改變命運就來神濱」「在這座城市魔法少女會得救」（c065與c000/c036/c067/c102的台詞相同），憂的幻影條目已收「神浜市に来てと告げた声」等key。"
+  },
+  {
+   "keep": "b03:e-kirino-sayumi",
+   "drop": [
+    "b01b:e-sae-sister"
+   ],
+   "reason": "桐野紗枝只有一個妹妹（3055紗枝篇：『可愛い妹と生意気な弟がふたり』）；c141名牌寫「桐野さゆみ」的紗枝之妹，與c143叫紗枝「お姉ちゃん」的妹妹是同一人。"
+  },
+  {
+   "keep": "b00:e-toraya-girl-killed-by-juri",
+   "drop": [
+    "b03:e-futagi-guide-ghost"
+   ],
+   "reason": "同一人：c050說她是視樹里為救命恩人的虎屋町魔法少女，自薦當樹里的對打對象，想看「竜ケ崎的樹里所創造的風景」，在決鬥中被樹里誤殺；c175的引路人也視樹里為救命恩人、曾陪樹里對練後死去（樹里自責），生前說過想看「竜ケ崎的樹里さん創造的景色」，原屬虎屋町。"
+  },
+  {
+   "keep": "b03:e-isabelle-romee",
+   "drop": [
+    "b02:e-tart-mother"
+   ],
+   "reason": "塔魯特就是貞德（5159：『ジャンヌ・ダルク（タルト）』），羅梅是「ジャンヌの母ロメ」（5159）；塔魯特之母曾赴羅馬巡禮（c086），與「羅梅（Romée）」之名相符，是同一人。"
+  },
+  {
+   "keep": "b05:e-west-community",
+   "drop": [
+    "b02:e-west-magical-girls"
+   ],
+   "reason": "同出自5027（c102）的神濱西側魔法少女群體：西側共同體以水名、參京、新西、榮四區的魔法少女組成；「西側の魔法少女たち」就是這些成員。東側對應的「東側の魔法少女たち」已歸入東側魔法少女共同體（b05:e-east-magical-girls），西側比照辦理。"
+  }
+ ],
+ "map": {
+  "b00:e-mitama-teacher": "c1041"
+ },
+ "fix": {
+  "b03:e-sigismund": {
+   "page": true
+  },
+  "b03:e-mark-antony": {
+   "page": true
+  },
+  "b03:e-mikazuki-boarders": {
+   "page": true
+  },
+  "b01a:e-haruka-sister": {
+   "page": true
+  },
+  "b03:e-tokime-village-residents": {
+   "page": true
+  },
+  "b02:e-satopon": {
+   "name": "里朋"
+  },
+  "b02:e-suzucchi": {
+   "name": "小鈴"
+  },
+  "b02:e-nagitan-fans": {
+   "name": "小凪的粉絲"
+  },
+  "b13:e-mimarin": {
+   "name": "米瑪琳"
+  },
+  "b01a:e-marius": {
+   "name": "馬留斯"
+  },
+  "b01a:e-cornelia": {
+   "name": "柯爾涅莉亞"
+  },
+  "b01a:e-junia": {
+   "name": "優尼亞"
+  },
+  "b03:e-isabelle-romee": {
+   "short": "塔魯特（貞德）的母親，曾赴羅馬巡禮並學了義大利麵料理；貞德復權裁判判決後，與戰友、奧爾良市民一同歡欣。"
+  },
+  "b00:e-toraya-girl-killed-by-juri": {
+   "short": "視樹里為救命恩人的虎屋町魔法少女，阻止決鬥時被樹里的火焰誤殺；萬聖夜的亡者世界中以「引路人」身分為眾人帶路。"
+  },
+  "b02:e-tachibana": {
+   "page": true
+  },
+  "b03:e-kirino-sayumi": {
+   "page": true
+  }
+ }
+}
