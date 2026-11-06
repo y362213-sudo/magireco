@@ -1,0 +1,2588 @@
+{
+ "entities": [
+  {
+   "id": "e-wings-of-magius",
+   "kind": "organization",
+   "name": "瑪吉斯之翼",
+   "jp": "マギウスの翼",
+   "aliases": [
+    "瑪吉烏斯之翼",
+    "瑪基烏斯之翼",
+    "翼",
+    "Wings of Magius"
+   ],
+   "keys": [
+    "x:マギウスの翼"
+   ],
+   "page": true,
+   "group": "",
+   "short": "第一部的魔法少女組織，以「把魔法少女從命運中解放」為號召，替瑪吉斯三人收集能量、保護謠，成員分黑羽根與白羽根。"
+  },
+  {
+   "id": "e-magius",
+   "kind": "organization",
+   "name": "瑪吉斯",
+   "jp": "マギウス",
+   "aliases": [
+    "瑪吉烏斯",
+    "瑪基烏斯",
+    "Magius",
+    "瑪吉斯三人"
+   ],
+   "keys": [
+    "x:マギウス"
+   ],
+   "page": true,
+   "group": "",
+   "short": "瑪吉斯之翼頂層的三位領導者，即里見燈花、柊音夢與阿莉娜·格雷，策劃以伊布孵化實現魔法少女的解放。"
+  },
+  {
+   "id": "e-hane",
+   "kind": "organization",
+   "name": "羽根",
+   "jp": "羽根",
+   "aliases": [
+    "ネオマギウスの羽根",
+    "新瑪吉斯的羽根"
+   ],
+   "keys": [
+    "x:羽根",
+    "x:ネオマギウスの羽根"
+   ],
+   "page": true,
+   "group": "",
+   "short": "瑪吉斯之翼基層成員的通稱，分為黑羽根與白羽根；第二部的新瑪吉斯沿用這個稱呼，許多前羽根也加入其中。"
+  },
+  {
+   "id": "e-white-feather",
+   "kind": "organization",
+   "name": "白羽根",
+   "jp": "白羽根",
+   "aliases": [
+    "白翼"
+   ],
+   "keys": [
+    "x:白羽根"
+   ],
+   "page": true,
+   "group": "",
+   "short": "瑪吉斯之翼中地位高於黑羽根的階級，不隱藏身分並負責指揮黑羽根，天音月夜、天音月咲都屬於此級。"
+  },
+  {
+   "id": "e-black-feather",
+   "kind": "organization",
+   "name": "黑羽根",
+   "jp": "黒羽根",
+   "aliases": [],
+   "keys": [
+    "x:黒羽根"
+   ],
+   "page": true,
+   "group": "",
+   "short": "瑪吉斯之翼的下級成員，穿黑色兜帽長袍、遮住面孔行動，奉白羽根與瑪吉斯之命執行任務。"
+  },
+  {
+   "id": "e-neo-magius",
+   "kind": "organization",
+   "name": "新瑪吉斯",
+   "jp": "ネオマギウス",
+   "aliases": [
+    "新瑪吉烏斯",
+    "新瑪基烏斯",
+    "Neo Magius"
+   ],
+   "keys": [
+    "x:ネオマギウス"
+   ],
+   "page": true,
+   "group": "",
+   "short": "第二部中繼承燈花與音夢思想再起的組織，由藍家姬奈率領，主張魔法少女應站上人類頂點，企圖獨占自動淨化系統。"
+  },
+  {
+   "id": "e-digital-wings-of-magius",
+   "kind": "organization",
+   "name": "數位瑪吉斯之翼",
+   "jp": "デジタルマギウスの翼",
+   "aliases": [
+    "數位瑪吉烏斯之翼"
+   ],
+   "keys": [
+    "x:デジタルマギウスの翼"
+   ],
+   "page": false,
+   "group": "",
+   "short": "AI世界設定中，AI燈花與AI音夢在座談會上拉攏其他AI發起的組織，自稱要成為「解放這個世界的人」。"
+  },
+  {
+   "id": "e-npc-feather-protecting-friend",
+   "kind": "npc",
+   "name": "想保護摯友的羽根",
+   "jp": "白羽根",
+   "aliases": [
+    "借穿白羽根長袍的黑羽根"
+   ],
+   "keys": [
+    "x:白羽根（親友を守ろうとする羽根）"
+   ],
+   "page": false,
+   "group": "npc",
+   "short": "第一部第9章借穿白羽根長袍的黑羽根，害怕摯友魔女化而擋住桃子等人，生出魔女化身被壓制後轉而協助她們。"
+  },
+  {
+   "id": "e-npc-white-feather-daito",
+   "kind": "npc",
+   "name": "大東出身的白羽根",
+   "jp": "白羽根",
+   "aliases": [],
+   "keys": [
+    "x:白羽根（大東出身の羽根）"
+   ],
+   "page": false,
+   "group": "npc",
+   "short": "第一部第9章登場的白羽根，出身東區大東，自認背負魔法少女與「大東人」雙重宿命，和同鄉的十七夜對立。"
+  },
+  {
+   "id": "e-npc-white-feather-mifuyu-guard",
+   "kind": "npc",
+   "name": "看守美冬的白羽根",
+   "jp": "白羽根",
+   "aliases": [],
+   "keys": [
+    "x:白羽根（美冬の監視役）"
+   ],
+   "page": false,
+   "group": "npc",
+   "short": "第一部第9章看守被囚禁的梓美冬的白羽根，認為魔法少女的人生只有黑暗，被十七夜讀心時仍拒絕吐露情報。"
+  },
+  {
+   "id": "e-npc-black-feather-anonymous",
+   "kind": "npc",
+   "name": "匿名希望的黑羽根",
+   "jp": "匿名希望",
+   "aliases": [
+    "黒羽根（匿名希望）",
+    "黑羽根（匿名希望）"
+   ],
+   "keys": [
+    "x:黒羽根（匿名希望）"
+   ],
+   "page": true,
+   "group": "npc",
+   "short": "情人節活動中在醫院結界與曉美焰相遇的黑羽根，自稱底層小嘍囉、不肯透露名字，與焰相約買巧克力，結局暗示她魔女化。"
+  },
+  {
+   "id": "e-npc-black-feather-sister-witch",
+   "kind": "npc",
+   "name": "妹妹魔女化的黑羽根",
+   "jp": "黒羽根",
+   "aliases": [],
+   "keys": [
+    "x:黒羽根（妹が魔女化した羽根）"
+   ],
+   "page": false,
+   "group": "npc",
+   "short": "第一部第9章的黑羽根，妹妹在她眼前魔女化，從市外來到神濱追求解放，曾把彩羽押送到瑪吉斯面前。"
+  },
+  {
+   "id": "e-npc-black-feathers-kuroe-colleagues",
+   "kind": "npc",
+   "name": "黑江的黑羽根同伴",
+   "jp": "黒羽根",
+   "aliases": [],
+   "keys": [
+    "x:黒羽根（黒江の同僚）"
+   ],
+   "page": false,
+   "group": "npc",
+   "short": "與黑江一起行動的兩名黑羽根，說若非美冬邀請早已魔女化；後來在榮區中了謠的詛咒昏倒，由黑江照顧。"
+  },
+  {
+   "id": "e-npc-black-feather-sanctum-guard",
+   "kind": "npc",
+   "name": "死守聖堂前的黑羽根",
+   "jp": "黒羽根",
+   "aliases": [],
+   "keys": [
+    "x:黒羽根（聖堂前の羽根）"
+   ],
+   "page": false,
+   "group": "npc",
+   "short": "第一部第9章死守聖堂前的黑羽根，因美冬相信才相信瑪吉斯，聽到美冬的廣播後仍不肯退讓，隨即遭冒牌瑪吉斯攻擊。"
+  },
+  {
+   "id": "e-kamihama-magia-union",
+   "kind": "organization",
+   "name": "神濱魔法聯盟",
+   "jp": "神浜マギアユニオン",
+   "aliases": [
+    "ユニオン",
+    "マギアユニオン",
+    "聯盟",
+    "神濱Magia聯盟",
+    "Magia Union"
+   ],
+   "keys": [
+    "x:神浜マギアユニオン",
+    "x:ユニオン",
+    "x:マギアユニオン"
+   ],
+   "page": true,
+   "group": "",
+   "short": "第一部之後由神濱魔法少女結成的聯合組織，分東西兩側各設統籌者，以龍真館為據點，在第二部對抗Promised Blood與新瑪吉斯。"
+  },
+  {
+   "id": "e-kamihama-student-council",
+   "kind": "organization",
+   "name": "神濱學生會議",
+   "jp": "神浜学生会議",
+   "aliases": [
+    "神浜市の未来を作る学生会議",
+    "創造神濱市未來的學生會議",
+    "學生會議",
+    "東西學生會議"
+   ],
+   "keys": [
+    "x:神浜学生会議",
+    "x:神浜市の未来を作る学生会議",
+    "x:神浜の学生会議",
+    "x:学生会議",
+    "x:東西学生会議"
+   ],
+   "page": true,
+   "group": "",
+   "short": "第二部結尾透過連署成立的學生志願團體，由東西兩區學生共同討論神濱的未來，一般學生也參加，曾主辦闇色萬聖派對。"
+  },
+  {
+   "id": "e-east-magical-girls",
+   "kind": "organization",
+   "name": "東側魔法少女共同體",
+   "jp": "東の魔法少女",
+   "aliases": [
+    "東側の共同体",
+    "東側共同體",
+    "東の魔法少女たち",
+    "東區魔法少女"
+   ],
+   "keys": [
+    "x:東の魔法少女",
+    "x:東の魔法少女たち",
+    "x:東側の共同体"
+   ],
+   "page": true,
+   "group": "",
+   "short": "以住在大東區、工匠區的魔法少女為中心的神濱東側共同體，由和泉十七夜統籌，與西側長年對立。"
+  },
+  {
+   "id": "e-west-community",
+   "kind": "organization",
+   "name": "西側魔法少女共同體",
+   "jp": "西側の共同体",
+   "aliases": [
+    "西側共同體"
+   ],
+   "keys": [
+    "x:西側の共同体"
+   ],
+   "page": false,
+   "group": "",
+   "short": "以水名、參京、新西、榮四區魔法少女為中心的神濱西側共同體，由七海八千代與梓美冬統籌，互相融通戰力與魔女。"
+  },
+  {
+   "id": "e-mikazukiso-team",
+   "kind": "organization",
+   "name": "三日月莊小隊",
+   "jp": "チームみかづき荘",
+   "aliases": [
+    "チームみかづき荘",
+    "三日月莊隊",
+    "水月莊隊"
+   ],
+   "keys": [
+    "x:チームみかづき荘"
+   ],
+   "page": true,
+   "group": "",
+   "short": "環彩羽擔任隊長，由七海八千代、由比鶴乃、深月菲莉希亞、二葉莎奈組成的五人隊伍，以三日月莊為家。"
+  },
+  {
+   "id": "e-yachiyo-old-team",
+   "kind": "organization",
+   "name": "七海八千代的舊隊伍",
+   "jp": "七海やちよのチーム",
+   "aliases": [
+    "八千代的舊隊伍",
+    "やちよたちのチーム"
+   ],
+   "keys": [
+    "x:七海やちよのチーム"
+   ],
+   "page": true,
+   "group": "",
+   "short": "彩羽來到神濱以前，七海八千代擔任隊長的隊伍，成員有梓美冬、十咎桃子、由比鶴乃、雪野加奈惠、安名梅露等人。"
+  },
+  {
+   "id": "e-momoko-team",
+   "kind": "organization",
+   "name": "十咎桃子小隊",
+   "jp": "十咎ももこのチーム",
+   "aliases": [
+    "チームももこ",
+    "桃子隊",
+    "かもれトライアングル"
+   ],
+   "keys": [
+    "x:十咎ももこのチーム",
+    "x:チームももこ"
+   ],
+   "page": true,
+   "group": "",
+   "short": "十咎桃子擔任隊長，與水波玲奈、秋野楓組成的三人隊伍；玲奈與楓經常吵架，由桃子居中調停。"
+  },
+  {
+   "id": "e-nanaka-team",
+   "kind": "organization",
+   "name": "常盤七香小隊",
+   "jp": "常盤ななかのチーム",
+   "aliases": [
+    "盟約",
+    "チームななか",
+    "常盤ななかの同盟",
+    "七香隊"
+   ],
+   "keys": [
+    "x:常盤ななかのチーム",
+    "x:盟約",
+    "x:チームななか"
+   ],
+   "page": true,
+   "group": "",
+   "short": "常盤七香與志伸晶、夏目佳子、純美雨以「盟約」結成的隊伍，共同目標是打倒仇敵魔女，戰略由七香擬定。"
+  },
+  {
+   "id": "e-tsutsuji-sisters",
+   "kind": "organization",
+   "name": "杜鵑姊妹",
+   "jp": "つつじシスターズ",
+   "aliases": [
+    "靜海木葉的隊伍",
+    "靜海木葉一家",
+    "静海このはのチーム"
+   ],
+   "keys": [
+    "x:つつじシスターズ",
+    "x:静海このはのチーム"
+   ],
+   "page": true,
+   "group": "",
+   "short": "靜海木葉、遊佐葉月、三栗菖蒲三人既是隊友也是家人；「杜鵑姊妹」是她們承接保鑣委託時菖蒲取的暫定名號。"
+  },
+  {
+   "id": "e-masara-team",
+   "kind": "organization",
+   "name": "真良隊",
+   "jp": "チームまさら",
+   "aliases": [
+    "チームまさら"
+   ],
+   "keys": [
+    "x:チームまさら"
+   ],
+   "page": false,
+   "group": "",
+   "short": "鏡界盃最強魔法少女隊伍決定戰中加賀見真良與粟根心的隊伍，準決賽輸給奈葉隊。"
+  },
+  {
+   "id": "e-unmei-no-sannin",
+   "kind": "organization",
+   "name": "命運的三人",
+   "jp": "運命の三人",
+   "aliases": [],
+   "keys": [
+    "x:運命の三人"
+   ],
+   "page": false,
+   "group": "",
+   "short": "相野未都對自己與伊吹麗良、桑水清佳三人隊伍的稱呼。"
+  },
+  {
+   "id": "e-kamihama-contact-network",
+   "kind": "organization",
+   "name": "神濱魔法少女聯絡網",
+   "jp": "連絡網",
+   "aliases": [
+    "聯絡網"
+   ],
+   "keys": [
+    "x:連絡網"
+   ],
+   "page": false,
+   "group": "",
+   "short": "神濱魔法少女之間互通消息的聯絡網，八千代曾透過它打聽彩羽手臂上不明物體的情報。"
+  },
+  {
+   "id": "e-kamihama-history-club",
+   "kind": "organization",
+   "name": "工匠學舍歷史研究部",
+   "jp": "歴史研究部",
+   "aliases": [
+    "歷史研究部"
+   ],
+   "keys": [
+    "x:歴史研究部",
+    "x:工匠学舎歴史研究部"
+   ],
+   "page": true,
+   "group": "",
+   "short": "工匠學舍的社團，部長古町美倉，部員吉良手鞠、三穗野星羅，名義上研究歷史，實際上是三名魔法少女的聚會所。"
+  },
+  {
+   "id": "e-kousha-student-council",
+   "kind": "organization",
+   "name": "工匠學舍學生會",
+   "jp": "工匠学舎生徒会",
+   "aliases": [],
+   "keys": [
+    "x:工匠学舎生徒会"
+   ],
+   "page": false,
+   "group": "",
+   "short": "工匠學舍的學生會，曾依要求收下三穗野星羅的電影企劃書並批准拍攝用的追加預算。"
+  },
+  {
+   "id": "e-minagi-chemistry-club",
+   "kind": "organization",
+   "name": "南凪自由學園化學部",
+   "jp": "化学部",
+   "aliases": [
+    "化學部"
+   ],
+   "keys": [
+    "x:化学部",
+    "x:化学部（南凪自由学園）"
+   ],
+   "page": false,
+   "group": "",
+   "short": "南凪自由學園的化學部，部長是高三的都雛乃，活動包括研究、參加競賽與舉辦兒童教室。"
+  },
+  {
+   "id": "e-minagi-broadcast-club",
+   "kind": "organization",
+   "name": "南凪自由學園放送部",
+   "jp": "放送部",
+   "aliases": [],
+   "keys": [
+    "x:放送部（南凪自由学園）"
+   ],
+   "page": false,
+   "group": "",
+   "short": "南凪自由學園的放送部，有社員退社後只剩四人，不足最低五人就會面臨廢社。"
+  },
+  {
+   "id": "e-shinbun-club",
+   "kind": "organization",
+   "name": "新聞部",
+   "jp": "新聞部",
+   "aliases": [
+    "ゴシップ部",
+    "八卦社"
+   ],
+   "keys": [
+    "x:新聞部"
+   ],
+   "page": false,
+   "group": "",
+   "short": "觀鳥令在南凪自由學園創立的社團，又自嘲為「八卦社」；令死後社辦原封不動，後來須讓出。"
+  },
+  {
+   "id": "e-mizuna-student-council",
+   "kind": "organization",
+   "name": "水名女學園學生會",
+   "jp": "生徒会",
+   "aliases": [],
+   "keys": [
+    "x:生徒会（水名女学園）"
+   ],
+   "page": false,
+   "group": "",
+   "short": "水名女學園的學生會，七瀨幸佳是其成員，若菜紡認為她因此擅長統合眾人。"
+  },
+  {
+   "id": "e-mizuna-festival-committee",
+   "kind": "organization",
+   "name": "水名女學園學園祭執行委員會",
+   "jp": "学園祭実行委員会",
+   "aliases": [],
+   "keys": [
+    "x:学園祭実行委員会"
+   ],
+   "page": false,
+   "group": "",
+   "short": "水名女學園學園祭的執行委員會，若菜紡、龍城明日香在內，七瀨幸佳擔任學生會聯絡人，負責巡邏與後夜祭準備。"
+  },
+  {
+   "id": "e-mizuna-drama-club",
+   "kind": "organization",
+   "name": "水名女學園演劇部",
+   "jp": "演劇部",
+   "aliases": [],
+   "keys": [
+    "x:演劇部"
+   ],
+   "page": false,
+   "group": "",
+   "short": "水名女學園的演劇部，有大道具組，學園祭時被請去協助修理校門拱門。"
+  },
+  {
+   "id": "e-mizuna-koto-club",
+   "kind": "organization",
+   "name": "水名女學園箏曲部",
+   "jp": "筝曲部",
+   "aliases": [
+    "箏曲社"
+   ],
+   "keys": [
+    "x:筝曲部"
+   ],
+   "page": false,
+   "group": "",
+   "short": "水名女學園的箏曲部，社長是天音月夜；學園祭時與茶道部合辦喝茶聽琴之會。"
+  },
+  {
+   "id": "e-mizuna-tea-club",
+   "kind": "organization",
+   "name": "水名女學園茶道部",
+   "jp": "茶道部",
+   "aliases": [
+    "茶道社"
+   ],
+   "keys": [
+    "x:茶道部"
+   ],
+   "page": false,
+   "group": "",
+   "short": "水名女學園的茶道部，學園祭時與箏曲部合辦品茶並欣賞箏曲演奏的活動。"
+  },
+  {
+   "id": "e-mizuna-culture-clubs",
+   "kind": "organization",
+   "name": "文化系社團",
+   "jp": "文化部",
+   "aliases": [],
+   "keys": [
+    "x:文化部"
+   ],
+   "page": false,
+   "group": "",
+   "short": "水名女學園學園祭中文化系社團的總稱，包括箏曲、茶道、演劇、合唱、文藝、將棋等社，和體育系社團關係不睦。"
+  },
+  {
+   "id": "e-mizuna-sports-clubs",
+   "kind": "organization",
+   "name": "體育系社團",
+   "jp": "運動部",
+   "aliases": [],
+   "keys": [
+    "x:運動部"
+   ],
+   "page": false,
+   "group": "",
+   "short": "水名女學園學園祭中體育系社團的總稱，體操、排球、柔道等社各自擺設攤位。"
+  },
+  {
+   "id": "e-hagumu-drama-club",
+   "kind": "organization",
+   "name": "安積育夢的演劇部",
+   "jp": "演劇部",
+   "aliases": [],
+   "keys": [
+    "x:はぐむの演劇部"
+   ],
+   "page": false,
+   "group": "",
+   "short": "安積育夢所屬的學校演劇部，部長要她負責全體角色的服裝設計與灰姑娘戲服製作。"
+  },
+  {
+   "id": "e-kanae-light-music-club",
+   "kind": "organization",
+   "name": "雪野加奈惠的輕音部",
+   "jp": "軽音部",
+   "aliases": [
+    "輕音部"
+   ],
+   "keys": [
+    "x:軽音部",
+    "x:かなえの軽音部"
+   ],
+   "page": false,
+   "group": "",
+   "short": "雪野加奈惠生前所屬的學校輕音部，她負責吉他；團員曾被受魔女之吻影響的男子擄走，由加奈惠與美冬救出。"
+  },
+  {
+   "id": "e-sankyoin-baseball-club",
+   "kind": "organization",
+   "name": "參京院棒球部",
+   "jp": "野球部",
+   "aliases": [],
+   "keys": [
+    "x:参京院野球部"
+   ],
+   "page": false,
+   "group": "",
+   "short": "參京院教育學園的棒球部，空穗夏希擔任經理兼啦啦隊。"
+  },
+  {
+   "id": "e-kamihama-u-track-club",
+   "kind": "organization",
+   "name": "神濱市立大附屬學校陸上部",
+   "jp": "陸上部",
+   "aliases": [
+    "陸上部"
+   ],
+   "keys": [
+    "x:神浜市立大附属学校陸上部"
+   ],
+   "page": false,
+   "group": "",
+   "short": "鈴鹿朔夜轉學後加入並立刻成為正選的田徑社，部長撕掉她的退部申請不予受理。"
+  },
+  {
+   "id": "e-sakae-performing-arts",
+   "kind": "organization",
+   "name": "榮總合學園藝能科",
+   "jp": "芸能科",
+   "aliases": [],
+   "keys": [
+    "x:芸能科"
+   ],
+   "page": false,
+   "group": "",
+   "short": "榮總合學園的學科之一，藝術科的實行委員打算請藝能科的朋友教她化妝。"
+  },
+  {
+   "id": "e-moka-chan-gakari",
+   "kind": "organization",
+   "name": "萌花照顧係",
+   "jp": "モカちゃん係",
+   "aliases": [
+    "恵萌花さんを囲う会",
+    "萌花照顧團"
+   ],
+   "keys": [
+    "x:モカちゃん係",
+    "x:恵萌花さんを囲う会"
+   ],
+   "page": false,
+   "group": "",
+   "short": "榮總合學園裡深愛「班上的天使」惠萌花的女生們組成的非官方照顧團，八雲御影等人也自稱成員。"
+  },
+  {
+   "id": "e-yachiyo-model-unit",
+   "kind": "organization",
+   "name": "八千代的模特兒組合",
+   "jp": "モデルユニット",
+   "aliases": [
+    "やちよのモデルユニット",
+    "模特兒組合"
+   ],
+   "keys": [
+    "x:やちよのモデルユニット",
+    "x:モデルのユニット"
+   ],
+   "page": true,
+   "group": "",
+   "short": "七海八千代少女時代所屬的五人模特兒組合；她在前隊長受傷後接任隊長，她的契約願望也與這個組合有關。"
+  },
+  {
+   "id": "e-mizuna-town-committee",
+   "kind": "organization",
+   "name": "水名區振興委員會",
+   "jp": "水名区町おこし委員会",
+   "aliases": [],
+   "keys": [
+    "x:水名区町おこし委員会"
+   ],
+   "page": false,
+   "group": "",
+   "short": "主辦「追尋悲戀男女足跡」集章活動的水名區地方組織，彩羽發現傳聞線索其實只是它的振興活動。"
+  },
+  {
+   "id": "e-daito-danchi-association",
+   "kind": "organization",
+   "name": "神濱大東團地自治會",
+   "jp": "神浜大東団地自治会",
+   "aliases": [],
+   "keys": [
+    "x:神浜大東団地自治会"
+   ],
+   "page": false,
+   "group": "",
+   "short": "神濱大東團地的住戶自治會，曾因有人目擊可疑人物而張貼警示海報。"
+  },
+  {
+   "id": "e-daito-chonaikai",
+   "kind": "organization",
+   "name": "大東町內會",
+   "jp": "町内会",
+   "aliases": [
+    "町內會"
+   ],
+   "keys": [
+    "x:町内会"
+   ],
+   "page": false,
+   "group": "",
+   "short": "大東地區的町內會，元旦在神社設帳篷賣平價章魚燒，並主辦兒童雜煮活動。"
+  },
+  {
+   "id": "e-kodomokai",
+   "kind": "organization",
+   "name": "兒童會",
+   "jp": "子ども会",
+   "aliases": [],
+   "keys": [
+    "x:子ども会"
+   ],
+   "page": false,
+   "group": "",
+   "short": "日本地方上為孩子舉辦活動的團體，劇中神濱數處兒童會曾辦萬聖節與聖誕活動，大東團地的長輩也曾同屬一班。"
+  },
+  {
+   "id": "e-futagi-kodomokai",
+   "kind": "organization",
+   "name": "二木市兒童會",
+   "jp": "子ども会",
+   "aliases": [],
+   "keys": [
+    "x:子ども会（二木市）"
+   ],
+   "page": false,
+   "group": "",
+   "short": "二木市的兒童會；煌里光為了內申點找Promised Blood幫忙辦活動，紅晴結菜後來也定期參加。"
+  },
+  {
+   "id": "e-chisato-kodomokai",
+   "kind": "organization",
+   "name": "千里參加的兒童會",
+   "jp": "こども会",
+   "aliases": [],
+   "keys": [
+    "x:こども会"
+   ],
+   "page": false,
+   "group": "",
+   "short": "詩音千里小時候參加的地方兒童會，會舉辦繪本朗讀；負責人曾強力要求身為繪本作家之女的千里親手畫繪本。"
+  },
+  {
+   "id": "e-fm-kamihama",
+   "kind": "organization",
+   "name": "FM神濱",
+   "jp": "FM神浜",
+   "aliases": [],
+   "keys": [
+    "x:FM神浜"
+   ],
+   "page": false,
+   "group": "",
+   "short": "神濱的廣播電台，曾邀七海八千代參加廣播劇，劇本由二葉莎奈協助構思。"
+  },
+  {
+   "id": "e-tv-kamihama",
+   "kind": "organization",
+   "name": "TV神濱",
+   "jp": "ＴＶ神浜",
+   "aliases": [],
+   "keys": [
+    "x:TV神浜"
+   ],
+   "page": false,
+   "group": "",
+   "short": "製作胡桃愛香紀錄片的神濱電視台，該單元全篇以它的旁白進行。"
+  },
+  {
+   "id": "e-hamururu",
+   "kind": "organization",
+   "name": "哈姆魯魯",
+   "jp": "はむるる",
+   "aliases": [],
+   "keys": [
+    "x:はむるる"
+   ],
+   "page": false,
+   "group": "",
+   "short": "神濱的在地甜點連鎖店，被稱為「弱小的在地連鎖」，商品有「點心村的橡實」等。"
+  },
+  {
+   "id": "e-pirate-radio-central",
+   "kind": "organization",
+   "name": "海盜廣播 Radio Central",
+   "jp": "海賊放送ラジオセントラル",
+   "aliases": [
+    "ラジオセントラル"
+   ],
+   "keys": [
+    "x:海賊放送ラジオセントラル"
+   ],
+   "page": false,
+   "group": "",
+   "short": "非法佔用公共頻段的海盜廣播，幾乎到處都收聽得到，最近一直播放史乃沙優希的歌。"
+  },
+  {
+   "id": "e-kamihama-villains",
+   "kind": "organization",
+   "name": "神濱的壞人組織",
+   "jp": "神浜の悪の組織",
+   "aliases": [],
+   "keys": [
+    "x:神浜の悪の組織"
+   ],
+   "page": false,
+   "group": "",
+   "short": "神濱壞人們結夥的組織，雪野加奈惠追查的男子曾是成員，被她的願望一舉摧毀。"
+  },
+  {
+   "id": "e-anti-social-election-group",
+   "kind": "organization",
+   "name": "選舉妨害集團",
+   "jp": "反社会的勢力のグループ",
+   "aliases": [],
+   "keys": [
+    "x:反社会的勢力のグループ"
+   ],
+   "page": false,
+   "group": "",
+   "short": "名稱在文本中被隱去的反社會集團，上次選舉時妨害候選人並圍毆十七夜的弟弟，事務所後被十七夜獨自襲擊。"
+  },
+  {
+   "id": "e-east-candidate-office",
+   "kind": "organization",
+   "name": "東區候選人選舉事務所",
+   "jp": "東の候補の事務所",
+   "aliases": [],
+   "keys": [
+    "x:東の候補の選挙事務所"
+   ],
+   "page": false,
+   "group": "",
+   "short": "神濱市長選舉中東區候選人的事務所，八雲御魂曾在此幫忙。"
+  },
+  {
+   "id": "e-waki-real-estate",
+   "kind": "organization",
+   "name": "和喜不動產",
+   "jp": "和喜不動産",
+   "aliases": [],
+   "keys": [
+    "x:和喜不動産"
+   ],
+   "page": false,
+   "group": "",
+   "short": "和喜創立的不動產開發公司，以破格條件承接神濱大東團地的翻修事業。"
+  },
+  {
+   "id": "e-jiage-brokers",
+   "kind": "organization",
+   "name": "地上業者",
+   "jp": "地上げ業者",
+   "aliases": [
+    "強收土地業者"
+   ],
+   "keys": [
+    "x:地上げ業者"
+   ],
+   "page": false,
+   "group": "",
+   "short": "以強硬手段收購南凪昔日蒼海幫地盤土地的業者，背後有魔女操縱人的惡意介入。"
+  },
+  {
+   "id": "e-minagi-scout-company",
+   "kind": "organization",
+   "name": "南凪的星探公司",
+   "jp": "スカウト会社",
+   "aliases": [],
+   "keys": [
+    "x:スカウト会社（南凪）"
+   ],
+   "page": false,
+   "group": "",
+   "short": "曾以南凪為據點的星探公司，被蒼海幫為維持治安擊潰，舊事務所後來成了囚禁純美雨的地點。"
+  },
+  {
+   "id": "e-minagi-smugglers",
+   "kind": "organization",
+   "name": "南凪走私組織",
+   "jp": "密輸組織",
+   "aliases": [],
+   "keys": [
+    "x:密輸組織"
+   ],
+   "page": false,
+   "group": "",
+   "short": "三年前在南凪港犯下殺人案的走私組織，與蒼海幫無關，其殘黨與南凪署前刑警聯手報復蒼海幫。"
+  },
+  {
+   "id": "e-scene0-smugglers",
+   "kind": "organization",
+   "name": "走私集團（Scene0）",
+   "jp": "密輸グループ",
+   "aliases": [],
+   "keys": [
+    "x:密輸グループ"
+   ],
+   "page": false,
+   "group": "",
+   "short": "Scene0中某週被舉報破獲的走私集團，宣稱遭人襲擊、交易現金被搶，愛生眩懷疑是曉美焰所為。"
+  },
+  {
+   "id": "e-sokaihei",
+   "kind": "organization",
+   "name": "蒼海幫",
+   "jp": "蒼海幇",
+   "aliases": [
+    "そうかいへい"
+   ],
+   "keys": [
+    "x:蒼海幇"
+   ],
+   "page": true,
+   "group": "",
+   "short": "以南凪為地盤的地區互助組織，純美雨祖孫三代都是成員；重視面子、禁止私鬥，強調自己是「健全清白的組織」。"
+  },
+  {
+   "id": "e-sokaihei-framers",
+   "kind": "organization",
+   "name": "陷害蒼海幫的暴力團",
+   "jp": "暴力団",
+   "aliases": [],
+   "keys": [
+    "x:蒼海幇を陥れた暴力団"
+   ],
+   "page": false,
+   "group": "",
+   "short": "與警察勾結陷害蒼海幫的神濱暴力團，被推斷非法持有槍械，名稱未提及。"
+  },
+  {
+   "id": "e-takarazaki-mutual-aid",
+   "kind": "organization",
+   "name": "寶崎市的互助組織",
+   "jp": "互助組織",
+   "aliases": [],
+   "keys": [
+    "x:宝崎市の互助組織"
+   ],
+   "page": false,
+   "group": "",
+   "short": "以寶崎市為據點的地區互助組織，與蒼海幫情同兄弟，曾收留純美雨一行；名稱未寫明。"
+  },
+  {
+   "id": "e-takarazaki-emergency-network",
+   "kind": "organization",
+   "name": "寶崎市魔法少女緊急聯絡網",
+   "jp": "宝崎市魔法少女の緊急連絡網",
+   "aliases": [],
+   "keys": [
+    "x:宝崎市魔法少女の緊急連絡網"
+   ],
+   "page": false,
+   "group": "",
+   "short": "寶崎市魔法少女之間的緊急聯絡網，神樂燦曾用它召集眾人十五分鐘內到河川敷集合。"
+  },
+  {
+   "id": "e-mitsuzuka-youth-association",
+   "kind": "organization",
+   "name": "光塚青年會",
+   "jp": "光塚青年会",
+   "aliases": [
+    "光塚の青年会",
+    "青年会"
+   ],
+   "keys": [
+    "x:光塚青年会",
+    "x:光塚の青年会",
+    "x:青年会"
+   ],
+   "page": true,
+   "group": "",
+   "short": "寶崎市光塚的地方青年團體，與光塚神社共同主辦火祭，設有學生部；神樂燦與遊狩美由利都是成員。"
+  },
+  {
+   "id": "e-hebinomiya",
+   "kind": "organization",
+   "name": "蛇之宮",
+   "jp": "蛇の宮",
+   "aliases": [],
+   "keys": [
+    "x:蛇の宮"
+   ],
+   "page": true,
+   "group": "",
+   "short": "二木市魔法少女三大派系之一，由笠音青集合曾遭年長者剝削的年幼魔法少女組成，以奪回被搶走的一切為目標。"
+  },
+  {
+   "id": "e-promised-blood",
+   "kind": "organization",
+   "name": "Promised Blood",
+   "jp": "プロミストブラッド",
+   "aliases": [
+    "誓約之血",
+    "普羅米斯特布拉德",
+    "PB"
+   ],
+   "keys": [
+    "x:プロミストブラッド"
+   ],
+   "page": true,
+   "group": "",
+   "short": "紅晴結菜率領的二木市魔法少女集團，成員互稱姊妹，指控神濱奪走魔女，企圖奪取自動淨化系統。"
+  },
+  {
+   "id": "e-promised-blood-sisters",
+   "kind": "organization",
+   "name": "Promised Blood三姊妹",
+   "jp": "三姉妹",
+   "aliases": [
+    "三姊妹（Promised Blood）"
+   ],
+   "keys": [
+    "x:三姉妹"
+   ],
+   "page": false,
+   "group": "",
+   "short": "Promised Blood的領導層：長女紅晴結菜、次女大庭樹里、三女笠音青。"
+  },
+  {
+   "id": "e-futagi-parents-association",
+   "kind": "organization",
+   "name": "結菜學校的家長會",
+   "jp": "父母会",
+   "aliases": [
+    "家長會"
+   ],
+   "keys": [
+    "x:父母会"
+   ],
+   "page": false,
+   "group": "",
+   "short": "紅晴結菜就讀學校的家長會，競選時以「市長女兒受偏袒」為由介入，使結菜的候選資格趕不上選舉。"
+  },
+  {
+   "id": "e-yuna-student-council",
+   "kind": "organization",
+   "name": "結菜學校的學生會",
+   "jp": "生徒会",
+   "aliases": [],
+   "keys": [
+    "x:結菜の学校の生徒会"
+   ],
+   "page": false,
+   "group": "",
+   "short": "紅晴結菜擔任會長的學校學生會，成員是為了在她手下改變學校而聚集的人。"
+  },
+  {
+   "id": "e-folklore",
+   "kind": "organization",
+   "name": "午夜零時的民間傳說",
+   "jp": "午前０時のフォークロア",
+   "aliases": [
+    "フォークロア",
+    "午前0時のフォークロア",
+    "午前零時的民間傳說"
+   ],
+   "keys": [
+    "x:午前０時のフォークロア",
+    "x:午前0時のフォークロア"
+   ],
+   "page": true,
+   "group": "",
+   "short": "冰室拉比主持、以湯國市為歸處的四人組織，成員分別潛入時女一族、新瑪吉斯與Promised Blood，抱持「諦念」旁觀局勢。"
+  },
+  {
+   "id": "e-bokumetsu-ha",
+   "kind": "organization",
+   "name": "撲滅派",
+   "jp": "撲滅派",
+   "aliases": [
+    "魔法少女撲滅派"
+   ],
+   "keys": [
+    "x:撲滅派"
+   ],
+   "page": true,
+   "group": "",
+   "short": "湯國市以學生為主、主張撲滅魔法少女的團體，曾霸凌冰室拉比並擄走里見那由他，後由くらら率領。"
+  },
+  {
+   "id": "e-yogo-ha",
+   "kind": "organization",
+   "name": "擁護派",
+   "jp": "擁護派",
+   "aliases": [
+    "魔法少女を擁護する人たち"
+   ],
+   "keys": [
+    "x:擁護派"
+   ],
+   "page": true,
+   "group": "",
+   "short": "湯國市相信並擁護魔法少女的人們，由白金為保護拉比組成，與撲滅派對立，載運成員的巴士曾墜崖。"
+  },
+  {
+   "id": "e-yukuni-students",
+   "kind": "organization",
+   "name": "湯國市的學生們",
+   "jp": "湯国市の学生たち",
+   "aliases": [],
+   "keys": [
+    "x:湯国市の学生たち"
+   ],
+   "page": false,
+   "group": "",
+   "short": "湯國市學生之間普遍知道魔法少女與魔女化的真相，認為魔法少女「存在本身就是惡」。"
+  },
+  {
+   "id": "e-yukuni-board-of-education",
+   "kind": "organization",
+   "name": "湯國市教育委員會",
+   "jp": "湯国市教育委員会",
+   "aliases": [],
+   "keys": [
+    "x:湯国市教育委員会"
+   ],
+   "page": false,
+   "group": "",
+   "short": "湯國市的教育委員會，三浦旭發現的石碑歸它管轄調查。"
+  },
+  {
+   "id": "e-yukuni-tourism-union",
+   "kind": "organization",
+   "name": "湯國市觀光組合",
+   "jp": "湯国市観光組合",
+   "aliases": [],
+   "keys": [
+    "x:湯国市観光組合"
+   ],
+   "page": false,
+   "group": "",
+   "short": "湯國市的觀光組合，祭典廣告請民眾到它的網站查看詳情。"
+  },
+  {
+   "id": "e-yunohana-choir",
+   "kind": "organization",
+   "name": "湯之花國際聲樂部",
+   "jp": "声楽部",
+   "aliases": [
+    "聲樂部"
+   ],
+   "keys": [
+    "x:声楽部"
+   ],
+   "page": false,
+   "group": "",
+   "short": "栗栖亞歷山德拉就讀學校的聲樂部，以練習嚴格聞名；巴士墜落事故後要求莎夏不再出現。"
+  },
+  {
+   "id": "e-tokime-clan",
+   "kind": "organization",
+   "name": "時女一族",
+   "jp": "時女一族",
+   "aliases": [],
+   "keys": [
+    "x:時女一族"
+   ],
+   "page": true,
+   "group": "",
+   "short": "自稱自古為日之本獻上靈魂的魔法少女一族，稱魔法少女為「巫」、魔女為「惡鬼」，第二部由本家的時女靜香率族人來到神濱。"
+  },
+  {
+   "id": "e-tokime-branch-families",
+   "kind": "organization",
+   "name": "時女一族分家",
+   "jp": "時女一族の分家",
+   "aliases": [
+    "時女の分家",
+    "分家"
+   ],
+   "keys": [
+    "x:時女一族の分家",
+    "x:時女の分家"
+   ],
+   "page": true,
+   "group": "",
+   "short": "散居各地的時女一族分家與其少女，受時女靜香召集來到神濱；第二部有部分分家被新瑪吉斯拉攏。"
+  },
+  {
+   "id": "e-toki-branch",
+   "kind": "organization",
+   "name": "朱鷺",
+   "jp": "朱鷺",
+   "aliases": [],
+   "keys": [
+    "x:朱鷺"
+   ],
+   "page": false,
+   "group": "",
+   "short": "時女一族的分家，讀作「とき」，三浦家與土岐家都由此分出改姓，集落現屬湯國市，是三浦旭的老家。"
+  },
+  {
+   "id": "e-toki-family",
+   "kind": "organization",
+   "name": "土岐家",
+   "jp": "土岐家",
+   "aliases": [],
+   "keys": [
+    "x:土岐家"
+   ],
+   "page": true,
+   "group": "",
+   "short": "土岐沙緒的家，住在時女集落山腳下的村子，是從時女分家生出的家系；父母曾被神子柴當作人質。"
+  },
+  {
+   "id": "e-hiroe-family",
+   "kind": "organization",
+   "name": "廣江家",
+   "jp": "広江家",
+   "aliases": [],
+   "keys": [
+    "x:広江家"
+   ],
+   "page": false,
+   "group": "",
+   "short": "廣江千春的家族，數代前從時女集落下山，能讀神子柴文字，被判定為神子柴的後裔。"
+  },
+  {
+   "id": "e-maibito",
+   "kind": "organization",
+   "name": "舞人",
+   "jp": "舞人",
+   "aliases": [],
+   "keys": [
+    "x:舞人"
+   ],
+   "page": true,
+   "group": "",
+   "short": "時女集落中追隨神子柴、負責神社儀式與舞蹈的人，與神官同樣知道巫會變成惡鬼的真相。"
+  },
+  {
+   "id": "e-satomi-family",
+   "kind": "organization",
+   "name": "里見家",
+   "jp": "里見家",
+   "aliases": [],
+   "keys": [
+    "x:里見家"
+   ],
+   "page": false,
+   "group": "",
+   "short": "里見燈花與里見那由他所屬的家族，包括院長（燈花之父）與其弟里見太助，親族關係錯綜複雜。"
+  },
+  {
+   "id": "e-satomi-group",
+   "kind": "organization",
+   "name": "里見集團",
+   "jp": "里見グループ",
+   "aliases": [
+    "里見メディカルグループ",
+    "里見醫療集團"
+   ],
+   "keys": [
+    "x:里見グループ",
+    "x:里見メディカルグループ"
+   ],
+   "page": false,
+   "group": "",
+   "short": "里見燈花父親經營的大企業集團，又稱里見醫療集團，擁有多處保養所並參與電波望遠鏡的建設。"
+  },
+  {
+   "id": "e-satomi-foundation",
+   "kind": "organization",
+   "name": "里見家的財團法人",
+   "jp": "財団法人",
+   "aliases": [],
+   "keys": [
+    "x:里見家の財団法人"
+   ],
+   "page": false,
+   "group": "",
+   "short": "里見燈花父親的財團法人，設有獎學金制度，燈花藉此讓梓美冬能自然地離家獨居。"
+  },
+  {
+   "id": "e-kaharu-group",
+   "kind": "organization",
+   "name": "香春集團",
+   "jp": "香春グループ",
+   "aliases": [
+    "香春財閥"
+   ],
+   "keys": [
+    "x:香春グループ"
+   ],
+   "page": false,
+   "group": "",
+   "short": "香春優奈家族經營的知名大企業集團，非常富有，擁有私人噴射機與料亭。"
+  },
+  {
+   "id": "e-nikaido-group",
+   "kind": "organization",
+   "name": "二階堂集團",
+   "jp": "二階堂グループ",
+   "aliases": [],
+   "keys": [
+    "x:二階堂グループ"
+   ],
+   "page": false,
+   "group": "",
+   "short": "二階堂家的企業集團，由二階堂陽斗的父親經營，陽斗將來要繼承。"
+  },
+  {
+   "id": "e-yui-family",
+   "kind": "organization",
+   "name": "由比家",
+   "jp": "由比家",
+   "aliases": [],
+   "keys": [
+    "x:由比家"
+   ],
+   "page": false,
+   "group": "",
+   "short": "由比鶴乃的家族，據說昔日是名家，戰後沒落；曾祖父創立的中華料理店在祖父時代盛極一時。"
+  },
+  {
+   "id": "e-azusa-family",
+   "kind": "organization",
+   "name": "梓家",
+   "jp": "梓家",
+   "aliases": [],
+   "keys": [
+    "x:梓家"
+   ],
+   "page": false,
+   "group": "",
+   "short": "梓美冬的老家，老字號吳服店的舊家，家教嚴格，美冬自小學箏。"
+  },
+  {
+   "id": "e-akitsuki-family",
+   "kind": "organization",
+   "name": "明槻家",
+   "jp": "明槻家",
+   "aliases": [],
+   "keys": [
+    "x:明槻家"
+   ],
+   "page": false,
+   "group": "",
+   "short": "天音月夜母親的娘家，水名區重視傳統教養的舊家；月夜在此以「明槻月夜」之名成長。"
+  },
+  {
+   "id": "e-npc-akitsuki-senpai",
+   "kind": "npc",
+   "name": "明槻學姊",
+   "jp": "明槻",
+   "aliases": [],
+   "keys": [
+    "x:明槻"
+   ],
+   "page": false,
+   "group": "npc",
+   "short": "鹽屋晴海在水名女學園的社團學姊，曾告訴晴海八雲御魂退學事件中被退學的一方沒有錯。"
+  },
+  {
+   "id": "e-tokiwa-family",
+   "kind": "organization",
+   "name": "常盤家",
+   "jp": "常盤家",
+   "aliases": [],
+   "keys": [
+    "x:常盤家"
+   ],
+   "page": false,
+   "group": "",
+   "short": "常盤七香的家，華心流的宗家，被門人利用背叛而沒落。"
+  },
+  {
+   "id": "e-miki-family",
+   "kind": "organization",
+   "name": "三木家",
+   "jp": "三木家",
+   "aliases": [],
+   "keys": [
+    "x:三木家"
+   ],
+   "page": false,
+   "group": "",
+   "short": "過去以豪農聞名的家族，在大東團地周邊建有宅邸，遺址現在是公園。"
+  },
+  {
+   "id": "e-mikuni-family",
+   "kind": "organization",
+   "name": "美國家",
+   "jp": "美国家",
+   "aliases": [],
+   "keys": [
+    "x:美国家"
+   ],
+   "page": false,
+   "group": "",
+   "short": "美國織莉子的家族，政治世家：祖父是大政治家，伯父是國會議員，父親是見瀧原市議員。"
+  },
+  {
+   "id": "e-yagami-family",
+   "kind": "organization",
+   "name": "八神家",
+   "jp": "八神家",
+   "aliases": [],
+   "keys": [
+    "x:八神家"
+   ],
+   "page": false,
+   "group": "",
+   "short": "以八神疾風為中心，與守護騎士們共同生活的一家人，疾風認為是「6人加1人」。"
+  },
+  {
+   "id": "e-meiyu-family",
+   "kind": "organization",
+   "name": "純美雨的家人",
+   "jp": "純美雨の家族",
+   "aliases": [],
+   "keys": [
+    "x:純美雨の家族"
+   ],
+   "page": false,
+   "group": "",
+   "short": "在鏡界的幻影中化為闖入常盤七香家洗劫綁人的強盜集團，組織名未說出。"
+  },
+  {
+   "id": "e-kashin-ryu",
+   "kind": "organization",
+   "name": "華心流",
+   "jp": "華心流",
+   "aliases": [],
+   "keys": [
+    "x:華心流"
+   ],
+   "page": true,
+   "group": "",
+   "short": "常盤家為宗家、自江戶時代傳承的花道流派；七香之父病倒後被高弟奪權，常盤家因此失去一切。"
+  },
+  {
+   "id": "e-ryushin-ryu",
+   "kind": "organization",
+   "name": "龍真流",
+   "jp": "竜真流",
+   "aliases": [
+    "竜真流",
+    "竜真流薙刀術"
+   ],
+   "keys": [
+    "x:竜真流"
+   ],
+   "page": false,
+   "group": "",
+   "short": "龍城明日香擔任師範代的薙刀武術流派，以規律嚴格著稱，講究「心不正則劍亦不正」。"
+  },
+  {
+   "id": "e-puella-care",
+   "kind": "organization",
+   "name": "Puella Care",
+   "jp": "ピュエラケア",
+   "aliases": [
+    "旅行調整屋",
+    "普艾拉照護"
+   ],
+   "keys": [
+    "x:ピュエラケア"
+   ],
+   "page": true,
+   "group": "",
+   "short": "莉薇婭·梅黛洛斯、篠目夜鶴、佐和月出里三人的旅行調整屋，以「絕對中立」為信條，受丘比之託來到神濱。"
+  },
+  {
+   "id": "e-rojiura-kids-support",
+   "kind": "organization",
+   "name": "巷弄兒童支援",
+   "jp": "路地裏キッズサポート",
+   "aliases": [
+    "NPO法人路地裏キッズサポート"
+   ],
+   "keys": [
+    "x:路地裏キッズサポート"
+   ],
+   "page": false,
+   "group": "",
+   "short": "支援在社會黑暗中打滾的少年少女的NPO法人，莉薇婭初見覺得可疑。"
+  },
+  {
+   "id": "e-livia-circus",
+   "kind": "organization",
+   "name": "莉薇婭待過的劇團",
+   "jp": "劇団",
+   "aliases": [],
+   "keys": [
+    "x:リヴィアのいた劇団"
+   ],
+   "page": false,
+   "group": "",
+   "short": "莉薇婭·梅黛洛斯過去待過的馬戲劇團，位於被大自然包圍的地方，確切位置不明。"
+  },
+  {
+   "id": "e-livia-traffickers",
+   "kind": "organization",
+   "name": "販賣莉薇婭的犯罪集團",
+   "jp": "人身売買の組織",
+   "aliases": [],
+   "keys": [
+    "x:リヴィアを売った犯罪組織"
+   ],
+   "page": false,
+   "group": "",
+   "short": "利用繁華街孩子並以假警察擄人的人口販賣集團，莉薇婭推斷其目的是「進貨」孩子販賣。"
+  },
+  {
+   "id": "e-shii-seminar-facility",
+   "kind": "organization",
+   "name": "自我覺醒研討會設施",
+   "jp": "自我の覚醒セミナー施設",
+   "aliases": [
+    "シィを育てた施設",
+    "撫養椎的機構"
+   ],
+   "keys": [
+    "x:自我の覚醒セミナー施設",
+    "x:シィを育てた施設"
+   ],
+   "page": false,
+   "group": "",
+   "short": "收養父母雙亡的椎、利用她讀心能力做假煩惱諮詢的研討會團體，成員後來全被夕殺害。"
+  },
+  {
+   "id": "e-shitaiya-gang",
+   "kind": "organization",
+   "name": "追查死體屋的反社會勢力",
+   "jp": "反社会勢力",
+   "aliases": [],
+   "keys": [
+    "x:死体屋を追う反社会勢力"
+   ],
+   "page": false,
+   "group": "",
+   "short": "雇用約翰等打工仔的犯罪組織，追查「死體屋」，其老大自稱「大叔」。"
+  },
+  {
+   "id": "e-kuro-former-teams",
+   "kind": "organization",
+   "name": "小黑曾加入的隊伍",
+   "jp": "くろがかつて所属したチーム",
+   "aliases": [],
+   "keys": [
+    "x:くろがかつて所属したチーム"
+   ],
+   "page": false,
+   "group": "",
+   "short": "小黑過去待過的數支魔法少女隊伍，她因戰鬥失誤被排擠，或自認被當成誘餌，最後都沒有留下。"
+  },
+  {
+   "id": "e-hyper-at-home",
+   "kind": "organization",
+   "name": "超級居家感",
+   "jp": "ハイパーアットホーム",
+   "aliases": [],
+   "keys": [
+    "x:ハイパーアットホーム"
+   ],
+   "page": false,
+   "group": "",
+   "short": "在參京區搭訕路人的新興宗教團體，自稱要讓人從「錯誤的世界」覺醒，兜售其實只是水的「聖水」。"
+  },
+  {
+   "id": "e-hangure",
+   "kind": "organization",
+   "name": "半灰集團",
+   "jp": "半グレ",
+   "aliases": [],
+   "keys": [
+    "x:半グレ"
+   ],
+   "page": false,
+   "group": "",
+   "short": "介於暴力團與一般人之間的不良集團，冰室拉比推測投石犯逃進了這類人的巢穴。"
+  },
+  {
+   "id": "e-koshinjo",
+   "kind": "organization",
+   "name": "徵信社",
+   "jp": "興信所",
+   "aliases": [],
+   "keys": [
+    "x:興信所"
+   ],
+   "page": false,
+   "group": "",
+   "short": "里見那由他委託的徵信社，回報她母親為取得親權正在調查里見太助。"
+  },
+  {
+   "id": "e-papa-search-team",
+   "kind": "organization",
+   "name": "那由他爸爸搜索隊",
+   "jp": "なゆたんパパ捜索隊",
+   "aliases": [
+    "パパ捜索隊",
+    "搜索隊"
+   ],
+   "keys": [
+    "x:なゆたんパパ捜索隊",
+    "x:パパ捜索隊",
+    "x:捜索隊"
+   ],
+   "page": false,
+   "group": "",
+   "short": "八雲御影命名的小隊，成員是里見那由他、御影與冰室拉比，目的是找回那由他的父親里見太助。"
+  },
+  {
+   "id": "e-online-cooking-circle",
+   "kind": "organization",
+   "name": "線上料理社團",
+   "jp": "オンラインお料理サークル",
+   "aliases": [],
+   "keys": [
+    "x:オンラインお料理サークル"
+   ],
+   "page": false,
+   "group": "",
+   "short": "里見那由他與冰室拉比以化名參加的線上料理社團，那由他在此請教便當與蛋糕食譜。"
+  },
+  {
+   "id": "e-fake-mahou-shoujo-investigators",
+   "kind": "organization",
+   "name": "偽魔法少女調查隊",
+   "jp": "偽魔法少女調査隊",
+   "aliases": [],
+   "keys": [
+    "x:偽魔法少女調査隊"
+   ],
+   "page": false,
+   "group": "",
+   "short": "木崎衣美里與阿見莉愛把相談所改裝成調查本部後取的隊名，用來追查偽魔法少女。"
+  },
+  {
+   "id": "e-rescue-team",
+   "kind": "organization",
+   "name": "魔法少女救援隊",
+   "jp": "魔法少女レスキュー隊",
+   "aliases": [],
+   "keys": [
+    "x:魔法少女レスキュー隊"
+   ],
+   "page": false,
+   "group": "",
+   "short": "美凪紗紗羅自稱的身分，以救助人命為第一，曾邀鹿目圓與巴麻美加入。"
+  },
+  {
+   "id": "e-holy-girls",
+   "kind": "organization",
+   "name": "聖夜少女隊",
+   "jp": "ホーリーガールズ",
+   "aliases": [],
+   "keys": [
+    "x:ホーリーガールズ"
+   ],
+   "page": false,
+   "group": "",
+   "short": "夢境中綾野梨花、五十鈴憐、木崎衣美里、志伸晶組成的隊伍，為了在聖誕節前讓全鎮快樂，略稱「ホリガ」。"
+  },
+  {
+   "id": "e-anti-christmas-army",
+   "kind": "organization",
+   "name": "聖誕節反對軍團",
+   "jp": "クリスマス反対軍団",
+   "aliases": [],
+   "keys": [
+    "x:クリスマス反対軍団"
+   ],
+   "page": false,
+   "group": "",
+   "short": "深月菲莉希亞一時興起要與二葉莎奈組成的「正義軍團」，莎奈說名字像壞人，隨即作罷。"
+  },
+  {
+   "id": "e-reindeer-santa-delivery",
+   "kind": "organization",
+   "name": "麋鹿聖誕老人宅配",
+   "jp": "トナカイサンタの宅配便",
+   "aliases": [],
+   "keys": [
+    "x:トナカイサンタの宅配便"
+   ],
+   "page": false,
+   "group": "",
+   "short": "遊戲中由比鶴乃與深月菲莉希亞的自稱，到各城鎮「宅配笑容」並回收笑容能量。"
+  },
+  {
+   "id": "e-thirteen-club",
+   "kind": "organization",
+   "name": "13歲俱樂部",
+   "jp": "13歳クラブ",
+   "aliases": [],
+   "keys": [
+    "x:13歳クラブ"
+   ],
+   "page": false,
+   "group": "",
+   "short": "夏目佳子、三栗菖蒲與深月菲莉希亞以同為13歲為由組成的小團體，曾邀奈葉等人到13歲時加入。"
+  },
+  {
+   "id": "e-pichi-onna",
+   "kind": "organization",
+   "name": "現代年輕活潑少女隊",
+   "jp": "ナウでヤングなピチピチの女の子",
+   "aliases": [
+    "ピチ女"
+   ],
+   "keys": [
+    "x:ピチ女"
+   ],
+   "page": false,
+   "group": "",
+   "short": "八雲御魂取名、由玲奈、楓、桃子、御魂、十七夜組成的隊伍，在活動中獲得特別獎，略稱「ピチ女」。"
+  },
+  {
+   "id": "e-nakayoshi-sisters-team",
+   "kind": "organization",
+   "name": "相親相愛姊妹隊",
+   "jp": "仲良し姉妹",
+   "aliases": [],
+   "keys": [
+    "x:チーム仲良し姉妹"
+   ],
+   "page": false,
+   "group": "",
+   "short": "笠音青取名的Promised Blood隊伍，成員是青、蘭華、結菜、光、樹里，在活動中分工參賽。"
+  },
+  {
+   "id": "e-historia-team",
+   "kind": "organization",
+   "name": "歷史隊",
+   "jp": "ヒストリアチーム",
+   "aliases": [],
+   "keys": [
+    "x:ヒストリアチーム"
+   ],
+   "page": false,
+   "group": "",
+   "short": "搞笑活動中七海八千代號稱「花了兩千年」召集的綠隊，成員包括台與等歷史上的魔法少女。"
+  },
+  {
+   "id": "e-kamiha-magica",
+   "kind": "organization",
+   "name": "Kamiha☆Magica",
+   "jp": "カミハ☆マギカ",
+   "aliases": [
+    "神濱☆魔法"
+   ],
+   "keys": [
+    "x:カミハ☆マギカ"
+   ],
+   "page": false,
+   "group": "",
+   "short": "水波玲奈等五人組成的神濱在地偶像團體，在神Fes偶像祭中擊敗對手拿下MVP。"
+  },
+  {
+   "id": "e-merry-blood",
+   "kind": "organization",
+   "name": "Merry Blood",
+   "jp": "メリーブラッド",
+   "aliases": [],
+   "keys": [
+    "x:メリーブラッド"
+   ],
+   "page": false,
+   "group": "",
+   "short": "神Fes偶像祭中的重金屬偶像團體，首輪對決輸給Kamiha☆Magica。"
+  },
+  {
+   "id": "e-tokime-ki-democracy",
+   "kind": "organization",
+   "name": "時女ki民主",
+   "jp": "時女kiデモクラシー",
+   "aliases": [],
+   "keys": [
+    "x:時女kiデモクラシー"
+   ],
+   "page": false,
+   "group": "",
+   "short": "神Fes偶像祭中的大正浪漫偶像團體，名稱取自時女一族，在電競對決輸給史乃沙優希。"
+  },
+  {
+   "id": "e-world-hakoniwa-committee",
+   "kind": "organization",
+   "name": "世界箱庭委員會",
+   "jp": "世界箱庭委員会",
+   "aliases": [],
+   "keys": [
+    "x:世界箱庭委員会"
+   ],
+   "page": false,
+   "group": "",
+   "short": "作品《終約聖書》中的敵對組織，有暗殺實行部隊與參謀部隊。"
+  },
+  {
+   "id": "e-x-for-knight",
+   "kind": "organization",
+   "name": "X for Knight",
+   "jp": "X for Knight",
+   "aliases": [],
+   "keys": [
+    "x:X for Knight"
+   ],
+   "page": false,
+   "group": "",
+   "short": "同人作家真九位院老師的同人社團，銷量不佳，所以水樹壘這樣的常客很容易被記住。"
+  },
+  {
+   "id": "e-needle-roller",
+   "kind": "organization",
+   "name": "針滾輪",
+   "jp": "ニードルローラー",
+   "aliases": [],
+   "keys": [
+    "x:ニードルローラー"
+   ],
+   "page": false,
+   "group": "",
+   "short": "劇中的搞笑漫才組合，保澄雫一度誤以為是流行的龐克樂團，毬子亞彌華用雙關吐槽。"
+  },
+  {
+   "id": "e-best-newcomer",
+   "kind": "organization",
+   "name": "最佳新人",
+   "jp": "ベスト・ニューカマー",
+   "aliases": [],
+   "keys": [
+    "x:ベスト・ニューカマー"
+   ],
+   "page": false,
+   "group": "",
+   "short": "繪本世界中由牧野郁美、觀鳥令、安名梅露、雪野加奈惠組成的四人樂團。"
+  },
+  {
+   "id": "e-ikumi-idol-agency",
+   "kind": "organization",
+   "name": "牧野郁美的偶像事務所",
+   "jp": "アイドル事務所",
+   "aliases": [],
+   "keys": [
+    "x:牧野郁美のアイドル事務所"
+   ],
+   "page": false,
+   "group": "",
+   "short": "IF世界中牧野郁美設立的偶像事務所，成員有她的後輩們與水波玲奈，觀鳥令任攝影師兼見習經紀人。"
+  },
+  {
+   "id": "e-calm-help",
+   "kind": "organization",
+   "name": "卡姆幫手",
+   "jp": "カームヘルプ",
+   "aliases": [
+    "Calm Help"
+   ],
+   "keys": [
+    "x:カームヘルプ"
+   ],
+   "page": false,
+   "group": "",
+   "short": "家事代行派遣公司，紅晴結菜透過網路簽約，由它派遣伊並滿到府。"
+  },
+  {
+   "id": "e-coco-ichibanya",
+   "kind": "organization",
+   "name": "CoCo壹番屋",
+   "jp": "カレーハウスCoCo壱番屋",
+   "aliases": [],
+   "keys": [
+    "x:カレーハウスCoCo壱番屋"
+   ],
+   "page": false,
+   "group": "",
+   "short": "現實中的咖哩連鎖店，八千代解說它由創辦人經營的喫茶店咖哩出名後轉型而成。"
+  },
+  {
+   "id": "e-pink-tapir",
+   "kind": "organization",
+   "name": "粉紅貘",
+   "jp": "ピンク・タピール",
+   "aliases": [],
+   "keys": [
+    "x:ピンク・タピール"
+   ],
+   "page": false,
+   "group": "",
+   "short": "以勳章巧克力聞名的巧克力品牌，在見瀧原車站前有直營店。"
+  },
+  {
+   "id": "e-summer-pop-snack-maker",
+   "kind": "organization",
+   "name": "夏日流行祭主辦廠商",
+   "jp": "お菓子メーカー",
+   "aliases": [],
+   "keys": [
+    "x:お菓子メーカー（サマーポップフェスティバル主催）"
+   ],
+   "page": false,
+   "group": "",
+   "short": "開發「魔法三重起司」零食並主辦夏日流行祭的零食廠商，文中未提名稱。"
+  },
+  {
+   "id": "e-space-debris-lab",
+   "kind": "organization",
+   "name": "太空垃圾監視研究所",
+   "jp": "スペースデブリ監視の研究所",
+   "aliases": [],
+   "keys": [
+    "x:スペースデブリ監視の研究所"
+   ],
+   "page": false,
+   "group": "",
+   "short": "監視大型太空垃圾並公開資料的研究所，里見燈花提到可用其資料預測流星落下。"
+  },
+  {
+   "id": "e-six-time-champion-team",
+   "kind": "organization",
+   "name": "六連霸隊伍",
+   "jp": "大会６連覇中のチーム",
+   "aliases": [],
+   "keys": [
+    "x:6連覇中のチーム"
+   ],
+   "page": false,
+   "group": "",
+   "short": "七彩夏日繪活動的棒球大會中正在爭取七連霸的強隊，以足球強校的女孩為主力，預賽與準決賽都提前結束比賽。"
+  },
+  {
+   "id": "e-puella-magi-holy-quintet",
+   "kind": "organization",
+   "name": "魔法少女神聖五重奏",
+   "jp": "ピュエラ・マギ・ホーリー・クインテット",
+   "aliases": [],
+   "keys": [
+    "x:ピュエラ・マギ・ホーリー・クインテット"
+   ],
+   "page": false,
+   "group": "",
+   "short": "偽見瀧原中，巴麻美、鹿目圓、美樹沙耶香、佐倉杏子、曉美焰組成的隊伍名。"
+  },
+  {
+   "id": "e-pleiades-saints",
+   "kind": "organization",
+   "name": "普雷阿迪斯聖團",
+   "jp": "プレイアデス聖団",
+   "aliases": [
+    "聖団",
+    "昴宿星聖團"
+   ],
+   "keys": [
+    "x:プレイアデス聖団",
+    "x:聖団"
+   ],
+   "page": true,
+   "group": "",
+   "short": "《魔法少女和美》中和紗米琪與海香、薰等七人組成的魔法少女集團，米琪魔女化後立志否定魔法少女系統並讓她復活。"
+  },
+  {
+   "id": "e-hozuki-team",
+   "kind": "organization",
+   "name": "酸漿市魔法少女隊",
+   "jp": "ホオズキ市の魔法少女チーム",
+   "aliases": [
+    "ホオズキ市の魔法少女",
+    "荷包市的魔法少女"
+   ],
+   "keys": [
+    "x:ホオズキ市の魔法少女チーム",
+    "x:ホオズキ市の魔法少女"
+   ],
+   "page": false,
+   "group": "",
+   "short": "《魔法少女鈴音》中奏遙香擔任隊長，與詩音千里、成見亞里紗、日向茉莉組成的四人隊伍。"
+  },
+  {
+   "id": "e-team-nanoha",
+   "kind": "organization",
+   "name": "奈葉隊",
+   "jp": "チームなのは",
+   "aliases": [],
+   "keys": [
+    "x:チームなのは"
+   ],
+   "page": false,
+   "group": "",
+   "short": "高町奈葉、菲特、八神疾風從海鳴市參加鏡界盃的隊伍，是最年少的參賽隊伍。"
+  },
+  {
+   "id": "e-time-space-administration-bureau",
+   "kind": "organization",
+   "name": "時空管理局",
+   "jp": "時空管理局",
+   "aliases": [],
+   "keys": [
+    "x:時空管理局"
+   ],
+   "page": false,
+   "group": "",
+   "short": "《魔法少女奈葉》中取締次元犯罪的組織，奈葉三人平時協助其工作。"
+  },
+  {
+   "id": "e-wolkenritter",
+   "kind": "organization",
+   "name": "夜天的守護騎士",
+   "jp": "夜天の守護騎士",
+   "aliases": [
+    "守護騎士"
+   ],
+   "keys": [
+    "x:夜天の守護騎士"
+   ],
+   "page": false,
+   "group": "",
+   "short": "服侍夜天之書主人的四名騎士：希格諾姆、夏瑪爾、維塔與守護獸薩菲拉。"
+  },
+  {
+   "id": "e-lycoris",
+   "kind": "organization",
+   "name": "莉可麗絲",
+   "jp": "リコリス",
+   "aliases": [
+    "Lycoris"
+   ],
+   "keys": [
+    "x:リコリス"
+   ],
+   "page": true,
+   "group": "",
+   "short": "《Lycoris Recoil》中隸屬DA的少女特工，穿學生制服帶槍，在事件發生前暗中處理罪犯與恐怖分子。"
+  },
+  {
+   "id": "e-tart-fan-club",
+   "kind": "organization",
+   "name": "塔魯特粉絲俱樂部",
+   "jp": "タルトのファンクラブ",
+   "aliases": [],
+   "keys": [
+    "x:タルトのファンクラブ"
+   ],
+   "page": false,
+   "group": "",
+   "short": "IF世界聖乙女學園中，塔魯特因學校介紹影片爆紅而出現的粉絲團。"
+  },
+  {
+   "id": "e-seiotome-student-council",
+   "kind": "organization",
+   "name": "聖乙女學園學生會",
+   "jp": "聖乙女学園生徒会",
+   "aliases": [
+    "仮面生徒会",
+    "假面學生會"
+   ],
+   "keys": [
+    "x:聖乙女学園生徒会"
+   ],
+   "page": true,
+   "group": "",
+   "short": "IF世界聖乙女學園的學生會，由戴面具的三姊妹拉皮努、可魯波、米諾把持，又稱「假面學生會」，暗中收集IF因子。"
+  },
+  {
+   "id": "e-seiotome-kitaku-club",
+   "kind": "organization",
+   "name": "歸宅部",
+   "jp": "帰宅部",
+   "aliases": [],
+   "keys": [
+    "x:帰宅部"
+   ],
+   "page": false,
+   "group": "",
+   "short": "IF世界聖乙女學園的正式社團，有社辦但活動只是普通回家，社員是莉茲。"
+  },
+  {
+   "id": "e-seiotome-bible-club",
+   "kind": "organization",
+   "name": "聖書研究會",
+   "jp": "聖書研究会",
+   "aliases": [],
+   "keys": [
+    "x:聖書研究会"
+   ],
+   "page": false,
+   "group": "",
+   "short": "IF世界聖乙女學園的社團，社員只有塔魯特與梅麗莎，向莉茲借用歸宅部社辦的一半。"
+  },
+  {
+   "id": "e-seiotome-tea-faction",
+   "kind": "organization",
+   "name": "紅茶派",
+   "jp": "英国紅茶派",
+   "aliases": [],
+   "keys": [
+    "x:紅茶派"
+   ],
+   "page": false,
+   "group": "",
+   "short": "IF世界聖乙女學園中偏好英國紅茶的派系，與傳統法式咖啡歐蕾派相對，學生會全員屬於此派。"
+  },
+  {
+   "id": "e-masked-sisters",
+   "kind": "organization",
+   "name": "假面三姊妹",
+   "jp": "仮面の三姉妹",
+   "aliases": [
+    "仮面の魔法少女",
+    "假面魔法少女"
+   ],
+   "keys": [
+    "x:仮面の三姉妹",
+    "x:仮面の魔法少女"
+   ],
+   "page": true,
+   "group": "",
+   "short": "伊莎貝拉的三個女兒拉皮努、可魯波、米諾，戴面具的英格蘭陣營魔法少女，靠強迫侍女許願獲得力量。"
+  },
+  {
+   "id": "e-french-army",
+   "kind": "organization",
+   "name": "法國軍",
+   "jp": "フランス軍",
+   "aliases": [
+    "法軍"
+   ],
+   "keys": [
+    "x:フランス軍"
+   ],
+   "page": true,
+   "group": "",
+   "short": "英法百年戰爭中奉查理王太子為旗幟的法軍，由塔魯特擔任旗手，吉爾·德·雷、拉·伊爾等人同行。"
+  },
+  {
+   "id": "e-english-army",
+   "kind": "organization",
+   "name": "英格蘭軍",
+   "jp": "イングランド軍",
+   "aliases": [],
+   "keys": [
+    "x:イングランド軍"
+   ],
+   "page": false,
+   "group": "",
+   "short": "英法百年戰爭中與法國作戰的英格蘭軍；夢中的英格蘭方幾乎都是可魯波召喚的魔女與使魔。"
+  },
+  {
+   "id": "e-anglo-coalition",
+   "kind": "organization",
+   "name": "聯合英格蘭陣營",
+   "jp": "連合イングランド陣営",
+   "aliases": [
+    "連合イングランド軍",
+    "聯合英格蘭軍"
+   ],
+   "keys": [
+    "x:連合イングランド陣営"
+   ],
+   "page": true,
+   "group": "",
+   "short": "承認亨利六世為英法國王、由英格蘭與勃艮第派組成的聯軍，伊莎貝拉與三姊妹站在這一方。"
+  },
+  {
+   "id": "e-dauphin-faction",
+   "kind": "organization",
+   "name": "查理王太子派",
+   "jp": "シャルル王太子派",
+   "aliases": [
+    "王太子派"
+   ],
+   "keys": [
+    "x:シャルル王太子派"
+   ],
+   "page": false,
+   "group": "",
+   "short": "不承認亨利六世兼任英法國王、擁立查理王太子的法國勢力，自稱「真正的法軍」，奧爾良是其最後要地。"
+  },
+  {
+   "id": "e-armagnac",
+   "kind": "organization",
+   "name": "阿馬尼亞克派",
+   "jp": "アルマニャック派",
+   "aliases": [
+    "阿瑪尼亞克派"
+   ],
+   "keys": [
+    "x:アルマニャック派"
+   ],
+   "page": false,
+   "group": "",
+   "short": "1410年為對抗勃艮第派結成的法國派系，繼承遇刺王弟路易的遺志，後來擁立查理王太子為繼承人。"
+  },
+  {
+   "id": "e-burgundy",
+   "kind": "organization",
+   "name": "勃艮第派",
+   "jp": "ブルゴーニュ派",
+   "aliases": [],
+   "keys": [
+    "x:ブルゴーニュ派"
+   ],
+   "page": false,
+   "group": "",
+   "short": "以勃艮第公與伊莎貝拉王后為首、與英格蘭結盟的法國派系，與阿馬尼亞克派對立使法國陷入內戰。"
+  },
+  {
+   "id": "e-scottish-army",
+   "kind": "organization",
+   "name": "蘇格蘭軍",
+   "jp": "スコットランド軍",
+   "aliases": [],
+   "keys": [
+    "x:スコットランド軍"
+   ],
+   "page": false,
+   "group": "",
+   "short": "因與英格蘭不和而渡海支援查理王太子派的軍隊，1424年曾與王太子派合軍。"
+  },
+  {
+   "id": "e-dual-monarchy",
+   "kind": "organization",
+   "name": "英法二元王國",
+   "jp": "イングランド・フランス二重王国",
+   "aliases": [],
+   "keys": [
+    "x:イングランド・フランス二重王国"
+   ],
+   "page": false,
+   "group": "",
+   "short": "1422年英法兩王相繼去世後誕生的英法合一王國，劇中說是伊莎貝拉出賣法國王權的結果。"
+  },
+  {
+   "id": "e-dragon-order",
+   "kind": "organization",
+   "name": "神聖羅馬帝國龍騎士團",
+   "jp": "ドラゴン騎士団",
+   "aliases": [
+    "神聖ローマ帝国ドラゴン騎士団",
+    "龍騎士團"
+   ],
+   "keys": [
+    "x:神聖ローマ帝国ドラゴン騎士団",
+    "x:ドラゴン騎士団"
+   ],
+   "page": true,
+   "group": "",
+   "short": "神聖羅馬帝國的騎士團，自認是「皇帝陛下之劍」與信仰守護者，愛麗莎·采莉絲卡與沃爾肯施坦是其成員。"
+  },
+  {
+   "id": "e-visconti",
+   "kind": "organization",
+   "name": "維斯康提家",
+   "jp": "ヴィスコンティ家",
+   "aliases": [],
+   "keys": [
+    "x:ヴィスコンティ家"
+   ],
+   "page": false,
+   "group": "",
+   "short": "以米蘭為據點的義大利名門，莉茲以霍克伍德之孫的身分出生在此並與丘比締約。"
+  },
+  {
+   "id": "e-highway-raiders",
+   "kind": "organization",
+   "name": "街道盜賊",
+   "jp": "街道荒らし",
+   "aliases": [],
+   "keys": [
+    "x:街道荒らし"
+   ],
+   "page": false,
+   "group": "",
+   "short": "淪為掠奪者的傭兵殘黨，1427年前後在法國各地大肆掠奪。"
+  },
+  {
+   "id": "e-mizuna-clan",
+   "kind": "organization",
+   "name": "水名家",
+   "jp": "水名家",
+   "aliases": [],
+   "keys": [
+    "x:水名家"
+   ],
+   "page": true,
+   "group": "",
+   "short": "神濱戰神子篇中北養的領主家族，當主水名正綱，女兒是水名露；身為外樣受國主隅谷支配，與泰黨結盟。"
+  },
+  {
+   "id": "e-taito",
+   "kind": "organization",
+   "name": "泰黨",
+   "jp": "泰党",
+   "aliases": [],
+   "keys": [
+    "x:泰党"
+   ],
+   "page": true,
+   "group": "",
+   "short": "神濱戰神子篇中隱居山中的武裝集團，首領山右衛門，千鶴是其女兒與第一高手，擅長手裡劍與滑空術。"
+  },
+  {
+   "id": "e-kousei",
+   "kind": "organization",
+   "name": "巧生",
+   "jp": "巧生",
+   "aliases": [],
+   "keys": [
+    "x:巧生"
+   ],
+   "page": true,
+   "group": "",
+   "short": "神濱戰神子篇中相磨國泰黨西鄰的工匠聚落與職人集團，祕密為泰黨打造武具，被推定為工匠區的前身。"
+  },
+  {
+   "id": "e-toraya-ranged-team",
+   "kind": "organization",
+   "name": "遠距離隊",
+   "jp": "遠距離チーム",
+   "aliases": [],
+   "keys": [
+    "x:遠距離チーム"
+   ],
+   "page": false,
+   "group": "",
+   "short": "二木市過去的派系鬥爭中，虎屋町一方的遠距離攻擊小隊，門前橋決戰時埋伏在橋前。"
+  },
+  {
+   "id": "e-maino-ichiza",
+   "kind": "organization",
+   "name": "舞之一座",
+   "jp": "舞の一座",
+   "aliases": [],
+   "keys": [
+    "x:舞の一座"
+   ],
+   "page": false,
+   "group": "",
+   "short": "神濱戰神子篇中水名露最喜歡的旅行舞團，受水名神社禰宜之邀演出。"
+  },
+  {
+   "id": "e-meto-clan",
+   "kind": "organization",
+   "name": "梅特一族",
+   "jp": "メトの一族",
+   "aliases": [],
+   "keys": [
+    "x:メトの一族"
+   ],
+   "page": true,
+   "group": "",
+   "short": "古埃及對王家絕對服從的一族，世代讓與神締約的少女出仕王家以換取庇護，埃博妮在此長大。"
+  },
+  {
+   "id": "e-ptolemaic",
+   "kind": "organization",
+   "name": "托勒密王朝",
+   "jp": "プトレマイオス朝",
+   "aliases": [],
+   "keys": [
+    "x:プトレマイオス朝"
+   ],
+   "page": false,
+   "group": "",
+   "short": "埃及的王朝，末期被捲入羅馬人之間的權力鬥爭，梅特一族世代效忠。"
+  },
+  {
+   "id": "e-vestal-virgins",
+   "kind": "organization",
+   "name": "維斯塔的煌乙女",
+   "jp": "ウェスタの煌乙女",
+   "aliases": [
+    "維斯塔貞女"
+   ],
+   "keys": [
+    "x:ウェスタの煌乙女"
+   ],
+   "page": false,
+   "group": "",
+   "short": "獻身羅馬守護女神維斯塔、終身守護聖火的巫女；阿瑪琉莉絲幼時曾受邀卻拒絕，劇中暗示她們與魔法少女有關。"
+  },
+  {
+   "id": "e-isis-cult",
+   "kind": "organization",
+   "name": "伊西斯教團",
+   "jp": "イシス教団",
+   "aliases": [],
+   "keys": [
+    "x:イシス教団"
+   ],
+   "page": false,
+   "group": "",
+   "short": "龐貝城中信奉埃及女神伊西斯的教團，協助散布維蘇威火山將噴發的預言，並提供避難船隻。"
+  },
+  {
+   "id": "e-pompeii-council",
+   "kind": "organization",
+   "name": "市參事會",
+   "jp": "都市参事会",
+   "aliases": [],
+   "keys": [
+    "x:都市参事会"
+   ],
+   "page": false,
+   "group": "",
+   "short": "龐貝的實權機關，馬留斯家在其中有很大發言權，其意向能左右全城命運。"
+  },
+  {
+   "id": "e-mongol-empire",
+   "kind": "organization",
+   "name": "蒙古帝國",
+   "jp": "モンゴル帝国",
+   "aliases": [],
+   "keys": [
+    "x:モンゴル帝国"
+   ],
+   "page": true,
+   "group": "",
+   "short": "藏地的羅剎女篇中入侵西藏的世界帝國；正確歷史中西藏以和平方式歸順，文化反而影響了蒙古。"
+  },
+  {
+   "id": "e-mongol-army",
+   "kind": "organization",
+   "name": "蒙古軍",
+   "jp": "モンゴル軍",
+   "aliases": [],
+   "keys": [
+    "x:モンゴル軍"
+   ],
+   "page": false,
+   "group": "",
+   "short": "蹂躪西藏、焚毀赫露迦故鄉與各地尼僧院的蒙古帝國軍隊。"
+  },
+  {
+   "id": "e-helka-faith",
+   "kind": "organization",
+   "name": "赫露迦教",
+   "jp": "ヘルカ教",
+   "aliases": [],
+   "keys": [
+    "x:ヘルカ教"
+   ],
+   "page": false,
+   "group": "",
+   "short": "以赫露迦為救世主的信仰，口號是「眾生救濟、極樂淨土」，蒙古方稱之為邪教。"
+  },
+  {
+   "id": "e-white-hill-order",
+   "kind": "organization",
+   "name": "白丘教團",
+   "jp": "白い丘の教団",
+   "aliases": [],
+   "keys": [
+    "x:白い丘の教団"
+   ],
+   "page": false,
+   "group": "",
+   "short": "西藏數一數二的大教團，旗下教團眾多、財力雄厚，被推測對應史實的薩迦派。"
+  },
+  {
+   "id": "e-queendom",
+   "kind": "organization",
+   "name": "女王國",
+   "jp": "女王国",
+   "aliases": [],
+   "keys": [
+    "x:女王国"
+   ],
+   "page": false,
+   "group": "",
+   "short": "卑彌呼為收束倭國大亂建立的聯合政權，台與的故鄉也屬於女王國。"
+  },
+  {
+   "id": "e-sisters-war-band",
+   "kind": "organization",
+   "name": "姊妹戰士團",
+   "jp": "姉妹の戦士団",
+   "aliases": [
+    "熊の爪の戦士団",
+    "熊爪戰士團"
+   ],
+   "keys": [
+    "x:姉妹の戦士団",
+    "x:熊の爪の戦士団"
+   ],
+   "page": true,
+   "group": "",
+   "short": "由埃貝的熊爪戰士團改名而成、以奧爾加為首領的維京戰士團，是岡希爾德願望的產物，在斯坦福橋之戰中潰滅。"
+  },
+  {
+   "id": "e-dawn-war-band",
+   "kind": "organization",
+   "name": "曉之戰士團",
+   "jp": "暁の戦士団",
+   "aliases": [],
+   "keys": [
+    "x:暁の戦士団"
+   ],
+   "page": false,
+   "group": "",
+   "short": "阿爾內率領、在當地頗有名聲的維京戰士團，被敵對的伊斯維克戰士團消滅。"
+  },
+  {
+   "id": "e-da",
+   "kind": "organization",
+   "name": "DA",
+   "jp": "DA",
+   "aliases": [
+    "獨立治安維持組織"
+   ],
+   "keys": [
+    "x:DA"
+   ],
+   "page": false,
+   "group": "",
+   "short": "《Lycoris Recoil》聯動中的獨立治安維持組織，莉可麗絲隸屬其下並在此受訓，千束與瀧奈都出身於此。"
+  },
+  {
+   "id": "e-links",
+   "kind": "organization",
+   "name": "LinkS",
+   "jp": "LinkS",
+   "aliases": [],
+   "keys": [
+    "x:LinkS"
+   ],
+   "page": true,
+   "group": "",
+   "short": "劇中的女子偶像團體，成員有「さぁちゃん」「りっちゃん」等；十咎桃子與水波玲奈在它的演唱會上相識。"
+  },
+  {
+   "id": "e-isabeau-clan",
+   "kind": "organization",
+   "name": "伊莎貝拉一族",
+   "jp": "イザボーの一族",
+   "aliases": [],
+   "keys": [
+    "x:イザボーの一族"
+   ],
+   "page": false,
+   "group": "",
+   "short": "IF世界中約百年前接管聖乙女學園並使其沒落的一族，被視為伊莎貝拉夫人與三姊妹的祖先，實為同一批人。"
+  },
+  {
+   "id": "e-isabeau-maids",
+   "kind": "organization",
+   "name": "伊莎貝拉的侍女",
+   "jp": "イザボーの侍女",
+   "aliases": [
+    "物言わぬ侍女たち",
+    "沉默的侍女們"
+   ],
+   "keys": [
+    "x:イザボーの侍女"
+   ],
+   "page": true,
+   "group": "",
+   "short": "伊莎貝拉與三姊妹蒐集來的有素質少女，多被強迫締約、獻出願望後失去意志，成為沉默如人偶的魔法少女。"
+  }
+ ],
+ "map": {
+  "x:リリアンナ": "x:聖リリアンナ学園"
+ }
+}

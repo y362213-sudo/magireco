@@ -1,0 +1,3407 @@
+{
+ "entities": [
+  {
+   "id": "e-hikarizuka-community-center",
+   "kind": "place",
+   "name": "光塚公民館",
+   "jp": "光塚の公民館",
+   "aliases": [
+    "公民館",
+    "寶崎市公民館",
+    "宝崎市の公民館"
+   ],
+   "keys": [
+    "x:宝崎市の公民館",
+    "x:光塚の公民館",
+    "x:ネオマギウスの拠点の公民館",
+    "x:公民館"
+   ],
+   "page": true,
+   "group": "",
+   "short": "寶崎市光塚地區的公民館，是光塚青年會籌備火祭的據點，也是新瑪吉斯的集合處與藍家姬奈的藏身處。"
+  },
+  {
+   "id": "e-kamihama-daito-danchi",
+   "kind": "place",
+   "name": "神濱大東團地",
+   "jp": "神浜大東団地",
+   "aliases": [
+    "大東團地",
+    "大東団地"
+   ],
+   "keys": [
+    "x:神浜大東団地",
+    "x:大東団地",
+    "x:瀬奈みことの団地"
+   ],
+   "page": true,
+   "group": "",
+   "short": "神濱市大東區屋齡近五十年的巨型集合住宅，全60棟；瀨奈命曾住在此，並在屋頂魔女化。"
+  },
+  {
+   "id": "e-observatory",
+   "kind": "place",
+   "name": "天文台",
+   "jp": "天文台",
+   "aliases": [],
+   "keys": [
+    "x:天文台"
+   ],
+   "page": false,
+   "group": "",
+   "short": "劇中提到的天文台；第一部里見燈花從這裡發射電波刺激瓦爾普吉斯之夜，另一活動中也出現同名設施。"
+  },
+  {
+   "id": "e-amanohashidate",
+   "kind": "place",
+   "name": "天橋立",
+   "jp": "天橋立",
+   "aliases": [],
+   "keys": [
+    "x:天橋立"
+   ],
+   "page": false,
+   "group": "",
+   "short": "日本京都府的觀光名勝；八千代提到從胯下倒看風景的習俗，海上砂嘴看起來像架在天上的橋。"
+  },
+  {
+   "id": "e-hikiya",
+   "kind": "place",
+   "name": "天疋屋",
+   "jp": "天疋屋",
+   "aliases": [],
+   "keys": [
+    "x:天疋屋"
+   ],
+   "page": false,
+   "group": "",
+   "short": "醫院附近的水果甜點店，冰室拉比推薦這裡的聖代；店名疑似戲仿現實中的老字號高級水果店。"
+  },
+  {
+   "id": "e-amane-sisters-shrine",
+   "kind": "place",
+   "name": "天音姊妹取名的神社",
+   "jp": "天音姉妹の神社",
+   "aliases": [],
+   "keys": [
+    "x:天音姉妹の神社"
+   ],
+   "page": false,
+   "group": "",
+   "short": "為天音月夜、月咲取名的神社，離兩人家都有點遠；姊妹在此相遇，也在此吹笛找回自我。"
+  },
+  {
+   "id": "e-amane-bamboo-workshop",
+   "kind": "place",
+   "name": "天音竹工房",
+   "jp": "天音竹工房",
+   "aliases": [
+    "天音家の工房",
+    "天音家工房",
+    "天音竹工坊"
+   ],
+   "keys": [
+    "x:天音竹工房",
+    "x:天音家の工房"
+   ],
+   "page": true,
+   "group": "",
+   "short": "天音月咲的父親在工匠區經營的竹工藝工房，製作樂器等竹製品，有多名弟子住在工房。"
+  },
+  {
+   "id": "e-goddess-secret-room",
+   "kind": "place",
+   "name": "女神的秘密房間",
+   "jp": "女神さまの秘密の部屋",
+   "aliases": [],
+   "keys": [
+    "x:女神さまの秘密の部屋"
+   ],
+   "page": false,
+   "group": "",
+   "short": "位在「女神」心中、以暗號開啟的不可思議房間，空中浮著許多能映出記憶的窗戶。"
+  },
+  {
+   "id": "e-fairy-tree",
+   "kind": "place",
+   "name": "妖精之樹",
+   "jp": "妖精の樹",
+   "aliases": [],
+   "keys": [
+    "x:妖精の樹"
+   ],
+   "page": false,
+   "group": "",
+   "short": "棟雷米村泉水附近的一棵樹；特別的星期日，村裡的孩子會到樹下吃便當、掛上花冠裝飾。"
+  },
+  {
+   "id": "e-gakudo",
+   "kind": "place",
+   "name": "學童保育",
+   "jp": "学童保育",
+   "aliases": [
+    "學童",
+    "課後托育"
+   ],
+   "keys": [
+    "x:学童保育"
+   ],
+   "page": false,
+   "group": "",
+   "short": "小學生放學後等家長來接的照護設施，由貴真里愛在此打工，都雛乃也曾來開化學實驗教室。"
+  },
+  {
+   "id": "e-takarazaki",
+   "kind": "place",
+   "name": "寶崎市",
+   "jp": "宝崎市",
+   "aliases": [
+    "寶崎",
+    "宝崎"
+   ],
+   "keys": [
+    "x:宝崎市",
+    "x:宝崎"
+   ],
+   "page": true,
+   "group": "",
+   "short": "與神濱市相鄰的城市，環彩羽的家鄉；第二部中光塚地區與新瑪吉斯的據點也在市內。"
+  },
+  {
+   "id": "e-takarazaki-pastry-shop",
+   "kind": "place",
+   "name": "寶崎的西點店",
+   "jp": "宝崎の洋菓子店",
+   "aliases": [],
+   "keys": [
+    "x:宝崎の洋菓子店"
+   ],
+   "page": false,
+   "group": "",
+   "short": "位在環家寶崎老家附近、步行約五分鐘的西點店，在環姊妹回老家的劇情中出現。"
+  },
+  {
+   "id": "e-takarazaki-daiichiji-station",
+   "kind": "place",
+   "name": "寶崎第一次站",
+   "jp": "宝崎第一次駅",
+   "aliases": [],
+   "keys": [
+    "x:宝崎第一次駅"
+   ],
+   "page": false,
+   "group": "",
+   "short": "寶崎市內有往神濱方向月台的車站；佐和月出里曾坐過站在此下車，後來又在此徘徊而被站員保護。"
+  },
+  {
+   "id": "e-takarazaki-station",
+   "kind": "place",
+   "name": "寶崎站",
+   "jp": "宝崎駅",
+   "aliases": [],
+   "keys": [
+    "x:宝崎駅"
+   ],
+   "page": false,
+   "group": "",
+   "short": "新瑪吉斯一行與神樂燦約見的寶崎車站，周邊在犯罪情報地圖上是最紅的區域。"
+  },
+  {
+   "id": "e-indoor-pool",
+   "kind": "place",
+   "name": "室內泳池",
+   "jp": "室内プール",
+   "aliases": [],
+   "keys": [
+    "x:室内プール"
+   ],
+   "page": false,
+   "group": "",
+   "short": "水上樂園中靠近結界最深處的室內泳池，進入後就出不來，圓與沙耶香曾被困於此。"
+  },
+  {
+   "id": "e-island-path",
+   "kind": "place",
+   "name": "通往小島的一本道",
+   "jp": "小島への一本道",
+   "aliases": [],
+   "keys": [
+    "x:小島への一本道"
+   ],
+   "page": false,
+   "group": "",
+   "short": "海水浴場附近隨潮汐出現或消失、通往小島的一條路，以美景與漂亮貝殼聞名。"
+  },
+  {
+   "id": "e-helca-nunnery",
+   "kind": "place",
+   "name": "赫露迦的尼僧院",
+   "jp": "尼僧院",
+   "aliases": [],
+   "keys": [
+    "x:尼僧院（チベット）",
+    "x:尼僧院（ヘルカ）"
+   ],
+   "page": true,
+   "group": "",
+   "short": "十三世紀西藏培育羅剎女候選人的尼僧院，赫露迦所屬；其他僧院遭蒙古攻陷後成為最後一座。"
+  },
+  {
+   "id": "e-observation-deck",
+   "kind": "place",
+   "name": "城裡最高的展望台",
+   "jp": "展望台",
+   "aliases": [],
+   "keys": [
+    "x:展望台"
+   ],
+   "page": false,
+   "group": "",
+   "short": "神濱最高的展望台；更紗帆奈要瀨奈命在此看夜景，命在這裡看到「HAPPY BIRTHDAY」。"
+  },
+  {
+   "id": "e-mountain-hut",
+   "kind": "place",
+   "name": "山中小屋",
+   "jp": "山小屋",
+   "aliases": [],
+   "keys": [
+    "x:山小屋"
+   ],
+   "page": false,
+   "group": "",
+   "short": "撲滅派擄走里見那由他後審問她的山中小屋，三浦旭在此讓那由他昏睡。"
+  },
+  {
+   "id": "e-cape",
+   "kind": "place",
+   "name": "岬角",
+   "jp": "岬",
+   "aliases": [],
+   "keys": [
+    "x:岬"
+   ],
+   "page": false,
+   "group": "",
+   "short": "海水浴場附近的陡峭岬角，在夏日活動中多次出現，是看夕陽的地點，也有少女墜崖的往事。"
+  },
+  {
+   "id": "e-cape-abandoned-lighthouse",
+   "kind": "place",
+   "name": "岬角廢燈塔",
+   "jp": "岬の廃灯台",
+   "aliases": [],
+   "keys": [
+    "x:岬の廃灯台"
+   ],
+   "page": false,
+   "group": "",
+   "short": "離海水浴場稍遠的岬角上一座廢棄燈塔，荒涼陰森，四周沒有人煙。"
+  },
+  {
+   "id": "e-kosho-junk-city",
+   "kind": "place",
+   "name": "工匠廢品城",
+   "jp": "工匠ジャンクシティ",
+   "aliases": [
+    "工匠Junk City"
+   ],
+   "keys": [
+    "x:工匠ジャンクシティ"
+   ],
+   "page": false,
+   "group": "",
+   "short": "活動中遊戲世界的城鎮，離中央塔最近，能取得各種廢料零件，舊車輛基地裡有錄音室。"
+  },
+  {
+   "id": "e-kosho-ward",
+   "kind": "place",
+   "name": "工匠區",
+   "jp": "工匠区",
+   "aliases": [],
+   "keys": [
+    "x:工匠区"
+   ],
+   "page": true,
+   "group": "",
+   "short": "神濱市東側的一區，工房與職人聚集，有工匠學舍、天音竹工房等。"
+  },
+  {
+   "id": "e-kosho-gakusha",
+   "kind": "place",
+   "name": "工匠學舍",
+   "jp": "工匠学舎",
+   "aliases": [],
+   "keys": [
+    "x:工匠学舎"
+   ],
+   "page": true,
+   "group": "",
+   "short": "工匠區的國高中一貫學校，設有設計學科；天音月咲、千秋理子、三穗野星羅、古町美倉等人就讀。"
+  },
+  {
+   "id": "e-kosho-gakusha-hokora",
+   "kind": "place",
+   "name": "工匠學舍校舍後的祠",
+   "jp": "工匠学舎の校舎裏の祠",
+   "aliases": [],
+   "keys": [
+    "x:工匠学舎の祠"
+   ],
+   "page": false,
+   "group": "",
+   "short": "工匠學舍校舍後方據說是能量點的古老祠堂，水樹壘在此扮演霸王，成為怪聲傳聞的來源。"
+  },
+  {
+   "id": "e-kosho-gakusha-kofun",
+   "kind": "place",
+   "name": "工匠學舍後山古墳",
+   "jp": "工匠学舎の裏山",
+   "aliases": [
+    "工匠學舍後山"
+   ],
+   "keys": [
+    "x:工匠学舎の裏山古墳"
+   ],
+   "page": false,
+   "group": "",
+   "short": "工匠學舍後山其實是一座大型古墳，古町美倉考證並許願後由市立大發掘，石室保存完好如新。"
+  },
+  {
+   "id": "e-mami-home",
+   "kind": "place",
+   "name": "巴麻美的家",
+   "jp": "巴マミの家",
+   "aliases": [],
+   "keys": [
+    "x:巴マミの家"
+   ],
+   "page": false,
+   "group": "",
+   "short": "巴麻美在見瀧原住的有閣樓的公寓，她在這裡迎接圓等新人，也與愛生眩相處。"
+  },
+  {
+   "id": "e-city-univ-library",
+   "kind": "place",
+   "name": "市立大學圖書館",
+   "jp": "市立大の図書館",
+   "aliases": [],
+   "keys": [
+    "x:市立大の図書館"
+   ],
+   "page": false,
+   "group": "",
+   "short": "神濱市立大學的圖書館，古町美倉在此借閱專門書，吉良手鞠把書中夾的地圖交給司書保管。"
+  },
+  {
+   "id": "e-kanna-facility",
+   "kind": "place",
+   "name": "帆奈被寄養的設施",
+   "jp": "帆奈が預けられた施設",
+   "aliases": [],
+   "keys": [
+    "x:帆奈が預けられた施設"
+   ],
+   "page": false,
+   "group": "",
+   "short": "更紗帆奈雙親死後被送去的設施，她始終無法融入，某天忽然失蹤，推測那時成為魔法少女。"
+  },
+  {
+   "id": "e-tokoyo-no-kuni",
+   "kind": "place",
+   "name": "常夜之國",
+   "jp": "常夜の国",
+   "aliases": [
+    "夜之國"
+   ],
+   "keys": [
+    "x:常夜の国"
+   ],
+   "page": false,
+   "group": "",
+   "short": "歷史被改寫後太陽不再升起的法國，魔女與使魔不躲進結界、公然橫行。"
+  },
+  {
+   "id": "e-suzuran-illusion-world",
+   "kind": "place",
+   "name": "幸福鈴蘭之謠的幻之世界",
+   "jp": "幸せスズランのウワサの幻の世界",
+   "aliases": [
+    "幻之世界"
+   ],
+   "keys": [
+    "x:幸せスズランのウワサの幻の世界"
+   ],
+   "page": true,
+   "group": "",
+   "short": "幸福鈴蘭之謠製造的幻之世界，美琴椿、天乃鈴音等人在神濱中央區過著平穩日常；椿稱之為虛假的世界。"
+  },
+  {
+   "id": "e-phantom-underpass",
+   "kind": "place",
+   "name": "幻之地下道",
+   "jp": "幻の地下道",
+   "aliases": [],
+   "keys": [
+    "x:幻の地下道"
+   ],
+   "page": false,
+   "group": "",
+   "short": "神濱監獄附近的地下鐵工程遺址，施工時挖到監獄地下而中止開發，成為都市傳說。"
+  },
+  {
+   "id": "e-ghost-cafe",
+   "kind": "place",
+   "name": "幽靈專用咖啡廳",
+   "jp": "幽霊専用カフェ",
+   "aliases": [],
+   "keys": [
+    "x:幽霊専用カフェ"
+   ],
+   "page": false,
+   "group": "",
+   "short": "夢中出現、只有幽靈光顧的咖啡廳，聚集的都是前魔法少女，店本身也是某人想像的產物。"
+  },
+  {
+   "id": "e-shinsei-abandoned-building",
+   "kind": "place",
+   "name": "新西區的廢棄大樓",
+   "jp": "廃ビル",
+   "aliases": [],
+   "keys": [
+    "x:廃ビル（新西区）"
+   ],
+   "page": false,
+   "group": "",
+   "short": "新西區建設放棄地附近預定拆除的廢棄大樓，內有魔女結界，後因瓦斯外洩引發大爆炸。"
+  },
+  {
+   "id": "e-uwasa-aquarium-ruins",
+   "kind": "place",
+   "name": "謠水族館集合地的廢墟",
+   "jp": "廃墟",
+   "aliases": [],
+   "keys": [
+    "x:廃墟（ウワサアクアリウム集合地）"
+   ],
+   "page": false,
+   "group": "",
+   "short": "第二次謠水族館的集合地點，眾人在此換上泳裝，再由保澄雫以魔法傳送進場。"
+  },
+  {
+   "id": "e-abandoned-merry-go-round",
+   "kind": "place",
+   "name": "廢棄遊樂園的旋轉木馬",
+   "jp": "廃遊園地のメリーゴーランド",
+   "aliases": [],
+   "keys": [
+    "x:廃遊園地のメリーゴーランド"
+   ],
+   "page": false,
+   "group": "",
+   "short": "鎮上廢棄遊樂園裡局部損壞的旋轉木馬，在一片黑暗中獨自發光、緩緩轉動。"
+  },
+  {
+   "id": "e-nobesoragi",
+   "kind": "place",
+   "name": "延空木",
+   "jp": "延空木",
+   "aliases": [],
+   "keys": [
+    "x:延空木"
+   ],
+   "page": false,
+   "group": "",
+   "short": "《Lycoris Recoil》世界中東京的地標高塔；井之上瀧奈因神濱看不到它而判斷此地離東京很遠。"
+  },
+  {
+   "id": "e-abandoned-construction-site",
+   "kind": "place",
+   "name": "建設放棄地",
+   "jp": "建設放棄地",
+   "aliases": [
+    "廢棄工地"
+   ],
+   "keys": [
+    "x:建設放棄地"
+   ],
+   "page": false,
+   "group": "",
+   "short": "新西區的廢棄工地；第一部水波玲奈選在這裡道歉以引出謠，十咎桃子也在那裡等人。"
+  },
+  {
+   "id": "e-shadow-prison",
+   "kind": "place",
+   "name": "影之牢獄",
+   "jp": "影の牢獄",
+   "aliases": [],
+   "keys": [
+    "x:影の牢獄"
+   ],
+   "page": false,
+   "group": "",
+   "short": "地獄之門通往的永遠地獄，莉茲與拉皮努的魂魄被鎖在這個任何人都夠不到的地方。"
+  },
+  {
+   "id": "e-wandering-forest",
+   "kind": "place",
+   "name": "彷徨之森",
+   "jp": "彷徨いの森",
+   "aliases": [],
+   "keys": [
+    "x:彷徨いの森"
+   ],
+   "page": false,
+   "group": "",
+   "short": "煩惱的人會迷入的不可思議森林，進入的人會像反覆思考一樣不斷繞圈迷路。"
+  },
+  {
+   "id": "e-misaki-mansion",
+   "kind": "place",
+   "name": "御崎宅",
+   "jp": "御崎邸",
+   "aliases": [],
+   "keys": [
+    "x:御崎邸"
+   ],
+   "page": false,
+   "group": "",
+   "short": "御崎海香自己買下的豪宅，空房很多、廚房設備齊全，與牧薰、和美同住。"
+  },
+  {
+   "id": "e-shinobu-dojo",
+   "kind": "place",
+   "name": "志伸道場",
+   "jp": "志伸道場",
+   "aliases": [],
+   "keys": [
+    "x:志伸道場"
+   ],
+   "page": false,
+   "group": "",
+   "short": "志伸晶家的空手道場；晶的父親是武術家，曾在足球研修中指導牧薰。"
+  },
+  {
+   "id": "e-ark-of-thoughts",
+   "kind": "place",
+   "name": "思念方舟",
+   "jp": "想いの箱舟",
+   "aliases": [],
+   "keys": [
+    "x:想いの箱舟"
+   ],
+   "page": true,
+   "group": "",
+   "short": "把人們殘存的乙女記憶封入書中而形成的書中世界，每本書由與乙女有關之人的思念構成。"
+  },
+  {
+   "id": "e-war-memorial",
+   "kind": "place",
+   "name": "戰爭慰靈碑",
+   "jp": "戦争の慰霊碑",
+   "aliases": [],
+   "keys": [
+    "x:戦争の慰霊碑"
+   ],
+   "page": false,
+   "group": "",
+   "short": "供奉三浦旭曾祖父（祖父之父）的戰爭慰靈碑，因旭當初許下的願望而間接遭到拆除。"
+  },
+  {
+   "id": "e-empty-classroom",
+   "kind": "place",
+   "name": "放學後的空教室",
+   "jp": "放課後の空き教室",
+   "aliases": [],
+   "keys": [
+    "x:放課後の空き教室"
+   ],
+   "page": false,
+   "group": "",
+   "short": "桐野紗枝學校裡沒人來的空教室，放學後知道她真面目的朋友在此閒聊；她許願後這段關係消失。"
+  },
+  {
+   "id": "e-church-village",
+   "kind": "place",
+   "name": "有教會的村莊",
+   "jp": "教会のある村",
+   "aliases": [],
+   "keys": [
+    "x:教会のある村"
+   ],
+   "page": false,
+   "group": "",
+   "short": "百年戰爭時期砦附近有名巡禮教會所在的村莊，栗樹很多，後被英軍佔領。"
+  },
+  {
+   "id": "e-new-mayor-ryotei",
+   "kind": "place",
+   "name": "新市長會食的料亭",
+   "jp": "料亭",
+   "aliases": [],
+   "keys": [
+    "x:新市長の会食の料亭"
+   ],
+   "page": false,
+   "group": "",
+   "short": "網路上查不到、知者自知的名店料亭，新市長與院長在此會食，店內被人裝了竊聽器。"
+  },
+  {
+   "id": "e-minagi-new-building",
+   "kind": "place",
+   "name": "水名女學園新校舍",
+   "jp": "新校舎",
+   "aliases": [],
+   "keys": [
+    "x:新校舎（水名女学園）"
+   ],
+   "page": false,
+   "group": "",
+   "short": "水名女學園正在遷入的新校舍，學園祭時有解謎密室逃脫與鬼屋等班級展示。"
+  },
+  {
+   "id": "e-shinsei-chuo-station",
+   "kind": "place",
+   "name": "新西中央站",
+   "jp": "新西中央駅",
+   "aliases": [],
+   "keys": [
+    "x:新西中央駅"
+   ],
+   "page": false,
+   "group": "",
+   "short": "神濱新西區的車站，里見那由他一行從湯國搭電車回來時在此抵達。"
+  },
+  {
+   "id": "e-shinsei-ward",
+   "kind": "place",
+   "name": "新西區",
+   "jp": "新西区",
+   "aliases": [],
+   "keys": [
+    "x:新西区"
+   ],
+   "page": true,
+   "group": "",
+   "short": "神濱市的一區，環彩羽在第一部第1章最初到訪之處，市立大附屬學校與里見醫療中心都在此。"
+  },
+  {
+   "id": "e-new-train-depot",
+   "kind": "place",
+   "name": "新車輛基地",
+   "jp": "新車両基地",
+   "aliases": [],
+   "keys": [
+    "x:新車両基地"
+   ],
+   "page": false,
+   "group": "",
+   "short": "和泉十七夜懷疑瑪吉斯可能遷移據點的地方，實為她暫時離開去試探彩羽等人的藉口。"
+  },
+  {
+   "id": "e-drought-village",
+   "kind": "place",
+   "name": "旱災村",
+   "jp": "日照りのムラ",
+   "aliases": [
+    "南方的村子"
+   ],
+   "keys": [
+    "x:日照りのムラ"
+   ],
+   "page": false,
+   "group": "",
+   "short": "卑彌呼派台與前去試驗的持續乾旱的村子，村人一度以「巫女大人」款待台與。"
+  },
+  {
+   "id": "e-minagi-old-building",
+   "kind": "place",
+   "name": "水名女學園舊校舍",
+   "jp": "水名女学園の旧校舎",
+   "aliases": [
+    "舊校舍"
+   ],
+   "keys": [
+    "x:旧校舎（水名女学園）"
+   ],
+   "page": true,
+   "group": "",
+   "short": "水名女學園正在遷往新校舍的舊校舍，交流會當天二樓水管破裂，正下方的茶道部被淹。"
+  },
+  {
+   "id": "e-old-train-depot",
+   "kind": "place",
+   "name": "舊車輛基地",
+   "jp": "旧車両基地",
+   "aliases": [],
+   "keys": [
+    "x:旧車両基地"
+   ],
+   "page": true,
+   "group": "",
+   "short": "神濱東區棄置老舊車輛的車輛基地，十七夜判斷它是謠分布空白圓的圓心，遮蔽物多。"
+  },
+  {
+   "id": "e-tokime-shrine",
+   "kind": "place",
+   "name": "時女集落的神社",
+   "jp": "時女の神社",
+   "aliases": [
+    "久兵衛様を祀る神社"
+   ],
+   "keys": [
+    "x:時女の神社"
+   ],
+   "page": false,
+   "group": "",
+   "short": "時女集落山坡上的神社，有神樂舞台與平時不開的神殿，被千春視為時女一族的根源。"
+  },
+  {
+   "id": "e-tokime-village",
+   "kind": "place",
+   "name": "時女集落",
+   "jp": "時女集落",
+   "aliases": [
+    "時女の集落",
+    "時女一族の集落",
+    "時女本家の集落",
+    "時女聚落"
+   ],
+   "keys": [
+    "x:時女集落",
+    "x:時女の集落",
+    "x:時女一族の集落",
+    "x:時女一族本家の集落"
+   ],
+   "page": true,
+   "group": "",
+   "short": "霧峰村深山中與世隔絕的時女一族本家村落，時女靜香的故鄉；神子柴死後轉而推動溫泉觀光。"
+  },
+  {
+   "id": "e-tokime-branch-village",
+   "kind": "place",
+   "name": "時女分家的海邊村莊",
+   "jp": "時女分家の村",
+   "aliases": [],
+   "keys": [
+    "x:時女分家の村"
+   ],
+   "page": true,
+   "group": "",
+   "short": "神濱市外靠海、屬時女集落分家的村莊，巫已被視為迷信，有成年前禁止與外人戀愛的村規。"
+  },
+  {
+   "id": "e-tokime-onsen",
+   "kind": "place",
+   "name": "時女集落溫泉",
+   "jp": "時女集落の温泉",
+   "aliases": [],
+   "keys": [
+    "x:時女集落の温泉"
+   ],
+   "page": false,
+   "group": "",
+   "short": "時女集落的溫泉，神子柴死後整修通路作為觀光地推廣，時女靜香邀協助者免費入住。"
+  },
+  {
+   "id": "e-tokime-waterfall-basin",
+   "kind": "place",
+   "name": "時女集落的瀑布潭",
+   "jp": "滝壺",
+   "aliases": [
+    "例の滝壺"
+   ],
+   "keys": [
+    "x:滝壺",
+    "x:時女集落の滝壺"
+   ],
+   "page": false,
+   "group": "",
+   "short": "時女集落神社另一側水流極強的瀑布潭，水底沉著大量歷代巫的遺骸，被稱為祖先長眠之處。"
+  },
+  {
+   "id": "e-rift-of-spacetime",
+   "kind": "place",
+   "name": "時空狹縫",
+   "jp": "時空の狭間",
+   "aliases": [
+    "時間悖論空間"
+   ],
+   "keys": [
+    "x:時空の狭間"
+   ],
+   "page": false,
+   "group": "",
+   "short": "因時間悖論而產生的不穩定時空，景色奇異、沒有任何地標，走了也不覺得有前進。"
+  },
+  {
+   "id": "e-homura-room",
+   "kind": "place",
+   "name": "曉美焰的房間",
+   "jp": "暁美ほむらの部屋",
+   "aliases": [],
+   "keys": [
+    "x:暁美ほむらの部屋"
+   ],
+   "page": false,
+   "group": "",
+   "short": "曉美焰在見瀧原的住處；她與愛生眩、佐倉杏子在此商量對策，並要眩待在這裡別出去。"
+  },
+  {
+   "id": "e-komorebi-no-oka",
+   "kind": "place",
+   "name": "木漏れ日之丘",
+   "jp": "木漏れ日の丘",
+   "aliases": [],
+   "keys": [
+    "x:木漏れ日の丘"
+   ],
+   "page": false,
+   "group": "",
+   "short": "榮區附近賣水果塔的店（可能是甜點店），秋野楓很喜歡這裡的水果塔。"
+  },
+  {
+   "id": "e-unfinished-condo",
+   "kind": "place",
+   "name": "未完工分讓大樓遺址",
+   "jp": "未完成の分譲マンション跡",
+   "aliases": [
+    "落武者墓遺址"
+   ],
+   "keys": [
+    "x:未完成の分譲マンション跡"
+   ],
+   "page": false,
+   "group": "",
+   "short": "傳說拆除落武者之墓興建卻始終沒完工的大樓，白天也昏暗，龍城明日香與美凪紗紗羅在此修行。"
+  },
+  {
+   "id": "e-toki-village",
+   "kind": "place",
+   "name": "朱鷺集落",
+   "jp": "朱鷺集落",
+   "aliases": [
+    "三浦旭的集落"
+   ],
+   "keys": [
+    "x:朱鷺集落"
+   ],
+   "page": false,
+   "group": "",
+   "short": "湯國市山林中的聚落，三浦旭的家所在地，居民多從事林業或狩獵，山中有平家落人傳說的石碑。"
+  },
+  {
+   "id": "e-higashi-no-mizuumi",
+   "kind": "place",
+   "name": "東之湖",
+   "jp": "東ノ湖",
+   "aliases": [],
+   "keys": [
+    "x:東ノ湖"
+   ],
+   "page": false,
+   "group": "",
+   "short": "和泉十七夜說「這一帶說到湖就只有東之湖」，是某位與她相識之人最喜歡的地方。"
+  },
+  {
+   "id": "e-tohoku",
+   "kind": "place",
+   "name": "東北地方",
+   "jp": "東北地方",
+   "aliases": [],
+   "keys": [
+    "x:東北地方"
+   ],
+   "page": false,
+   "group": "",
+   "short": "日本東北地區；兩人逃亡北上的方向，常盤七香的地圖上以叉號標出隨機傷人事件現場。"
+  },
+  {
+   "id": "e-higashi-ogi-bridge",
+   "kind": "place",
+   "name": "東扇橋",
+   "jp": "東扇橋",
+   "aliases": [],
+   "keys": [
+    "x:東扇橋"
+   ],
+   "page": false,
+   "group": "",
+   "short": "二木市分隔虎屋町與龍崎兩區的三座橋之中位於東側的一座，與西扇橋、門前橋並列。"
+  },
+  {
+   "id": "e-pine-grove",
+   "kind": "place",
+   "name": "松林",
+   "jp": "松林",
+   "aliases": [
+    "海岸松林"
+   ],
+   "keys": [
+    "x:松林"
+   ],
+   "page": false,
+   "group": "",
+   "short": "海邊民宿往海水浴場途中會穿過的松林，視線不佳，在夏日活動中多次出現。"
+  },
+  {
+   "id": "e-hatenashi-mirrors",
+   "kind": "place",
+   "name": "無盡鏡界",
+   "jp": "果てなしのミラーズ",
+   "aliases": [
+    "ミラーズ",
+    "鏡界",
+    "無盡的鏡界"
+   ],
+   "keys": [
+    "x:果てなしのミラーズ"
+   ],
+   "page": true,
+   "group": "",
+   "short": "鏡之魔女的巨大結界，能產生精巧的複製品，連結各地，是神濱最重要的異空間之一。"
+  },
+  {
+   "id": "e-sakae-domain",
+   "kind": "place",
+   "name": "榮（相磨國）",
+   "jp": "栄",
+   "aliases": [],
+   "keys": [
+    "x:栄"
+   ],
+   "page": false,
+   "group": "",
+   "short": "戰國時代相磨國的一地，透過聯姻成為隅谷一門，推定為現代榮區的前身。"
+  },
+  {
+   "id": "e-sakae-ward",
+   "kind": "place",
+   "name": "榮區",
+   "jp": "栄区",
+   "aliases": [
+    "栄區"
+   ],
+   "keys": [
+    "x:栄区"
+   ],
+   "page": true,
+   "group": "",
+   "short": "神濱市的一區，年輕人多、有遊樂場，神濱記錄博物館與榮總合學園都在此。"
+  },
+  {
+   "id": "e-sakae-ice-cream",
+   "kind": "place",
+   "name": "榮區的話題冰店",
+   "jp": "栄区の話題のアイス屋",
+   "aliases": [],
+   "keys": [
+    "x:栄区の話題のアイス屋"
+   ],
+   "page": false,
+   "group": "",
+   "short": "和冰品廠商合作在神濱榮區開設、網路評價很好的話題冰店，在夏日活動中被提及。"
+  },
+  {
+   "id": "e-sakae-sogo",
+   "kind": "place",
+   "name": "榮總合學園",
+   "jp": "栄総合学園",
+   "aliases": [
+    "榮綜合學園",
+    "栄総合"
+   ],
+   "keys": [
+    "x:栄総合学園"
+   ],
+   "page": true,
+   "group": "",
+   "short": "神濱榮區的學校，阿莉娜·格雷與御園花凜在此進行社團活動，牧野郁美是畢業生。"
+  },
+  {
+   "id": "e-minagi-schoolyard",
+   "kind": "place",
+   "name": "水名女學園校庭",
+   "jp": "校庭",
+   "aliases": [],
+   "keys": [
+    "x:校庭（水名女学園）"
+   ],
+   "page": false,
+   "group": "",
+   "short": "水名女學園的校庭，學園祭後夜祭串燒烤肉大會的會場，屋台與舞台在準備期最後一天搭建。"
+  },
+  {
+   "id": "e-kajinoha-shrine",
+   "kind": "place",
+   "name": "梶之葉傳說的祠",
+   "jp": "梶の葉伝説の祠",
+   "aliases": [],
+   "keys": [
+    "x:梶の葉伝説の祠"
+   ],
+   "page": false,
+   "group": "",
+   "short": "建於梶之葉傳說中兩位少女相遇之處、祭祀二人的古老祠堂，位在通往燈塔的路上。"
+  },
+  {
+   "id": "e-footbridge",
+   "kind": "place",
+   "name": "天橋",
+   "jp": "歩道橋",
+   "aliases": [],
+   "keys": [
+    "x:歩道橋"
+   ],
+   "page": false,
+   "group": "",
+   "short": "見瀧原的人行天橋；某一輪中沙耶香在此向圓吐露自己已非人類，靈魂寶石被扔進橋下的卡車。"
+  },
+  {
+   "id": "e-nagi-minshuku",
+   "kind": "place",
+   "name": "南凪的民宿",
+   "jp": "民宿",
+   "aliases": [],
+   "keys": [
+    "x:民宿（南凪区）"
+   ],
+   "page": false,
+   "group": "",
+   "short": "福引特賞住宿券指定、位於海水浴場附近的民宿，三日月莊一行與桃子隊在此同宿六泊七日。"
+  },
+  {
+   "id": "e-minagi-ward",
+   "kind": "place",
+   "name": "水名區",
+   "jp": "水名区",
+   "aliases": [
+    "水名"
+   ],
+   "keys": [
+    "x:水名区",
+    "x:水名"
+   ],
+   "page": true,
+   "group": "",
+   "short": "神濱市西側歷史悠久的一區，有水名女學園、水名神社等，名門世家聚集。"
+  },
+  {
+   "id": "e-minagi-hotel-sanbankan",
+   "kind": "place",
+   "name": "水名飯店參番館",
+   "jp": "水名ホテル参番館",
+   "aliases": [],
+   "keys": [
+    "x:水名ホテル参番館"
+   ],
+   "page": false,
+   "group": "",
+   "short": "水名區一棟屋頂有神社的大樓，從電車上看得到，彩羽懷疑它已經歇業。"
+  },
+  {
+   "id": "e-minagi-branch-office",
+   "kind": "place",
+   "name": "水名區支所",
+   "jp": "水名区の支所",
+   "aliases": [],
+   "keys": [
+    "x:水名区の支所"
+   ],
+   "page": false,
+   "group": "",
+   "short": "神濱市設在水名區的支所，十七夜與御魂曾在此準備使用防災無線。"
+  },
+  {
+   "id": "e-minagi-castle",
+   "kind": "place",
+   "name": "水名城",
+   "jp": "水名城",
+   "aliases": [],
+   "keys": [
+    "x:水名城"
+   ],
+   "page": true,
+   "group": "",
+   "short": "戰國時代水名氏的居城，水名露與千鶴故事的舞台；現代仍是水名區的地標。"
+  },
+  {
+   "id": "e-minagi-bridge",
+   "kind": "place",
+   "name": "水名大橋",
+   "jp": "水名大橋",
+   "aliases": [],
+   "keys": [
+    "x:水名大橋"
+   ],
+   "page": false,
+   "group": "",
+   "short": "連接神濱水名區與新西區兩座城區的大橋，從水名區搭電車到新西區時會從橋上經過。"
+  },
+  {
+   "id": "e-minagi-girls-school",
+   "kind": "place",
+   "name": "水名女學園",
+   "jp": "水名女学園",
+   "aliases": [],
+   "keys": [
+    "x:水名女学園"
+   ],
+   "page": true,
+   "group": "",
+   "short": "水名區有傳統的名門女校（國高中），天音月夜、二葉莎奈、龍城明日香等人就讀。"
+  },
+  {
+   "id": "e-minagi-shrine",
+   "kind": "place",
+   "name": "水名神社",
+   "jp": "水名神社",
+   "aliases": [],
+   "keys": [
+    "x:水名神社"
+   ],
+   "page": true,
+   "group": "",
+   "short": "水名區的大神社，分內苑與外苑，夜裡被樹林包圍、安靜得不像在都市。"
+  },
+  {
+   "id": "e-kamihama-modern-art-museum",
+   "kind": "place",
+   "name": "神濱現代美術館",
+   "jp": "神浜現代美術館",
+   "aliases": [
+    "水名美術館"
+   ],
+   "keys": [
+    "x:神浜現代美術館",
+    "x:水名美術館"
+   ],
+   "page": true,
+   "group": "",
+   "short": "位於水名區、通稱水名美術館的美術館，梢麻友在此打工，以刀劍收藏聞名，也保存水名露的相關資料。"
+  },
+  {
+   "id": "e-mizutoku-3chome",
+   "kind": "place",
+   "name": "水德三丁目",
+   "jp": "水徳三丁目",
+   "aliases": [],
+   "keys": [
+    "x:水徳三丁目"
+   ],
+   "page": false,
+   "group": "",
+   "short": "神濱市內的地名，村越家所在之處，是中華飯店萬萬歲外送的目的地，在第一部劇情中出現。"
+  },
+  {
+   "id": "e-mizutoku-shopping-street",
+   "kind": "place",
+   "name": "水德商店街",
+   "jp": "水徳商店街",
+   "aliases": [],
+   "keys": [
+    "x:水徳商店街"
+   ],
+   "page": true,
+   "group": "",
+   "short": "神濱參京區的商店街，由比鶴乃家的中華飯店萬萬歲就在這裡，貓咪雜貨店等也在街上。"
+  },
+  {
+   "id": "e-mizutoku-station",
+   "kind": "place",
+   "name": "水德商店街站",
+   "jp": "水徳商店街駅",
+   "aliases": [],
+   "keys": [
+    "x:水徳商店街駅"
+   ],
+   "page": false,
+   "group": "",
+   "short": "參京區的車站，佐倉杏子判斷八千代一行回來必經此處而在此守候。"
+  },
+  {
+   "id": "e-suitokuji",
+   "kind": "place",
+   "name": "水德寺",
+   "jp": "水徳寺",
+   "aliases": [
+    "時女一族の寺"
+   ],
+   "keys": [
+    "x:水徳寺",
+    "x:時女一族の寺"
+   ],
+   "page": true,
+   "group": "",
+   "short": "神濱北養區附近的大寺廟，時女一族在神濱的落腳據點，南津涼子也在此。"
+  },
+  {
+   "id": "e-aquarium",
+   "kind": "place",
+   "name": "水族館",
+   "jp": "水族館",
+   "aliases": [],
+   "keys": [
+    "x:水族館"
+   ],
+   "page": false,
+   "group": "",
+   "short": "海岸邊的水族館，有水母水槽、海豚秀與飾品製作體驗教室，在夏日活動中出現。"
+  },
+  {
+   "id": "e-drought-village-waterway",
+   "kind": "place",
+   "name": "旱災村的蜿蜒水路",
+   "jp": "水路",
+   "aliases": [],
+   "keys": [
+    "x:水路（日照りのムラ）"
+   ],
+   "page": false,
+   "group": "",
+   "short": "台與為防止大雨時水流沖向村子而設計的蜿蜒人工河道，由眾人與村民合力挖掘。"
+  },
+  {
+   "id": "e-rabi-family-inn",
+   "kind": "place",
+   "name": "冰室拉比老家的旅館",
+   "jp": "氷室ラビの実家の宿",
+   "aliases": [],
+   "keys": [
+    "x:氷室ラビの実家の宿"
+   ],
+   "page": false,
+   "group": "",
+   "short": "湯國市的旅館，是冰室拉比的老家；里見那由他曾住過，昏倒後也被拉比運回這裡休養。"
+  },
+  {
+   "id": "e-offshore-islet",
+   "kind": "place",
+   "name": "外海小島",
+   "jp": "沖合の小島",
+   "aliases": [],
+   "keys": [
+    "x:沖合の小島"
+   ],
+   "page": false,
+   "group": "",
+   "short": "兩位少女當年乘橡皮艇前往、埋下時光膠囊的回憶小島，後來沙耶香衝浪抵達。"
+  },
+  {
+   "id": "e-riverbank",
+   "kind": "place",
+   "name": "河川敷",
+   "jp": "河川敷",
+   "aliases": [
+    "河岸地"
+   ],
+   "keys": [
+    "x:河川敷"
+   ],
+   "page": false,
+   "group": "",
+   "short": "河岸空地；二木市篇中笠音青與智珠蘭華對決的地點附近，煌里光在抵達前遇到蛇之宮成員。"
+  },
+  {
+   "id": "e-dream-clothing-store",
+   "kind": "place",
+   "name": "服飾店（夢中）",
+   "jp": "洋服店",
+   "aliases": [],
+   "keys": [
+    "x:洋服店"
+   ],
+   "page": false,
+   "group": "",
+   "short": "夢中雙六活動裡的服飾店，是相性挑戰的答案；圓與焰在此換下不便行動的晴著。"
+  },
+  {
+   "id": "e-yoshoku-peanuts",
+   "kind": "place",
+   "name": "洋食花生",
+   "jp": "洋食ピーナッツ",
+   "aliases": [
+    "洋食Peanuts"
+   ],
+   "keys": [
+    "x:洋食ピーナッツ"
+   ],
+   "page": false,
+   "group": "",
+   "short": "Walnuts斜對面、招牌也是蛋包飯的洋食店，被胡桃愛香評為「徹底的普通」。"
+  },
+  {
+   "id": "e-seaside-cave",
+   "kind": "place",
+   "name": "海邊洞窟",
+   "jp": "洞窟",
+   "aliases": [],
+   "keys": [
+    "x:洞窟"
+   ],
+   "page": false,
+   "group": "",
+   "short": "南凪海水浴場附近、御魂推薦的私房景點，是鶴乃驚喜之旅的終點「寶藏」。"
+  },
+  {
+   "id": "e-joanji",
+   "kind": "place",
+   "name": "淨安寺",
+   "jp": "浄安寺",
+   "aliases": [],
+   "keys": [
+    "x:浄安寺"
+   ],
+   "page": false,
+   "group": "",
+   "short": "位於神濱近郊小鎮的寺院，南津涼子的老家，住職是她的祖父，從那裡到神濱搭電車約四十分鐘。"
+  },
+  {
+   "id": "e-sea-yamatai",
+   "kind": "place",
+   "name": "海（邪馬台國篇）",
+   "jp": "海",
+   "aliases": [],
+   "keys": [
+    "x:海"
+   ],
+   "page": false,
+   "group": "",
+   "short": "邪馬台國篇中眾人約定帶卑彌呼與台與去過夜的海邊，最後在回去前帶台與前往。"
+  },
+  {
+   "id": "e-umi-no-ie",
+   "kind": "place",
+   "name": "海之家",
+   "jp": "海の家",
+   "aliases": [],
+   "keys": [
+    "x:海の家"
+   ],
+   "page": true,
+   "group": "",
+   "short": "海水浴場旁的季節性休憩餐飲小屋，劇中多次出現，例如黑江幫忙、附設SUP教室的一家。"
+  },
+  {
+   "id": "e-octopus-umi-no-ie",
+   "kind": "place",
+   "name": "章魚招牌的海之家",
+   "jp": "海の家",
+   "aliases": [],
+   "keys": [
+    "x:タコの海の家"
+   ],
+   "page": false,
+   "group": "",
+   "short": "由知名鼓手參與經營、以章魚為主題並畫在招牌上的海之家，名產是章魚仙貝，有粉絲來聖地巡禮。"
+  },
+  {
+   "id": "e-walnuts-umi-no-ie",
+   "kind": "place",
+   "name": "Walnuts聯名海之家",
+   "jp": "海の家",
+   "aliases": [],
+   "keys": [
+    "x:海の家（ウォールナッツコラボ）"
+   ],
+   "page": false,
+   "group": "",
+   "short": "南凪海水浴場的海之家，這年夏天與Walnuts聯名，胡桃愛香與靜海木葉在此工作。"
+  },
+  {
+   "id": "e-sea-hokora",
+   "kind": "place",
+   "name": "海之祠",
+   "jp": "海の祠",
+   "aliases": [],
+   "keys": [
+    "x:海の祠"
+   ],
+   "page": false,
+   "group": "",
+   "short": "私人海灘附近岬角洞窟深處的祠，保管真珠髮飾，洞窟裡長著反光苔。"
+  },
+  {
+   "id": "e-beach-amane-holiday",
+   "kind": "place",
+   "name": "海水浴場（天音姊妹的休假）",
+   "jp": "海水浴場",
+   "aliases": [],
+   "keys": [
+    "x:海水浴場（天音姉妹の休日）"
+   ],
+   "page": false,
+   "group": "",
+   "short": "天音姊妹泳裝故事中人潮洶湧的公共海水浴場，舉辦四人制沙灘排球大會。"
+  },
+  {
+   "id": "e-seaside-park",
+   "kind": "place",
+   "name": "海濱公園",
+   "jp": "海浜公園",
+   "aliases": [],
+   "keys": [
+    "x:海浜公園"
+   ],
+   "page": true,
+   "group": "",
+   "short": "神濱南凪區的海濱公園，第一部最終戰中眾人把瓦爾普吉斯之夜引到此處圍攻。"
+  },
+  {
+   "id": "e-seaside-villa",
+   "kind": "place",
+   "name": "海邊別墅",
+   "jp": "海辺の別荘",
+   "aliases": [],
+   "keys": [
+    "x:海辺の別荘"
+   ],
+   "page": false,
+   "group": "",
+   "short": "位於神濱市郊外靠海山中的別墅，屬神濱市範圍，是暗夜童話活動中眾人的住宿處。"
+  },
+  {
+   "id": "e-seaside-5193",
+   "kind": "place",
+   "name": "海邊（心與真良）",
+   "jp": "海辺",
+   "aliases": [],
+   "keys": [
+    "x:海辺（5193）"
+   ],
+   "page": false,
+   "group": "",
+   "short": "粟根心與加賀見真良各自前往的海邊，附近正在舉行婚禮，傍晚仍有遛狗老人與看海的人。"
+  },
+  {
+   "id": "e-uminari-city",
+   "kind": "place",
+   "name": "海鳴市",
+   "jp": "海鳴市",
+   "aliases": [],
+   "keys": [
+    "x:海鳴市"
+   ],
+   "page": false,
+   "group": "",
+   "short": "高町奈葉等人居住的城市，在神濱用手機查不到，推斷位於別的世界。"
+  },
+  {
+   "id": "e-mitsuki-old-house",
+   "kind": "place",
+   "name": "深月家舊宅",
+   "jp": "深月家の旧宅",
+   "aliases": [],
+   "keys": [
+    "x:深月家の旧宅"
+   ],
+   "page": false,
+   "group": "",
+   "short": "南凪區大廈15樓的深月家舊居，室內至今燒得焦黑，電梯不停靠該層。"
+  },
+  {
+   "id": "e-yunohana-kokusai",
+   "kind": "place",
+   "name": "湯之花國際",
+   "jp": "湯の花国際",
+   "aliases": [],
+   "keys": [
+    "x:湯の花国際"
+   ],
+   "page": false,
+   "group": "",
+   "short": "湯國市的學校，有聲樂部（栗棲亞歷山德拉所屬）；撲滅派曾在其校庭進行仇恨演說。"
+  },
+  {
+   "id": "e-yukuni-folk-museum",
+   "kind": "place",
+   "name": "湯國市立民俗資料館",
+   "jp": "湯国市立民俗資料館",
+   "aliases": [
+    "湯国の民俗資料館"
+   ],
+   "keys": [
+    "x:湯国市立民俗資料館",
+    "x:湯国の民俗資料館"
+   ],
+   "page": false,
+   "group": "",
+   "short": "湯國市的民俗資料館，介紹地熱料理與傳統行事，館長曾與里見太助對談。"
+  },
+  {
+   "id": "e-yukuni",
+   "kind": "place",
+   "name": "湯國市",
+   "jp": "湯国市",
+   "aliases": [
+    "湯國"
+   ],
+   "keys": [
+    "x:湯国市"
+   ],
+   "page": true,
+   "group": "",
+   "short": "溫泉與山林之城，冰室拉比、三浦旭的家鄉，里見太助失蹤期間也在此活動。"
+  },
+  {
+   "id": "e-yukuni-onsen-town",
+   "kind": "place",
+   "name": "湯國溫泉鄉",
+   "jp": "湯国温泉郷",
+   "aliases": [],
+   "keys": [
+    "x:湯国温泉郷"
+   ],
+   "page": false,
+   "group": "",
+   "short": "湯國市的溫泉地兼驛站町，冰室拉比居住於此，以地熱料理和才藝文化聞名。"
+  },
+  {
+   "id": "e-bayside-area",
+   "kind": "place",
+   "name": "灣岸地區",
+   "jp": "湾岸エリア",
+   "aliases": [],
+   "keys": [
+    "x:湾岸エリア"
+   ],
+   "page": false,
+   "group": "",
+   "short": "神濱的灣岸地帶，第一部最終戰中魔法少女們在此等待瓦爾普吉斯之夜。"
+  },
+  {
+   "id": "e-spicy-mapo-shop",
+   "kind": "place",
+   "name": "激辣麻婆豆腐店",
+   "jp": "激辛麻婆豆腐の店",
+   "aliases": [],
+   "keys": [
+    "x:激辛麻婆豆腐の店"
+   ],
+   "page": false,
+   "group": "",
+   "short": "純美雨常去的激辣麻婆豆腐店，辣但好吃、吃一次就上癮；美雨請客不用付錢，暗示與蒼海幫有關。"
+  },
+  {
+   "id": "e-fire-ice-kingdom",
+   "kind": "place",
+   "name": "火之魔王與冰之女王統治的國度",
+   "jp": "火の魔王と氷の女王が治める国",
+   "aliases": [],
+   "keys": [
+    "x:火の魔王と氷の女王が治める国"
+   ],
+   "page": false,
+   "group": "",
+   "short": "某個曾被描繪出來的故事世界，由火之魔王與冰之女王統治，聖夜時曾發生騷動。"
+  },
+  {
+   "id": "e-lighthouse",
+   "kind": "place",
+   "name": "燈塔",
+   "jp": "灯台",
+   "aliases": [],
+   "keys": [
+    "x:灯台"
+   ],
+   "page": false,
+   "group": "",
+   "short": "海邊的燈塔，傳聞附近能聽到波間之聲；也受理時光膠囊的保管，菲莉希亞等人曾把膠囊交給這裡。"
+  },
+  {
+   "id": "e-toka-hospital-room",
+   "kind": "place",
+   "name": "燈花的病房",
+   "jp": "灯花の病室",
+   "aliases": [],
+   "keys": [
+    "x:灯花の病室"
+   ],
+   "page": false,
+   "group": "",
+   "short": "里見燈花住院時的病房，門只能從外側開鎖；里見太助曾被關在此處。"
+  },
+  {
+   "id": "e-uninhabited-island",
+   "kind": "place",
+   "name": "無人島",
+   "jp": "無人島",
+   "aliases": [],
+   "keys": [
+    "x:無人島"
+   ],
+   "page": true,
+   "group": "",
+   "short": "佐倉杏子等人被大浪沖到的無人島，有竹林、溪流與洞窟，後來史乃沙優希一行也登島。"
+  },
+  {
+   "id": "e-purgatory",
+   "kind": "place",
+   "name": "煉獄",
+   "jp": "煉獄",
+   "aliases": [],
+   "keys": [
+    "x:煉獄"
+   ],
+   "page": true,
+   "group": "",
+   "short": "由「煉獄的詛咒」形成、用來關住乙女之心的夢一般強大結界，是灰色單調的迷宮空間。"
+  },
+  {
+   "id": "e-kunu-koku",
+   "kind": "place",
+   "name": "狗奴國",
+   "jp": "狗奴国",
+   "aliases": [],
+   "keys": [
+    "x:狗奴国"
+   ],
+   "page": false,
+   "group": "",
+   "short": "台與篇中不屬於女王國聯合的國家，不願臣從魏而與邪馬台國對立，被視為違抗卑彌呼的人。"
+  },
+  {
+   "id": "e-cat-goods-shop",
+   "kind": "place",
+   "name": "貓咪雜貨店",
+   "jp": "猫グッズの雑貨屋",
+   "aliases": [],
+   "keys": [
+    "x:猫グッズの雑貨屋"
+   ],
+   "page": false,
+   "group": "",
+   "short": "水德商店街一家擺滿貓咪商品的雜貨店，彩羽以前沒注意到；福袋內容全是貓咪商品。"
+  },
+  {
+   "id": "e-tamaki-family",
+   "kind": "place",
+   "name": "環家",
+   "jp": "環家",
+   "aliases": [],
+   "keys": [
+    "x:環家"
+   ],
+   "page": false,
+   "group": "",
+   "short": "環彩羽與環憂的家，老家在寶崎市；憂回想中家風是「故障就用敲的修」。"
+  },
+  {
+   "id": "e-tamaki-takarazaki-house",
+   "kind": "place",
+   "name": "環家寶崎老家",
+   "jp": "環家の宝崎の家",
+   "aliases": [],
+   "keys": [
+    "x:環家の宝崎の家"
+   ],
+   "page": false,
+   "group": "",
+   "short": "環家在寶崎市的老家，現在無人居住，由父母支付水電費、彩羽保管鑰匙。"
+  },
+  {
+   "id": "e-otherworld-village",
+   "kind": "place",
+   "name": "異界信仰的海邊村莊",
+   "jp": "異界信仰の村",
+   "aliases": [],
+   "keys": [
+    "x:異界信仰の村"
+   ],
+   "page": false,
+   "group": "",
+   "short": "里見醫療集團保養所附近的海邊村莊，每年祭典中有招請異界之神並致謝的罕見式典。"
+  },
+  {
+   "id": "e-mitakihara-hospital",
+   "kind": "place",
+   "name": "見瀧原的醫院",
+   "jp": "見滝原の病院",
+   "aliases": [],
+   "keys": [
+    "x:見滝原の病院"
+   ],
+   "page": false,
+   "group": "",
+   "short": "見瀧原的大學醫院，上條恭介、曉美焰曾在此住院，也常出現魔女結界。"
+  },
+  {
+   "id": "e-futagi-hospital",
+   "kind": "place",
+   "name": "二木市的醫院",
+   "jp": "二木市の病院",
+   "aliases": [],
+   "keys": [
+    "x:二木市の病院"
+   ],
+   "page": false,
+   "group": "",
+   "short": "二木市的醫院，萬聖節地域活動的一站，有愛麗與佐鳥籠目曾在此住院。"
+  },
+  {
+   "id": "e-mabayu-mother-hospital",
+   "kind": "place",
+   "name": "眩母親住的醫院",
+   "jp": "病院",
+   "aliases": [],
+   "keys": [
+    "x:病院"
+   ],
+   "page": false,
+   "group": "",
+   "short": "愛生眩的母親住院的醫院，也是眩與丘比締約的地點；是否即見瀧原的醫院文本未明說。"
+  },
+  {
+   "id": "e-former-hospital-facility",
+   "kind": "place",
+   "name": "曾是醫院的設施",
+   "jp": "病院だった場所",
+   "aliases": [],
+   "keys": [
+    "x:病院だった施設"
+   ],
+   "page": false,
+   "group": "",
+   "short": "劇團成員「配置換え」的去處，異臭與屍山瀰漫；莉薇婭在此中彈並與丘比簽約。"
+  },
+  {
+   "id": "e-shiraha-girls",
+   "kind": "place",
+   "name": "白羽女學院",
+   "jp": "白羽女学院",
+   "aliases": [],
+   "keys": [
+    "x:白羽女学院"
+   ],
+   "page": false,
+   "group": "",
+   "short": "美國織莉子就讀的名門女校，被他校學生稱為「大小姐學校」，打招呼用「ごきげんよう」。"
+  },
+  {
+   "id": "e-souma-province",
+   "kind": "place",
+   "name": "相磨國",
+   "jp": "相磨の国",
+   "aliases": [
+    "相磨之國"
+   ],
+   "keys": [
+    "x:相磨の国"
+   ],
+   "page": true,
+   "group": "",
+   "short": "戰國時代水名露與千鶴生活的國家，國主是隅谷氏，境內有榮等地，是兩人悲戀故事的舞台。"
+  },
+  {
+   "id": "e-kitsuke-class",
+   "kind": "place",
+   "name": "著付體驗教室",
+   "jp": "着付け体験教室",
+   "aliases": [],
+   "keys": [
+    "x:着付け体験教室"
+   ],
+   "page": false,
+   "group": "",
+   "short": "圓家附近民宅舉辦的晴著著付體驗教室，老師先示範再讓學員練習。"
+  },
+  {
+   "id": "e-yayoi-sheet-metal",
+   "kind": "place",
+   "name": "矢宵板金",
+   "jp": "矢宵板金",
+   "aliases": [
+    "矢宵家の工場",
+    "矢宵家的町工廠"
+   ],
+   "keys": [
+    "x:矢宵板金",
+    "x:矢宵家の工場"
+   ],
+   "page": false,
+   "group": "",
+   "short": "矢宵鹿乃子父母經營的板金町工廠，員工不多但技術力高，鹿乃子在此製作禮服與飾品。"
+  },
+  {
+   "id": "e-chocolaya",
+   "kind": "place",
+   "name": "知古辣屋",
+   "jp": "知古辣屋",
+   "aliases": [],
+   "keys": [
+    "x:知古辣屋"
+   ],
+   "page": false,
+   "group": "",
+   "short": "情人節活動中突然出現的神秘巧克力店，店內是迷宮，位在即將崩塌的曖昧空間，事後建築消失。"
+  },
+  {
+   "id": "e-stone-mound",
+   "kind": "place",
+   "name": "石塚",
+   "jp": "石塚",
+   "aliases": [],
+   "keys": [
+    "x:石塚"
+   ],
+   "page": false,
+   "group": "",
+   "short": "時女分家海邊村莊附近弔祭海難事故死者的石塚，前往的路途起伏不平、很難走。"
+  },
+  {
+   "id": "e-chapel-kimochi",
+   "kind": "place",
+   "name": "禮拜堂（心魔結界）",
+   "jp": "礼拝堂",
+   "aliases": [],
+   "keys": [
+    "x:礼拝堂"
+   ],
+   "page": false,
+   "group": "",
+   "short": "心魔爭奪戰中結界內的戰場之一，大庭樹里一方與神濱眾人在此激戰，建築幾近崩塌。"
+  },
+  {
+   "id": "e-kagura-stage",
+   "kind": "place",
+   "name": "神樂舞台",
+   "jp": "神楽舞台",
+   "aliases": [],
+   "keys": [
+    "x:神楽舞台"
+   ],
+   "page": false,
+   "group": "",
+   "short": "時女集落神社裡的神樂舞台，廣江千春曾在此伴著太鼓、鈴與笛子跳自編舞蹈歡迎客人。"
+  },
+  {
+   "id": "e-kamihama-taiyaki",
+   "kind": "place",
+   "name": "神濱的鯛魚燒店",
+   "jp": "神浜のたい焼き屋",
+   "aliases": [],
+   "keys": [
+    "x:神浜のたい焼き屋"
+   ],
+   "page": false,
+   "group": "",
+   "short": "成見亞里紗與詩音千里先前來神濱時吃過的好吃鯛魚燒店，日向茉莉一直想吃。"
+  },
+  {
+   "id": "e-night-view-tower",
+   "kind": "place",
+   "name": "神濱夜景最美的塔",
+   "jp": "神浜の夜景のタワー",
+   "aliases": [],
+   "keys": [
+    "x:神浜の夜景のタワー"
+   ],
+   "page": false,
+   "group": "",
+   "short": "木崎衣美里帶沙耶香去的秘密地點，據說塔頂能看到神濱最美的夜景。"
+  },
+  {
+   "id": "e-hinano-elementary",
+   "kind": "place",
+   "name": "雛乃辦實驗教室的小學",
+   "jp": "神浜の小学校",
+   "aliases": [],
+   "keys": [
+    "x:神浜の小学校"
+   ],
+   "page": false,
+   "group": "",
+   "short": "神濱的一所小學，都雛乃在此開實驗教室，棒球從開著的窗戶飛進教室。"
+  },
+  {
+   "id": "e-kamihama-tea-shop",
+   "kind": "place",
+   "name": "神濱的紅茶店",
+   "jp": "神浜の紅茶店",
+   "aliases": [],
+   "keys": [
+    "x:神浜の紅茶店"
+   ],
+   "page": false,
+   "group": "",
+   "short": "神濱有名的紅茶店，品項多到吳紀里香找不到大吉嶺，也賣設計漂亮的罐裝紅茶。"
+  },
+  {
+   "id": "e-kamihama-checkpoint",
+   "kind": "place",
+   "name": "神濱東西關所",
+   "jp": "関所",
+   "aliases": [],
+   "keys": [
+    "x:神浜の関所"
+   ],
+   "page": false,
+   "group": "",
+   "short": "古代神濱東西之間設置的關所，兩邊互相敵視，被分隔的人無法攜手。"
+  },
+  {
+   "id": "e-radio-tower",
+   "kind": "place",
+   "name": "電波塔",
+   "jp": "電波塔",
+   "aliases": [
+    "神濱電波塔",
+    "中央區電波塔"
+   ],
+   "keys": [
+    "x:電波塔",
+    "x:神浜の電波塔"
+   ],
+   "page": true,
+   "group": "",
+   "short": "神濱市中央區的電波塔，有展望台；名無人工知能之謠的入口，也是圓與彩羽相遇之地。"
+  },
+  {
+   "id": "e-kamihama-central-tower",
+   "kind": "place",
+   "name": "神濱中央塔",
+   "jp": "神浜セントラルタワー",
+   "aliases": [],
+   "keys": [
+    "x:神浜セントラルタワー"
+   ],
+   "page": false,
+   "group": "",
+   "short": "設有直升機停機坪的高樓；第一部愛把傳送目的地設在此，之後成為與阿莉娜等人交戰的地點。"
+  },
+  {
+   "id": "e-kamihama-university",
+   "kind": "place",
+   "name": "神濱大學",
+   "jp": "神浜大学",
+   "aliases": [],
+   "keys": [
+    "x:神浜大学"
+   ],
+   "page": false,
+   "group": "",
+   "short": "設有醫學部的大學，二葉莎奈的繼父在此擔任醫學部教授；與神濱市立大學是否相同不明。"
+  },
+  {
+   "id": "e-daito-danchi-park",
+   "kind": "place",
+   "name": "團地公園",
+   "jp": "団地の公園",
+   "aliases": [],
+   "keys": [
+    "x:神浜大東団地の公園"
+   ],
+   "page": false,
+   "group": "",
+   "short": "神濱大東團地12號棟下方的公園，伊吹麗良、桑水清佳、相野未都三人相識之處。"
+  },
+  {
+   "id": "e-daito-danchi-rooftop",
+   "kind": "place",
+   "name": "團地屋頂",
+   "jp": "団地の屋上",
+   "aliases": [],
+   "keys": [
+    "x:神浜大東団地の屋上"
+   ],
+   "page": false,
+   "group": "",
+   "short": "神濱大東團地各棟可以上去的屋頂，有給水塔，麗良等三人的許多關鍵事件都在此發生。"
+  },
+  {
+   "id": "e-kamihama",
+   "kind": "place",
+   "name": "神濱市",
+   "jp": "神浜市",
+   "aliases": [
+    "神濱"
+   ],
+   "keys": [
+    "x:神浜市"
+   ],
+   "page": true,
+   "group": "",
+   "short": "本作主要舞台，分為新西、水名、參京、中央、大東、工匠、北養、南凪、榮等區，東西對立根深。"
+  },
+  {
+   "id": "e-outside-town",
+   "kind": "place",
+   "name": "神濱以外的城鎮",
+   "jp": "神浜の外の町",
+   "aliases": [],
+   "keys": [
+    "x:神浜市外の町"
+   ],
+   "page": false,
+   "group": "",
+   "short": "靜海木葉等三人簽約後四處獵魔女時，前陣子住過的神濱市外城鎮。"
+  },
+  {
+   "id": "e-kamihama-city-hall",
+   "kind": "place",
+   "name": "神濱市政府",
+   "jp": "神浜市役所",
+   "aliases": [
+    "神濱市役所"
+   ],
+   "keys": [
+    "x:神浜市役所"
+   ],
+   "page": false,
+   "group": "",
+   "short": "神濱市的市役所，據「拼圖磁磚鎖之謠」的內容，市役所裡藏有一座不為人知的隱藏金庫。"
+  },
+  {
+   "id": "e-kamihama-civic-hall",
+   "kind": "place",
+   "name": "神濱市民會館",
+   "jp": "神浜市民会館",
+   "aliases": [
+    "市民ホール",
+    "市民會館"
+   ],
+   "keys": [
+    "x:神浜市民会館",
+    "x:市民ホール"
+   ],
+   "page": false,
+   "group": "",
+   "short": "有大廳與擴音器的公共會館，新瑪吉斯曾以此為據點並舉辦說明會，第二部第10章成為埋伏戰地點。"
+  },
+  {
+   "id": "e-kamihama-city-univ",
+   "kind": "place",
+   "name": "神濱市立大學",
+   "jp": "神浜市立大学",
+   "aliases": [
+    "市立大"
+   ],
+   "keys": [
+    "x:神浜市立大"
+   ],
+   "page": false,
+   "group": "",
+   "short": "神濱的市立大學，圖書館藏有大量古文書，曾發掘工匠學舍後山古墳，並設有附屬學校。"
+  },
+  {
+   "id": "e-city-univ-affiliated-school",
+   "kind": "place",
+   "name": "神濱市立大附屬學校",
+   "jp": "神浜市立大附属学校",
+   "aliases": [
+    "市立大附屬",
+    "市立大附",
+    "神浜市立大附属中学校",
+    "神浜市立大附属小学校",
+    "神浜市立大学附属学校"
+   ],
+   "keys": [
+    "x:神浜市立大附属学校",
+    "x:神浜市立大学附属学校",
+    "x:神浜市立大附属中学校",
+    "x:神浜市立大附属小学校"
+   ],
+   "page": true,
+   "group": "",
+   "short": "位於新西區、分小學部到高中部的學校，環彩羽、環憂、由比鶴乃、十咎桃子等人就讀。"
+  },
+  {
+   "id": "e-suburb-seaside-park",
+   "kind": "place",
+   "name": "神濱郊外海濱公園",
+   "jp": "神浜市郊外の海浜公園",
+   "aliases": [],
+   "keys": [
+    "x:神浜市郊外の海浜公園"
+   ],
+   "page": false,
+   "group": "",
+   "short": "神濱市郊外的海邊區域，有別墅、海水浴場與內設水族館的海濱公園。"
+  },
+  {
+   "id": "e-kamihama-station",
+   "kind": "place",
+   "name": "神濱市站",
+   "jp": "神浜市駅",
+   "aliases": [],
+   "keys": [
+    "x:神浜市駅"
+   ],
+   "page": false,
+   "group": "",
+   "short": "神濱的大車站，尖峰時刻非常擁擠，時女靜香在此初次學會擠出車廂。"
+  },
+  {
+   "id": "e-kamihama-mirai-academy",
+   "kind": "place",
+   "name": "神濱未來學院",
+   "jp": "神浜未来アカデミー",
+   "aliases": [],
+   "keys": [
+    "x:神浜未来アカデミー"
+   ],
+   "page": false,
+   "group": "",
+   "short": "位於榮區的學校，為照顧各種學生可線上在家學習，藍家姬奈就讀於此，時女一族原本沒聽過。"
+  },
+  {
+   "id": "e-kamihama-east",
+   "kind": "place",
+   "name": "神濱東部",
+   "jp": "東",
+   "aliases": [
+    "東側"
+   ],
+   "keys": [
+    "x:神浜東部"
+   ],
+   "page": false,
+   "group": "",
+   "short": "神濱市東側地區的泛稱，與西側長年對立；第一部御魂提到東邊正在流傳的傳聞。"
+  },
+  {
+   "id": "e-kamihama-aquarium",
+   "kind": "place",
+   "name": "神濱水族館",
+   "jp": "神浜水族館",
+   "aliases": [],
+   "keys": [
+    "x:神浜水族館"
+   ],
+   "page": false,
+   "group": "",
+   "short": "午前０時的Folklore開會的地點，入口在後方的海洋生物研究所而非正門。"
+  },
+  {
+   "id": "e-kamihama-fishing",
+   "kind": "place",
+   "name": "神濱溪流釣場",
+   "jp": "神浜渓流釣場",
+   "aliases": [],
+   "keys": [
+    "x:神浜渓流釣場"
+   ],
+   "page": false,
+   "group": "",
+   "short": "把養殖魚放流到河裡的付費釣場，路亞釣盛行，其實只是普通的河。"
+  },
+  {
+   "id": "e-kamihama-prison",
+   "kind": "place",
+   "name": "神濱監獄",
+   "jp": "神浜監獄",
+   "aliases": [],
+   "keys": [
+    "x:神浜監獄"
+   ],
+   "page": true,
+   "group": "",
+   "short": "位於大東區與南凪區交界附近的廢棄監獄，白天也陰森，是試膽地點，附近有幻之地下道的傳說。"
+  },
+  {
+   "id": "e-kamihama-records-museum",
+   "kind": "place",
+   "name": "神濱記錄博物館",
+   "jp": "神浜記録博物館",
+   "aliases": [
+    "記錄博物館",
+    "廢博物館",
+    "記憶博物館"
+   ],
+   "keys": [
+    "x:神浜記録博物館",
+    "x:廃博物館"
+   ],
+   "page": true,
+   "group": "",
+   "short": "榮區早已倒閉的廢棄博物館，記憶博物館之謠所在地；戰鬥爆炸後部分崩塌，第二部姬奈曾藏身於此。"
+  },
+  {
+   "id": "e-holy-roman-empire",
+   "kind": "place",
+   "name": "神聖羅馬帝國",
+   "jp": "神聖ローマ帝国",
+   "aliases": [],
+   "keys": [
+    "x:神聖ローマ帝国"
+   ],
+   "page": false,
+   "group": "",
+   "short": "中世紀歐洲的帝國；1429年與法國接壤的國境地帶出現幽靈騎士，附近居民常失蹤。"
+  },
+  {
+   "id": "e-hokora-seaside",
+   "kind": "place",
+   "name": "祠（海邊）",
+   "jp": "祠",
+   "aliases": [],
+   "keys": [
+    "x:祠"
+   ],
+   "page": false,
+   "group": "",
+   "short": "海邊民宿附近松林深處的小祠，另一活動中則是約五百年前領主所建的古祠。"
+  },
+  {
+   "id": "e-misogi-falls",
+   "kind": "place",
+   "name": "淨身瀑布",
+   "jp": "禊の滝",
+   "aliases": [],
+   "keys": [
+    "x:禊の滝"
+   ],
+   "page": false,
+   "group": "",
+   "short": "邪馬台國篇中神事淨身用的瀑布，卑彌呼在此向眾人吐露台與的身世與自己的過去。"
+  },
+  {
+   "id": "e-seisho-elementary",
+   "kind": "place",
+   "name": "私立聖祥大附屬小學",
+   "jp": "私立聖祥大附属小学校",
+   "aliases": [],
+   "keys": [
+    "x:私立聖祥大附属小学校"
+   ],
+   "page": false,
+   "group": "",
+   "short": "高町奈葉就讀、位於海鳴市的私立小學，在神濱的網路上完全查不到，暗示位於別的世界。"
+  },
+  {
+   "id": "e-secret-archive",
+   "kind": "place",
+   "name": "圖書室秘密書庫",
+   "jp": "図書室の秘密の書庫",
+   "aliases": [],
+   "keys": [
+    "x:秘密の書庫"
+   ],
+   "page": false,
+   "group": "",
+   "short": "聖乙女學園圖書室深處的書庫，弗拉梅爾夫婦在此存放古今魔導書與鍊金術書。"
+  },
+  {
+   "id": "e-restricted-zone",
+   "kind": "place",
+   "name": "立入禁止區域",
+   "jp": "立入禁止区域",
+   "aliases": [
+    "禁止進入區域"
+   ],
+   "keys": [
+    "x:立入禁止区域"
+   ],
+   "page": false,
+   "group": "",
+   "short": "神濱中央區殘破無人的禁區，Puella Care以此為據點，第二部被劃為禁止戰鬥的中立地帶。"
+  },
+  {
+   "id": "e-ryugasaki",
+   "kind": "place",
+   "name": "龍崎",
+   "jp": "竜ケ崎",
+   "aliases": [],
+   "keys": [
+    "x:竜ケ崎"
+   ],
+   "page": true,
+   "group": "",
+   "short": "二木市的一區，當地魔法少女敬慕大庭樹里，與虎屋町的紅晴結菜一派長年對立。"
+  },
+  {
+   "id": "e-ryugasaki-base",
+   "kind": "place",
+   "name": "龍崎據點",
+   "jp": "竜ケ崎の拠点",
+   "aliases": [],
+   "keys": [
+    "x:竜ケ崎の拠点"
+   ],
+   "page": false,
+   "group": "",
+   "short": "大庭樹里一派在二木市龍崎的據點，戰敗後樹里在此養傷，笠音青曾單身潛入。"
+  },
+  {
+   "id": "e-tatsuki-house",
+   "kind": "place",
+   "name": "龍城家",
+   "jp": "竜城家",
+   "aliases": [],
+   "keys": [
+    "x:竜城家"
+   ],
+   "page": false,
+   "group": "",
+   "short": "龍城明日香的家，相傳始祖是龍神，倉庫藏有與時女一族相關的古資料，附設道場龍真館。"
+  },
+  {
+   "id": "e-ryushinkan",
+   "kind": "place",
+   "name": "龍真館",
+   "jp": "竜真館",
+   "aliases": [
+    "竜城明日香の道場",
+    "明日香的道場"
+   ],
+   "keys": [
+    "x:竜真館",
+    "x:明日香の道場"
+   ],
+   "page": true,
+   "group": "",
+   "short": "龍城明日香家位於水名區的道場，傳授龍真流薙刀術，第二部是神濱瑪吉亞聯盟的集會據點。"
+  },
+  {
+   "id": "e-bamboo-house",
+   "kind": "place",
+   "name": "竹屋",
+   "jp": "竹でできたお家",
+   "aliases": [],
+   "keys": [
+    "x:竹の家"
+   ],
+   "page": false,
+   "group": "",
+   "short": "無人島海岸附近用竹子搭成的房子，應是佐倉杏子一行漂流期間的住處。"
+  },
+  {
+   "id": "e-land-of-smiles",
+   "kind": "place",
+   "name": "笑顏之國",
+   "jp": "笑顔の国",
+   "aliases": [],
+   "keys": [
+    "x:笑顔の国"
+   ],
+   "page": false,
+   "group": "",
+   "short": "紙芝居故事的舞台，位於比日出之地更東的盡頭，人人悠閒生活的夢中樂園。"
+  },
+  {
+   "id": "e-yuna-villa",
+   "kind": "place",
+   "name": "紅晴結菜的別墅",
+   "jp": "紅晴結菜の別荘",
+   "aliases": [],
+   "keys": [
+    "x:紅晴結菜の別荘"
+   ],
+   "page": false,
+   "group": "",
+   "short": "紅晴結菜家位於河川上游避暑別墅區、有管理人的別墅，周邊有露營地、公園與瀑布。"
+  },
+  {
+   "id": "e-yuna-house",
+   "kind": "place",
+   "name": "紅晴結菜的家",
+   "jp": "紅晴結菜の家",
+   "aliases": [
+    "結菜の家"
+   ],
+   "keys": [
+    "x:紅晴結菜の家",
+    "x:結菜の家"
+   ],
+   "page": false,
+   "group": "",
+   "short": "紅晴結菜的家，也是二木市勢力的據點，報告會、懇親會與送別會都在此舉行。"
+  },
+  {
+   "id": "e-yuna-school",
+   "kind": "place",
+   "name": "結菜與光就讀的學校",
+   "jp": "結菜の学校",
+   "aliases": [],
+   "keys": [
+    "x:結菜とひかるの学校",
+    "x:結菜の学校"
+   ],
+   "page": false,
+   "group": "",
+   "short": "二木市一所校名未提的中高一貫學校，校風荒廢，紅晴結菜當選學生會長後逐漸改善。"
+  },
+  {
+   "id": "e-ryokuchi-park",
+   "kind": "place",
+   "name": "綠地公園",
+   "jp": "緑地公園",
+   "aliases": [],
+   "keys": [
+    "x:緑地公園"
+   ],
+   "page": false,
+   "group": "",
+   "short": "神濱的綠地公園，神濱瑪吉亞聯盟成立集會的會場，遠處就能看到很多人聚集。"
+  },
+  {
+   "id": "e-hagoromo-slider",
+   "kind": "place",
+   "name": "羽衣滑水道",
+   "jp": "羽衣スライダー",
+   "aliases": [],
+   "keys": [
+    "x:羽衣スライダー"
+   ],
+   "page": false,
+   "group": "",
+   "short": "謠水族館中環繞龍宮城、形如羽衣的滑水道，可調整速度慢慢欣賞景色。"
+  },
+  {
+   "id": "e-st-catherine-church",
+   "kind": "place",
+   "name": "聖卡特琳娜教會",
+   "jp": "聖カトリーヌ教会",
+   "aliases": [],
+   "keys": [
+    "x:聖カトリーヌ教会"
+   ],
+   "page": false,
+   "group": "",
+   "short": "塔魯特、莉茲與梅麗莎在天使指引下到訪並遇見佩爾內勒的教會，鐘已在戰爭中損壞。"
+  },
+  {
+   "id": "e-st-lilianna",
+   "kind": "place",
+   "name": "聖莉莉安娜學園",
+   "jp": "聖リリアンナ学園",
+   "aliases": [],
+   "keys": [
+    "x:聖リリアンナ学園"
+   ],
+   "page": true,
+   "group": "",
+   "short": "各界名人千金就讀的名門學校，胡桃愛香落榜後每週四到此擔任出差主廚。"
+  },
+  {
+   "id": "e-st-la-pucelle",
+   "kind": "place",
+   "name": "聖乙女學園",
+   "jp": "聖乙女学園",
+   "aliases": [
+    "サンラピュセル",
+    "Lycée International Saint La Pucelle"
+   ],
+   "keys": [
+    "x:聖乙女学園"
+   ],
+   "page": true,
+   "group": "",
+   "short": "IF世界中的學園，法語名Lycée International Saint La Pucelle，核心安置賢者之石。"
+  },
+  {
+   "id": "e-st-la-pucelle-chapel",
+   "kind": "place",
+   "name": "聖乙女學園御堂",
+   "jp": "聖乙女学園のお御堂",
+   "aliases": [],
+   "keys": [
+    "x:聖乙女学園のお御堂"
+   ],
+   "page": false,
+   "group": "",
+   "short": "聖乙女學園的禮拜堂，安置學園核心的賢者之石，是女王的黃昏再臨儀式的場所。"
+  },
+  {
+   "id": "e-holy-cross-cathedral",
+   "kind": "place",
+   "name": "聖十字架大教堂",
+   "jp": "聖十字架大聖堂",
+   "aliases": [],
+   "keys": [
+    "x:聖十字架大聖堂"
+   ],
+   "page": false,
+   "group": "",
+   "short": "奧爾良的大教堂，1429年米諾與可魯波在此佈置夢之咒，乙女入城時鐘聲響起。"
+  },
+  {
+   "id": "e-car-factory",
+   "kind": "place",
+   "name": "汽車工廠",
+   "jp": "自動車工場",
+   "aliases": [],
+   "keys": [
+    "x:自動車工場"
+   ],
+   "page": false,
+   "group": "",
+   "short": "見瀧原中學校外參觀的汽車工廠，構造複雜，某一輪中因維修不良發生煙囪倒塌事故。"
+  },
+  {
+   "id": "e-nature-center",
+   "kind": "place",
+   "name": "自然中心",
+   "jp": "自然センター",
+   "aliases": [],
+   "keys": [
+    "x:自然センター"
+   ],
+   "page": false,
+   "group": "",
+   "short": "柚希雙胞胎學校住宿研修的山中設施，只有自動販賣機；附近森林中有魔女結界。"
+  },
+  {
+   "id": "e-backstage",
+   "kind": "place",
+   "name": "舞台後台",
+   "jp": "舞台裏",
+   "aliases": [],
+   "keys": [
+    "x:舞台裏"
+   ],
+   "page": false,
+   "group": "",
+   "short": "愛生眩所在的「舞台裏特設舞台」，可在此觀看各卷影片，但只能觀看、不能干涉。"
+  },
+  {
+   "id": "e-akanegasaki-jhs",
+   "kind": "place",
+   "name": "茜咲中學",
+   "jp": "茜ヶ咲中学校",
+   "aliases": [
+    "茜ヶ咲中",
+    "茜之咲中學"
+   ],
+   "keys": [
+    "x:茜ヶ咲中学",
+    "x:茜ヶ咲中学校"
+   ],
+   "page": false,
+   "group": "",
+   "short": "成見亞里紗、詩音千里、日向茉莉就讀的國中，天乃鈴音也辦好手續轉入此校。"
+  },
+  {
+   "id": "e-toraya-cho",
+   "kind": "place",
+   "name": "虎屋町",
+   "jp": "虎屋町",
+   "aliases": [],
+   "keys": [
+    "x:虎屋町"
+   ],
+   "page": true,
+   "group": "",
+   "short": "二木市的一區，紅晴結菜一派的地盤，煌里光自稱「虎屋町之馬」，與龍崎長年對立。"
+  },
+  {
+   "id": "e-sea-of-nothingness",
+   "kind": "place",
+   "name": "虛無之海",
+   "jp": "虚無の海",
+   "aliases": [],
+   "keys": [
+    "x:虚無の海"
+   ],
+   "page": false,
+   "group": "",
+   "short": "吞沒法國全境、宇宙般的虛空，只剩極少數完好的陸地像島嶼一樣浮著。"
+  },
+  {
+   "id": "e-hebinomiya-base",
+   "kind": "place",
+   "name": "蛇之宮據點",
+   "jp": "蛇の宮の拠点",
+   "aliases": [],
+   "keys": [
+    "x:蛇の宮の拠点"
+   ],
+   "page": false,
+   "group": "",
+   "short": "二木市團體蛇之宮位於遊戲中心的據點，有多名年幼魔法少女出入。"
+  },
+  {
+   "id": "e-urayama-hokora",
+   "kind": "place",
+   "name": "後山的祠",
+   "jp": "裏山の祠",
+   "aliases": [],
+   "keys": [
+    "x:裏山の祠"
+   ],
+   "page": false,
+   "group": "",
+   "short": "工匠學舍後山古墳頂上的祠，由來說法不一，古文書證明室町時代已存在。"
+  },
+  {
+   "id": "e-nishi-ogi-bridge",
+   "kind": "place",
+   "name": "西扇橋",
+   "jp": "西扇橋",
+   "aliases": [],
+   "keys": [
+    "x:西扇橋"
+   ],
+   "page": false,
+   "group": "",
+   "short": "二木市分隔虎屋町與龍崎兩區的三座橋之中位於西側的一座，與東扇橋、門前橋並列。"
+  },
+  {
+   "id": "e-miharashi-hill",
+   "kind": "place",
+   "name": "見晴之丘",
+   "jp": "見晴らしが丘",
+   "aliases": [
+    "眺望之丘"
+   ],
+   "keys": [
+    "x:見晴らしが丘"
+   ],
+   "page": false,
+   "group": "",
+   "short": "北養區城市燈光照不太到的觀星地點，里見燈花一直想去看真正的星空。"
+  },
+  {
+   "id": "e-mitakihara",
+   "kind": "place",
+   "name": "見瀧原市",
+   "jp": "見滝原市",
+   "aliases": [
+    "見瀧原",
+    "見滝原"
+   ],
+   "keys": [
+    "x:見滝原市",
+    "x:見滝原"
+   ],
+   "page": true,
+   "group": "",
+   "short": "鹿目圓、曉美焰、美樹沙耶香、巴麻美等人居住的城市，八千代稱之為「遠方的城市」。"
+  },
+  {
+   "id": "e-mitakihara-pancake",
+   "kind": "place",
+   "name": "見瀧原的鬆餅店",
+   "jp": "パンケーキのお店",
+   "aliases": [],
+   "keys": [
+    "x:見滝原のパンケーキ店"
+   ],
+   "page": false,
+   "group": "",
+   "short": "巴麻美與圓以前去過、鬆餅和紅茶都是絕品的店，後來五人一起前往。"
+  },
+  {
+   "id": "e-mitakihara-hotel",
+   "kind": "place",
+   "name": "見瀧原的飯店",
+   "jp": "見滝原のホテル",
+   "aliases": [],
+   "keys": [
+    "x:見滝原のホテル"
+   ],
+   "page": false,
+   "group": "",
+   "short": "佐倉杏子與千歲由麻擅自棲身的飯店，兩人曾潛入廚房偷材料做鬆餅。"
+  },
+  {
+   "id": "e-mitakihara-wagashi",
+   "kind": "place",
+   "name": "見瀧原的和菓子店",
+   "jp": "見滝原の和菓子屋",
+   "aliases": [],
+   "keys": [
+    "x:見滝原の和菓子屋"
+   ],
+   "page": false,
+   "group": "",
+   "short": "位在圓上學路上的見瀧原和菓子店，圓的母親特別推薦最中，很受歡迎、早早就會賣完。"
+  },
+  {
+   "id": "e-outside-mitakihara",
+   "kind": "place",
+   "name": "見瀧原城外",
+   "jp": "見滝原の外",
+   "aliases": [],
+   "keys": [
+    "x:見滝原の外"
+   ],
+   "page": false,
+   "group": "",
+   "short": "曉美焰與愛生眩為收集悲嘆之種遠征的城外地區，佐倉杏子的地盤也在此。"
+  },
+  {
+   "id": "e-mitakihara-jhs",
+   "kind": "place",
+   "name": "見瀧原中學",
+   "jp": "見滝原中学校",
+   "aliases": [
+    "見滝原中学"
+   ],
+   "keys": [
+    "x:見滝原中学校"
+   ],
+   "page": true,
+   "group": "",
+   "short": "見瀧原市的中學，鹿目圓、美樹沙耶香、曉美焰、巴麻美、愛生眩就讀，有校外參觀等活動。"
+  },
+  {
+   "id": "e-audience-seats",
+   "kind": "place",
+   "name": "觀眾席",
+   "jp": "観客席",
+   "aliases": [],
+   "keys": [
+    "x:観客席"
+   ],
+   "page": false,
+   "group": "",
+   "short": "白紙預言書製造的空間，在斷章重現完前隔離「當時不在場的人」，只能觀看歷史。"
+  },
+  {
+   "id": "e-ferris-wheel-meadow",
+   "kind": "place",
+   "name": "觀覽車草原",
+   "jp": "観覧車草原",
+   "aliases": [],
+   "keys": [
+    "x:観覧車草原"
+   ],
+   "page": false,
+   "group": "",
+   "short": "大東區十七夜地盤內有一座觀覽車遺跡的草原，八千代只在很小時去過。"
+  },
+  {
+   "id": "e-kantori-grave",
+   "kind": "place",
+   "name": "觀鳥家之墓",
+   "jp": "観鳥家の墓",
+   "aliases": [],
+   "keys": [
+    "x:観鳥家の墓"
+   ],
+   "page": false,
+   "group": "",
+   "short": "觀鳥令（及聯盟死者）長眠的墓，紅晴結菜帶大庭樹里前來，並在此與都雛乃對話。"
+  },
+  {
+   "id": "e-chouseiya",
+   "kind": "place",
+   "name": "調整屋",
+   "jp": "調整屋",
+   "aliases": [
+    "八雲みたまの店"
+   ],
+   "keys": [
+    "x:調整屋",
+    "x:調整屋（八雲みたま）"
+   ],
+   "page": true,
+   "group": "",
+   "short": "八雲御魂在神濱廢墟深處經營的店，為魔法少女進行魔力強化「調整」，也被視為中立地帶。"
+  },
+  {
+   "id": "e-tsukikihiko-mansion",
+   "kind": "place",
+   "name": "舊月木彥邸",
+   "jp": "旧・月木彦邸",
+   "aliases": [
+    "資料館"
+   ],
+   "keys": [
+    "x:資料館（旧・月木彦邸）"
+   ],
+   "page": false,
+   "group": "",
+   "short": "大正時代月木彥建造的洋館，是瑠璃與月木彥初遇及殉情之地，現為資料館。"
+  },
+  {
+   "id": "e-military-base",
+   "kind": "place",
+   "name": "軍事基地",
+   "jp": "基地",
+   "aliases": [],
+   "keys": [
+    "x:軍事基地"
+   ],
+   "page": false,
+   "group": "",
+   "short": "某一輪中曉美焰與杏子等人以時間停止闖入搶奪兵器以對抗瓦爾普吉斯之夜的基地。"
+  },
+  {
+   "id": "e-nearby-park",
+   "kind": "place",
+   "name": "學校附近的公園",
+   "jp": "近くの公園",
+   "aliases": [],
+   "keys": [
+    "x:近くの公園"
+   ],
+   "page": false,
+   "group": "",
+   "short": "水名女學園夜間探查時，若菜紡等人為避開老師而轉移集合的公園。"
+  },
+  {
+   "id": "e-nearby-supermarket",
+   "kind": "place",
+   "name": "木葉家附近的超市",
+   "jp": "近所のスーパー",
+   "aliases": [],
+   "keys": [
+    "x:近所のスーパー"
+   ],
+   "page": false,
+   "group": "",
+   "short": "靜海木葉等人住處附近的超市，有燒肉便當、期間限定炸牡蠣便當與這裡才有的限定冰淇淋。"
+  },
+  {
+   "id": "e-lost-child-center",
+   "kind": "place",
+   "name": "走失兒童托管處",
+   "jp": "迷子の預かり所",
+   "aliases": [],
+   "keys": [
+    "x:迷子の預かり所"
+   ],
+   "page": false,
+   "group": "",
+   "short": "夢中雙六中的一格，規則是把走失的孩子送到托管處並休息一回，圓在此安慰孩子。"
+  },
+  {
+   "id": "e-maze-town",
+   "kind": "place",
+   "name": "迷宮之町",
+   "jp": "迷路の町",
+   "aliases": [],
+   "keys": [
+    "x:迷路の町"
+   ],
+   "page": false,
+   "group": "",
+   "short": "遊戲世界中罩在圓頂下的城鎮，建築內部像迷宮，每次都略有不同。"
+  },
+  {
+   "id": "e-school-route",
+   "kind": "place",
+   "name": "上學路",
+   "jp": "通学路",
+   "aliases": [],
+   "keys": [
+    "x:通学路"
+   ],
+   "page": false,
+   "group": "",
+   "short": "見瀧原的上學路，某一輪的第10天在此與購物中心同時出現另一個魔女。"
+  },
+  {
+   "id": "e-tono",
+   "kind": "place",
+   "name": "遠野",
+   "jp": "遠野",
+   "aliases": [],
+   "keys": [
+    "x:遠野"
+   ],
+   "page": false,
+   "group": "",
+   "short": "日本岩手縣的民俗學名地，里見太助舉它為例，說湯國市也能藉魔法少女講座成為民俗學發源地。"
+  },
+  {
+   "id": "e-evacuation-camp",
+   "kind": "place",
+   "name": "避難營",
+   "jp": "避難キャンプ",
+   "aliases": [],
+   "keys": [
+    "x:避難キャンプ"
+   ],
+   "page": false,
+   "group": "",
+   "short": "搞笑劇情中神濱被隔離時，里見燈花等「小學生三人」設立的避難營，收容沒逃掉的人。"
+  },
+  {
+   "id": "e-nayuta-school",
+   "kind": "place",
+   "name": "那由他就讀的學校",
+   "jp": "那由他の学校",
+   "aliases": [],
+   "keys": [
+    "x:那由他の学校"
+   ],
+   "page": false,
+   "group": "",
+   "short": "寶崎市的名門學校，設有中等部，里見那由他就讀於此，班會曾進行自我分析練習。"
+  },
+  {
+   "id": "e-yamataikoku",
+   "kind": "place",
+   "name": "邪馬台國",
+   "jp": "邪馬台国",
+   "aliases": [],
+   "keys": [
+    "x:邪馬台国"
+   ],
+   "page": true,
+   "group": "",
+   "short": "台與篇的舞台，卑彌呼統治的古代國家，借大陸王朝魏之力取得主導權，與狗奴國對立。"
+  },
+  {
+   "id": "e-ikumi-performing-school",
+   "kind": "place",
+   "name": "郁美轉入的藝能科學校",
+   "jp": "芸能科がある学校",
+   "aliases": [],
+   "keys": [
+    "x:郁美の芸能科の学校"
+   ],
+   "page": false,
+   "group": "",
+   "short": "牧野郁美國中時轉入、提供歌唱舞蹈演技課程的藝能科學校，沒有制服。"
+  },
+  {
+   "id": "e-local-history-museum",
+   "kind": "place",
+   "name": "鄉土資料館",
+   "jp": "郷土資料館",
+   "aliases": [],
+   "keys": [
+    "x:郷土資料館"
+   ],
+   "page": false,
+   "group": "",
+   "short": "保存一名女性日記的鄉土資料館，是了解水名露與千鶴身世的線索之一。"
+  },
+  {
+   "id": "e-satomi-group-resort",
+   "kind": "place",
+   "name": "里見集團保養所",
+   "jp": "里見グループの保養所",
+   "aliases": [],
+   "keys": [
+    "x:里見グループの保養所"
+   ],
+   "page": false,
+   "group": "",
+   "short": "里見集團設在時女分家海邊村莊的保養所，附有真正的私人海灘與管理人，離村子有段距離。"
+  },
+  {
+   "id": "e-satomi-hideout",
+   "kind": "place",
+   "name": "里見集團的隱密住所",
+   "jp": "里見グループの隠れ家",
+   "aliases": [],
+   "keys": [
+    "x:里見グループの隠れ家"
+   ],
+   "page": false,
+   "group": "",
+   "short": "位於市區、供里見集團與神濱要人藏身的隱密住所，地下附有避難所。"
+  },
+  {
+   "id": "e-satomi-medical-resort",
+   "kind": "place",
+   "name": "里見醫療集團保養所",
+   "jp": "里見メディカルグループの保養所",
+   "aliases": [],
+   "keys": [
+    "x:里見メディカルグループの保養所"
+   ],
+   "page": false,
+   "group": "",
+   "short": "附私人海灘的海邊保養所，由細心的管理人打理，里見燈花的父親很喜歡這裡。"
+  },
+  {
+   "id": "e-satomi-medical-center",
+   "kind": "place",
+   "name": "里見醫療中心",
+   "jp": "里見メディカルセンター",
+   "aliases": [],
+   "keys": [
+    "x:里見メディカルセンター"
+   ],
+   "page": true,
+   "group": "",
+   "short": "位於新西區的醫院，環憂、里見燈花、柊音夢曾在此長期住院，院內設有院內學級。"
+  },
+  {
+   "id": "e-satomi-private-beach",
+   "kind": "place",
+   "name": "里見家私人海灘",
+   "jp": "里見家のプライベートビーチ",
+   "aliases": [],
+   "keys": [
+    "x:里見家のプライベートビーチ"
+   ],
+   "page": false,
+   "group": "",
+   "short": "里見家擁有的私人海灘，里見燈花規劃帶大家去旅行，節目包括游泳大會和帆船。"
+  },
+  {
+   "id": "e-satomi-vacant-house",
+   "kind": "place",
+   "name": "里見家的空屋",
+   "jp": "里見家の空き家",
+   "aliases": [],
+   "keys": [
+    "x:里見家の空き家"
+   ],
+   "page": false,
+   "group": "",
+   "short": "里見燈花家沒在使用的房子，借給在神濱調查活動的巴麻美住，燈花與阿莉娜常來喝紅茶。"
+  },
+  {
+   "id": "e-outdoor-stage",
+   "kind": "place",
+   "name": "野外舞台",
+   "jp": "野外ステージ",
+   "aliases": [],
+   "keys": [
+    "x:野外ステージ"
+   ],
+   "page": false,
+   "group": "",
+   "short": "水名女學園學園祭的野外舞台，開幕前資材倒塌，成為一連串麻煩的開端。"
+  },
+  {
+   "id": "e-mirror-mansion",
+   "kind": "place",
+   "name": "鏡屋敷",
+   "jp": "鏡屋敷",
+   "aliases": [],
+   "keys": [
+    "x:鏡屋敷"
+   ],
+   "page": true,
+   "group": "",
+   "short": "鏡之魔女的宅邸，是進入無盡鏡界的入口，眾人常在此集合後進入鏡界。"
+  },
+  {
+   "id": "e-monzenbashi-development",
+   "kind": "place",
+   "name": "門前橋開發地",
+   "jp": "門前橋の開発地",
+   "aliases": [],
+   "keys": [
+    "x:門前橋の開発地"
+   ],
+   "page": false,
+   "group": "",
+   "short": "二木市門前橋附近的開發用地，笠音青計畫讓紅晴結菜與大庭樹里兩派隊伍在此對峙。"
+  },
+  {
+   "id": "e-monzenbashi",
+   "kind": "place",
+   "name": "門前橋",
+   "jp": "門前橋",
+   "aliases": [],
+   "keys": [
+    "x:門前橋"
+   ],
+   "page": false,
+   "group": "",
+   "short": "二木市分隔虎屋町與龍崎的三座橋中央那座，紅晴結菜與大庭樹里決鬥的舞台。"
+  },
+  {
+   "id": "e-monzenbashi-group",
+   "kind": "organization",
+   "name": "門前橋（團體）",
+   "jp": "門前橋",
+   "aliases": [],
+   "keys": [
+    "x:門前橋（グループ）"
+   ],
+   "page": false,
+   "group": "",
+   "short": "二木市昔日除虎屋町、龍崎外存在的魔法少女團體，以保護為名搾取年幼成員，如今已瓦解。"
+  },
+  {
+   "id": "e-hospital-class",
+   "kind": "place",
+   "name": "院內學級",
+   "jp": "院内学級",
+   "aliases": [],
+   "keys": [
+    "x:院内学級"
+   ],
+   "page": false,
+   "group": "",
+   "short": "醫院裡為長期住院孩子開設的班級，環憂、里見燈花、柊音夢同屬這個學級。"
+  },
+  {
+   "id": "e-neighbor-town-pancake-cafe",
+   "kind": "place",
+   "name": "隔壁城鎮的鬆餅咖啡店",
+   "jp": "隣町のカフェ",
+   "aliases": [],
+   "keys": [
+    "x:隣町のパンケーキカフェ"
+   ],
+   "page": false,
+   "group": "",
+   "short": "見瀧原隔壁城鎮新開的咖啡店，巴麻美推薦，並在此向圓與焰說明神濱的危險。"
+  },
+  {
+   "id": "e-hanare-sato",
+   "kind": "place",
+   "name": "離れ里",
+   "jp": "離れ里",
+   "aliases": [],
+   "keys": [
+    "x:離れ里"
+   ],
+   "page": false,
+   "group": "",
+   "short": "台與成長的偏遠村落，有鎮守之森，水澄澈、收成豐富，卑彌呼的親族居住於此。"
+  },
+  {
+   "id": "e-inside-radio-waves",
+   "kind": "place",
+   "name": "電波中的空間",
+   "jp": "電波の中の空間",
+   "aliases": [],
+   "keys": [
+    "x:電波の中の空間"
+   ],
+   "page": false,
+   "group": "",
+   "short": "另一時間軸中彩羽與圓彷彿溶入電波而進入的空間，由謠讓其成真。"
+  },
+  {
+   "id": "e-radio-telescope",
+   "kind": "place",
+   "name": "電波望遠鏡",
+   "jp": "電波望遠鏡",
+   "aliases": [
+    "北養區電波望遠鏡"
+   ],
+   "keys": [
+    "x:電波望遠鏡"
+   ],
+   "page": true,
+   "group": "",
+   "short": "里見燈花在北養區山中擁有的研究設施，瑪吉斯時期用來呼喚瓦爾普吉斯之夜，第二部多次成為戰場。"
+  },
+  {
+   "id": "e-kirimine-village",
+   "kind": "place",
+   "name": "霧峰村",
+   "jp": "霧峰村",
+   "aliases": [],
+   "keys": [
+    "x:霧峰村"
+   ],
+   "page": true,
+   "group": "",
+   "short": "時女集落所在的村子，從村中還要走山路才能抵達集落，也是時女靜香的家鄉一帶。"
+  },
+  {
+   "id": "e-tsuyu-chizuru-beach",
+   "kind": "place",
+   "name": "露與千鶴初遇的海邊",
+   "jp": "露と千鶴が出会った浜辺",
+   "aliases": [],
+   "keys": [
+    "x:露と千鶴の浜辺"
+   ],
+   "page": false,
+   "group": "",
+   "short": "水名露與千鶴初遇的海邊，露逃離出嫁修練時在此與千鶴偶然重逢。"
+  },
+  {
+   "id": "e-aoshima",
+   "kind": "place",
+   "name": "青島",
+   "jp": "青島",
+   "aliases": [],
+   "keys": [
+    "x:青島"
+   ],
+   "page": false,
+   "group": "",
+   "short": "據說貓比人口還多的南方小島，某人曾去過；保澄雫後來也以空間結合魔法前往。"
+  },
+  {
+   "id": "e-seiha-gakuen",
+   "kind": "place",
+   "name": "青波學園",
+   "jp": "青波学園",
+   "aliases": [
+    "湯国青波学園"
+   ],
+   "keys": [
+    "x:青波学園"
+   ],
+   "page": false,
+   "group": "",
+   "short": "湯國市的學校，有愛麗原本就讀，後轉往二木市附近的系列校住宿。"
+  },
+  {
+   "id": "e-aohino",
+   "kind": "place",
+   "name": "青火野",
+   "jp": "青火野",
+   "aliases": [],
+   "keys": [
+    "x:青火野"
+   ],
+   "page": true,
+   "group": "",
+   "short": "佐鳥籠目、里見太助等人造訪過的地方，與光塚的祭典同源，有妖怪傳說流傳。"
+  },
+  {
+   "id": "e-kazamino",
+   "kind": "place",
+   "name": "風見野市",
+   "jp": "風見野市",
+   "aliases": [
+    "風見野"
+   ],
+   "keys": [
+    "x:風見野市",
+    "x:風見野"
+   ],
+   "page": true,
+   "group": "",
+   "short": "與見瀧原相鄰的城市，佐倉杏子的地盤，佐倉家的教會也在此，常由見瀧原眾人一起巡邏。"
+  },
+  {
+   "id": "e-kaharu-ryotei",
+   "kind": "place",
+   "name": "香春家的料亭",
+   "jp": "香春家の料亭",
+   "aliases": [],
+   "keys": [
+    "x:香春家の料亭"
+   ],
+   "page": false,
+   "group": "",
+   "short": "香春家所有、位於水名城附近可包場的料亭，有適合賞月的庭院，交流會曾改在此舉行。"
+  },
+  {
+   "id": "e-dagashiya-chiharu",
+   "kind": "place",
+   "name": "千春購物路線上的柑仔店",
+   "jp": "駄菓子屋",
+   "aliases": [],
+   "keys": [
+    "x:駄菓子屋（ちはるの買い出しルート）"
+   ],
+   "page": false,
+   "group": "",
+   "short": "廣江千春購物路線最後一站、由老奶奶經營並以現金結帳的柑仔店。"
+  },
+  {
+   "id": "e-dagashiya-nagisa",
+   "kind": "place",
+   "name": "渚最近發現的柑仔店",
+   "jp": "駄菓子屋",
+   "aliases": [],
+   "keys": [
+    "x:駄菓子屋（なぎさが最近見つけた）"
+   ],
+   "page": false,
+   "group": "",
+   "short": "百江渚最近發現、位在神濱市的柑仔店，她散步時第一站就去那裡。"
+  },
+  {
+   "id": "e-dagashiya-danchi",
+   "kind": "place",
+   "name": "團地商店街的柑仔店",
+   "jp": "駄菓子屋",
+   "aliases": [],
+   "keys": [
+    "x:駄菓子屋（団地中央商店街）"
+   ],
+   "page": false,
+   "group": "",
+   "short": "以前在大東團地中央商店街營業、伊吹麗良等三人小時候常去的柑仔店，現已關門。"
+  },
+  {
+   "id": "e-station-cafe",
+   "kind": "place",
+   "name": "車站前的咖啡廳",
+   "jp": "駅前のカフェ",
+   "aliases": [],
+   "keys": [
+    "x:駅前のカフェ"
+   ],
+   "page": false,
+   "group": "",
+   "short": "十咎桃子與水波玲奈常去的車站前咖啡廳，有玲奈喜歡的紅豆聖代，桃子曾在此請客賠罪。"
+  },
+  {
+   "id": "e-antique-shop",
+   "kind": "place",
+   "name": "古董店",
+   "jp": "骨董品の店",
+   "aliases": [],
+   "keys": [
+    "x:骨董品の店"
+   ],
+   "page": false,
+   "group": "",
+   "short": "環憂從預言書回到未來後跌醒的無人古董店，地上有紅藍蠟燭與古書，是否真實存在不明。"
+  },
+  {
+   "id": "e-takamachi-cafe",
+   "kind": "place",
+   "name": "高町家的咖啡店",
+   "jp": "なのはの両親の喫茶店",
+   "aliases": [],
+   "keys": [
+    "x:高町家の喫茶店"
+   ],
+   "page": false,
+   "group": "",
+   "short": "高町奈葉的雙親經營的咖啡店，以自製蛋糕與自家烘焙咖啡出名，蛋糕由奈葉的母親製作。"
+  },
+  {
+   "id": "e-wei",
+   "kind": "place",
+   "name": "魏",
+   "jp": "魏",
+   "aliases": [],
+   "keys": [
+    "x:魏"
+   ],
+   "page": false,
+   "group": "",
+   "short": "中國大陸的王朝，邪馬台國借其力量取得主導權，狗奴國則不願臣從。"
+  },
+  {
+   "id": "e-foothill-village",
+   "kind": "place",
+   "name": "山腳下的村子",
+   "jp": "麓の村",
+   "aliases": [],
+   "keys": [
+    "x:麓の村"
+   ],
+   "page": false,
+   "group": "",
+   "short": "時女集落山下、離集落最近的村子，土岐沙緒的故鄉；集落瀑布潭的水流會沖到附近。"
+  },
+  {
+   "id": "e-twilight-world",
+   "kind": "place",
+   "name": "黃昏世界",
+   "jp": "黄昏の世界",
+   "aliases": [],
+   "keys": [
+    "x:黄昏の世界"
+   ],
+   "page": false,
+   "group": "",
+   "short": "口寄神社之謠的結界，總是黃昏，許多人在此幸福地沉睡，彩羽在這裡聽到憂的聲音。"
+  },
+  {
+   "id": "e-kuroe-jhs",
+   "kind": "place",
+   "name": "黑江就讀的中學",
+   "jp": "黒江の通う中学校",
+   "aliases": [],
+   "keys": [
+    "x:黒江の通う中学校"
+   ],
+   "page": false,
+   "group": "",
+   "short": "黑江就讀的宗教系中學，雖有每日祈禱，學生只在老師面前做做樣子。"
+  }
+ ],
+ "map": {
+  "x:神浜市中央区": "x:中央区",
+  "x:枕の中の世界": "x:パジャマパーティーの世界",
+  "x:牧野郁美の勤務先": "x:郁美の働くメイドカフェ",
+  "x:洋食店ウォールナッツ": "x:ウォールナッツ"
+ }
+}

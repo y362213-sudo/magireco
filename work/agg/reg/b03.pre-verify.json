@@ -1,0 +1,3736 @@
+{
+ "entities": [
+  {
+   "id": "e-sakae-halloween-students",
+   "kind": "npc",
+   "name": "SAKAE萬聖節祭的學生們",
+   "jp": "SAKAEハロウィンフェスタの生徒たち",
+   "aliases": [
+    "実行委員・生徒たち"
+   ],
+   "keys": [
+    "x:SAKAEハロウィンフェスタの生徒たち"
+   ],
+   "page": false,
+   "group": "npc",
+   "short": "栄總合學園SAKAE萬聖節祭的實行委員與學生們，向阿莉娜諮詢活動，卻被她的煩躁嚇得私下議論。"
+  },
+  {
+   "id": "e-ashitaya-regular-boy",
+   "kind": "npc",
+   "name": "明日屋的常客少年",
+   "jp": "あした屋の常連の少年",
+   "aliases": [],
+   "keys": [
+    "x:あした屋の常連の少年"
+   ],
+   "page": false,
+   "group": "npc",
+   "short": "明日屋（あした屋）的常客，國中一年級男孩，叫潤「潤姊姊」；他問起光音，讓潤與眾人恢復了記憶。"
+  },
+  {
+   "id": "e-girl-l-guardian",
+   "kind": "npc",
+   "name": "少女L的「那個人」",
+   "jp": "少女Ｌの「あの人」",
+   "aliases": [
+    "あの人",
+    "養育少女L的恐怖分子"
+   ],
+   "keys": [
+    "x:少女Ｌの「あの人」"
+   ],
+   "page": false,
+   "group": "npc",
+   "short": "Lycoris世界的恐怖分子，撿回孤兒少女L並撫養她；被Lycoris處理身亡，成為L復仇的起因。"
+  },
+  {
+   "id": "e-a-chan",
+   "kind": "npc",
+   "name": "小亞",
+   "jp": "あーちゃん",
+   "aliases": [],
+   "keys": [
+    "x:あーちゃん"
+   ],
+   "page": false,
+   "group": "npc",
+   "short": "在神濱大東團地一起長大的三人組小女孩之一，這個夏天要隨家人搬到遙遠的外國。"
+  },
+  {
+   "id": "e-bullied-jumper-girl",
+   "kind": "npc",
+   "name": "遭霸凌跳樓的少女",
+   "jp": "いじめを受けて飛び降りた少女",
+   "aliases": [],
+   "keys": [
+    "x:いじめを受けて飛び降りた少女"
+   ],
+   "page": false,
+   "group": "npc",
+   "short": "IF世界中與彩羽同校的女學生，曾在校內與彩羽相撞，之後從大樓跳下身亡，暗示她遭到霸凌。"
+  },
+  {
+   "id": "e-suitoku-policeman",
+   "kind": "npc",
+   "name": "水德商店街的警察",
+   "jp": "おまわりさん",
+   "aliases": [
+    "水徳商店街のおまわりさん"
+   ],
+   "keys": [
+    "x:おまわりさん"
+   ],
+   "page": false,
+   "group": "npc",
+   "short": "平日白天在水德商店街盤問靜香、懷疑她迷路或蹺課的警察，聽夏希解釋後道歉離開。"
+  },
+  {
+   "id": "e-sugar-skull-girl",
+   "kind": "npc",
+   "name": "收到砂糖骷髏的少女",
+   "jp": "お砂糖ガイコツをもらった少女",
+   "aliases": [],
+   "keys": [
+    "x:お砂糖ガイコツをもらった少女"
+   ],
+   "page": false,
+   "group": "npc",
+   "short": "萬聖夜之城裡從城主手上收到砂糖骷髏的陌生魔法少女，不知如何回贈；桃子推測她是已故的魔法少女。"
+  },
+  {
+   "id": "e-candy-store-pr",
+   "kind": "npc",
+   "name": "點心量販店的公關",
+   "jp": "お菓子量販店の広報担当",
+   "aliases": [],
+   "keys": [
+    "x:お菓子量販店の広報担当"
+   ],
+   "page": false,
+   "group": "npc",
+   "short": "負責當地點心量販店每年萬聖節活動的公關，看了亞彌華與清佳拚命逗笑的模樣後邀請她們參加。"
+  },
+  {
+   "id": "e-ku-chan",
+   "kind": "npc",
+   "name": "小久",
+   "jp": "くーちゃん",
+   "aliases": [],
+   "keys": [
+    "x:くーちゃん"
+   ],
+   "page": true,
+   "group": "npc",
+   "short": "第一個能看見化為守護靈的燈花與音夢的小女孩；約30年後許願的「未來的魔法少女」是她的女兒。"
+  },
+  {
+   "id": "e-sayusayu-banned-fan",
+   "kind": "npc",
+   "name": "被禁止參加沙優希活動的粉絲",
+   "jp": "さゆさゆの出禁ファン",
+   "aliases": [],
+   "keys": [
+    "x:さゆさゆの出禁ファン"
+   ],
+   "page": false,
+   "group": "npc",
+   "short": "（壞結局）闖進學園祭騷擾沙優希的出禁男粉絲，與其他粉絲扭打，被紡制止時暴走，最後鬧到警察介入。"
+  },
+  {
+   "id": "e-sayutsuji-producer",
+   "kind": "npc",
+   "name": "《小沙優的水名辻斬紀行》製作人",
+   "jp": "さゆ辻のプロデューサー",
+   "aliases": [
+    "プロデューサー",
+    "さゆ辻的製作人"
+   ],
+   "keys": [
+    "x:さゆ辻のプロデューサー"
+   ],
+   "page": true,
+   "group": "npc",
+   "short": "沙優希主演的網路節目「さゆ辻」的製作人，以敬語稱她「さゆさゆさん」，負責評估企劃與無人島尋寶的善後。"
+  },
+  {
+   "id": "e-sayutsuji-camera-staff",
+   "kind": "npc",
+   "name": "《小沙優的水名辻斬紀行》拍攝人員",
+   "jp": "さゆ辻の撮影スタッフ",
+   "aliases": [
+    "撮影スタッフ",
+    "さゆ辻的拍攝工作人員"
+   ],
+   "keys": [
+    "x:さゆ辻の撮影スタッフ"
+   ],
+   "page": false,
+   "group": "npc",
+   "short": "網路節目「さゆ辻」的拍攝工作人員，宣布開拍並提醒參觀者不要越過繩子。"
+  },
+  {
+   "id": "e-chi-chan",
+   "kind": "npc",
+   "name": "小千",
+   "jp": "ちーちゃん",
+   "aliases": [],
+   "keys": [
+    "x:ちーちゃん"
+   ],
+   "page": false,
+   "group": "npc",
+   "short": "常到衣美里的煩惱諮詢所閒聊的小學一年級女孩，習慣自己回家、看家、一個人吃晚飯。"
+  },
+  {
+   "id": "e-tomosa-sixth-member",
+   "kind": "npc",
+   "name": "交友App短片企劃的第六名成員",
+   "jp": "ともサーの小学生",
+   "aliases": [
+    "６人目のメンバー"
+   ],
+   "keys": [
+    "x:ともサーの小学生（６人目のメンバー）"
+   ],
+   "page": true,
+   "group": "npc",
+   "short": "在學生SNS「ともサー」的短片企劃中與玲奈她們分到同組的第六人，是自稱「ボク」的小學生，起初幾乎不回訊息。"
+  },
+  {
+   "id": "e-ha-chun",
+   "kind": "npc",
+   "name": "小遙",
+   "jp": "はーちゅん",
+   "aliases": [],
+   "keys": [
+    "x:はーちゅん"
+   ],
+   "page": false,
+   "group": "npc",
+   "short": "十咎桃子喜愛的藝人，在萬聖節演唱會上會扮裝演出，那是一年只有一次的機會。"
+  },
+  {
+   "id": "e-east-girl-died-alone",
+   "kind": "npc",
+   "name": "獨自進入結界身亡的東側魔法少女",
+   "jp": "ひとりで結界に向かった東の魔法少女",
+   "aliases": [
+    "相棒を残して亡くなった東の魔法少女"
+   ],
+   "keys": [
+    "x:ひとりで結界に向かった東の魔法少女"
+   ],
+   "page": false,
+   "group": "npc",
+   "short": "十七夜記憶中的東側魔法少女，平時與搭檔同行，為救被捲入的人獨自闖進魔女結界而死。"
+  },
+  {
+   "id": "e-mikurun",
+   "kind": "npc",
+   "name": "米庫倫",
+   "jp": "みくるん",
+   "aliases": [],
+   "keys": [
+    "x:みくるん"
+   ],
+   "page": false,
+   "group": "npc",
+   "short": "八雲御影的同學，班上的平安夜聖誕會預定在車站集合後到她家舉行。"
+  },
+  {
+   "id": "e-mi-kun",
+   "kind": "npc",
+   "name": "小米",
+   "jp": "みーくん",
+   "aliases": [],
+   "keys": [
+    "x:みーくん"
+   ],
+   "page": true,
+   "group": "npc",
+   "short": "在栄區看見化為守護靈的燈花與音夢的男孩，與母親一起送回花凜的素描本；後來是「未來的魔法少女」的父親。"
+  },
+  {
+   "id": "e-yuripon",
+   "kind": "npc",
+   "name": "百合朋",
+   "jp": "ゆりぽん",
+   "aliases": [],
+   "keys": [
+    "x:ゆりぽん"
+   ],
+   "page": false,
+   "group": "npc",
+   "short": "水波玲奈喜愛的藝人，萬聖節演唱會上有「ゆりぽんのハロウィンチャレンジ」單元。"
+  },
+  {
+   "id": "e-anaximander",
+   "kind": "npc",
+   "name": "阿那克西曼德",
+   "jp": "アナクシマンドロス",
+   "aliases": [],
+   "keys": [
+    "x:アナクシマンドロス"
+   ],
+   "page": false,
+   "group": "npc",
+   "short": "古希臘哲學家；普林尼舉他預言地震命中為例，說明觀察風與天候異變能預知災害。"
+  },
+  {
+   "id": "e-aneka",
+   "kind": "npc",
+   "name": "阿妮卡",
+   "jp": "アネカ",
+   "aliases": [
+    "クシュの隣のお姉さん",
+    "庫什隔壁的大姊姊"
+   ],
+   "keys": [
+    "x:アネカ"
+   ],
+   "page": true,
+   "group": "npc",
+   "short": "入名庫什在國外時的鄰居姊姊兼魔法少女，救了庫什並引導她成為魔法少女；後來魔女化，被庫什打倒。"
+  },
+  {
+   "id": "e-aneka-parents",
+   "kind": "npc",
+   "name": "阿妮卡的父母",
+   "jp": "アネカの両親",
+   "aliases": [
+    "アネカの母",
+    "アネカの父"
+   ],
+   "keys": [
+    "x:アネカの両親"
+   ],
+   "page": false,
+   "group": "npc",
+   "short": "阿妮卡的父母，全家搬到封閉的偏遠地區；小女兒病逝後，要阿妮卡代替妹妹幸福地活下去。"
+  },
+  {
+   "id": "e-aneka-sister",
+   "kind": "npc",
+   "name": "阿妮卡的妹妹",
+   "jp": "アネカの妹",
+   "aliases": [],
+   "keys": [
+    "x:アネカの妹"
+   ],
+   "page": false,
+   "group": "npc",
+   "short": "喜歡繪本、想尋找妖精跳舞痕跡的女孩，罹患無法治癒的病在家中過世，遺言促成阿妮卡的願望。"
+  },
+  {
+   "id": "e-aristotle",
+   "kind": "npc",
+   "name": "亞里斯多德",
+   "jp": "アリストテレス",
+   "aliases": [],
+   "keys": [
+    "x:アリストテレス"
+   ],
+   "page": false,
+   "group": "npc",
+   "short": "古希臘哲學家；普林尼引用他「地下之風造成噴火與地震」的學說，質疑維蘇威火山噴發的預言。"
+  },
+  {
+   "id": "e-arne-killer-drifter",
+   "kind": "npc",
+   "name": "自稱殺了阿爾內的流浪漢",
+   "jp": "アルネを仕留めたと言った流れ者",
+   "aliases": [],
+   "keys": [
+    "x:アルネを仕留めたと言った流れ者"
+   ],
+   "page": false,
+   "group": "npc",
+   "short": "曾待過伊斯維克的流浪漢，醉酒時誇口殺了阿爾內，被埃貝抓住後全盤招供，暴露伊斯維克就是仇人。"
+  },
+  {
+   "id": "e-mark-antony",
+   "kind": "npc",
+   "name": "馬克·安東尼",
+   "jp": "マルクス・アントニウス",
+   "aliases": [
+    "アントニウス",
+    "安東尼"
+   ],
+   "keys": [
+    "x:アントニウス"
+   ],
+   "page": false,
+   "group": "npc",
+   "short": "羅馬執政官，與克麗奧佩脫拉七世結盟對抗屋大維；受埃博妮魅惑誤信女王已死而自刃。"
+  },
+  {
+   "id": "e-arch-repair-student",
+   "kind": "npc",
+   "name": "不想修拱門的學生",
+   "jp": "アーチ修理を嫌がる生徒",
+   "aliases": [
+    "学園祭に消極的な生徒"
+   ],
+   "keys": [
+    "x:アーチ修理を嫌がる生徒"
+   ],
+   "page": false,
+   "group": "npc",
+   "short": "水名女學園學園祭時被紡拜託修拱門而敷衍答應的學生，成了「並非人人期待學園祭」的例證。"
+  },
+  {
+   "id": "e-isis-priest",
+   "kind": "npc",
+   "name": "伊西斯的神官",
+   "jp": "イシスの神官",
+   "aliases": [],
+   "keys": [
+    "x:イシスの神官"
+   ],
+   "page": true,
+   "group": "npc",
+   "short": "龐貝的伊西斯神官，質疑阿瑪琉莉絲等人不肯說出所侍奉的神，要求她們拿出預知未來的證據。"
+  },
+  {
+   "id": "e-english-soldiers",
+   "kind": "npc",
+   "name": "英格蘭兵",
+   "jp": "イングランド兵",
+   "aliases": [],
+   "keys": [
+    "x:イングランド兵"
+   ],
+   "page": false,
+   "group": "npc",
+   "short": "在福爾福德與斯坦福橋和姊妹戰士團交戰的英格蘭士兵，圍殺了埃貝並刺穿岡希爾德。"
+  },
+  {
+   "id": "e-vespasian",
+   "kind": "npc",
+   "name": "維斯帕先",
+   "jp": "ウェスパシアヌス",
+   "aliases": [],
+   "keys": [
+    "x:ウェスパシアヌス"
+   ],
+   "page": false,
+   "group": "npc",
+   "short": "羅馬皇帝，提圖斯之父；77年時已年事很高，朝廷私下準備讓長子提圖斯繼位。"
+  },
+  {
+   "id": "e-etsuko",
+   "kind": "npc",
+   "name": "悅子",
+   "jp": "エツコ",
+   "aliases": [
+    "エッちゃん"
+   ],
+   "keys": [
+    "x:エツコ"
+   ],
+   "page": true,
+   "group": "npc",
+   "short": "海邊別墅的主人，已退出第一線的著名聲樂家；約50年前與摯友米莎尋找波間之聲，後來失去對她的記憶。"
+  },
+  {
+   "id": "e-edwin-of-mercia",
+   "kind": "npc",
+   "name": "埃德溫",
+   "jp": "エドウィン",
+   "aliases": [
+    "麥西亞伯"
+   ],
+   "keys": [
+    "x:エドウィン"
+   ],
+   "page": false,
+   "group": "npc",
+   "short": "麥西亞伯，與諾森布里亞伯莫卡一同在約克郊外的福爾福德迎擊哈拉爾軍而落敗。"
+  },
+  {
+   "id": "e-cassandra",
+   "kind": "npc",
+   "name": "卡珊德拉",
+   "jp": "カサンドラ",
+   "aliases": [],
+   "keys": [
+    "x:カサンドラ"
+   ],
+   "page": false,
+   "group": "npc",
+   "short": "希臘神話中的特洛伊公主，拒絕神的愛而被詛咒預言不被相信；阿瑪琉莉絲拿她比喻自己的處境。"
+  },
+  {
+   "id": "e-wedding-photographer-5193",
+   "kind": "npc",
+   "name": "婚紗攝影師",
+   "jp": "カメラマン",
+   "aliases": [],
+   "keys": [
+    "x:カメラマン（5193）"
+   ],
+   "page": false,
+   "group": "npc",
+   "short": "在路上星探加賀見真良與粟根心擔任海邊婚紗照模特兒的攝影師，免費拍攝並要求取得監護人同意。"
+  },
+  {
+   "id": "e-campsite-owner",
+   "kind": "npc",
+   "name": "露營場老闆",
+   "jp": "キャンプ場のオーナー",
+   "aliases": [
+    "オーナー"
+   ],
+   "keys": [
+    "x:キャンプ場のオーナー"
+   ],
+   "page": false,
+   "group": "npc",
+   "short": "允許黑江以日歸方式參加的露營場老闆，講解山中生活與定向越野，並告訴八千代瀑布水的傳說。"
+  },
+  {
+   "id": "e-kukuchihiko",
+   "kind": "npc",
+   "name": "久久智彥",
+   "jp": "ククチヒコ",
+   "aliases": [],
+   "keys": [
+    "x:ククチヒコ"
+   ],
+   "page": true,
+   "group": "npc",
+   "short": "狗奴國的男王、台與的父親；與卑彌呼在和議交流中相戀並相約私奔，卻因追兵與海象被拆散。"
+  },
+  {
+   "id": "e-kukuchihiko-father",
+   "kind": "npc",
+   "name": "久久智彥之父",
+   "jp": "ククチヒコの父",
+   "aliases": [
+    "ククチヒコの父君"
+   ],
+   "keys": [
+    "x:ククチヒコの父"
+   ],
+   "page": false,
+   "group": "npc",
+   "short": "狗奴國的實質支配者、台與的祖父；卑彌呼說她弟弟絕對贏不過這個人。"
+  },
+  {
+   "id": "e-cleopatra-vii",
+   "kind": "npc",
+   "name": "克麗奧佩脫拉七世",
+   "jp": "クレオパトラ7世フィロパトル",
+   "aliases": [
+    "クレオパトラ",
+    "クレオパトラ7世",
+    "克麗奧佩脫拉"
+   ],
+   "keys": [
+    "x:クレオパトラ7世フィロパトル",
+    "x:クレオパトラ"
+   ],
+   "page": true,
+   "group": "npc",
+   "short": "托勒密王朝末代女王，埃博妮侍奉的對象；她的美貌與才能其實來自梅特一族歷代獻上的魔法少女的願望。"
+  },
+  {
+   "id": "e-clone-10",
+   "kind": "npc",
+   "name": "複製10號",
+   "jp": "クローン10号",
+   "aliases": [
+    "偽浅海サキ",
+    "偽淺海紗紀"
+   ],
+   "keys": [
+    "x:クローン10号"
+   ],
+   "page": true,
+   "group": "npc",
+   "short": "「和美系列」第10號複製體，被2號以神那妮可的能力改造成淺海紗紀，自稱聖團領袖。"
+  },
+  {
+   "id": "e-clone-2",
+   "kind": "npc",
+   "name": "複製2號",
+   "jp": "クローン2号",
+   "aliases": [
+    "偽神那ニコ",
+    "偽神那妮可"
+   ],
+   "keys": [
+    "x:クローン2号"
+   ],
+   "page": true,
+   "group": "npc",
+   "short": "「和美系列」第2號複製體，以神那妮可的身分行動，固有魔法能從魔法少女身上奪取靈魂寶石。"
+  },
+  {
+   "id": "e-clone-6",
+   "kind": "npc",
+   "name": "複製6號",
+   "jp": "クローン6号",
+   "aliases": [
+    "偽御崎海香"
+   ],
+   "keys": [
+    "x:クローン6号"
+   ],
+   "page": true,
+   "group": "npc",
+   "short": "「和美系列」第6號複製體，契約後成為「魔法少女・御崎海香」，在活動第一幕中扮演海香。"
+  },
+  {
+   "id": "e-clone-7",
+   "kind": "npc",
+   "name": "複製7號",
+   "jp": "クローン7号",
+   "aliases": [
+    "偽牧カオル",
+    "偽牧薰"
+   ],
+   "keys": [
+    "x:クローン7号"
+   ],
+   "page": true,
+   "group": "npc",
+   "short": "「和美系列」第7號複製體，契約後成為「魔法少女・牧カオル」，在活動第一幕中扮演牧薰。"
+  },
+  {
+   "id": "e-grandma-sister",
+   "kind": "npc",
+   "name": "和紗美琪祖母的妹妹",
+   "jp": "グランマの妹",
+   "aliases": [],
+   "keys": [
+    "x:グランマの妹"
+   ],
+   "page": false,
+   "group": "npc",
+   "short": "和紗美琪祖母的妹妹，高齡住在義大利，能做出與祖母同樣味道的草莓燉飯；美琪最後搬去與她同住。"
+  },
+  {
+   "id": "e-grief-seed-raider-duo",
+   "kind": "npc",
+   "name": "搶奪悲嘆之種的魔法少女二人組",
+   "jp": "グリーフシードを奪う魔法少女コンビ",
+   "aliases": [
+    "先輩魔法少女の二人組"
+   ],
+   "keys": [
+    "x:グリーフシードを奪う魔法少女コンビ"
+   ],
+   "page": true,
+   "group": "npc",
+   "short": "七年前獨占獵物、兩度攻擊八千代與美冬的老手搭檔；其中一人單獨衝向魔女戰死，倖存者拿走悲嘆之種。"
+  },
+  {
+   "id": "e-cocoichi-other-store-clerk",
+   "kind": "npc",
+   "name": "CoCo壹番屋其他分店的店員",
+   "jp": "ココイチ別店舗の店員",
+   "aliases": [],
+   "keys": [
+    "x:ココイチ別店舗の店員"
+   ],
+   "page": false,
+   "group": "npc",
+   "short": "卡車前一站分店的店員大叔，作證卡車早上正常，並借出配料與咖哩醬給新店。"
+  },
+  {
+   "id": "e-cocoichi-clerk",
+   "kind": "npc",
+   "name": "CoCo壹番屋店員姊姊",
+   "jp": "ココイチ店員のお姉さん",
+   "aliases": [],
+   "keys": [
+    "x:ココイチ店員のお姉さん"
+   ],
+   "page": true,
+   "group": "npc",
+   "short": "高中畢業後進入CoCo壹番屋、被拔擢為新店開幕員工的期待新人，鄉下的妹妹每天打電話給她。"
+  },
+  {
+   "id": "e-cocoichi-clerk-sister",
+   "kind": "npc",
+   "name": "CoCo壹番屋店員的妹妹",
+   "jp": "ココイチ店員の妹",
+   "aliases": [
+    "店員のお姉さんの妹"
+   ],
+   "keys": [
+    "x:ココイチ店員の妹"
+   ],
+   "page": false,
+   "group": "npc",
+   "short": "CoCo壹番屋店員姊姊的妹妹，也是住在鄉下的魔法少女；突然聯絡不上，讓眾人以為她化成了咖哩魔女。"
+  },
+  {
+   "id": "e-cocoichi-manager",
+   "kind": "npc",
+   "name": "CoCo壹番屋新店店長",
+   "jp": "ココイチ店長",
+   "aliases": [],
+   "keys": [
+    "x:ココイチ店長"
+   ],
+   "page": false,
+   "group": "npc",
+   "short": "新西區CoCo壹番屋新店的店長，一度判斷無法開店，最後稱讚店員的表現，延遲約3小時開幕。"
+  },
+  {
+   "id": "e-koden",
+   "kind": "npc",
+   "name": "闊端",
+   "jp": "コデン",
+   "aliases": [],
+   "keys": [
+    "x:コデン"
+   ],
+   "page": false,
+   "group": "npc",
+   "short": "蒙古帝國皇子，西藏遠征軍總大將，會談時一直躲在幕後；推測對應史實的闊端。"
+  },
+  {
+   "id": "e-coach-father",
+   "kind": "npc",
+   "name": "教練的父親",
+   "jp": "コーチの父",
+   "aliases": [],
+   "keys": [
+    "x:コーチの父"
+   ],
+   "page": false,
+   "group": "npc",
+   "short": "沙灘踢球隊教練的父親，已故的奧運獎牌得主；女兒打棒球是想把金牌獻給他。"
+  },
+  {
+   "id": "e-gorojiro",
+   "kind": "npc",
+   "name": "呼嚕次郎",
+   "jp": "ゴロジロー",
+   "aliases": [],
+   "keys": [
+    "x:ゴロジロー"
+   ],
+   "page": true,
+   "group": "npc",
+   "short": "秋野楓撿到的小貓，黃金週寄養在三日月莊；莎奈依貓的呼嚕聲為牠取名。"
+  },
+  {
+   "id": "e-sachio",
+   "kind": "npc",
+   "name": "幸夫",
+   "jp": "サチオ",
+   "aliases": [],
+   "keys": [
+    "x:サチオ"
+   ],
+   "page": true,
+   "group": "npc",
+   "short": "佐倉神父的信徒，與戀人島子兩度迷入魔女結界被杏子所救；兩人其實是想一起尋死。"
+  },
+  {
+   "id": "e-soccer-ball-boy",
+   "kind": "npc",
+   "name": "借足球的少年",
+   "jp": "サッカーボールの少年",
+   "aliases": [],
+   "keys": [
+    "x:サッカーボールの少年"
+   ],
+   "page": false,
+   "group": "npc",
+   "short": "把足球借給偽牧薰攔車的少年，因弄傷朋友想放棄足球，被鼓勵後說會再努力看看。"
+  },
+  {
+   "id": "e-summer-pop-fes-students",
+   "kind": "npc",
+   "name": "Summer Pop Festival的參加學生們",
+   "jp": "サマーポップフェスティバルの参加学生",
+   "aliases": [
+    "ポップフェスの参加学生たち"
+   ],
+   "keys": [
+    "x:サマーポップフェスティバルの参加学生"
+   ],
+   "page": false,
+   "group": "npc",
+   "short": "Summer Pop Festival的參加學生們，看渚吃得開心就把自己的點心讓給她，也有人懷疑她離家出走。"
+  },
+  {
+   "id": "e-xaintrailles",
+   "kind": "npc",
+   "name": "桑特拉伊",
+   "jp": "サントライユ",
+   "aliases": [],
+   "keys": [
+    "x:サントライユ"
+   ],
+   "page": false,
+   "group": "npc",
+   "short": "拉·伊爾的盟友，曾一起為救出乙女多次進攻盧昂而被俘，1440年加入叛軍。"
+  },
+  {
+   "id": "e-shimako",
+   "kind": "npc",
+   "name": "島子",
+   "jp": "シマコ",
+   "aliases": [],
+   "keys": [
+    "x:シマコ"
+   ],
+   "page": false,
+   "group": "npc",
+   "short": "幸夫的戀人，兩人婚事遭反對後失去依靠，一同兩度被佐倉杏子所救。"
+  },
+  {
+   "id": "e-shin-kun",
+   "kind": "npc",
+   "name": "小信",
+   "jp": "シンくん",
+   "aliases": [],
+   "keys": [
+    "x:シンくん"
+   ],
+   "page": false,
+   "group": "npc",
+   "short": "由貴真里愛帶著逛跳蚤市場的男孩，收藏的人偶都是怪獸類，嘴硬不承認想要可愛布偶。"
+  },
+  {
+   "id": "e-sigismund",
+   "kind": "npc",
+   "name": "西吉斯蒙德",
+   "jp": "ジギスムント",
+   "aliases": [
+    "神聖羅馬皇帝"
+   ],
+   "keys": [
+    "x:ジギスムント"
+   ],
+   "page": false,
+   "group": "npc",
+   "short": "神聖羅馬皇帝西吉斯蒙德，名義上是愛麗莎的父親，實際上兩人並無血緣關係。"
+  },
+  {
+   "id": "e-john",
+   "kind": "npc",
+   "name": "約翰",
+   "jp": "ジョン",
+   "aliases": [],
+   "keys": [
+    "x:ジョン"
+   ],
+   "page": true,
+   "group": "npc",
+   "short": "被騙進犯罪集團的年輕跑腿，曾打死一名女性；被列入夕的「壞人」名單，最後遭夕殺害。"
+  },
+  {
+   "id": "e-rabi-stalker",
+   "kind": "npc",
+   "name": "跟蹤冰室拉比的男子",
+   "jp": "ストーカー",
+   "aliases": [
+    "跟蹤狂"
+   ],
+   "keys": [
+    "x:ストーカー"
+   ],
+   "page": false,
+   "group": "npc",
+   "short": "對冰室拉比一見鍾情的神濱男子，調查她的底細並散布「第二個七海八千代」的外號，還留紙條約她見面。"
+  },
+  {
+   "id": "e-snow-globe-couple",
+   "kind": "npc",
+   "name": "雪花球中的戀人",
+   "jp": "スノードームの恋人たち",
+   "aliases": [],
+   "keys": [
+    "x:スノードームの恋人たち"
+   ],
+   "page": false,
+   "group": "npc",
+   "short": "夢中購物中心裡的年輕情侶，女方說不出想結婚，男方自責連女友喜歡的雪花球都買不起。"
+  },
+  {
+   "id": "e-sue",
+   "kind": "npc",
+   "name": "末",
+   "jp": "スヱ",
+   "aliases": [],
+   "keys": [
+    "x:スヱ"
+   ],
+   "page": false,
+   "group": "npc",
+   "short": "過去時代時女集落的巫，由神子柴撫養長大；受神子柴請託許願生出「招災之盃」，是時女初的親友。"
+  },
+  {
+   "id": "e-tanker-driver",
+   "kind": "npc",
+   "name": "油罐車司機",
+   "jp": "タンクローリーの運転手",
+   "aliases": [],
+   "keys": [
+    "x:タンクローリーの運転手"
+   ],
+   "page": false,
+   "group": "npc",
+   "short": "把載有危險藥品的油罐車停在路邊，回來發現車和鑰匙都不見的司機。"
+  },
+  {
+   "id": "e-titus",
+   "kind": "npc",
+   "name": "提圖斯",
+   "jp": "ティトゥス",
+   "aliases": [],
+   "keys": [
+    "x:ティトゥス"
+   ],
+   "page": true,
+   "group": "npc",
+   "short": "羅馬執政官、維斯帕先的長子，79年繼任皇帝，是龐貝毀滅那天的羅馬皇帝，曾秘密會見柯爾涅莉亞。"
+  },
+  {
+   "id": "e-titus-messenger",
+   "kind": "npc",
+   "name": "提圖斯的使者",
+   "jp": "ティトゥスの使者",
+   "aliases": [
+    "軍の者"
+   ],
+   "keys": [
+    "x:ティトゥスの使者"
+   ],
+   "page": false,
+   "group": "npc",
+   "short": "提圖斯派來的軍人使者，78年夏到柯爾涅莉亞家，轉達提圖斯想在後天秘密會見她。"
+  },
+  {
+   "id": "e-theophrastus",
+   "kind": "npc",
+   "name": "泰奧弗拉斯托斯",
+   "jp": "テオフラストス",
+   "aliases": [],
+   "keys": [
+    "x:テオフラストス"
+   ],
+   "page": false,
+   "group": "npc",
+   "short": "古希臘學者泰奧弗拉斯托斯；普林尼引用他的書，說島上鳥群聚集是下雨的前兆。"
+  },
+  {
+   "id": "e-east-territory-girls",
+   "kind": "npc",
+   "name": "引發地盤問題的東側魔法少女",
+   "jp": "テリトリー問題を起こした東の魔法少女",
+   "aliases": [],
+   "keys": [
+    "x:テリトリー問題を起こした東の魔法少女"
+   ],
+   "page": false,
+   "group": "npc",
+   "short": "兩名地盤被古參搶走、越界到西側狩魔女的東側魔法少女；被十七夜救過，後來支持她當領袖。"
+  },
+  {
+   "id": "e-tostig",
+   "kind": "npc",
+   "name": "托斯蒂·戈德溫森",
+   "jp": "トスティ・ゴドウィンソン",
+   "aliases": [],
+   "keys": [
+    "x:トスティ・ゴドウィンソン"
+   ],
+   "page": false,
+   "group": "npc",
+   "short": "前諾森布里亞伯，英格蘭國王哈羅德二世的弟弟，反對兄長加冕而向哈拉爾三世提議征服英格蘭。"
+  },
+  {
+   "id": "e-toyo-grandfather",
+   "kind": "npc",
+   "name": "台與的爺爺",
+   "jp": "トヨのじじ様",
+   "aliases": [
+    "じじ様"
+   ],
+   "keys": [
+    "x:トヨのじじ様"
+   ],
+   "page": false,
+   "group": "npc",
+   "short": "在離之里撫養台與的爺爺，負責管理鎮守之森，身體不好，受村人照顧。"
+  },
+  {
+   "id": "e-toyo-grandmother",
+   "kind": "npc",
+   "name": "台與的奶奶",
+   "jp": "トヨのばば様",
+   "aliases": [
+    "ばば様"
+   ],
+   "keys": [
+    "x:トヨのばば様"
+   ],
+   "page": false,
+   "group": "npc",
+   "short": "在離之里撫養台與的奶奶，以前是巫女，台與從她那裡學到許多知識。"
+  },
+  {
+   "id": "e-doroadai",
+   "kind": "npc",
+   "name": "多羅阿岱",
+   "jp": "ドロアダイ",
+   "aliases": [],
+   "keys": [
+    "x:ドロアダイ"
+   ],
+   "page": true,
+   "group": "npc",
+   "short": "率軍攻打西藏的蒙古將軍，與赫露迦互相敬畏，最後在蒙古草原與她會談決勝；推測對應史實1240年入藏的將領。"
+  },
+  {
+   "id": "e-nigidius",
+   "kind": "npc",
+   "name": "尼吉迪烏斯",
+   "jp": "ニギディウス",
+   "aliases": [],
+   "keys": [
+    "x:ニギディウス"
+   ],
+   "page": false,
+   "group": "npc",
+   "short": "御者希拉魯斯原本的主人，與柯爾涅莉亞的父親交好；柯爾涅莉亞提議兩家共同買下希拉魯斯。"
+  },
+  {
+   "id": "e-duke-of-normandy",
+   "kind": "npc",
+   "name": "諾曼第公爵",
+   "jp": "ノルマンディー公",
+   "aliases": [
+    "諾曼第公"
+   ],
+   "keys": [
+    "x:ノルマンディー公"
+   ],
+   "page": false,
+   "group": "npc",
+   "short": "諾曼第公爵，英格蘭王哈羅德二世在南方防備的另一個敵人；哈拉爾三世以為哈羅德仍被他牽制。"
+  },
+  {
+   "id": "e-harold-ii",
+   "kind": "npc",
+   "name": "哈羅德二世",
+   "jp": "ハロルド2世",
+   "aliases": [
+    "ハロルド・ゴドウィンソン",
+    "哈羅德·戈德溫森"
+   ],
+   "keys": [
+    "x:ハロルド2世"
+   ],
+   "page": false,
+   "group": "npc",
+   "short": "英格蘭國王，托斯蒂的兄長；哈拉爾三世入侵時以急行軍北上，在斯坦福橋奇襲包圍敵軍。"
+  },
+  {
+   "id": "e-harald-iii",
+   "kind": "npc",
+   "name": "哈拉爾三世",
+   "jp": "ハーラル3世",
+   "aliases": [
+    "苛烈王"
+   ],
+   "keys": [
+    "x:ハーラル3世"
+   ],
+   "page": true,
+   "group": "npc",
+   "short": "後世稱「苛烈王」的挪威國王，岡希爾德姊妹加入其遠征英格蘭的軍隊；把岡希爾德的不死視為詛咒，最後戰死於斯坦福橋。"
+  },
+  {
+   "id": "e-harald-aide",
+   "kind": "npc",
+   "name": "哈拉爾的側近",
+   "jp": "ハーラルの側近",
+   "aliases": [],
+   "keys": [
+    "x:ハーラルの側近"
+   ],
+   "page": false,
+   "group": "npc",
+   "short": "向哈拉爾報告哈羅德軍出現的側近，奉命斬殺姊妹時遲疑，衝上去後被岡希爾德擊倒。"
+  },
+  {
+   "id": "e-harald-warriors",
+   "kind": "npc",
+   "name": "哈拉爾軍的戰士",
+   "jp": "ハーラル軍の戦士",
+   "aliases": [],
+   "keys": [
+    "x:ハーラル軍の戦士"
+   ],
+   "page": false,
+   "group": "npc",
+   "short": "哈拉爾軍中的戰士們；斯坦福橋之戰末段有人看見天上的飛馬，以為女武神來接他們。"
+  },
+  {
+   "id": "e-paris-actor",
+   "kind": "npc",
+   "name": "帕里斯",
+   "jp": "パリス",
+   "aliases": [],
+   "keys": [
+    "x:パリス"
+   ],
+   "page": false,
+   "group": "npc",
+   "short": "羅馬當時的人氣演員；阿瑪琉莉絲預言他演出時會突降大雨引起騷動，結果應驗。"
+  },
+  {
+   "id": "e-beach-kickball-coach",
+   "kind": "npc",
+   "name": "沙灘踢球隊教練",
+   "jp": "ビーチキックベースのコーチ",
+   "aliases": [
+    "元女子野球日本代表"
+   ],
+   "keys": [
+    "x:ビーチキックベースのコーチ"
+   ],
+   "page": true,
+   "group": "npc",
+   "short": "指導粟根心等人的沙灘踢球隊教練，曾是女子棒球世界盃日本代表選手，今年引退。"
+  },
+  {
+   "id": "e-fuki",
+   "kind": "npc",
+   "name": "風希",
+   "jp": "フキ",
+   "aliases": [],
+   "keys": [
+    "x:フキ"
+   ],
+   "page": false,
+   "group": "npc",
+   "short": "Lycoris世界的人物；千束在神濱聯絡不上任何人時，作為最後手段打電話給她，仍然不通。"
+  },
+  {
+   "id": "e-blossom-owner",
+   "kind": "npc",
+   "name": "花店Blossom的店主",
+   "jp": "ブロッサムの店主",
+   "aliases": [
+    "ブロッサムの店主のおばさん"
+   ],
+   "keys": [
+    "x:ブロッサムの店主"
+   ],
+   "page": false,
+   "group": "npc",
+   "short": "花店Blossom的店主阿姨，曾生病想關店，春名木乃美的願望治好了她，預計不久後退休。"
+  },
+  {
+   "id": "e-publius-cornelius-annius",
+   "kind": "npc",
+   "name": "普布利烏斯·柯爾涅利烏斯·安尼烏斯",
+   "jp": "プブリウス・コルネリウス・アンニウス",
+   "aliases": [
+    "プブリウス",
+    "コルネリアの父",
+    "柯爾涅莉亞之父"
+   ],
+   "keys": [
+    "x:プブリウス・コルネリウス・アンニウス"
+   ],
+   "page": true,
+   "group": "npc",
+   "short": "柯爾涅莉亞與優尼亞的親生父親，龐貝屈指可數的葡萄酒交易大船主，噴火當天指揮撤離。"
+  },
+  {
+   "id": "e-pliny-secretary",
+   "kind": "npc",
+   "name": "普林尼的書記",
+   "jp": "プリニウスの書記",
+   "aliases": [],
+   "keys": [
+    "x:プリニウスの書記"
+   ],
+   "page": false,
+   "group": "npc",
+   "short": "在斯塔比伊受普林尼吩咐逃走、並記下「普林尼未能預見災禍」這段謊言的書記。"
+  },
+  {
+   "id": "e-pliny-fleet-officer",
+   "kind": "npc",
+   "name": "普林尼艦隊的副官",
+   "jp": "プリニウス艦隊の副官",
+   "aliases": [],
+   "keys": [
+    "x:プリニウス艦隊の副官"
+   ],
+   "page": false,
+   "group": "npc",
+   "short": "普林尼艦隊的副官，79年維蘇威火山噴發時率艦隊冒著大浪靠岸，救出龐貝居民。"
+  },
+  {
+   "id": "e-helka-grandmother",
+   "kind": "npc",
+   "name": "赫露迦的祖母",
+   "jp": "ヘルカのおばあちゃん",
+   "aliases": [
+    "ヘルカの祖母"
+   ],
+   "keys": [
+    "x:ヘルカのおばあちゃん"
+   ],
+   "page": false,
+   "group": "npc",
+   "short": "赫露迦的祖母，變賣身邊的東西買來昂貴的砂糖，為孫女泡甜酥油茶，守護她的夢想直到過世。"
+  },
+  {
+   "id": "e-berenice",
+   "kind": "npc",
+   "name": "貝勒尼基",
+   "jp": "ベレニケ",
+   "aliases": [],
+   "keys": [
+    "x:ベレニケ"
+   ],
+   "page": false,
+   "group": "npc",
+   "short": "猶太王族之女、提圖斯的戀人；羅馬市民強烈反對下任皇帝娶異國公主。"
+  },
+  {
+   "id": "e-ponta-enchanter",
+   "kind": "npc",
+   "name": "為胖太施法的魔法少女",
+   "jp": "ポン太に魔法をかけた魔法少女",
+   "aliases": [],
+   "keys": [
+    "x:ポン太に魔法をかけた魔法少女"
+   ],
+   "page": false,
+   "group": "npc",
+   "short": "約50年前像調整屋一樣收報酬替人施法的魔法少女，受米莎委託讓積木人偶胖太動起來；名字不明。"
+  },
+  {
+   "id": "e-manatsu",
+   "kind": "npc",
+   "name": "瑪納茲",
+   "jp": "マナツ",
+   "aliases": [],
+   "keys": [
+    "x:マナツ"
+   ],
+   "page": true,
+   "group": "npc",
+   "short": "與渚年紀相近、曾因病動手術的女孩，為了父母放棄的研究夢想，許願讓夢見的幸福未來成真。"
+  },
+  {
+   "id": "e-manatsu-sister",
+   "kind": "npc",
+   "name": "瑪納茲的妹妹",
+   "jp": "マナツの妹",
+   "aliases": [],
+   "keys": [
+    "x:マナツの妹"
+   ],
+   "page": false,
+   "group": "npc",
+   "short": "瑪納茲做預知夢時尚未出生的妹妹，如今是央求父母帶她去水上樂園的小女孩。"
+  },
+  {
+   "id": "e-manatsu-mother",
+   "kind": "npc",
+   "name": "瑪納茲的母親",
+   "jp": "マナツの母",
+   "aliases": [],
+   "keys": [
+    "x:マナツの母"
+   ],
+   "page": true,
+   "group": "npc",
+   "short": "天文台研究員，曾為了女兒的病考慮轉任正式高中教師，因瑪納茲的願望得以留在天文台。"
+  },
+  {
+   "id": "e-manatsu-father",
+   "kind": "npc",
+   "name": "瑪納茲的父親",
+   "jp": "マナツの父",
+   "aliases": [],
+   "keys": [
+    "x:マナツの父"
+   ],
+   "page": true,
+   "group": "npc",
+   "short": "與妻子同在天文台做研究，曾為女兒的病考慮轉職到朋友的公司，因瑪納茲的願望得以續留。"
+  },
+  {
+   "id": "e-marius-father",
+   "kind": "npc",
+   "name": "馬留斯之父",
+   "jp": "マリウスの父",
+   "aliases": [],
+   "keys": [
+    "x:マリウスの父"
+   ],
+   "page": false,
+   "group": "npc",
+   "short": "龐貝名門家長，在都市參事會很有影響力；他對婚約的態度是左右參事會意向的關鍵。"
+  },
+  {
+   "id": "e-marriage-blue-bride",
+   "kind": "npc",
+   "name": "婚前憂鬱的新娘",
+   "jp": "マリッジブルーの花嫁",
+   "aliases": [],
+   "keys": [
+    "x:マリッジブルーの花嫁（5193）"
+   ],
+   "page": false,
+   "group": "npc",
+   "short": "預定高中畢業後結婚的高中生，害怕將來被未婚夫拋棄而不安，兩度被加賀見真良救下。"
+  },
+  {
+   "id": "e-mika",
+   "kind": "npc",
+   "name": "米卡",
+   "jp": "ミカ",
+   "aliases": [],
+   "keys": [
+    "x:ミカ"
+   ],
+   "page": false,
+   "group": "npc",
+   "short": "Lycoris世界LycoReco咖啡廳的店長，千束稱他「先生」，常因名字被誤會成女性。"
+  },
+  {
+   "id": "e-misa",
+   "kind": "npc",
+   "name": "米莎",
+   "jp": "ミサ",
+   "aliases": [
+    "ミサちゃん"
+   ],
+   "keys": [
+    "x:ミサ"
+   ],
+   "page": true,
+   "group": "npc",
+   "short": "約50年前的魔法少女、悅子的摯友，許願讓悅子失聲的事故不曾發生，並抹去自己在眾人記憶中的存在。"
+  },
+  {
+   "id": "e-mizuki",
+   "kind": "npc",
+   "name": "瑞希",
+   "jp": "ミズキ",
+   "aliases": [],
+   "keys": [
+    "x:ミズキ"
+   ],
+   "page": false,
+   "group": "npc",
+   "short": "Lycoris世界LycoReco咖啡廳的成員，她喜歡的酒隨著店內一起被換到神濱，為此大吵。"
+  },
+  {
+   "id": "e-miyo",
+   "kind": "npc",
+   "name": "米代",
+   "jp": "ミヨ",
+   "aliases": [
+    "ミヨちゃん"
+   ],
+   "keys": [
+    "x:ミヨ"
+   ],
+   "page": true,
+   "group": "npc",
+   "short": "時女分家村子的少女，漁夫之女；暗戀青梅竹馬由太，反對村裡禁止與外人戀愛的規矩。"
+  },
+  {
+   "id": "e-miyo-father",
+   "kind": "npc",
+   "name": "米代的父親",
+   "jp": "ミヨの父",
+   "aliases": [],
+   "keys": [
+    "x:ミヨの父"
+   ],
+   "page": false,
+   "group": "npc",
+   "short": "時女分家村子的漁夫，應女兒請求開漁船載桃子等人照傳說方位出海。"
+  },
+  {
+   "id": "e-head-maid",
+   "kind": "npc",
+   "name": "女僕長",
+   "jp": "メイド長",
+   "aliases": [
+    "生徒会のメイド"
+   ],
+   "keys": [
+    "x:メイド長"
+   ],
+   "page": false,
+   "group": "npc",
+   "short": "聖乙女學園生徒會執行部三役之一，率領實行部隊的女僕們，稱三姊妹為「〜様」。"
+  },
+  {
+   "id": "e-meto-defector-elder",
+   "kind": "npc",
+   "name": "脫離梅特一族的老人",
+   "jp": "メトの一族を抜けた老人",
+   "aliases": [],
+   "keys": [
+    "x:メトの一族を抜けた老人"
+   ],
+   "page": false,
+   "group": "npc",
+   "short": "隱居吉薩廢村的老人，自知命不久，向靜香一行揭露梅特一族與克麗奧佩脫拉的秘密。"
+  },
+  {
+   "id": "e-morcar",
+   "kind": "npc",
+   "name": "莫卡",
+   "jp": "モーカ",
+   "aliases": [
+    "諾森布里亞伯"
+   ],
+   "keys": [
+    "x:モーカ"
+   ],
+   "page": false,
+   "group": "npc",
+   "short": "諾森布里亞伯，與麥西亞伯埃德溫一同在福爾福德迎擊哈拉爾軍而落敗。"
+  },
+  {
+   "id": "e-yuta",
+   "kind": "npc",
+   "name": "由太",
+   "jp": "ユウタ",
+   "aliases": [],
+   "keys": [
+    "x:ユウタ"
+   ],
+   "page": true,
+   "group": "npc",
+   "short": "米代的青梅竹馬，外地出身的歷史宅，從小跟著研究鄉土史的父親來村子，協助解讀巫與船乘人的傳說。"
+  },
+  {
+   "id": "e-yuta-father",
+   "kind": "npc",
+   "name": "由太的父親",
+   "jp": "ユウタの父",
+   "aliases": [],
+   "keys": [
+    "x:ユウタの父"
+   ],
+   "page": false,
+   "group": "npc",
+   "short": "研究時女分家村子鄉土史的學者，與由太提出巫的小舟與貿易船被後世混淆的看法。"
+  },
+  {
+   "id": "e-yuuri",
+   "kind": "npc",
+   "name": "優莉",
+   "jp": "ユウリ",
+   "aliases": [],
+   "keys": [
+    "x:ユウリ"
+   ],
+   "page": false,
+   "group": "npc",
+   "short": "據偽淺海紗紀所說，曾把和美帶走一次的人物；本活動中只被提及。"
+  },
+  {
+   "id": "e-junia-foster-father",
+   "kind": "npc",
+   "name": "優尼亞的養父",
+   "jp": "ユニアの義父",
+   "aliases": [],
+   "keys": [
+    "x:ユニアの義父"
+   ],
+   "page": true,
+   "group": "npc",
+   "short": "靠釀造葡萄酒致富的龐貝大地主兼大商人，柯爾涅莉亞父親的摯友，噴火當天一起指揮撤離。"
+  },
+  {
+   "id": "e-ragna",
+   "kind": "npc",
+   "name": "拉格娜",
+   "jp": "ラグナ",
+   "aliases": [],
+   "keys": [
+    "x:ラグナ"
+   ],
+   "page": false,
+   "group": "npc",
+   "short": "伊斯維克愛照顧人的大嬸，岡希爾德稱她「那位愛管閒事的大嬸」。"
+  },
+  {
+   "id": "e-dauphin-louis",
+   "kind": "npc",
+   "name": "路易王太子",
+   "jp": "ルイ王太子",
+   "aliases": [
+    "ルイ王子",
+    "ルイ11世",
+    "路易十一世"
+   ],
+   "keys": [
+    "x:ルイ王太子"
+   ],
+   "page": true,
+   "group": "npc",
+   "short": "查理七世之子，後來的路易十一世；1440年被不滿查理的貴族擁立叛亂（普拉格里之亂）。"
+  },
+  {
+   "id": "e-isabelle-romee",
+   "kind": "npc",
+   "name": "羅梅",
+   "jp": "ロメ",
+   "aliases": [
+    "貞德之母"
+   ],
+   "keys": [
+    "x:ロメ"
+   ],
+   "page": false,
+   "group": "npc",
+   "short": "貞德的母親；復權裁判判決後，與貞德的戰友、奧爾良市民一同歡欣。"
+  },
+  {
+   "id": "e-manju-sanemon",
+   "kind": "npc",
+   "name": "萬守山右衛門",
+   "jp": "万守山右衛門",
+   "aliases": [
+    "万守 山右衛門"
+   ],
+   "keys": [
+    "x:万守山右衛門"
+   ],
+   "page": true,
+   "group": "npc",
+   "short": "泰黨的頭領、千鶴之父；主張水名守表、泰黨守裏，與水名本為一體，在泰黨攻打中與正綱單挑。"
+  },
+  {
+   "id": "e-misato-peasants",
+   "kind": "npc",
+   "name": "三郷的農民",
+   "jp": "三郷の農民",
+   "aliases": [],
+   "keys": [
+    "x:三郷の農民"
+   ],
+   "page": false,
+   "group": "npc",
+   "short": "飢荒中為要求德政而蜂起的三郷農民，夜裡帶著武器想砍倒水名的御神木。"
+  },
+  {
+   "id": "e-misato-lord",
+   "kind": "npc",
+   "name": "三郷的領主",
+   "jp": "三郷の領主",
+   "aliases": [],
+   "keys": [
+    "x:三郷の領主"
+   ],
+   "page": true,
+   "group": "npc",
+   "short": "繼承三郷之地的領主，已透過聯姻成為隅谷一門，自稱沒有水名那樣的自由。"
+  },
+  {
+   "id": "e-mikazuki-boarders",
+   "kind": "npc",
+   "name": "三日月莊的寄宿姊姊們",
+   "jp": "下宿のお姉さんたち",
+   "aliases": [],
+   "keys": [
+    "x:下宿のお姉さんたち"
+   ],
+   "page": false,
+   "group": "npc",
+   "short": "當年寄宿在三日月莊的房客姊姊們，和小時候的八千代、美冬一起寫聖誕會的劇本。"
+  },
+  {
+   "id": "e-delinquent-group-yukuni",
+   "kind": "npc",
+   "name": "不良少年集團",
+   "jp": "不良少年グループ",
+   "aliases": [],
+   "keys": [
+    "x:不良少年グループ（入院した友人の仲間）"
+   ],
+   "page": false,
+   "group": "npc",
+   "short": "湯國市的不良少年們，因同伴在祭典受傷住院而跟蹤三浦旭想報復，首領打不過就退。"
+  },
+  {
+   "id": "e-kubo-kazuyo",
+   "kind": "npc",
+   "name": "久寶和代",
+   "jp": "久宝かずよ",
+   "aliases": [
+    "久宝 かずよ"
+   ],
+   "keys": [
+    "x:久宝かずよ"
+   ],
+   "page": false,
+   "group": "npc",
+   "short": "數十年前住在大東團地的三名魔法少女之一，能操控風；為阻止妨害者獨自斷後，官方紀錄為失蹤。"
+  },
+  {
+   "id": "e-nikaido-haruto-mother",
+   "kind": "npc",
+   "name": "二階堂陽斗的母親",
+   "jp": "二階堂陽斗の母",
+   "aliases": [
+    "二階堂のおば様",
+    "陽斗の母"
+   ],
+   "keys": [
+    "x:二階堂陽斗の母"
+   ],
+   "page": false,
+   "group": "npc",
+   "short": "二階堂陽斗的母親，真井燈稱她「おば様」；餐會上勸丈夫離席，讓陽斗與燈獨處。"
+  },
+  {
+   "id": "e-nikaido-haruto-father",
+   "kind": "npc",
+   "name": "二階堂陽斗的父親",
+   "jp": "二階堂陽斗の父",
+   "aliases": [
+    "二階堂のおじ様",
+    "陽斗の父"
+   ],
+   "keys": [
+    "x:二階堂陽斗の父"
+   ],
+   "page": true,
+   "group": "npc",
+   "short": "經營二階堂集團、讓ぷちうさ商品化的陽斗之父，與香春家口頭約定兒女婚約並積極推動。"
+  },
+  {
+   "id": "e-west-girl-died-friend",
+   "kind": "npc",
+   "name": "已故的西側魔法少女",
+   "jp": "亡くなった西の魔法少女",
+   "aliases": [],
+   "keys": [
+    "x:亡くなった西の魔法少女（東の少女の友人）"
+   ],
+   "page": false,
+   "group": "npc",
+   "short": "十七夜記憶中與東側少女私下交好的西側魔法少女，為保護居民獨自追擊逃往西側的魔女而死。"
+  },
+  {
+   "id": "e-trap-designer-staff",
+   "kind": "npc",
+   "name": "設計陷阱的工作人員",
+   "jp": "仕掛けを考えたスタッフ",
+   "aliases": [],
+   "keys": [
+    "x:仕掛けを考えたスタッフ"
+   ],
+   "page": false,
+   "group": "npc",
+   "short": "為さゆ辻無人島尋寶企劃幹勁過頭，挖了比身高還深的陷阱坑而受懲戒的工作人員。"
+  },
+  {
+   "id": "e-inami-mitsuru-mother",
+   "kind": "npc",
+   "name": "伊並滿的母親",
+   "jp": "伊並満の母",
+   "aliases": [
+    "伊並満の母親"
+   ],
+   "keys": [
+    "x:伊並満の母"
+   ],
+   "page": false,
+   "group": "npc",
+   "short": "伊並滿的母親，徹底教育女兒「不要顯眼」「要普通才活得下去」，塑造了伊並對普通的執念。"
+  },
+  {
+   "id": "e-legendary-kannagi",
+   "kind": "npc",
+   "name": "傳說中的巫",
+   "jp": "伝承の巫",
+   "aliases": [
+    "海辺の巫"
+   ],
+   "keys": [
+    "x:伝承の巫"
+   ],
+   "page": true,
+   "group": "npc",
+   "short": "古時時女分家村子的巫，愛上外來的船乘人而私奔失散，等待中魔女化；她的聲音留在貝殼與石塚上。"
+  },
+  {
+   "id": "e-yamatai-envoy",
+   "kind": "npc",
+   "name": "邪馬台國的使者",
+   "jp": "邪馬台国の使者",
+   "aliases": [
+    "使い"
+   ],
+   "keys": [
+    "x:使い（邪馬台国の使者）"
+   ],
+   "page": false,
+   "group": "npc",
+   "short": "到離之里挑選巫女候補的邪馬台國使者，聽聞台與是祟神之子，仍因主祭殿強烈要求而選了她。"
+  },
+  {
+   "id": "e-collapsed-man",
+   "kind": "npc",
+   "name": "倒下的大叔",
+   "jp": "倒れたおじさん",
+   "aliases": [],
+   "keys": [
+    "x:倒れたおじさん"
+   ],
+   "page": false,
+   "group": "npc",
+   "short": "受魔女之吻而倒下、被三名魔法少女救下的大叔，他的孩子隨後找到了他。"
+  },
+  {
+   "id": "e-counterfeiter",
+   "kind": "npc",
+   "name": "同人展偽鈔詐騙犯",
+   "jp": "偽札詐欺犯",
+   "aliases": [
+    "偽札詐欺の犯人",
+    "カミケ偽鈔詐騙犯"
+   ],
+   "keys": [
+    "x:偽札詐欺犯"
+   ],
+   "page": false,
+   "group": "npc",
+   "short": "在同人展會場用粗糙偽鈔到多個攤位購物的犯人，在O-2落網，動機只是想省錢。"
+  },
+  {
+   "id": "e-zenshinsai-reporter",
+   "kind": "npc",
+   "name": "全神祭直播記者",
+   "jp": "全神祭中継のレポーター",
+   "aliases": [],
+   "keys": [
+    "x:全神祭中継のレポーター"
+   ],
+   "page": false,
+   "group": "npc",
+   "short": "全神祭花火大會網路直播節目的記者，把大玉落河卻沒濕的事大肆宣傳成「奇蹟」。"
+  },
+  {
+   "id": "e-train-boy",
+   "kind": "npc",
+   "name": "列車上的少年",
+   "jp": "列車の少年",
+   "aliases": [],
+   "keys": [
+    "x:列車の少年"
+   ],
+   "page": false,
+   "group": "npc",
+   "short": "黑江夢中列車上尋找父親的少年，相信只要留在車上就找得到，黑江替他打倒了魔女。"
+  },
+  {
+   "id": "e-elementary-kids-sakae",
+   "kind": "npc",
+   "name": "初等部的孩子們",
+   "jp": "初等部の子どもたち",
+   "aliases": [],
+   "keys": [
+    "x:初等部の子どもたち"
+   ],
+   "page": false,
+   "group": "npc",
+   "short": "與真井燈一起搬南瓜燈紙箱的初等部孩子們，請阿莉娜幫忙卻被她撞翻箱子嚇哭。"
+  },
+  {
+   "id": "e-chizuru-role-actress",
+   "kind": "npc",
+   "name": "原定飾演千鶴的劇團演員",
+   "jp": "千鶴役の劇団員",
+   "aliases": [],
+   "keys": [
+    "x:千鶴役の劇団員"
+   ],
+   "page": false,
+   "group": "npc",
+   "short": "梶之葉傳說舞台劇原定飾演千鶴的地方劇團演員，因家庭因素臨時無法出演。"
+  },
+  {
+   "id": "e-minagi-fisherman",
+   "kind": "npc",
+   "name": "南凪的漁夫",
+   "jp": "南凪の漁師",
+   "aliases": [
+    "海にいた漁師さん"
+   ],
+   "keys": [
+    "x:南凪の漁師"
+   ],
+   "page": false,
+   "group": "npc",
+   "short": "聽說御魂要把海參、藤壺直接下鍋，就送她處理好的食材、盼她推廣其美味的南凪漁夫。"
+  },
+  {
+   "id": "e-fortune-regular",
+   "kind": "npc",
+   "name": "占卜的常客",
+   "jp": "占いの常連客",
+   "aliases": [],
+   "keys": [
+    "x:占いの常連客"
+   ],
+   "page": false,
+   "group": "npc",
+   "short": "保澄雫家咖啡店的常客，最近迷上占卜，從袋中抽石頭替亞彌華、令、郁美和雫占卜。"
+  },
+  {
+   "id": "e-sankyo-elderly-couple",
+   "kind": "npc",
+   "name": "參京的老夫婦",
+   "jp": "参京の老夫婦",
+   "aliases": [
+    "お爺さんとお婆さん"
+   ],
+   "keys": [
+    "x:参京の老夫婦"
+   ],
+   "page": true,
+   "group": "npc",
+   "short": "在參京土生土長、與參京櫻樹結緣一生的老夫婦，常送餅乾給萬年櫻之謠櫻子。"
+  },
+  {
+   "id": "e-soju-ayase",
+   "kind": "npc",
+   "name": "雙樹彩瀨",
+   "jp": "双樹あやせ",
+   "aliases": [
+    "双樹 あやせ"
+   ],
+   "keys": [
+    "x:双樹あやせ"
+   ],
+   "page": true,
+   "group": "npc",
+   "short": "與雙樹琉香共用一個身體的多重人格魔法少女，每個人格各自與丘比契約；神那妮可稱她「外道」。"
+  },
+  {
+   "id": "e-soju-ruka",
+   "kind": "npc",
+   "name": "雙樹琉香",
+   "jp": "双樹ルカ",
+   "aliases": [
+    "双樹 ルカ"
+   ],
+   "keys": [
+    "x:双樹ルカ"
+   ],
+   "page": false,
+   "group": "npc",
+   "short": "雙樹彩瀨的另一個人格，與彩瀨共用一個身體，持有白色的寶石，最想要彩瀨的紅寶石。"
+  },
+  {
+   "id": "e-kagome-librarian",
+   "kind": "npc",
+   "name": "圖書館員",
+   "jp": "司書",
+   "aliases": [],
+   "keys": [
+    "x:司書"
+   ],
+   "page": false,
+   "group": "npc",
+   "short": "佐鳥籠目心中世界的圖書館員，找不到任何貞德的書，似乎連貞德是誰都不知道。"
+  },
+  {
+   "id": "e-choir-members",
+   "kind": "npc",
+   "name": "合唱部社員",
+   "jp": "合唱部の部員",
+   "aliases": [],
+   "keys": [
+    "x:合唱部の部員"
+   ],
+   "page": false,
+   "group": "npc",
+   "short": "栗栖亞歷山德拉（莎夏）在合唱部的朋友們，擔心她的狀況，鼓勵她能勝任領唱。"
+  },
+  {
+   "id": "e-waki-tamie",
+   "kind": "npc",
+   "name": "和喜民江",
+   "jp": "和喜たみえ",
+   "aliases": [
+    "和喜 たみえ",
+    "女剣士のたみえ"
+   ],
+   "keys": [
+    "x:和喜たみえ"
+   ],
+   "page": true,
+   "group": "npc",
+   "short": "數十年前住在大東團地的魔法少女，能封印對象；封印湖之魔女後在力竭時被妨害者殺害。"
+  },
+  {
+   "id": "e-waki-tamie-father",
+   "kind": "npc",
+   "name": "和喜會長",
+   "jp": "和喜",
+   "aliases": [
+    "和喜（たみえの父）",
+    "民江之父"
+   ],
+   "keys": [
+    "x:和喜（たみえの父）"
+   ],
+   "page": true,
+   "group": "npc",
+   "short": "和喜不動產的會長、和喜民江的父親，曾住在大東團地，女兒在數十年前失蹤。"
+  },
+  {
+   "id": "e-danchi-noodle-shop-owner",
+   "kind": "npc",
+   "name": "團地乾麵店的店主",
+   "jp": "団地の乾麺屋の店主",
+   "aliases": [
+    "乾麺屋の店主"
+   ],
+   "keys": [
+    "x:団地の乾麺屋の店主"
+   ],
+   "page": false,
+   "group": "npc",
+   "short": "大東團地乾麵店的老婆婆，麵線出名但個性古怪，起初拒絕把麵線賣給來路不明的活動。"
+  },
+  {
+   "id": "e-danchi-builder",
+   "kind": "npc",
+   "name": "團地的工務店老闆",
+   "jp": "団地の工務店",
+   "aliases": [],
+   "keys": [
+    "x:団地の工務店"
+   ],
+   "page": false,
+   "group": "npc",
+   "short": "答應製作滑水道型流麵線台、借用工地鷹架的大東團地工務店老闆。"
+  },
+  {
+   "id": "e-danchi-plumber",
+   "kind": "npc",
+   "name": "團地的水道業者",
+   "jp": "団地の水道事業店",
+   "aliases": [],
+   "keys": [
+    "x:団地の水道事業店"
+   ],
+   "page": false,
+   "group": "npc",
+   "short": "一直住在大東團地的水道業者老闆，負責流麵線台的水路，久違見到相野未都很高興。"
+  },
+  {
+   "id": "e-danchi-general-store-owner",
+   "kind": "npc",
+   "name": "團地雜貨店的老闆",
+   "jp": "団地の雑貨店の店主",
+   "aliases": [
+    "雑貨店のおじさん"
+   ],
+   "keys": [
+    "x:団地の雑貨店の店主"
+   ],
+   "page": false,
+   "group": "npc",
+   "short": "提供碗並另送一大袋玩具雜貨當孩子們獎品的大東團地雜貨店老闆。"
+  },
+  {
+   "id": "e-diet-member-granddaughter",
+   "kind": "npc",
+   "name": "國會議員的孫女",
+   "jp": "国会議員の孫娘",
+   "aliases": [],
+   "keys": [
+    "x:国会議員の孫娘"
+   ],
+   "page": false,
+   "group": "npc",
+   "short": "指控御崎海香抄襲的網路作家，憑國會議員孫女的身分讓出版社回收了海香的全部作品。"
+  },
+  {
+   "id": "e-sankyo-land-sharks",
+   "kind": "npc",
+   "name": "收地業者",
+   "jp": "地上げ屋",
+   "aliases": [
+    "地上げ屋（参京区）"
+   ],
+   "keys": [
+    "x:地上げ屋",
+    "x:地上げ屋（参京区）"
+   ],
+   "page": false,
+   "group": "npc",
+   "short": "為了公寓開發在參京區夏目書房與明日屋一帶收購土地的業者，後來突然收手不再出手。"
+  },
+  {
+   "id": "e-two-dead-girls-castle",
+   "kind": "npc",
+   "name": "談論城主的兩名死者",
+   "jp": "城主様を語る二人の死者",
+   "aliases": [],
+   "keys": [
+    "x:城主様を語る二人の死者"
+   ],
+   "page": false,
+   "group": "npc",
+   "short": "萬聖夜之城中談論城主的兩名已故少女，一人說城主傲慢，另一人說她可憐。"
+  },
+  {
+   "id": "e-no-grave-visit-girl",
+   "kind": "npc",
+   "name": "不掃墓的少女",
+   "jp": "墓参りをしない少女",
+   "aliases": [],
+   "keys": [
+    "x:墓参りをしない少女"
+   ],
+   "page": false,
+   "group": "npc",
+   "short": "十七夜記憶中拒絕在彼岸掃墓、主張比起死者更該珍惜活著的人的少女，後來她也死了。"
+  },
+  {
+   "id": "e-sougetsu-friends",
+   "kind": "npc",
+   "name": "壯月的朋友們",
+   "jp": "壮月の友人",
+   "aliases": [
+    "大東の同級生"
+   ],
+   "keys": [
+    "x:壮月の友人"
+   ],
+   "page": false,
+   "group": "npc",
+   "short": "和泉壯月在學校的朋友們，察覺他戀愛後追問，驚訝對象是水名的千金。"
+  },
+  {
+   "id": "e-uriko-questioner",
+   "kind": "npc",
+   "name": "詢問同人攤位用語的人",
+   "jp": "売り子の質問者",
+   "aliases": [
+    "詢問「売り子」的人"
+   ],
+   "keys": [
+    "x:売り子の質問者"
+   ],
+   "page": false,
+   "group": "npc",
+   "short": "傳訊息問佐鳥籠目「売り子」是什麼意思的人物，說自己好像又要被捲進活動；身分不明。"
+  },
+  {
+   "id": "e-himiko-lady-in-waiting",
+   "kind": "npc",
+   "name": "卑彌呼的女官",
+   "jp": "女官",
+   "aliases": [
+    "ヒミコの側付き"
+   ],
+   "keys": [
+    "x:女官（ヒミコの側付き）"
+   ],
+   "page": false,
+   "group": "npc",
+   "short": "卑彌呼的近侍女官，提醒她年事已高需要後繼者，擔心她熬夜傷身。"
+  },
+  {
+   "id": "e-danchi-obstructor",
+   "kind": "npc",
+   "name": "妨害者",
+   "jp": "妨害者",
+   "aliases": [
+    "大東団地の魔法少女"
+   ],
+   "keys": [
+    "x:妨害者"
+   ],
+   "page": true,
+   "group": "npc",
+   "short": "數十年前大東團地的第四名魔法少女，能保存並使用他人的魔法；憎恨大東區，殺害了和喜民江。"
+  },
+  {
+   "id": "e-kitten-seeking-girl",
+   "kind": "npc",
+   "name": "找小貓的女孩",
+   "jp": "子猫を探す女の子",
+   "aliases": [],
+   "keys": [
+    "x:子猫を探す女の子"
+   ],
+   "page": false,
+   "group": "npc",
+   "short": "每天去看巷弄小貓、擔心被帶走的姊姊貓的女孩；看不見二葉莎奈。"
+  },
+  {
+   "id": "e-mizuna-festival-chair",
+   "kind": "npc",
+   "name": "學園祭執行委員長",
+   "jp": "学園祭実行委員長",
+   "aliases": [],
+   "keys": [
+    "x:学園祭実行委員長"
+   ],
+   "page": true,
+   "group": "npc",
+   "short": "水名女學園學園祭執行委員會的委員長，名字未出現，與若菜紡等人一起應對脅迫信騷動。"
+  },
+  {
+   "id": "e-mizuna-principal",
+   "kind": "npc",
+   "name": "水名女學園學園長",
+   "jp": "学園長",
+   "aliases": [],
+   "keys": [
+    "x:学園長"
+   ],
+   "page": false,
+   "group": "npc",
+   "short": "水名女學園的學園長，脅迫信被放在其桌上，防盜攝影機卻沒拍到放信的人。"
+  },
+  {
+   "id": "e-usagi-satomi",
+   "kind": "npc",
+   "name": "宇佐木里美",
+   "jp": "宇佐木里美",
+   "aliases": [
+    "宇佐木 里美"
+   ],
+   "keys": [
+    "x:宇佐木里美"
+   ],
+   "page": false,
+   "group": "npc",
+   "short": "原本的普勒阿德斯聖團七人之一，成為魔法少女前深受創傷而絕望，被和紗美琪救下。"
+  },
+  {
+   "id": "e-kuroe-rescued-girl",
+   "kind": "npc",
+   "name": "被黑江所救的魔法少女",
+   "jp": "黒江に助けられた魔法少女",
+   "aliases": [
+    "宝崎第一次駅の魔法少女",
+    "黒江が助けた新人魔法少女"
+   ],
+   "keys": [
+    "x:宝崎第一次駅の魔法少女",
+    "x:黒江に助けられた魔法少女"
+   ],
+   "page": true,
+   "group": "npc",
+   "short": "新人時期在寶崎被黑江救下卻被謊稱沒有悲嘆之種的魔法少女，長年在車站等待重逢，後來找到黑江道謝。"
+  },
+  {
+   "id": "e-jewelry-store-family",
+   "kind": "npc",
+   "name": "寶石店父子",
+   "jp": "宝石店の親子",
+   "aliases": [],
+   "keys": [
+    "x:宝石店の親子"
+   ],
+   "page": false,
+   "group": "npc",
+   "short": "夢中寶石店的一家，小男孩因父母討論聖誕禮物而生氣，想和好卻不知怎麼做。"
+  },
+  {
+   "id": "e-kakizome-head-judge",
+   "kind": "npc",
+   "name": "試筆拉力賽評審長",
+   "jp": "審査員長",
+   "aliases": [],
+   "keys": [
+    "x:審査員長"
+   ],
+   "page": false,
+   "group": "npc",
+   "short": "神濱試筆拉力賽的評審長，看到「滿漢全席」時驚呼，頒獎時稱讚用詞醒目又吉利。"
+  },
+  {
+   "id": "e-girl-l",
+   "kind": "npc",
+   "name": "少女L",
+   "jp": "少女Ｌ",
+   "aliases": [
+    "保護対象の少女"
+   ],
+   "keys": [
+    "x:少女Ｌ"
+   ],
+   "page": true,
+   "group": "npc",
+   "short": "瀧奈取的代號，來自Lycoris世界的孤兒，被少女M的願望召喚到神濱後締約，為向Lycoris復仇而行動。"
+  },
+  {
+   "id": "e-girl-m",
+   "kind": "npc",
+   "name": "少女M",
+   "jp": "少女Ｍ",
+   "aliases": [],
+   "keys": [
+    "x:少女Ｍ"
+   ],
+   "page": true,
+   "group": "npc",
+   "short": "瀧奈取的代號，神濱方的魔法少女；先輩魔女化後許願從別的世界帶來「先輩」，因而召來少女L。"
+  },
+  {
+   "id": "e-girl-m-senpai",
+   "kind": "npc",
+   "name": "少女M的先輩",
+   "jp": "少女Ｍの先輩",
+   "aliases": [],
+   "keys": [
+    "x:少女Ｍの先輩"
+   ],
+   "page": false,
+   "group": "npc",
+   "short": "在神濱市外的結界中於少女M面前魔女化的魔法少女，願望是讓世界沒有惡，外貌與少女L一模一樣。"
+  },
+  {
+   "id": "e-kosho-fifth-grader",
+   "kind": "npc",
+   "name": "工匠學舍的小五生",
+   "jp": "工匠学舎の小学5年生",
+   "aliases": [],
+   "keys": [
+    "x:工匠学舎の小学5年生"
+   ],
+   "page": false,
+   "group": "npc",
+   "short": "學生會議中與相野、夏希、壯月、晴海同組的工匠學舍小學5年級生，自稱「ぼく」。"
+  },
+  {
+   "id": "e-kosei-general",
+   "kind": "npc",
+   "name": "巧生的將領",
+   "jp": "巧生の将",
+   "aliases": [],
+   "keys": [
+    "x:巧生の将"
+   ],
+   "page": false,
+   "group": "npc",
+   "short": "飢荒中與水德寺系寺院一起強制徵稅的巧生將領，指責水名想一點一點奪取巧生之地。"
+  },
+  {
+   "id": "e-phantom-world-captives",
+   "kind": "npc",
+   "name": "被困在幻之世界的一般人",
+   "jp": "幻の世界に囚われた一般人",
+   "aliases": [
+    "幻の世界に囚われた人々"
+   ],
+   "keys": [
+    "x:幻の世界に囚われた一般人"
+   ],
+   "page": false,
+   "group": "npc",
+   "short": "被花香迷惑、拉進華華莉理想世界充當人數的附近居民，常盤七香稱為「臨時演員」。"
+  },
+  {
+   "id": "e-white-hill-abbot",
+   "kind": "npc",
+   "name": "白丘教團座主",
+   "jp": "座主",
+   "aliases": [
+    "白い丘の教団の座主"
+   ],
+   "keys": [
+    "x:座主（白い丘の教団）"
+   ],
+   "page": true,
+   "group": "npc",
+   "short": "白丘教團的領袖，會說一些蒙古語，推動與蒙古和談；推測對應薩迦派的薩迦班智達。"
+  },
+  {
+   "id": "e-lighthouse-delinquents",
+   "kind": "npc",
+   "name": "廢燈塔的不良少年少女",
+   "jp": "廃灯台の不良たち",
+   "aliases": [],
+   "keys": [
+    "x:廃灯台の不良たち"
+   ],
+   "page": false,
+   "group": "npc",
+   "short": "自稱取締擅闖廢燈塔者、向玲奈等五人索取「觀光費」的不良團體。"
+  },
+  {
+   "id": "e-dumped-magical-girl",
+   "kind": "npc",
+   "name": "被男友甩掉的魔法少女",
+   "jp": "彼氏にフラれた魔法少女",
+   "aliases": [],
+   "keys": [
+    "x:彼氏にフラれた魔法少女"
+   ],
+   "page": false,
+   "group": "npc",
+   "short": "寶崎的魔法少女，想借月出里的魔法把甩掉自己的男友從腦中抹去，被莉薇婭勸阻。"
+  },
+  {
+   "id": "e-info-site-reporter",
+   "kind": "npc",
+   "name": "資訊網站記者",
+   "jp": "情報サイトの記者",
+   "aliases": [],
+   "keys": [
+    "x:情報サイトの記者"
+   ],
+   "page": false,
+   "group": "npc",
+   "short": "大型資訊網站的記者，臨時採訪御崎海香與同居人，稱三人是「最棒的團隊」。"
+  },
+  {
+   "id": "e-yukuni-education-planning-chief",
+   "kind": "npc",
+   "name": "教育企畫室室長",
+   "jp": "教育企画室の室長",
+   "aliases": [],
+   "keys": [
+    "x:教育企画室の室長"
+   ],
+   "page": false,
+   "group": "npc",
+   "short": "湯國市教育委員會教育企畫室室長，對魔法少女傳聞一笑置之，主張沒有學校上報就沒有霸凌。"
+  },
+  {
+   "id": "e-mizuna-culture-club-rep",
+   "kind": "npc",
+   "name": "文化社團代表",
+   "jp": "文化部の代表",
+   "aliases": [],
+   "keys": [
+    "x:文化部の代表"
+   ],
+   "page": false,
+   "group": "npc",
+   "short": "水名女學園文化社團的代表，大小姐口吻，邀沙優希參加茶道社與箏曲社的合同展示會。"
+  },
+  {
+   "id": "e-drought-village-residents",
+   "kind": "npc",
+   "name": "旱災村的村民",
+   "jp": "日照りのムラの住民",
+   "aliases": [],
+   "keys": [
+    "x:日照りのムラの住民"
+   ],
+   "page": false,
+   "group": "npc",
+   "short": "把乾旱與山那邊村子的枯稻都歸咎於台與神靈附身發作的村民，拒絕三人的幫忙。"
+  },
+  {
+   "id": "e-asahi-mother",
+   "kind": "npc",
+   "name": "旭的母親",
+   "jp": "旭の母",
+   "aliases": [],
+   "keys": [
+    "x:旭の母"
+   ],
+   "page": false,
+   "group": "npc",
+   "short": "三浦旭的母親，負責做早餐，為祭典準備真空包裝的燻製肉，發現旭清晨偷偷去狩獵。"
+  },
+  {
+   "id": "e-asahi-father",
+   "kind": "npc",
+   "name": "旭的父親",
+   "jp": "旭の父",
+   "aliases": [],
+   "keys": [
+    "x:旭の父"
+   ],
+   "page": false,
+   "group": "npc",
+   "short": "三浦旭的父親，說雪崩與土石流讓城鎮低迷，家裡要在祭典擺攤賣山產。"
+  },
+  {
+   "id": "e-asahi-grandmother",
+   "kind": "npc",
+   "name": "旭的祖母",
+   "jp": "旭の祖母",
+   "aliases": [
+    "三浦旭の祖母"
+   ],
+   "keys": [
+    "x:旭の祖母"
+   ],
+   "page": false,
+   "group": "npc",
+   "short": "住在湯國市朱鷺集落的三浦旭祖母，自稱「オレ」，事故後勸旭活下去必有意義。"
+  },
+  {
+   "id": "e-tokime-hatsu",
+   "kind": "npc",
+   "name": "時女初",
+   "jp": "時女ハツ",
+   "aliases": [
+    "時女 ハツ",
+    "おハツちゃん"
+   ],
+   "keys": [
+    "x:時女ハツ"
+   ],
+   "page": true,
+   "group": "npc",
+   "short": "過去時代時女本家的女兒，揭穿神子柴的私心，許願想消除招災之盃的力量，卻被神子柴妨礙。"
+  },
+  {
+   "id": "e-tokime-village-residents",
+   "kind": "npc",
+   "name": "時女集落的居民",
+   "jp": "時女集落の住民",
+   "aliases": [
+    "集落の人たち"
+   ],
+   "keys": [
+    "x:時女集落の住民"
+   ],
+   "page": false,
+   "group": "npc",
+   "short": "時女集落的居民，越年長越相信鎮不住盃就會滅亡，神子柴死後陷入不安。"
+  },
+  {
+   "id": "e-harumi-sister",
+   "kind": "npc",
+   "name": "晴海的妹妹",
+   "jp": "晴海の妹",
+   "aliases": [],
+   "keys": [
+    "x:晴海の妹"
+   ],
+   "page": false,
+   "group": "npc",
+   "short": "塩屋晴海的妹妹，參加學生會議零食部隊的小學生，與八雲御影是朋友。"
+  },
+  {
+   "id": "e-harumi-mother",
+   "kind": "npc",
+   "name": "晴海的母親",
+   "jp": "晴海の母",
+   "aliases": [],
+   "keys": [
+    "x:晴海の母"
+   ],
+   "page": false,
+   "group": "npc",
+   "short": "塩屋晴海的母親，擔心學生會議的努力會讓孩子和原本要好的人疏遠。"
+  },
+  {
+   "id": "e-harumi-father",
+   "kind": "npc",
+   "name": "晴海的父親",
+   "jp": "晴海の父",
+   "aliases": [],
+   "keys": [
+    "x:晴海の父"
+   ],
+   "page": false,
+   "group": "npc",
+   "short": "塩屋晴海的父親，認為學生會議了不起，但還無法舉雙手贊成和東邊的人往來。"
+  },
+  {
+   "id": "e-dark-magician-x",
+   "kind": "npc",
+   "name": "暗黑魔術師X",
+   "jp": "暗黒魔術師X",
+   "aliases": [],
+   "keys": [
+    "x:暗黒魔術師X"
+   ],
+   "page": false,
+   "group": "npc",
+   "short": "ラプンツェル網站的留言者，說聽T市的朋友提到謎樣儀式，暗示「他們」開始行動了。"
+  },
+  {
+   "id": "e-kakizome-rally-kids",
+   "kind": "npc",
+   "name": "試筆拉力賽的孩子們",
+   "jp": "書き初めラリーの子供たち",
+   "aliases": [],
+   "keys": [
+    "x:書き初めラリーの子供たち"
+   ],
+   "page": false,
+   "group": "npc",
+   "short": "因拿不到「球」字卡而哭的孩子們，美樹沙耶香把卡給他們後回送了用不到的卡。"
+  },
+  {
+   "id": "e-famous-violinist",
+   "kind": "npc",
+   "name": "知名小提琴家",
+   "jp": "有名バイオリニスト",
+   "aliases": [],
+   "keys": [
+    "x:有名バイオリニスト"
+   ],
+   "page": false,
+   "group": "npc",
+   "short": "久違來日在神濱開音樂會的知名小提琴家，試筆拉力賽優勝獎品是這場音樂會的頂級雙人票。"
+  },
+  {
+   "id": "e-urara-siblings",
+   "kind": "npc",
+   "name": "有愛麗的弟妹",
+   "jp": "有愛家の弟妹",
+   "aliases": [
+    "うららの弟妹"
+   ],
+   "keys": [
+    "x:有愛家の弟妹"
+   ],
+   "page": false,
+   "group": "npc",
+   "short": "有愛麗的好幾個弟妹；家裡窮沒有玩具，麗為了逗他們開心而開始街頭藝術。"
+  },
+  {
+   "id": "e-woodcutter",
+   "kind": "npc",
+   "name": "樵夫",
+   "jp": "木こり",
+   "aliases": [],
+   "keys": [
+    "x:木こり"
+   ],
+   "page": false,
+   "group": "npc",
+   "short": "從隔壁村來幫忙的樵夫，恰好是台與想要的人才，被視為台與吸引人手之力的例子。"
+  },
+  {
+   "id": "e-future-magical-girl",
+   "kind": "npc",
+   "name": "未來的魔法少女",
+   "jp": "未来の魔法少女",
+   "aliases": [],
+   "keys": [
+    "x:未来の魔法少女"
+   ],
+   "page": false,
+   "group": "npc",
+   "short": "約30年後的聖誕夜，許願想見撮合父母的「聖誕守護靈」而成為魔法少女，讓燈花與音夢變成守護靈的模樣。"
+  },
+  {
+   "id": "e-loan-shark-underling",
+   "kind": "npc",
+   "name": "公園的大哥哥",
+   "jp": "お兄さん",
+   "aliases": [
+    "借金取りの手下"
+   ],
+   "keys": [
+    "x:お兄さん（借金取りの手下）"
+   ],
+   "page": false,
+   "group": "npc",
+   "short": "桐野紗枝童年時在公園對她好、承諾救她父母的大哥哥，其實是討債集團的小弟。"
+  },
+  {
+   "id": "e-ikai-village-youth",
+   "kind": "npc",
+   "name": "異界信仰之村的青年",
+   "jp": "村の青年",
+   "aliases": [
+    "お兄さん"
+   ],
+   "keys": [
+    "x:村の青年（異界信仰の村）"
+   ],
+   "page": false,
+   "group": "npc",
+   "short": "帶路解說首飾與兩座祠的村中青年，是音夢網路小說的讀者，力勸長老讓眾人協助。"
+  },
+  {
+   "id": "e-east-veteran-girl",
+   "kind": "npc",
+   "name": "東側古參魔法少女",
+   "jp": "東の古参魔法少女",
+   "aliases": [],
+   "keys": [
+    "x:東の古参魔法少女"
+   ],
+   "page": false,
+   "group": "npc",
+   "short": "仗著資歷欺壓新人、霸佔地盤的東側古參魔法少女，刁難自薦當領袖的十七夜，最後被她一拳打倒。"
+  },
+  {
+   "id": "e-futagi-guide-ghost",
+   "kind": "npc",
+   "name": "引路人",
+   "jp": "案内役",
+   "aliases": [
+    "二木市の亡者"
+   ],
+   "keys": [
+    "x:案内役（二木市の亡者）"
+   ],
+   "page": true,
+   "group": "npc",
+   "short": "已故的二木市魔法少女，名字未揭露，視大庭樹里為救命恩人，在萬聖夜的亡者世界為眾人引路。"
+  },
+  {
+   "id": "e-kirino-sayumi",
+   "kind": "npc",
+   "name": "桐野沙由美",
+   "jp": "桐野さゆみ",
+   "aliases": [
+    "桐野 さゆみ"
+   ],
+   "keys": [
+    "x:桐野さゆみ"
+   ],
+   "page": false,
+   "group": "npc",
+   "short": "桐野紗枝的妹妹，在貨櫃碼頭找布偶時誤入魔女結界，被靜海木葉等人救出。"
+  },
+  {
+   "id": "e-sankyo-baby-sakurako",
+   "kind": "npc",
+   "name": "櫻子（參京老夫婦的孫女）",
+   "jp": "老夫婦の孫・桜子",
+   "aliases": [],
+   "keys": [
+    "x:老夫婦の孫・桜子"
+   ],
+   "page": false,
+   "group": "npc",
+   "short": "參京老夫婦女兒剛生下的嬰兒，與萬年櫻之謠同名「櫻子」，母親請櫻子摸她的頭分享櫻花之力。"
+  },
+  {
+   "id": "e-kajinoha-playwright",
+   "kind": "npc",
+   "name": "梶之葉傳說舞台劇的腳本家",
+   "jp": "梶の葉伝説物語の脚本家",
+   "aliases": [
+    "脚本家兼時代考証担当の先生"
+   ],
+   "keys": [
+    "x:梶の葉伝説物語の脚本家"
+   ],
+   "page": false,
+   "group": "npc",
+   "short": "梶之葉傳說舞台劇的腳本家兼時代考證，聽到鶴乃叫八千代「師父」後提議讓她演千鶴。"
+  },
+  {
+   "id": "e-kusunoki",
+   "kind": "npc",
+   "name": "楠木",
+   "jp": "楠木",
+   "aliases": [
+    "楠木司令"
+   ],
+   "keys": [
+    "x:楠木"
+   ],
+   "page": false,
+   "group": "npc",
+   "short": "Lycoris世界DA本部的司令，接到千束等人保護對象消失的報告，通話隨即中斷。"
+  },
+  {
+   "id": "e-music-store-owner",
+   "kind": "npc",
+   "name": "樂器行老闆",
+   "jp": "楽器店主",
+   "aliases": [],
+   "keys": [
+    "x:楽器店主"
+   ],
+   "page": false,
+   "group": "npc",
+   "short": "讓雪野加奈惠便宜使用錄音室的樂器行老闆，說MOUSE是40年前的效果器。"
+  },
+  {
+   "id": "e-history-club-advisor",
+   "kind": "npc",
+   "name": "歷史研究部的顧問",
+   "jp": "歴史研究部の顧問",
+   "aliases": [],
+   "keys": [
+    "x:歴史研究部の顧問"
+   ],
+   "page": false,
+   "group": "npc",
+   "short": "三穗野星羅找來的歷史研究部顧問，提醒社團沒有實績可能下年度廢部。"
+  },
+  {
+   "id": "e-mizuna-kimono-shop-girl",
+   "kind": "npc",
+   "name": "水名吳服店的女孩",
+   "jp": "水名の呉服屋の娘",
+   "aliases": [
+    "水名の呉服屋の泣き虫な子"
+   ],
+   "keys": [
+    "x:水名の呉服屋の娘"
+   ],
+   "page": false,
+   "group": "npc",
+   "short": "IF世界中跑來三日月莊、似乎與相親有關的水名吳服店愛哭女孩，身分未明。"
+  },
+  {
+   "id": "e-mizuna-teachers",
+   "kind": "npc",
+   "name": "水名女學園的老師們",
+   "jp": "水名女学園の教師",
+   "aliases": [
+    "水名女学園の先生"
+   ],
+   "keys": [
+    "x:水名女学園の教師"
+   ],
+   "page": false,
+   "group": "npc",
+   "short": "水名女學園的老師們，因脅迫信與事故報警調查，考慮中止學園祭。"
+  },
+  {
+   "id": "e-mizuna-shrine-miko-leader",
+   "kind": "npc",
+   "name": "水名神社的巫女領隊",
+   "jp": "水名神社の巫女リーダー",
+   "aliases": [
+    "水名神社の巫女のお姉さん"
+   ],
+   "keys": [
+    "x:水名神社の巫女リーダー"
+   ],
+   "page": false,
+   "group": "npc",
+   "short": "在水名神社兼職的巫女領隊，誤入魔女結界扭傷了腳，擔心年底年初的工作。"
+  },
+  {
+   "id": "e-suitokuji-warrior-monks",
+   "kind": "npc",
+   "name": "水德寺的僧兵",
+   "jp": "水徳寺の僧兵",
+   "aliases": [],
+   "keys": [
+    "x:水徳寺の僧兵"
+   ],
+   "page": false,
+   "group": "npc",
+   "short": "水德寺的僧兵們，在第一次泰黨攻打中被誘入人造迷宮般的森林伏擊，損傷慘重。"
+  },
+  {
+   "id": "e-taito-soldiers",
+   "kind": "npc",
+   "name": "泰黨的士兵",
+   "jp": "泰党の兵",
+   "aliases": [],
+   "keys": [
+    "x:泰党の兵"
+   ],
+   "page": false,
+   "group": "npc",
+   "short": "泰黨的士兵們，在千里地獄中伏擊攻方、殺傷大量水德寺僧兵，對鶴乃也毫不畏懼。"
+  },
+  {
+   "id": "e-asami-saki",
+   "kind": "npc",
+   "name": "淺海紗紀",
+   "jp": "浅海サキ",
+   "aliases": [
+    "浅海 サキ"
+   ],
+   "keys": [
+    "x:浅海サキ"
+   ],
+   "page": false,
+   "group": "npc",
+   "short": "原本的普勒阿德斯聖團七人之一，已經死去；活動中名為淺海紗紀的人物其實是複製10號。"
+  },
+  {
+   "id": "e-beach-house-clerk",
+   "kind": "npc",
+   "name": "海之家的店員",
+   "jp": "海の家の店員",
+   "aliases": [],
+   "keys": [
+    "x:海の家の店員"
+   ],
+   "page": false,
+   "group": "npc",
+   "short": "因吉祥物章魚逃走而焦急的海之家店員，找到後答應讓玲奈她們拍攝。"
+  },
+  {
+   "id": "e-seaside-engaged-couple",
+   "kind": "npc",
+   "name": "海邊的訂婚情侶",
+   "jp": "海辺の婚約カップル",
+   "aliases": [],
+   "keys": [
+    "x:海辺の婚約カップル（5193）"
+   ],
+   "page": false,
+   "group": "npc",
+   "short": "因女方被調派海外而考慮解除婚約的情侶，最後選擇分居婚，讓粟根心思考家人的意義。"
+  },
+  {
+   "id": "e-kiyomi-elder",
+   "kind": "npc",
+   "name": "清見老人",
+   "jp": "清見",
+   "aliases": [],
+   "keys": [
+    "x:清見"
+   ],
+   "page": true,
+   "group": "npc",
+   "short": "大東團地14號棟的古株住戶，性格孤僻，是數十年前的魔法少女清見亞津子的父親。"
+  },
+  {
+   "id": "e-kiyomi-atsuko",
+   "kind": "npc",
+   "name": "清見亞津子",
+   "jp": "清見あつこ",
+   "aliases": [
+    "清見 あつこ"
+   ],
+   "keys": [
+    "x:清見あつこ"
+   ],
+   "page": true,
+   "group": "npc",
+   "short": "數十年前住在大東團地的魔法少女，能把記憶刻入物體保存，在團地各處留下當年的記憶。"
+  },
+  {
+   "id": "e-yukuni-remaining-three",
+   "kind": "npc",
+   "name": "湯國市殘存的三名魔法少女",
+   "jp": "湯国市に残った３人の魔法少女",
+   "aliases": [
+    "湯国市に残った魔法少女たち"
+   ],
+   "keys": [
+    "x:湯国市に残った３人の魔法少女"
+   ],
+   "page": true,
+   "group": "npc",
+   "short": "湯國市除拉比、旭、莎夏外僅存的三名魔法少女，名字不明，組隊討伐最後的魔女。"
+  },
+  {
+   "id": "e-yukuni-folk-museum-director",
+   "kind": "npc",
+   "name": "湯國市立民俗資料館館長",
+   "jp": "湯国市立民俗資料館の館長",
+   "aliases": [],
+   "keys": [
+    "x:湯国市立民俗資料館の館長"
+   ],
+   "page": false,
+   "group": "npc",
+   "short": "湯國市立民俗資料館館長，在祭典上與里見太助對談，稱讚學生做的展示，讓黑田很感動。"
+  },
+  {
+   "id": "e-waterfall-woman",
+   "kind": "npc",
+   "name": "瀑布帶路的女性",
+   "jp": "滝の女性",
+   "aliases": [
+    "滝で道案内してくれた女性"
+   ],
+   "keys": [
+    "x:滝の女性"
+   ],
+   "page": false,
+   "group": "npc",
+   "short": "常到瀑布、習慣替迷路者帶路的女性，給了黑江一瓶水，說有煩惱時才會去那裡。"
+  },
+  {
+   "id": "e-acting-coach",
+   "kind": "npc",
+   "name": "演技指導老師",
+   "jp": "演技指導の先生",
+   "aliases": [],
+   "keys": [
+    "x:演技指導の先生"
+   ],
+   "page": false,
+   "group": "npc",
+   "short": "劇組為七海八千代安排的演技老師，指導抑揚、語尾與台詞要傳達給誰。"
+  },
+  {
+   "id": "e-jun-parents",
+   "kind": "npc",
+   "name": "飾利潤的父母",
+   "jp": "飾利潤の両親",
+   "aliases": [
+    "潤の両親",
+    "潤の母",
+    "親父"
+   ],
+   "keys": [
+    "x:飾利潤の両親",
+    "x:潤の両親"
+   ],
+   "page": false,
+   "group": "npc",
+   "short": "飾利潤的父母，轉勤族，帶潤在神濱各區搬家後突然決定搬離神濱，使她與光音分開。"
+  },
+  {
+   "id": "e-island-manager",
+   "kind": "npc",
+   "name": "無人島的管理者",
+   "jp": "無人島の管理者",
+   "aliases": [],
+   "keys": [
+    "x:無人島の管理者"
+   ],
+   "page": false,
+   "group": "npc",
+   "short": "無人島的管理者，似乎是沙優希的粉絲，主動表示歡迎さゆ辻再來使用。"
+  },
+  {
+   "id": "e-maximus-charioteer",
+   "kind": "npc",
+   "name": "無敵的馬克西穆斯",
+   "jp": "無敵のマクシムス",
+   "aliases": [],
+   "keys": [
+    "x:無敵のマクシムス"
+   ],
+   "page": false,
+   "group": "npc",
+   "short": "77年夏的人氣戰車御者，會場滿是衝著他來的觀眾，那場比賽卻被希拉魯斯遠遠甩開。"
+  },
+  {
+   "id": "e-learned-slave-elder",
+   "kind": "npc",
+   "name": "博學的奴隸老爺爺",
+   "jp": "物知りな奴隷仲間のおじいさん",
+   "aliases": [],
+   "keys": [
+    "x:物知りな奴隷仲間のおじいさん"
+   ],
+   "page": false,
+   "group": "npc",
+   "short": "伊斯維克的奴隸老人，熟知許多神話，奧爾加每天工作後都去聽他講故事。"
+  },
+  {
+   "id": "e-kuna-soldier-chief",
+   "kind": "npc",
+   "name": "狗奴國兵頭目",
+   "jp": "狗奴国兵の頭",
+   "aliases": [
+    "狗奴国兵（頭）"
+   ],
+   "keys": [
+    "x:狗奴国兵（頭）"
+   ],
+   "page": false,
+   "group": "npc",
+   "short": "戴怪面具的狗奴國兵頭目，搶走玲奈裝著音夢的書，並把玲奈誤認成台與。"
+  },
+  {
+   "id": "e-kuna-soldiers",
+   "kind": "npc",
+   "name": "狗奴國兵",
+   "jp": "狗奴国兵",
+   "aliases": [],
+   "keys": [
+    "x:狗奴国兵"
+   ],
+   "page": false,
+   "group": "npc",
+   "short": "邪馬台國突襲後在各地反擊燒村的狗奴國士兵，在水路村毆打阻擋的台與。"
+  },
+  {
+   "id": "e-dauphine-marie",
+   "kind": "npc",
+   "name": "王太子妃",
+   "jp": "王太子妃",
+   "aliases": [],
+   "keys": [
+    "x:王太子妃"
+   ],
+   "page": false,
+   "group": "npc",
+   "short": "王太子查理之妃、路易的母親；回憶中為沒能攔住要見乙女的路易王子而道歉。"
+  },
+  {
+   "id": "e-ruri",
+   "kind": "npc",
+   "name": "瑠璃",
+   "jp": "瑠璃",
+   "aliases": [],
+   "keys": [
+    "x:瑠璃"
+   ],
+   "page": true,
+   "group": "npc",
+   "short": "大正末期水名沒落名家的女學生兼魔法少女，與月木彥相戀；她的故事被改編成由三穗野星羅主演的劇。"
+  },
+  {
+   "id": "e-ruri-classmates",
+   "kind": "npc",
+   "name": "瑠璃的同學",
+   "jp": "瑠璃の同級生",
+   "aliases": [],
+   "keys": [
+    "x:瑠璃の同級生"
+   ],
+   "page": false,
+   "group": "npc",
+   "short": "陪瑠璃參加夜會的兩位水名同學，劇中由阿見莉愛與七瀨幸佳飾演。"
+  },
+  {
+   "id": "e-ruri-granduncle",
+   "kind": "npc",
+   "name": "瑠璃的大伯父",
+   "jp": "瑠璃の大伯父",
+   "aliases": [],
+   "keys": [
+    "x:瑠璃の大伯父"
+   ],
+   "page": false,
+   "group": "npc",
+   "short": "在瑠璃家發言權最大的長輩，因幕末暗殺的舊仇猛烈反對她與月木彥結親。"
+  },
+  {
+   "id": "e-ruri-distant-relatives",
+   "kind": "npc",
+   "name": "瑠璃的遠親",
+   "jp": "瑠璃の遠縁",
+   "aliases": [],
+   "keys": [
+    "x:瑠璃の遠縁"
+   ],
+   "page": false,
+   "group": "npc",
+   "short": "瑠璃的遠親們，不滿破婚風波平息，僱暴漢假裝打架襲擊月木彥，暴漢後來被捕。"
+  },
+  {
+   "id": "e-hospital-children",
+   "kind": "npc",
+   "name": "醫院的孩子們",
+   "jp": "病院の子どもたち",
+   "aliases": [],
+   "keys": [
+    "x:病院の子どもたち"
+   ],
+   "page": false,
+   "group": "npc",
+   "short": "在醫院過聖誕節的孩子們，設陷阱抓聖誕老人，抓到天音月夜後要她證明身分。"
+  },
+  {
+   "id": "e-rival-team-coach",
+   "kind": "npc",
+   "name": "對手隊教練",
+   "jp": "相手チームのコーチ",
+   "aliases": [],
+   "keys": [
+    "x:相手チームのコーチ"
+   ],
+   "page": false,
+   "group": "npc",
+   "short": "六連霸隊伍的教練，高中時與粟根心她們的教練同屬棒球部，現在從事運動相關的公關工作。"
+  },
+  {
+   "id": "e-east-girl-lost-partner",
+   "kind": "npc",
+   "name": "失去搭檔的東側魔法少女",
+   "jp": "相棒を亡くした東の魔法少女",
+   "aliases": [],
+   "keys": [
+    "x:相棒を亡くした東の魔法少女"
+   ],
+   "page": false,
+   "group": "npc",
+   "short": "十七夜記憶中搭檔戰死的東側魔法少女，害怕悲傷終將被遺忘，向十七夜哭訴。"
+  },
+  {
+   "id": "e-makuiin-sensei",
+   "kind": "npc",
+   "name": "真九位院老師",
+   "jp": "真九位院先生",
+   "aliases": [],
+   "keys": [
+    "x:真九位院先生"
+   ],
+   "page": true,
+   "group": "npc",
+   "short": "遊戲「終約聖書」系列的作者，被水樹壘與遊狩美由利奉為「神」；在同人展會場險遭美蘭蛇殺害。"
+  },
+  {
+   "id": "e-music-festival-judge",
+   "kind": "npc",
+   "name": "神濱音樂祭評審",
+   "jp": "神浜音楽祭の審査員",
+   "aliases": [
+    "新人発掘オーディションの審査員"
+   ],
+   "keys": [
+    "x:神浜音楽祭の審査員"
+   ],
+   "page": false,
+   "group": "npc",
+   "short": "（繪本世界）以嚴格出名的音樂祭評審，落選後特地到女僕咖啡店鼓勵樂團。"
+  },
+  {
+   "id": "e-kanna-niko",
+   "kind": "npc",
+   "name": "神那妮可",
+   "jp": "神那ニコ",
+   "aliases": [
+    "神那 ニコ"
+   ],
+   "keys": [
+    "x:神那ニコ"
+   ],
+   "page": false,
+   "group": "npc",
+   "short": "原本的普勒阿德斯聖團七人之一，已經死去；活動中名為神那妮可的人物其實是複製2號。"
+  },
+  {
+   "id": "e-tachibana",
+   "kind": "npc",
+   "name": "立花先生",
+   "jp": "立花さん",
+   "aliases": [],
+   "keys": [
+    "x:立花さん"
+   ],
+   "page": false,
+   "group": "npc",
+   "short": "和美熟悉的一家店的人，和美在料理時嘗試重現他做的俄式燉牛肉的味道。"
+  },
+  {
+   "id": "e-ryushinkan-disciples",
+   "kind": "npc",
+   "name": "龍真館的門生",
+   "jp": "竜真館の門下生",
+   "aliases": [],
+   "keys": [
+    "x:竜真館の門下生"
+   ],
+   "page": false,
+   "group": "npc",
+   "short": "跟龍城明日香學龍真流薙刀術的門生，把參京櫻樹當作心中的神木，賽前會去許願。"
+  },
+  {
+   "id": "e-sasao",
+   "kind": "npc",
+   "name": "笹尾",
+   "jp": "笹尾",
+   "aliases": [],
+   "keys": [
+    "x:笹尾"
+   ],
+   "page": false,
+   "group": "npc",
+   "short": "華心流高弟中最熱心師事常盤七香父親的人，卻也與其他高弟一起奪走了流派。"
+  },
+  {
+   "id": "e-oda-nobunaga",
+   "kind": "npc",
+   "name": "織田信長",
+   "jp": "織田信長",
+   "aliases": [],
+   "keys": [
+    "x:織田信長"
+   ],
+   "page": false,
+   "group": "npc",
+   "short": "戰國武將；音夢以他在一向一揆中殺害上萬民眾為「失控武士很可怕」的例子。"
+  },
+  {
+   "id": "e-bikyakushin-venus",
+   "kind": "npc",
+   "name": "美腳神美奈諏",
+   "jp": "美脚神美奈諏",
+   "aliases": [
+    "びーなす"
+   ],
+   "keys": [
+    "x:美脚神美奈諏"
+   ],
+   "page": false,
+   "group": "npc",
+   "short": "在部分圈子很有名的Coser，讀作「Venus」，是遊狩美由利的推。"
+  },
+  {
+   "id": "e-miranda-sensei",
+   "kind": "npc",
+   "name": "美蘭蛇老師",
+   "jp": "美蘭蛇先生",
+   "aliases": [],
+   "keys": [
+    "x:美蘭蛇先生"
+   ],
+   "page": true,
+   "group": "npc",
+   "short": "人氣同人作家，表面與真九位院交好，卻在同人展會場用3D列印手槍企圖殺害真九位院。"
+  },
+  {
+   "id": "e-sankyo-couple-daughter",
+   "kind": "npc",
+   "name": "參京老夫婦的女兒",
+   "jp": "老夫婦の娘",
+   "aliases": [],
+   "keys": [
+    "x:老夫婦の娘"
+   ],
+   "page": false,
+   "group": "npc",
+   "short": "參京老夫婦的女兒，住在離參京有段距離的地方，剛生下女兒櫻子。"
+  },
+  {
+   "id": "e-sankyo-couple-neighbor",
+   "kind": "npc",
+   "name": "老夫婦的鄰居朋友",
+   "jp": "老夫婦の近所の友人",
+   "aliases": [
+    "老夫婦のご近所の友人"
+   ],
+   "keys": [
+    "x:老夫婦の近所の友人"
+   ],
+   "page": false,
+   "group": "npc",
+   "short": "參京老夫婦的鄰居朋友，不忍看櫻子每天等候，告訴她老夫婦家有不幸，讓她誤以為兩人過世。"
+  },
+  {
+   "id": "e-seiotome-former-chairman",
+   "kind": "npc",
+   "name": "聖乙女學園前理事長",
+   "jp": "聖乙女学園の前理事長",
+   "aliases": [
+    "聖乙女学園６代目理事長"
+   ],
+   "keys": [
+    "x:聖乙女学園の前理事長"
+   ],
+   "page": false,
+   "group": "npc",
+   "short": "已故的聖乙女學園第6代理事長，伊莎貝拉的丈夫、查理理事長代行的父親。"
+  },
+  {
+   "id": "e-blackmail-culprit",
+   "kind": "npc",
+   "name": "脅迫信犯人",
+   "jp": "脅迫状の犯人",
+   "aliases": [
+    "水名女学園に転校してきた高校３年生の魔法少女"
+   ],
+   "keys": [
+    "x:脅迫状の犯人"
+   ],
+   "page": true,
+   "group": "npc",
+   "short": "寄脅迫信要求中止水名女學園學園祭的轉學生魔法少女，高三，固有魔法是製造「契機」，其實在求救。"
+  },
+  {
+   "id": "e-vigilante-man",
+   "kind": "npc",
+   "name": "自警團大叔",
+   "jp": "自警団のおじさん",
+   "aliases": [],
+   "keys": [
+    "x:自警団のおじさん"
+   ],
+   "page": false,
+   "group": "npc",
+   "short": "自稱自警團成員的大叔，兩度盤問化妝晚歸的八雲御影與月出里，指責她們行跡可疑。"
+  },
+  {
+   "id": "e-boatman-villager",
+   "kind": "npc",
+   "name": "出船的村民大叔",
+   "jp": "船を出した村の男",
+   "aliases": [],
+   "keys": [
+    "x:船を出した村の男"
+   ],
+   "page": false,
+   "group": "npc",
+   "short": "（真結局路線）應時女本家要求在夜間出船的村民大叔，警告外海海流湍急複雜。"
+  },
+  {
+   "id": "e-kannagi-sailor",
+   "kind": "npc",
+   "name": "船乘人",
+   "jp": "船乗り",
+   "aliases": [],
+   "keys": [
+    "x:船乗り"
+   ],
+   "page": true,
+   "group": "npc",
+   "short": "與傳說中的巫相戀私奔的外國貿易船船員，翻船失散後搭船回來接她，卻在村外沉沒。"
+  },
+  {
+   "id": "e-bride-fiance",
+   "kind": "npc",
+   "name": "新娘的未婚夫",
+   "jp": "花嫁の婚約者",
+   "aliases": [],
+   "keys": [
+    "x:花嫁の婚約者（5193）"
+   ],
+   "page": false,
+   "group": "npc",
+   "short": "婚前憂鬱新娘的未婚夫，兩度找到她並聽她說出不安，兩人哭著和好。"
+  },
+  {
+   "id": "e-florist-clerk",
+   "kind": "npc",
+   "name": "花店店員",
+   "jp": "花屋の店員",
+   "aliases": [],
+   "keys": [
+    "x:花屋の店員"
+   ],
+   "page": false,
+   "group": "npc",
+   "short": "更紗帆奈在鎮上打聽消息時遇到的花店店員，送了她一些雪花蓮（スノードロップ）的種子。"
+  },
+  {
+   "id": "e-fireworks-master",
+   "kind": "npc",
+   "name": "花火職人",
+   "jp": "花火職人",
+   "aliases": [
+    "職人爺爺"
+   ],
+   "keys": [
+    "x:花火職人"
+   ],
+   "page": true,
+   "group": "npc",
+   "short": "負責全神祭花火大會的老職人，極度怯場，卻把花火送到大家眼前視為自己的使命。"
+  },
+  {
+   "id": "e-fireworks-apprentice",
+   "kind": "npc",
+   "name": "花火職人的弟子",
+   "jp": "花火職人の弟子",
+   "aliases": [],
+   "keys": [
+    "x:花火職人の弟子"
+   ],
+   "page": false,
+   "group": "npc",
+   "short": "花火職人的弟子，稱職人「先生」，陪他前往發射台受訪，一路勸他冷靜、深呼吸。"
+  },
+  {
+   "id": "e-sakae-art-committee-member",
+   "kind": "npc",
+   "name": "芸術科的執行委員",
+   "jp": "芸術科の実行委員",
+   "aliases": [],
+   "keys": [
+    "x:芸術科の実行委員"
+   ],
+   "page": false,
+   "group": "npc",
+   "short": "栄總合學園芸術科學生、SAKAE萬聖節祭執行委員，一直憧憬阿莉娜的作品。"
+  },
+  {
+   "id": "e-wakaba-mirai",
+   "kind": "npc",
+   "name": "若葉未來",
+   "jp": "若葉みらい",
+   "aliases": [
+    "若葉 みらい",
+    "みらい"
+   ],
+   "keys": [
+    "x:若葉みらい"
+   ],
+   "page": false,
+   "group": "npc",
+   "short": "原本的普勒阿德斯聖團七人之一，被和紗美琪拯救後成為魔法少女。"
+  },
+  {
+   "id": "e-kayano",
+   "kind": "npc",
+   "name": "茅野",
+   "jp": "茅野",
+   "aliases": [],
+   "keys": [
+    "x:茅野"
+   ],
+   "page": true,
+   "group": "npc",
+   "short": "里見太助的高中同學，回故鄉青火野繼承老家旅館，因網路怪談招來大批遊客而向太助求助。"
+  },
+  {
+   "id": "e-toraya-girls",
+   "kind": "npc",
+   "name": "虎屋町的魔法少女",
+   "jp": "虎屋町の魔法少女",
+   "aliases": [],
+   "keys": [
+    "x:虎屋町の魔法少女"
+   ],
+   "page": false,
+   "group": "npc",
+   "short": "二木市虎屋町的魔法少女們，在有愛麗出院後把她拉去談判，態度強硬。"
+  },
+  {
+   "id": "e-tsune-san",
+   "kind": "npc",
+   "name": "後面的阿常",
+   "jp": "裏のツネさん",
+   "aliases": [],
+   "keys": [
+    "x:裏のツネさん"
+   ],
+   "page": false,
+   "group": "npc",
+   "short": "時女村裡住在靜香家後面、擅長裁縫的人，土岐沙緒建議請她修改福袋衣服。"
+  },
+  {
+   "id": "e-east-girl-lost-west-friend",
+   "kind": "npc",
+   "name": "失去西側朋友的東側魔法少女",
+   "jp": "西の友を亡くした東の魔法少女",
+   "aliases": [],
+   "keys": [
+    "x:西の友を亡くした東の魔法少女"
+   ],
+   "page": false,
+   "group": "npc",
+   "short": "十七夜記憶中與西側少女秘密交好的東側魔法少女，朋友死後哭說「要是沒有地盤就好了」。"
+  },
+  {
+   "id": "e-tourism-assoc-staff",
+   "kind": "npc",
+   "name": "觀光協會職員",
+   "jp": "観光協会の職員",
+   "aliases": [
+    "観光協会の者"
+   ],
+   "keys": [
+    "x:観光協会の職員"
+   ],
+   "page": false,
+   "group": "npc",
+   "short": "觀光協會職員，說明現在不讓遊客放漂流瓶，改為代管寫給未來的信，約30年後開封。"
+  },
+  {
+   "id": "e-yukuni-police-officer",
+   "kind": "npc",
+   "name": "警察",
+   "jp": "警官",
+   "aliases": [],
+   "keys": [
+    "x:警官"
+   ],
+   "page": false,
+   "group": "npc",
+   "short": "趕到現場、要把打傷撲滅派成員的魔法少女帶回派出所的警察，不明白她為何死去。"
+  },
+  {
+   "id": "e-taniwatari",
+   "kind": "npc",
+   "name": "谷渡",
+   "jp": "谷渡",
+   "aliases": [],
+   "keys": [
+    "x:谷渡"
+   ],
+   "page": false,
+   "group": "npc",
+   "short": "華心流資歷最老的弟子、奪取流派的首謀，自稱新任家元；笹尾說他突然像變了個人。"
+  },
+  {
+   "id": "e-hokuyo-slasher",
+   "kind": "npc",
+   "name": "持刀歹徒",
+   "jp": "通り魔",
+   "aliases": [],
+   "keys": [
+    "x:通り魔"
+   ],
+   "page": false,
+   "group": "npc",
+   "short": "新聞報導中在神濱市北養區持刀襲擊女性、警方以傷害案追查的男子，犯人仍在逃。"
+  },
+  {
+   "id": "e-school-route-girl",
+   "kind": "npc",
+   "name": "上學路上的少女",
+   "jp": "通学路の少女",
+   "aliases": [],
+   "keys": [
+    "x:通学路の少女"
+   ],
+   "page": false,
+   "group": "npc",
+   "short": "和菲莉希亞穿同款制服的少女，怕吵架的朋友不原諒而在上學路上徘徊。"
+  },
+  {
+   "id": "e-mizuna-sports-club-rep",
+   "kind": "npc",
+   "name": "運動社團代表",
+   "jp": "運動部の代表",
+   "aliases": [],
+   "keys": [
+    "x:運動部の代表"
+   ],
+   "page": false,
+   "group": "npc",
+   "short": "水名女學園運動社團的代表，邀沙優希參加屋台美食集合的野外舞台大胃王比賽。"
+  },
+  {
+   "id": "e-yamatai-soldiers",
+   "kind": "npc",
+   "name": "邪馬台國兵",
+   "jp": "邪馬台国兵",
+   "aliases": [],
+   "keys": [
+    "x:邪馬台国兵"
+   ],
+   "page": false,
+   "group": "npc",
+   "short": "邪馬台國的士兵們，對狗奴國發動奇襲，緒戰得手後遭到反擊而被壓制。"
+  },
+  {
+   "id": "e-branch-village-elder",
+   "kind": "npc",
+   "name": "時女分家村子的長老",
+   "jp": "時女分家の村の長老",
+   "aliases": [
+    "長老"
+   ],
+   "keys": [
+    "x:長老（時女分家の村）"
+   ],
+   "page": true,
+   "group": "npc",
+   "short": "主持時女分家村子活動的長老，起初堅守禁止與外人戀愛的村規，真結局中被說服考慮修改。"
+  },
+  {
+   "id": "e-meto-elder",
+   "kind": "npc",
+   "name": "梅特一族的長老",
+   "jp": "メトの一族の長老",
+   "aliases": [
+    "長老"
+   ],
+   "keys": [
+    "x:長老（メトの一族）",
+    "x:メトの一族の長老"
+   ],
+   "page": true,
+   "group": "npc",
+   "short": "統領梅特一族、撫養並選定埃博妮為契約者的長老，策劃讓她魔女化，最後被魔女魅惑而死。"
+  },
+  {
+   "id": "e-ikai-village-elder",
+   "kind": "npc",
+   "name": "異界信仰之村的長老",
+   "jp": "異界信仰の村の長老",
+   "aliases": [
+    "長老"
+   ],
+   "keys": [
+    "x:長老（異界信仰の村）"
+   ],
+   "page": false,
+   "group": "npc",
+   "short": "異界信仰之村的長老，同意由天音姊妹代理巫女，後來疑似受魔女影響下令把兩人推海。"
+  },
+  {
+   "id": "e-story-world-elder",
+   "kind": "npc",
+   "name": "故事世界的長老",
+   "jp": "物語の世界の長老",
+   "aliases": [
+    "長老"
+   ],
+   "keys": [
+    "x:物語の世界の長老"
+   ],
+   "page": false,
+   "group": "npc",
+   "short": "入名庫什故事世界中的長老，說話拖長尾音，安慰消沉的隨從，建議她展現自己能做的事。"
+  },
+  {
+   "id": "e-winter-play-elder",
+   "kind": "npc",
+   "name": "劇中的長老",
+   "jp": "長老",
+   "aliases": [],
+   "keys": [
+    "x:長老"
+   ],
+   "page": false,
+   "group": "npc",
+   "short": "三日月莊聖誕劇中由八雲御魂扮演的長老，負責解說先代魔王與彷徨之森的傳說。"
+  },
+  {
+   "id": "e-hanarezato-residents",
+   "kind": "npc",
+   "name": "離之里的村民",
+   "jp": "離れ里の住民",
+   "aliases": [],
+   "keys": [
+    "x:離れ里の住民"
+   ],
+   "page": false,
+   "group": "npc",
+   "short": "離之里的村民，說台與的力量是會招災的詛咒，議論她的神靈附身，拒收她採的竹筍。"
+  },
+  {
+   "id": "e-zeroro",
+   "kind": "npc",
+   "name": "零郎",
+   "jp": "零郎",
+   "aliases": [
+    "ZERORO"
+   ],
+   "keys": [
+    "x:零郎"
+   ],
+   "page": false,
+   "group": "npc",
+   "short": "里見那由他隔壁家的男孩，表札上寫著「ZERORO」，與案情無關。"
+  },
+  {
+   "id": "e-youth-assoc-brother",
+   "kind": "npc",
+   "name": "青年會的哥哥",
+   "jp": "青年会のお兄ちゃん",
+   "aliases": [],
+   "keys": [
+    "x:青年会のお兄ちゃん"
+   ],
+   "page": false,
+   "group": "npc",
+   "short": "打了十幾通電話通知神樂燦懇親會取消的青年會哥哥，以前請她吃過聖代。"
+  },
+  {
+   "id": "e-shoe-store-manager",
+   "kind": "npc",
+   "name": "鞋店店長",
+   "jp": "靴屋の店長",
+   "aliases": [],
+   "keys": [
+    "x:靴屋の店長"
+   ],
+   "page": false,
+   "group": "npc",
+   "short": "更紗帆奈拜託幫忙換鞋的鞋店店長，事情順利解決後還送了帆奈一個聖誕蛋糕。"
+  },
+  {
+   "id": "e-grocery-classmate",
+   "kind": "npc",
+   "name": "食品店的同學",
+   "jp": "食料品店の同級生",
+   "aliases": [],
+   "keys": [
+    "x:食料品店の同級生"
+   ],
+   "page": false,
+   "group": "npc",
+   "short": "在食品店遇到和紗美琪，介紹她去見瀧原市一家好評水果店並給她地址的同學。"
+  },
+  {
+   "id": "e-kaharu-butler",
+   "kind": "npc",
+   "name": "香春家的執事",
+   "jp": "香春家の執事",
+   "aliases": [
+    "香春家に仕える執事"
+   ],
+   "keys": [
+    "x:香春家の執事"
+   ],
+   "page": false,
+   "group": "npc",
+   "short": "侍奉香春家的執事，在香春家包場的豪華飯店接待青葉知花，說明可隨意入座並介紹前菜。"
+  },
+  {
+   "id": "e-suitoku-antique-dealer",
+   "kind": "npc",
+   "name": "水德商店街的骨董商",
+   "jp": "骨董商",
+   "aliases": [],
+   "keys": [
+    "x:骨董商"
+   ],
+   "page": false,
+   "group": "npc",
+   "short": "水德商店街的骨董商，收購了來歷不明的古老紋章，約館長到美術館鑑定。"
+  },
+  {
+   "id": "e-kashinryu-mastermind",
+   "kind": "npc",
+   "name": "躲在魔女背後的人物",
+   "jp": "魔女の背後の人物",
+   "aliases": [
+    "魔女の背後に隠れていた人物"
+   ],
+   "keys": [
+    "x:魔女の背後の人物"
+   ],
+   "page": false,
+   "group": "npc",
+   "short": "華心流奪權事件的真正元兇，躲在魔女背後操縱谷渡等人；常盤七香花了很長時間才查出，文中未點名。"
+  },
+  {
+   "id": "e-witchified-girl-michiru",
+   "kind": "npc",
+   "name": "在美琪面前魔女化的魔法少女",
+   "jp": "魔女化した魔法少女",
+   "aliases": [],
+   "keys": [
+    "x:魔女化した魔法少女（514710-6）"
+   ],
+   "page": false,
+   "group": "npc",
+   "short": "與和紗美琪一起打倒魔女卻沒拿到悲嘆之種的魔法少女，寶石幾乎全黑，在美琪眼前魔女化。"
+  },
+  {
+   "id": "e-near-witch-girls",
+   "kind": "npc",
+   "name": "魔女化前夕的少女們",
+   "jp": "魔女化寸前の少女たち",
+   "aliases": [],
+   "keys": [
+    "x:魔女化寸前の少女たち"
+   ],
+   "page": false,
+   "group": "npc",
+   "short": "被偽淺海紗紀與偽神那妮可抽出靈魂寶石、凍結在魔女化前夕的少女們。"
+  }
+ ],
+ "map": {
+  "x:教官": "c1031",
+  "x:教官（ネオマギウス）": "c1031",
+  "x:桜子": "c3043",
+  "x:あみめ": "c3010",
+  "x:あの人（宝崎市を担当する魔法少女）": "c1043",
+  "x:かか様（トヨ）": "x:ヒミコ",
+  "x:トヨのかか様": "x:ヒミコ",
+  "x:世都佳": "x:ケイ",
+  "x:由良蛍の姉": "x:蛍の姉たち",
+  "x:ジョーイ監督": "x:ヤマダジョーイ",
+  "x:二木市長": "x:紅晴結菜の父"
+ }
+}

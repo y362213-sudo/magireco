@@ -1,0 +1,3381 @@
+{
+ "entities": [
+  {
+   "id": "e-iroha-father",
+   "kind": "npc",
+   "name": "環彩羽的父親",
+   "jp": "環いろはの父",
+   "aliases": [
+    "いろはの父",
+    "いろはのお父さん",
+    "伊呂波的父親"
+   ],
+   "keys": [
+    "x:いろはの父",
+    "x:環いろはの父"
+   ],
+   "page": true,
+   "group": "npc",
+   "short": "環彩羽與環憂的父親，被公司派駐海外而與妻子出國，同意彩羽寄宿七海八千代家。"
+  },
+  {
+   "id": "e-iroha-mother",
+   "kind": "npc",
+   "name": "環彩羽的母親",
+   "jp": "環いろはの母",
+   "aliases": [
+    "いろはの母",
+    "いろはのお母さん",
+    "伊呂波的母親"
+   ],
+   "keys": [
+    "x:いろはの母",
+    "x:環いろはの母"
+   ],
+   "page": true,
+   "group": "npc",
+   "short": "環彩羽與環憂的母親，對門禁嚴格；一度忘記憂，後隨丈夫外派海外，同意彩羽寄宿八千代家。"
+  },
+  {
+   "id": "e-iroha-parents",
+   "kind": "npc",
+   "name": "環彩羽的父母",
+   "jp": "環いろはの両親",
+   "aliases": [
+    "いろはの両親"
+   ],
+   "keys": [
+    "x:環いろはの両親"
+   ],
+   "page": true,
+   "group": "npc",
+   "short": "環彩羽與憂的雙親，憂消失時完全不記得她；後因工作移居海外，仍從遠方寄禮物關心女兒。"
+  },
+  {
+   "id": "e-iroha-classmates",
+   "kind": "npc",
+   "name": "環彩羽的同班同學",
+   "jp": "いろはのクラスメイト",
+   "aliases": [],
+   "keys": [
+    "x:いろはのクラスメイト"
+   ],
+   "page": false,
+   "group": "npc",
+   "short": "曾約彩羽一起買泳裝、去泳池的女同學們，彩羽覺得自己只是被找去湊人數。"
+  },
+  {
+   "id": "e-iroha-careless",
+   "kind": "npc",
+   "name": "粗心彩羽",
+   "jp": "不用心いろは",
+   "aliases": [
+    "変死体いろは",
+    "思念体いろは",
+    "粗心伊呂波",
+    "變死體伊呂波",
+    "思念體伊呂波"
+   ],
+   "keys": [
+    "x:不用心いろは"
+   ],
+   "page": false,
+   "group": "npc",
+   "short": "搞笑活動〈環伊呂波的事件簿〉裡的多元宇宙彩羽之一，被自己帶進房的迴力鏢擊中而成為命案被害者。"
+  },
+  {
+   "id": "e-iroha-possibility",
+   "kind": "npc",
+   "name": "想知道自己可能性的彩羽",
+   "jp": "可能性を知りたいいろは",
+   "aliases": [
+    "「私の可能性を知りたい」と願ったいろは",
+    "許願想知道自己可能性的伊呂波"
+   ],
+   "keys": [
+    "x:可能性を知りたいいろは"
+   ],
+   "page": false,
+   "group": "npc",
+   "short": "搞笑活動〈環伊呂波的事件簿〉裡許願「想知道我的可能性」，穿過出現的門來到マギレポ宇宙的彩羽。"
+  },
+  {
+   "id": "e-iroha-emotionless",
+   "kind": "npc",
+   "name": "沒有感情的彩羽",
+   "jp": "感情の無いいろは",
+   "aliases": [
+    "沒有感情的伊呂波"
+   ],
+   "keys": [
+    "x:感情の無いいろは"
+   ],
+   "page": false,
+   "group": "npc",
+   "short": "搞笑活動〈環伊呂波的事件簿〉裡的多元宇宙彩羽之一，因沒有感情、沒有動機而被排除兇手嫌疑。"
+  },
+  {
+   "id": "e-iroha-last",
+   "kind": "npc",
+   "name": "最後的彩羽",
+   "jp": "最後のいろは",
+   "aliases": [
+    "Iトレーサー",
+    "最後的伊呂波"
+   ],
+   "keys": [
+    "x:最後のいろは"
+   ],
+   "page": false,
+   "group": "npc",
+   "short": "搞笑活動〈環伊呂波的事件簿〉裡Iトレーサー外洩後誕生的彩羽，宇宙倒轉時與其他彩羽一起消失。"
+  },
+  {
+   "id": "e-iroha-unfinished",
+   "kind": "npc",
+   "name": "未完成的彩羽",
+   "jp": "未完成のいろは",
+   "aliases": [
+    "未完成的伊呂波"
+   ],
+   "keys": [
+    "x:未完成のいろは"
+   ],
+   "page": false,
+   "group": "npc",
+   "short": "搞笑活動〈環伊呂波的事件簿〉裡的彩羽，碰到的東西會變成漫畫分鏡草圖，成為破案與直列連結的關鍵。"
+  },
+  {
+   "id": "e-iroha-unapproved",
+   "kind": "npc",
+   "name": "未承認彩羽",
+   "jp": "未承認いろはちゃん",
+   "aliases": [
+    "未承認伊呂波"
+   ],
+   "keys": [
+    "x:未承認いろはちゃん"
+   ],
+   "page": false,
+   "group": "npc",
+   "short": "搞笑活動〈環伊呂波的事件簿〉裡製作「未承認藥」的彩羽，計畫讓全體魔法少女變成彩羽般的和平主義者。"
+  },
+  {
+   "id": "e-iroha-overloaded",
+   "kind": "npc",
+   "name": "超載彩羽",
+   "jp": "過積載いろは",
+   "aliases": [
+    "超載伊呂波"
+   ],
+   "keys": [
+    "x:過積載いろは"
+   ],
+   "page": false,
+   "group": "npc",
+   "short": "搞笑活動〈環伊呂波的事件簿〉裡背著未承認藥材料趕往工廠的彩羽，摔倒後讓Iトレーサー外洩。"
+  },
+  {
+   "id": "e-iroha-kaname",
+   "kind": "npc",
+   "name": "鹿目彩羽",
+   "jp": "鹿目いろは",
+   "aliases": [
+    "鹿目伊呂波"
+   ],
+   "keys": [
+    "x:鹿目いろは"
+   ],
+   "page": false,
+   "group": "npc",
+   "short": "搞笑活動〈環伊呂波的事件簿〉裡打扮成鹿目圓模樣、自稱「鹿目伊呂波」的多元宇宙彩羽。"
+  },
+  {
+   "id": "e-supreme-iroha",
+   "kind": "npc",
+   "name": "至高彩羽",
+   "jp": "至高いろは",
+   "aliases": [
+    "至高（シュプリーム）いろは",
+    "シュプリームいろは"
+   ],
+   "keys": [
+    "x:至高いろは"
+   ],
+   "page": false,
+   "group": "npc",
+   "short": "搞笑劇情中被全市「抽不到★4的絕望」包覆、近似魔女化身的巨大彩羽，最後被究極小圓前輩擊倒。"
+  },
+  {
+   "id": "e-yachiyo-grandmother",
+   "kind": "npc",
+   "name": "七海八千代的祖母",
+   "jp": "七海やちよの祖母",
+   "aliases": [
+    "やちよの祖母",
+    "みかづき荘のおばあさん",
+    "八千代的奶奶"
+   ],
+   "keys": [
+    "x:七海やちよの祖母",
+    "x:やちよの祖母"
+   ],
+   "page": true,
+   "group": "npc",
+   "short": "八千代的父方祖母，曾在三日月莊經營學生寄宿並撫養八千代，也照顧過美冬與加奈惠，已過世。"
+  },
+  {
+   "id": "e-yachiyo-grandfather",
+   "kind": "npc",
+   "name": "七海八千代的祖父",
+   "jp": "七海やちよの祖父",
+   "aliases": [
+    "やちよのおじいちゃん"
+   ],
+   "keys": [
+    "x:七海やちよの祖父"
+   ],
+   "page": false,
+   "group": "npc",
+   "short": "八千代已故的祖父，生前每年寫情書給妻子，遺物收在「爺爺箱」裡，啟發八千代與美冬交換遺書。"
+  },
+  {
+   "id": "e-yachiyo-mother",
+   "kind": "npc",
+   "name": "七海八千代的母親",
+   "jp": "七海やちよの母",
+   "aliases": [
+    "やちよの母"
+   ],
+   "keys": [
+    "x:やちよの母"
+   ],
+   "page": true,
+   "group": "npc",
+   "short": "八千代的母親，與丈夫同在公司工作而常出差，非常擔心女兒；看到三日月莊的大家後才放心。"
+  },
+  {
+   "id": "e-yachiyo-father",
+   "kind": "npc",
+   "name": "七海八千代的父親",
+   "jp": "七海やちよの父",
+   "aliases": [
+    "やちよの父"
+   ],
+   "keys": [
+    "x:やちよの父"
+   ],
+   "page": false,
+   "group": "npc",
+   "short": "八千代的父親，常出差的上班族，很溺愛女兒，曾溜去看她拍攝；八千代的祖母是他的母親。"
+  },
+  {
+   "id": "e-yachiyo-manager",
+   "kind": "npc",
+   "name": "七海八千代的經紀人",
+   "jp": "やちよのマネージャー",
+   "aliases": [],
+   "keys": [
+    "x:やちよのマネージャー"
+   ],
+   "page": true,
+   "group": "npc",
+   "short": "從小學起負責八千代模特兒工作的經紀人，替她安排拍攝與演出邀約，也關心她別太勉強。"
+  },
+  {
+   "id": "e-yachiyo-benefactor",
+   "kind": "npc",
+   "name": "八千代的模特兒恩人",
+   "jp": "七海やちよの恩人",
+   "aliases": [
+    "やちよの恩人"
+   ],
+   "keys": [
+    "x:七海やちよの恩人"
+   ],
+   "page": false,
+   "group": "npc",
+   "short": "八千代剛當模特兒、不知所措時教她擺姿勢與送視線的人，喜歡見瀧原的和菓子店，後與她再度合作。"
+  },
+  {
+   "id": "e-yachiyo-agency-senpai",
+   "kind": "npc",
+   "name": "八千代的事務所前輩",
+   "jp": "やちよの事務所の先輩",
+   "aliases": [],
+   "keys": [
+    "x:事務所の先輩（やちよ）"
+   ],
+   "page": false,
+   "group": "npc",
+   "short": "八千代童年模特兒事務所的前輩，誤以為八千代戀愛了，自稱「神濱第一戀愛小幫手」替她出主意。"
+  },
+  {
+   "id": "e-yachiyo-stylist",
+   "kind": "npc",
+   "name": "八千代拍攝的造型師",
+   "jp": "スタイリスト",
+   "aliases": [],
+   "keys": [
+    "x:スタイリスト（やちよの撮影）"
+   ],
+   "page": false,
+   "group": "npc",
+   "short": "八千代拍攝時的造型師，轉告冬季洋裝因讀者反應熱烈要加拍，並說廠商送洋裝給她當謝禮。"
+  },
+  {
+   "id": "e-yachiyo-college-classmate",
+   "kind": "npc",
+   "name": "八千代的大學同學",
+   "jp": "やちよの大学の同級生",
+   "aliases": [],
+   "keys": [
+    "x:やちよの大学の同級生"
+   ],
+   "page": false,
+   "group": "npc",
+   "short": "借筆記給八千代的大學同學，原以為她什麼都做得很好，還好奇她是否和傳聞中的男友同居。"
+  },
+  {
+   "id": "e-tsuruno-father",
+   "kind": "npc",
+   "name": "由比鶴乃的父親",
+   "jp": "由比鶴乃の父",
+   "aliases": [
+    "鶴乃の父",
+    "萬萬歲的老闆"
+   ],
+   "keys": [
+    "x:鶴乃の父",
+    "x:由比鶴乃の父",
+    "x:由比家の父"
+   ],
+   "page": true,
+   "group": "npc",
+   "short": "中華料理店「萬萬歲」的老闆兼廚師，個性不太堅強，妻母常不在家，很依賴也很擔心鶴乃。"
+  },
+  {
+   "id": "e-tsuruno-sister",
+   "kind": "npc",
+   "name": "由比鶴乃的姊姊",
+   "jp": "由比鶴乃の姉",
+   "aliases": [
+    "鶴乃のお姉ちゃん"
+   ],
+   "keys": [
+    "x:由比鶴乃の姉"
+   ],
+   "page": false,
+   "group": "npc",
+   "short": "在海外留學的鶴乃姊姊，曾與鶴乃約定重振由比家，後來寫信說這個目標可能是錯的。"
+  },
+  {
+   "id": "e-tsuruno-great-grandmother",
+   "kind": "npc",
+   "name": "由比鶴乃的曾祖母",
+   "jp": "由比鶴乃の曽祖母",
+   "aliases": [
+    "鶴乃のひいおばあちゃん"
+   ],
+   "keys": [
+    "x:由比鶴乃の曽祖母"
+   ],
+   "page": false,
+   "group": "npc",
+   "short": "鶴乃父親的祖母，留下一件振袖；鶴乃在新年穿上它，讓父親感動落淚。"
+  },
+  {
+   "id": "e-tsuruno-grandfather",
+   "kind": "npc",
+   "name": "由比鶴乃的祖父",
+   "jp": "由比鶴乃の祖父",
+   "aliases": [
+    "鶴乃のお爺ちゃん"
+   ],
+   "keys": [
+    "x:由比鶴乃の祖父"
+   ],
+   "page": false,
+   "group": "npc",
+   "short": "曾在萬萬歲掌廚的鶴乃祖父，常說由比家以前是了不起的家族，卻要鶴乃去找自己的幸福。"
+  },
+  {
+   "id": "e-sana-elder-stepbrother",
+   "kind": "npc",
+   "name": "二葉莎奈的哥哥",
+   "jp": "二葉さなの兄",
+   "aliases": [
+    "さなの兄"
+   ],
+   "keys": [
+    "x:さなの兄",
+    "x:二葉さなの兄"
+   ],
+   "page": false,
+   "group": "npc",
+   "short": "莎奈繼父與前妻所生的兒子，成績頂尖的高中生，拒絕教莎奈功課，認為那是浪費時間。"
+  },
+  {
+   "id": "e-sana-younger-stepbrother",
+   "kind": "npc",
+   "name": "二葉莎奈的弟弟",
+   "jp": "二葉さなの弟",
+   "aliases": [
+    "さなの弟"
+   ],
+   "keys": [
+    "x:さなの弟",
+    "x:二葉さなの弟"
+   ],
+   "page": false,
+   "group": "npc",
+   "short": "莎奈繼父與前妻所生的兒子，運動出眾、以體育推甄進名校，受莎奈母親疼愛，常嘲諷莎奈。"
+  },
+  {
+   "id": "e-sana-mother",
+   "kind": "npc",
+   "name": "二葉莎奈的母親",
+   "jp": "二葉さなの母",
+   "aliases": [
+    "さなの母"
+   ],
+   "keys": [
+    "x:さなの母",
+    "x:二葉さなの母"
+   ],
+   "page": true,
+   "group": "npc",
+   "short": "莎奈的生母，生父死後再嫁入二葉家；對莎奈極嚴厲、偏愛繼子，最後與全家一起不再理會她。"
+  },
+  {
+   "id": "e-sana-stepfather",
+   "kind": "npc",
+   "name": "二葉莎奈的繼父",
+   "jp": "二葉さなの父",
+   "aliases": [
+    "さなの父",
+    "二葉家当主"
+   ],
+   "keys": [
+    "x:さなの父",
+    "x:二葉さなの父"
+   ],
+   "page": true,
+   "group": "npc",
+   "short": "二葉家家主、神濱大學醫學部教授，極重成績與家名，代表全家宣告不再把莎奈當家人。"
+  },
+  {
+   "id": "e-sana-class-friend",
+   "kind": "npc",
+   "name": "莎奈的同班朋友",
+   "jp": "さなのクラスの友達",
+   "aliases": [],
+   "keys": [
+    "x:さなのクラスの友達"
+   ],
+   "page": false,
+   "group": "npc",
+   "short": "因咕嚕咕嚕主動搭話、成為莎奈第一個班上朋友的安靜女生，後因旁觀莎奈被嘲笑而疏遠。"
+  },
+  {
+   "id": "e-sana-rescued-man",
+   "kind": "npc",
+   "name": "被莎奈救下的失戀男子",
+   "jp": "失恋した男性",
+   "aliases": [
+    "さなが救った男性"
+   ],
+   "keys": [
+    "x:さなが救った男性"
+   ],
+   "page": false,
+   "group": "npc",
+   "short": "情人節失戀後被魔女之吻操控、爬上高處想跳下的男子，被莎奈救下，始終沒察覺她的存在。"
+  },
+  {
+   "id": "e-felicia-parents",
+   "kind": "npc",
+   "name": "深月菲莉希亞的父母",
+   "jp": "深月フェリシアの両親",
+   "aliases": [
+    "フェリシアの両親",
+    "フェリシアの父ちゃんと母ちゃん"
+   ],
+   "keys": [
+    "x:フェリシアの両親",
+    "x:深月フェリシアの両親"
+   ],
+   "page": true,
+   "group": "npc",
+   "short": "菲莉希亞的雙親，死於一場菲莉希亞意外引發的火災，她卻因願望長年記成「被魔女殺害」。"
+  },
+  {
+   "id": "e-felicia-mother",
+   "kind": "npc",
+   "name": "深月菲莉希亞的母親",
+   "jp": "深月フェリシアの母",
+   "aliases": [
+    "フェリシアの母",
+    "フェリシアの母ちゃん"
+   ],
+   "keys": [
+    "x:フェリシアの母",
+    "x:深月フェリシアの母"
+   ],
+   "page": false,
+   "group": "npc",
+   "short": "菲莉希亞的母親，重視學業、常與丈夫吵架；女兒做惡夢時會摸她的頭、唱歌安撫她。"
+  },
+  {
+   "id": "e-felicia-father",
+   "kind": "npc",
+   "name": "深月菲莉希亞的父親",
+   "jp": "深月フェリシアの父",
+   "aliases": [
+    "フェリシアの父"
+   ],
+   "keys": [
+    "x:フェリシアの父"
+   ],
+   "page": false,
+   "group": "npc",
+   "short": "菲莉希亞的父親，常因工作晚歸，為女兒成績下滑與妻子爭吵，最後死於火災。"
+  },
+  {
+   "id": "e-mifuyu-mother",
+   "kind": "npc",
+   "name": "梓美冬的母親",
+   "jp": "梓みふゆの母",
+   "aliases": [
+    "みふゆの母"
+   ],
+   "keys": [
+    "x:みふゆの母"
+   ],
+   "page": true,
+   "group": "npc",
+   "short": "重視家名的梓家母親，對美冬極嚴厲、會體罰辱罵，曾禁止八千代與祖母出入梓家。"
+  },
+  {
+   "id": "e-mifuyu-fiance",
+   "kind": "npc",
+   "name": "梓美冬的未婚夫",
+   "jp": "梓みふゆの許嫁",
+   "aliases": [
+    "みふゆの許嫁"
+   ],
+   "keys": [
+    "x:みふゆの許嫁",
+    "x:梓みふゆの許嫁"
+   ],
+   "page": false,
+   "group": "npc",
+   "short": "美冬的許嫁，兩人偶爾見面、關係良好；身分與婚約何時定下，文本都沒有說明。"
+  },
+  {
+   "id": "e-mifuyu-parents",
+   "kind": "npc",
+   "name": "梓美冬的父母",
+   "jp": "梓みふゆの両親",
+   "aliases": [
+    "みふゆの両親"
+   ],
+   "keys": [
+    "x:梓みふゆの両親"
+   ],
+   "page": false,
+   "group": "npc",
+   "short": "經營水名老字號吳服店的梓家夫婦，要美冬學九種才藝，懷疑她夜遊而沒收手機、禁止外出。"
+  },
+  {
+   "id": "e-touka-father",
+   "kind": "npc",
+   "name": "里見燈花的父親",
+   "jp": "里見灯花の父",
+   "aliases": [
+    "灯花の父",
+    "里見メディカルセンターの院長",
+    "パパ様",
+    "里見醫療中心院長",
+    "那由他の伯父"
+   ],
+   "keys": [
+    "x:灯花の父",
+    "x:里見メディカルセンター院長",
+    "x:里見灯花の父",
+    "x:里見那由他の伯父"
+   ],
+   "page": true,
+   "group": "npc",
+   "short": "里見醫療中心院長，燈花之父、里見太助的哥哥、那由他的伯父；神濱的有力人士，看不起弟弟的民俗學。"
+  },
+  {
+   "id": "e-touka-mother",
+   "kind": "npc",
+   "name": "里見燈花的母親",
+   "jp": "里見灯花の母",
+   "aliases": [
+    "灯花の母"
+   ],
+   "keys": [
+    "x:灯花の母"
+   ],
+   "page": false,
+   "group": "npc",
+   "short": "燈花的母親，與那由他的母親是親戚，因此里見兩家除了兄弟關係外還有母方的親族關係。"
+  },
+  {
+   "id": "e-touka-servant",
+   "kind": "npc",
+   "name": "燈花家的使用人",
+   "jp": "灯花の家の使用人",
+   "aliases": [],
+   "keys": [
+    "x:灯花の家の使用人"
+   ],
+   "page": false,
+   "group": "npc",
+   "short": "里見家的使用人，陪同燈花、音夢、憂與櫻子到海邊住宿，照看留在沙灘上的音夢。"
+  },
+  {
+   "id": "e-touka-teacher",
+   "kind": "npc",
+   "name": "燈花的老師",
+   "jp": "灯花の担任",
+   "aliases": [
+    "灯花の先生"
+   ],
+   "keys": [
+    "x:灯花の担任"
+   ],
+   "page": false,
+   "group": "npc",
+   "short": "追著燈花交作業的老師，堅持電郵附件不算數、要交筆記本，被燈花嗆「快去工作」。"
+  },
+  {
+   "id": "e-touka-junior-pupil",
+   "kind": "npc",
+   "name": "燈花班上的低年級生",
+   "jp": "灯花の班の下級生",
+   "aliases": [
+    "縦割り授業の下級生"
+   ],
+   "keys": [
+    "x:灯花の班の下級生"
+   ],
+   "page": false,
+   "group": "npc",
+   "short": "縱割授業中請班長燈花教除法的低年級生，同情被丟出去的餘數，惹得燈花爆發大罵。"
+  },
+  {
+   "id": "e-nayuta-classmates",
+   "kind": "npc",
+   "name": "那由他的同學",
+   "jp": "那由他のクラスメイト",
+   "aliases": [],
+   "keys": [
+    "x:那由他のクラスメイト"
+   ],
+   "page": false,
+   "group": "npc",
+   "short": "和那由他同組做他己分析的三名同學，分別寫她「不服輸」「有話直說」「超頑固」。"
+  },
+  {
+   "id": "e-nayuta-mother",
+   "kind": "npc",
+   "name": "里見那由他的母親",
+   "jp": "里見那由他の母",
+   "aliases": [
+    "那由他の母"
+   ],
+   "keys": [
+    "x:那由他の母"
+   ],
+   "page": true,
+   "group": "npc",
+   "short": "那由他的母親、里見太助的前妻；性情因那由他的願望大變而與丈夫離婚，親權歸太助。"
+  },
+  {
+   "id": "e-alina-homeroom-teacher",
+   "kind": "npc",
+   "name": "阿莉娜的導師",
+   "jp": "アリナの担任教師",
+   "aliases": [
+    "ティーチャー"
+   ],
+   "keys": [
+    "x:アリナの担任教師"
+   ],
+   "page": false,
+   "group": "npc",
+   "short": "阿莉娜稱為「ティーチャー」的老師，推薦失憶的她擔任萬聖節祭顏役，以補足出席日數。"
+  },
+  {
+   "id": "e-rena-bully",
+   "kind": "npc",
+   "name": "霸凌水波玲奈的同學",
+   "jp": "レナの同級生",
+   "aliases": [],
+   "keys": [
+    "x:レナの同級生"
+   ],
+   "page": false,
+   "group": "npc",
+   "short": "說玲奈「囂張」「老是瞪人」的同學，把她的便當泡水，嘲笑她沒朋友。"
+  },
+  {
+   "id": "e-rena-family",
+   "kind": "npc",
+   "name": "水波玲奈的家人",
+   "jp": "水波レナの家族",
+   "aliases": [
+    "水波家"
+   ],
+   "keys": [
+    "x:水波レナの家族"
+   ],
+   "page": false,
+   "group": "npc",
+   "short": "玲奈一家四口：父親為了孩子不再轉學而換工作、母親打工，玲奈負責家事與照顧弟弟。"
+  },
+  {
+   "id": "e-rena-brother",
+   "kind": "npc",
+   "name": "水波玲奈的弟弟",
+   "jp": "水波レナの弟",
+   "aliases": [
+    "レナの弟"
+   ],
+   "keys": [
+    "x:レナの弟",
+    "x:水波レナの弟"
+   ],
+   "page": false,
+   "group": "npc",
+   "short": "玲奈的弟弟，叫她「姉ちゃん」；玲奈曾為了八千代安排的行程推掉和他的約定。"
+  },
+  {
+   "id": "e-momoko-first-love",
+   "kind": "npc",
+   "name": "十咎桃子的初戀對象",
+   "jp": "ももこの初恋の相手",
+   "aliases": [
+    "ももこが好きになった相手"
+   ],
+   "keys": [
+    "x:ももこの初恋の相手"
+   ],
+   "page": true,
+   "group": "npc",
+   "short": "與桃子同校的男生，她的初戀；在桃子告白前就與另一個女生交往，至今仍和桃子是好朋友。"
+  },
+  {
+   "id": "e-momoko-friend",
+   "kind": "npc",
+   "name": "桃子的女性朋友",
+   "jp": "ももこの友達",
+   "aliases": [
+    "ももこの女友達"
+   ],
+   "keys": [
+    "x:ももこの女友達"
+   ],
+   "page": false,
+   "group": "npc",
+   "short": "告訴桃子初戀對象和女友吵架、捏造統計慫恿她趁機交往的女同學。"
+  },
+  {
+   "id": "e-kaede-father",
+   "kind": "npc",
+   "name": "秋野楓的父親",
+   "jp": "秋野かえでの父",
+   "aliases": [
+    "かえでの父"
+   ],
+   "keys": [
+    "x:かえでの父"
+   ],
+   "page": false,
+   "group": "npc",
+   "short": "楓的父親，從協辦羽根突大會的公司熟人那裡聽說傳奇冠軍八千代會出場，告訴了楓。"
+  },
+  {
+   "id": "e-kaede-parents",
+   "kind": "npc",
+   "name": "秋野楓的父母",
+   "jp": "秋野かえでの両親",
+   "aliases": [
+    "かえでの両親"
+   ],
+   "keys": [
+    "x:秋野かえでの両親"
+   ],
+   "page": false,
+   "group": "npc",
+   "short": "和楓一樣熱愛自然的雙親，家中的家庭菜園受到38層大樓建案威脅，促成楓的願望。"
+  },
+  {
+   "id": "e-karin-mother",
+   "kind": "npc",
+   "name": "御園花凜的母親",
+   "jp": "御園かりんの母",
+   "aliases": [
+    "かりんの母"
+   ],
+   "keys": [
+    "x:かりんの母"
+   ],
+   "page": false,
+   "group": "npc",
+   "short": "花凜的母親，反對與有竊盜前科的婆婆同住，花凜接近奶奶就會被她罵。"
+  },
+  {
+   "id": "e-karin-father",
+   "kind": "npc",
+   "name": "御園花凜的父親",
+   "jp": "御園かりんの父",
+   "aliases": [
+    "かりんの父"
+   ],
+   "keys": [
+    "x:かりんの父"
+   ],
+   "page": false,
+   "group": "npc",
+   "short": "花凜的父親、奶奶的兒子，向妻子強調母親是為了治病才搬來同住。"
+  },
+  {
+   "id": "e-karin-grandmother",
+   "kind": "npc",
+   "name": "御園花凜的祖母",
+   "jp": "御園かりんの祖母",
+   "aliases": [
+    "かりんの祖母",
+    "かりんのおばあちゃん"
+   ],
+   "keys": [
+    "x:かりんの祖母",
+    "x:御園かりんの祖母"
+   ],
+   "page": true,
+   "group": "npc",
+   "short": "花凜的父方奶奶，因病搬來同住，和花凜因漫畫『マジカルきりん』變得要好；花凜為治好她而簽約。"
+  },
+  {
+   "id": "e-asuka-uncle",
+   "kind": "npc",
+   "name": "龍城明日香的叔父",
+   "jp": "竜城明日香の叔父",
+   "aliases": [
+    "明日香の叔父",
+    "叔父上様"
+   ],
+   "keys": [
+    "x:明日香の叔父"
+   ],
+   "page": false,
+   "group": "npc",
+   "short": "明日香表哥的父親、地方名士，被推舉參選神濱市長，卻因買票等不正選舉被捕。"
+  },
+  {
+   "id": "e-asuka-cousin",
+   "kind": "npc",
+   "name": "龍城明日香的表哥",
+   "jp": "竜城明日香の従兄弟",
+   "aliases": [
+    "明日香の従兄弟",
+    "従兄弟殿"
+   ],
+   "keys": [
+    "x:明日香の従兄弟",
+    "x:竜城明日香の従兄弟"
+   ],
+   "page": true,
+   "group": "npc",
+   "short": "明日香尊敬的表哥兼竜真館師兄，立志當警察；明日香的契約願望就是讓他當上警察。"
+  },
+  {
+   "id": "e-asuka-father",
+   "kind": "npc",
+   "name": "龍城明日香的父親",
+   "jp": "竜城明日香の父",
+   "aliases": [
+    "明日香の父",
+    "父上"
+   ],
+   "keys": [
+    "x:竜城明日香の父",
+    "x:明日香の父"
+   ],
+   "page": false,
+   "group": "npc",
+   "short": "明日香的父親，教她劍與心的道理；對竜城家始祖是龍神的傳說持懷疑態度。"
+  },
+  {
+   "id": "e-asuka-mother",
+   "kind": "npc",
+   "name": "龍城明日香的母親",
+   "jp": "竜城明日香の母",
+   "aliases": [
+    "明日香の母",
+    "母上"
+   ],
+   "keys": [
+    "x:竜城明日香の母"
+   ],
+   "page": false,
+   "group": "npc",
+   "short": "明日香稱為「母上」的母親，替她保管壓歲錢；惋惜竜城家的新年儀式消失，間接促成明日香決心復興。"
+  },
+  {
+   "id": "e-asuka-aunt",
+   "kind": "npc",
+   "name": "龍城明日香的阿姨",
+   "jp": "竜城明日香の叔母",
+   "aliases": [
+    "明日香の叔母"
+   ],
+   "keys": [
+    "x:竜城明日香の叔母"
+   ],
+   "page": false,
+   "group": "npc",
+   "short": "每年新年帶兩個女兒到竜城家拜年的親戚，說明日香已是親戚中的大姊姊。"
+  },
+  {
+   "id": "e-asuka-little-cousins",
+   "kind": "npc",
+   "name": "龍城明日香的表妹們",
+   "jp": "竜城明日香の従姉妹",
+   "aliases": [
+    "明日香の従姉妹"
+   ],
+   "keys": [
+    "x:竜城明日香の従姉妹"
+   ],
+   "page": false,
+   "group": "npc",
+   "short": "明日香兩個年幼的表妹，新年收到的紅包是空的，明日香為此打工準備壓歲錢。"
+  },
+  {
+   "id": "e-nemu-brother",
+   "kind": "npc",
+   "name": "柊音夢的弟弟",
+   "jp": "柊ねむの弟",
+   "aliases": [
+    "ねむの弟",
+    "まーくん",
+    "小真"
+   ],
+   "keys": [
+    "x:ねむの弟"
+   ],
+   "page": false,
+   "group": "npc",
+   "short": "音夢的弟弟「まーくん」，平時調皮，在醫院卻很安靜，對音夢冷淡，讓她覺得自己是外人。"
+  },
+  {
+   "id": "e-nemu-mother",
+   "kind": "npc",
+   "name": "柊音夢的母親",
+   "jp": "柊ねむの母",
+   "aliases": [
+    "ねむの母"
+   ],
+   "keys": [
+    "x:ねむの母",
+    "x:柊ねむの母"
+   ],
+   "page": true,
+   "group": "npc",
+   "short": "從事服裝相關工作的職場主管，工作忙碌、偶爾探病只講家裡近況；音夢稱她「あの人」。"
+  },
+  {
+   "id": "e-kanagi-mother",
+   "kind": "npc",
+   "name": "和泉十七夜的母親",
+   "jp": "和泉十七夜の母",
+   "aliases": [
+    "十七夜の母"
+   ],
+   "keys": [
+    "x:十七夜の母",
+    "x:和泉十七夜の母"
+   ],
+   "page": false,
+   "group": "npc",
+   "short": "十七夜個性有點迷糊的母親，會準備女兒愛吃的水果賓治，誇耀十七夜抓魚、處理魚的本事。"
+  },
+  {
+   "id": "e-kanagi-father",
+   "kind": "npc",
+   "name": "和泉十七夜的父親",
+   "jp": "和泉十七夜の父",
+   "aliases": [
+    "十七夜の父"
+   ],
+   "keys": [
+    "x:十七夜の父",
+    "x:和泉十七夜の父"
+   ],
+   "page": true,
+   "group": "npc",
+   "short": "十七夜的父親，腳傷使家計吃緊；考取證照後卻因是東區人被取消錄用，十七夜打工撐家。"
+  },
+  {
+   "id": "e-kanagi-late-east-girl",
+   "kind": "npc",
+   "name": "曾與十七夜同行的東側魔法少女",
+   "jp": "十七夜といた東の魔法少女",
+   "aliases": [],
+   "keys": [
+    "x:十七夜といた東の魔法少女（故人）"
+   ],
+   "page": false,
+   "group": "npc",
+   "short": "桃子以前看過她和十七夜在一起的東側魔法少女，應已死亡，在萬聖夜之城中現身後消失。"
+  },
+  {
+   "id": "e-kanagi-anniversary-girl",
+   "kind": "npc",
+   "name": "總在忌日來找十七夜的少女",
+   "jp": "命日に十七夜を訪ねてくる少女",
+   "aliases": [],
+   "keys": [
+    "x:命日に十七夜を訪ねてくる少女"
+   ],
+   "page": false,
+   "group": "npc",
+   "short": "十七夜記憶中的少女，不喜歡夥伴的忌日、盂蘭盆與萬聖節，總在這些日子來找十七夜。"
+  },
+  {
+   "id": "e-yakumo-mother",
+   "kind": "npc",
+   "name": "八雲姊妹的母親",
+   "jp": "八雲みかげの母",
+   "aliases": [
+    "みかげの母",
+    "みたまの母",
+    "れーちゃん"
+   ],
+   "keys": [
+    "x:八雲みかげの母",
+    "x:みたまの母"
+   ],
+   "page": true,
+   "group": "npc",
+   "short": "八雲御魂與御影的母親，為生下御影與反對的娘家斷絕關係；御魂出事後曾與丈夫四處低頭道歉。"
+  },
+  {
+   "id": "e-yakumo-father",
+   "kind": "npc",
+   "name": "八雲姊妹的父親",
+   "jp": "八雲みかげの父",
+   "aliases": [
+    "みかげの父",
+    "みたまの父"
+   ],
+   "keys": [
+    "x:八雲みかげの父",
+    "x:みたまの父"
+   ],
+   "page": true,
+   "group": "npc",
+   "short": "御魂與御影的父親，曾被岳父母嫌收入不穩定；御魂長期離家時一直等她，為沒能保護她道歉。"
+  },
+  {
+   "id": "e-yakumo-maternal-grandmother",
+   "kind": "npc",
+   "name": "八雲姊妹的外婆",
+   "jp": "八雲みかげの母方の祖母",
+   "aliases": [
+    "みかげの祖母（母方）"
+   ],
+   "keys": [
+    "x:八雲みかげの母方の祖母"
+   ],
+   "page": true,
+   "group": "npc",
+   "short": "御影的外婆，曾勸女兒放棄第二胎而斷絕往來；住在那由他家附近，認出御影後與女兒一家和解。"
+  },
+  {
+   "id": "e-yakumo-maternal-grandfather",
+   "kind": "npc",
+   "name": "八雲姊妹的外公",
+   "jp": "八雲みかげの母方の祖父",
+   "aliases": [
+    "みかげの祖父（母方）"
+   ],
+   "keys": [
+    "x:八雲みかげの母方の祖父"
+   ],
+   "page": true,
+   "group": "npc",
+   "short": "八雲家聖誕規則的原創者，反對女兒婚事而斷絕往來；匿名送點心給御影，最後承認是自己錯了。"
+  },
+  {
+   "id": "e-mikage-homeroom-teacher",
+   "kind": "npc",
+   "name": "八雲御影的導師",
+   "jp": "八雲みかげの担任教師",
+   "aliases": [
+    "みかげの担任の先生"
+   ],
+   "keys": [
+    "x:八雲みかげの担任教師"
+   ],
+   "page": true,
+   "group": "npc",
+   "short": "御影小學六年級的導師，也曾是御魂一年級的導師；請產假前開導御影，讓她重新相信母親。"
+  },
+  {
+   "id": "e-mitama-teacher",
+   "kind": "npc",
+   "name": "八雲御魂的老師",
+   "jp": "みたまの先生",
+   "aliases": [
+    "先生（みたまの師）",
+    "先生"
+   ],
+   "keys": [
+    "x:みたまの先生",
+    "x:先生（みたまの恩人）"
+   ],
+   "page": false,
+   "group": "npc",
+   "short": "御魂稱為「先生」的人，同樣替人調整，在她瀕臨崩潰時傳授生存之術；身分未明說。"
+  },
+  {
+   "id": "e-mitama-mizuna-classmate",
+   "kind": "npc",
+   "name": "曾想把御魂推下樓的水名同學",
+   "jp": "みたまを突き落とそうとした水名の生徒",
+   "aliases": [
+    "水名女学園時代のみたまの友人"
+   ],
+   "keys": [
+    "x:みたまを突き落とそうとした水名の生徒",
+    "x:みたまの水名時代の友人"
+   ],
+   "page": true,
+   "group": "npc",
+   "short": "御魂在水名女學園最信任的朋友，出於嫉妒想把她推下樓梯，害她被退學；後來當面道歉。"
+  },
+  {
+   "id": "e-amane-father",
+   "kind": "npc",
+   "name": "天音姊妹的父親",
+   "jp": "天音姉妹の父",
+   "aliases": [
+    "月咲の父",
+    "おやっさん",
+    "天音竹工房の親方"
+   ],
+   "keys": [
+    "x:月咲の父"
+   ],
+   "page": true,
+   "group": "npc",
+   "short": "天音竹工房的老闆兼篠笛職人，月咲與月夜的生父；觀念傳統，把家事都交給月咲。"
+  },
+  {
+   "id": "e-tsukasa-classmate",
+   "kind": "npc",
+   "name": "天音月咲的同學",
+   "jp": "月咲の同級生",
+   "aliases": [],
+   "keys": [
+    "x:月咲の同級生"
+   ],
+   "page": false,
+   "group": "npc",
+   "short": "常約月咲放學後玩的同學，叫她「つかさ」，開玩笑說她看到的是見了會死的二重身。"
+  },
+  {
+   "id": "e-amane-mother",
+   "kind": "npc",
+   "name": "天音姊妹的母親",
+   "jp": "天音月夜の母",
+   "aliases": [
+    "月夜の母"
+   ],
+   "keys": [
+    "x:月夜の母"
+   ],
+   "page": false,
+   "group": "npc",
+   "short": "出身水名明槻家的雙胞胎母親，與竹工房職人結婚後離婚，帶月夜回娘家；她的話成了月夜心中的詛咒。"
+  },
+  {
+   "id": "e-tsukuyo-grandmother",
+   "kind": "npc",
+   "name": "天音月夜的祖母",
+   "jp": "天音月夜の祖母",
+   "aliases": [
+    "月夜の祖母",
+    "明槻家の家長"
+   ],
+   "keys": [
+    "x:月夜の祖母"
+   ],
+   "page": false,
+   "group": "npc",
+   "short": "明槻家家長，對月夜的稽古極為嚴格，禁止她去工匠區，最後逼得月夜崩潰昏倒。"
+  },
+  {
+   "id": "e-tsukuyo-koto-junior",
+   "kind": "npc",
+   "name": "月夜的箏曲社學妹",
+   "jp": "月夜の箏曲部の後輩",
+   "aliases": [],
+   "keys": [
+    "x:月夜の箏曲部の後輩"
+   ],
+   "page": false,
+   "group": "npc",
+   "short": "叫月夜「明槻先輩」的水名箏曲社學妹，為東西學生會議的連署幫忙擴散。"
+  },
+  {
+   "id": "e-kagome-rescued-girl",
+   "kind": "npc",
+   "name": "被佐鳥籠目救下的魔法少女",
+   "jp": "かごめに助けられた魔法少女",
+   "aliases": [],
+   "keys": [
+    "x:かごめに助けられた魔法少女（5178）"
+   ],
+   "page": false,
+   "group": "npc",
+   "short": "被魔女逼入險境時被籠目與阿露救下、接受了籠目讓出的悲嘆之種的魔法少女，身分未揭露。"
+  },
+  {
+   "id": "e-yuna-senpai",
+   "kind": "npc",
+   "name": "紅晴結菜的前輩",
+   "jp": "紅晴結菜の先輩",
+   "aliases": [
+    "結菜の先輩",
+    "先輩"
+   ],
+   "keys": [
+    "x:結菜の先輩",
+    "x:紅晴結菜の先輩"
+   ],
+   "page": true,
+   "group": "npc",
+   "short": "二木市的老練魔法少女，率領光與結菜所屬的隊伍並傳授結菜信條；她的死是結菜走向血之慘劇的起點。"
+  },
+  {
+   "id": "e-yuna-student-council-member",
+   "kind": "npc",
+   "name": "結菜學校的學生會成員",
+   "jp": "結菜の学校の生徒会役員",
+   "aliases": [],
+   "keys": [
+    "x:結菜の学校の生徒会役員"
+   ],
+   "page": false,
+   "group": "npc",
+   "short": "負責製作學校首頁、向學生會長結菜請教的學生，高興她久違地來學生會室。"
+  },
+  {
+   "id": "e-yuna-rival-candidate",
+   "kind": "npc",
+   "name": "結菜的學生會長對立候選人",
+   "jp": "結菜の対立候補",
+   "aliases": [
+    "生徒会長候補"
+   ],
+   "keys": [
+    "x:結菜の対立候補"
+   ],
+   "page": false,
+   "group": "npc",
+   "short": "高等部學生會長候選人，要求結菜退選並甩她耳光，聽完結菜的話後道歉離開。"
+  },
+  {
+   "id": "e-yuna-father",
+   "kind": "npc",
+   "name": "紅晴結菜的父親",
+   "jp": "紅晴結菜の父",
+   "aliases": [
+    "結菜の父"
+   ],
+   "keys": [
+    "x:紅晴結菜の父",
+    "x:結菜の父"
+   ],
+   "page": true,
+   "group": "npc",
+   "short": "二木市市長，希望結菜走政治之路；結菜反感他只顧門面，後來才理解他也在折衝中奮戰。"
+  },
+  {
+   "id": "e-hikaru-lacrosse-coach",
+   "kind": "npc",
+   "name": "煌里光的長曲棍球社顧問",
+   "jp": "ひかるのラクロス部顧問",
+   "aliases": [
+    "顧問"
+   ],
+   "keys": [
+    "x:ひかるのラクロス部顧問"
+   ],
+   "page": false,
+   "group": "npc",
+   "short": "拒絕光退社、要她至少認真一次的顧問，看到她為結菜奔走後同意退社，說她「閃閃發光」。"
+  },
+  {
+   "id": "e-hikaru-followers",
+   "kind": "npc",
+   "name": "光的手下",
+   "jp": "ひかるの仲間",
+   "aliases": [
+    "二木の魔法少女"
+   ],
+   "keys": [
+    "x:ひかるの仲間"
+   ],
+   "page": false,
+   "group": "npc",
+   "short": "跟隨煌里光行動的二木魔法少女，在光的衣服上發現發信器，看穿長女要她們繞路的用意。"
+  },
+  {
+   "id": "e-hikaru-parents",
+   "kind": "npc",
+   "name": "煌里光的父母",
+   "jp": "煌里ひかるの両親",
+   "aliases": [
+    "ひかるの父",
+    "ひかるの母"
+   ],
+   "keys": [
+    "x:煌里ひかるの両親"
+   ],
+   "page": false,
+   "group": "npc",
+   "short": "一直支持光學各種才藝的雙親；光不想再讓他們操心，是她許願的動機之一。"
+  },
+  {
+   "id": "e-ao-gs-giver",
+   "kind": "npc",
+   "name": "把悲嘆之種讓給青的魔法少女",
+   "jp": "アオにグリーフシードを譲った魔法少女",
+   "aliases": [],
+   "keys": [
+    "x:アオにグリーフシードを譲った魔法少女"
+   ],
+   "page": false,
+   "group": "npc",
+   "short": "同樣是新手的二木魔法少女，見青比自己更危急，把悲嘆之種讓給她，說總有一天會有人來救。"
+  },
+  {
+   "id": "e-ao-mother",
+   "kind": "npc",
+   "name": "笠音青的母親",
+   "jp": "笠音アオの母",
+   "aliases": [
+    "アオの母"
+   ],
+   "keys": [
+    "x:アオの母"
+   ],
+   "page": false,
+   "group": "npc",
+   "short": "青的母親，收到合照後傳訊說知道女兒有能一起開心玩的好朋友就放心了。"
+  },
+  {
+   "id": "e-ao-extorters",
+   "kind": "npc",
+   "name": "勒索青的魔法少女們",
+   "jp": "アオを搾取した魔法少女たち",
+   "aliases": [],
+   "keys": [
+    "x:アオを搾取した魔法少女たち"
+   ],
+   "page": false,
+   "group": "npc",
+   "short": "以地盤規矩為由勒索、毆打青的魔法少女隊伍，後被突然出現的大庭樹里摧毀。"
+  },
+  {
+   "id": "e-ryugasaki-girl-fond-of-ao",
+   "kind": "npc",
+   "name": "欣賞青的龍崎魔法少女",
+   "jp": "アオを気に入った竜ケ崎の魔法少女",
+   "aliases": [],
+   "keys": [
+    "x:アオを気に入った竜ケ崎の魔法少女"
+   ],
+   "page": false,
+   "group": "npc",
+   "short": "竜ケ崎派的魔法少女，稱讚青大膽的作戰與領導力，願意加入虎屋町。"
+  },
+  {
+   "id": "e-ryugasaki-negotiator",
+   "kind": "npc",
+   "name": "龍崎的魔法少女（談判者）",
+   "jp": "竜ケ崎の魔法少女",
+   "aliases": [],
+   "keys": [
+    "x:竜ケ崎の魔法少女"
+   ],
+   "page": false,
+   "group": "npc",
+   "short": "竜ケ崎派的談判者，不滿結菜缺席、說主張與聯盟合作的結菜「令人作嘔」。"
+  },
+  {
+   "id": "e-juri-father",
+   "kind": "npc",
+   "name": "大庭樹里的父親",
+   "jp": "大庭樹里の父",
+   "aliases": [
+    "樹里の父",
+    "樹里の親父"
+   ],
+   "keys": [
+    "x:樹里の父",
+    "x:大庭樹里の父"
+   ],
+   "page": true,
+   "group": "npc",
+   "short": "19歲生下樹里、單親扶養她的業餘拳擊手，個性與樹里極像；樹里許願是為了不讓他擔心。"
+  },
+  {
+   "id": "e-toraya-girl-killed-by-juri",
+   "kind": "npc",
+   "name": "被樹里誤殺的虎屋町魔法少女",
+   "jp": "樹里に殺された虎屋町の魔法少女",
+   "aliases": [],
+   "keys": [
+    "x:樹里に殺された虎屋町の魔法少女"
+   ],
+   "page": true,
+   "group": "npc",
+   "short": "視樹里為救命恩人的內向魔法少女，在阻止決鬥時被樹里的火焰誤殺，成為竜ケ崎離反的導火線。"
+  },
+  {
+   "id": "e-juri-teacher",
+   "kind": "npc",
+   "name": "大庭樹里的老師",
+   "jp": "樹里の学校の教師",
+   "aliases": [
+    "樹里の教師"
+   ],
+   "keys": [
+    "x:樹里の学校の教師"
+   ],
+   "page": false,
+   "group": "npc",
+   "short": "識破樹里讀書心得是多人代筆、仍看在朋友努力份上原諒她的老師。"
+  },
+  {
+   "id": "e-shizuka-mother",
+   "kind": "npc",
+   "name": "時女靜香的母親",
+   "jp": "時女静香の母",
+   "aliases": [
+    "静香の母"
+   ],
+   "keys": [
+    "x:静香の母",
+    "x:時女静香の母"
+   ],
+   "page": true,
+   "group": "npc",
+   "short": "在時女集落和千春母親經營民宿的女劍士，把時女一心流「瞳合わせ」傳給靜香，愛開玩笑。"
+  },
+  {
+   "id": "e-shizuka-father",
+   "kind": "npc",
+   "name": "時女靜香的父親",
+   "jp": "時女静香の父",
+   "aliases": [
+    "静香の父"
+   ],
+   "keys": [
+    "x:静香の父"
+   ],
+   "page": false,
+   "group": "npc",
+   "short": "時女靜香的父親，本人未登場；據妻子說，他是被時女一心流瞳合わせ傳遞的情感「拿下」的。"
+  },
+  {
+   "id": "e-chiharu-mother",
+   "kind": "npc",
+   "name": "廣江千春的母親",
+   "jp": "広江ちはるの母",
+   "aliases": [
+    "ちはるの母"
+   ],
+   "keys": [
+    "x:ちはるの母",
+    "x:広江ちはるの母"
+   ],
+   "page": true,
+   "group": "npc",
+   "short": "在時女集落經營民宿、擅長料理的母親，曾斥責靜香的母親，教千春「支持那些支持妳的人」。"
+  },
+  {
+   "id": "e-chiharu-aunt",
+   "kind": "npc",
+   "name": "廣江千春的姑姑",
+   "jp": "広江ちはるの叔母",
+   "aliases": [
+    "ちはるの叔母"
+   ],
+   "keys": [
+    "x:ちはるの叔母"
+   ],
+   "page": false,
+   "group": "npc",
+   "short": "千春父親的妹妹，住在都市、嚮往鄉村生活，成為集落觀光試辦的第一組客人。"
+  },
+  {
+   "id": "e-chiharu-uncle",
+   "kind": "npc",
+   "name": "廣江千春的姑丈",
+   "jp": "広江ちはるの叔父",
+   "aliases": [
+    "ちはるの叔父"
+   ],
+   "keys": [
+    "x:ちはるの叔父"
+   ],
+   "page": false,
+   "group": "npc",
+   "short": "與妻子一起參加集落觀光試辦的姑丈，被拿鐮刀的村民嚇到，在靜香指導下釣到很多魚。"
+  },
+  {
+   "id": "e-chiharu-cousin",
+   "kind": "npc",
+   "name": "廣江千春的表兄弟",
+   "jp": "広江ちはるの従兄弟",
+   "aliases": [
+    "ちはるの従兄弟"
+   ],
+   "keys": [
+    "x:ちはるの従兄弟"
+   ],
+   "page": false,
+   "group": "npc",
+   "short": "隨父母參加集落觀光試辦的千春表兄弟，踩到害獸陷阱，覺得雞蛋拌飯超好吃。"
+  },
+  {
+   "id": "e-sunao-mother",
+   "kind": "npc",
+   "name": "土岐沙緒的母親",
+   "jp": "土岐すなおの母",
+   "aliases": [
+    "すなおの母"
+   ],
+   "keys": [
+    "x:すなおの母"
+   ],
+   "page": true,
+   "group": "npc",
+   "short": "過度保護沙緒的母親，祈禱女兒不要成為巫；看到物產展後承認讓她獨自背負是錯的。"
+  },
+  {
+   "id": "e-sunao-father",
+   "kind": "npc",
+   "name": "土岐沙緒的父親",
+   "jp": "土岐すなおの父",
+   "aliases": [
+    "すなおの父"
+   ],
+   "keys": [
+    "x:すなおの父"
+   ],
+   "page": false,
+   "group": "npc",
+   "short": "為了讓沙緒和時女扯不上關係而隱瞞真相的父親，後道歉說本該一家三口一起面對。"
+  },
+  {
+   "id": "e-himena-mother",
+   "kind": "npc",
+   "name": "藍家姬奈的母親",
+   "jp": "藍家ひめなの母",
+   "aliases": [
+    "ひめなの母",
+    "ひめなのママ"
+   ],
+   "keys": [
+    "x:ひめなの母",
+    "x:藍家ひめなの母"
+   ],
+   "page": true,
+   "group": "npc",
+   "short": "姬奈的母親，與彥君一家有往來；要姬奈早點忘了彥君，母女因此大吵。"
+  },
+  {
+   "id": "e-shigure-mother",
+   "kind": "npc",
+   "name": "宮尾時雨的母親",
+   "jp": "宮尾時雨の母",
+   "aliases": [
+    "時雨の母"
+   ],
+   "keys": [
+    "x:時雨の母",
+    "x:宮尾時雨の母"
+   ],
+   "page": true,
+   "group": "npc",
+   "short": "溫柔擅長料理卻容易受騙的母親，買過昂貴的健康水；時雨的願望是保護她。"
+  },
+  {
+   "id": "e-shigure-grandfather",
+   "kind": "npc",
+   "name": "宮尾時雨的祖父",
+   "jp": "宮尾時雨の祖父",
+   "aliases": [
+    "時雨の祖父",
+    "じいじ"
+   ],
+   "keys": [
+    "x:時雨の祖父",
+    "x:宮尾時雨の祖父"
+   ],
+   "page": false,
+   "group": "npc",
+   "short": "時雨稱「じいじ」的系統工程師，教她寫程式，是家裡唯一能保護容易受騙的母親的人。"
+  },
+  {
+   "id": "e-shigure-classmates",
+   "kind": "npc",
+   "name": "宮尾時雨的同學",
+   "jp": "宮尾時雨のクラスメイト",
+   "aliases": [
+    "時雨のクラスメイト"
+   ],
+   "keys": [
+    "x:時雨のクラスメイト"
+   ],
+   "page": false,
+   "group": "npc",
+   "short": "時雨班上的同學，包括出於好意和她同組的班長，以及被魔女之吻操控、被時雨救下的女生。"
+  },
+  {
+   "id": "e-hagumu-rescued-woman",
+   "kind": "npc",
+   "name": "育夢契約時救下的女性",
+   "jp": "はぐむが救った女性",
+   "aliases": [],
+   "keys": [
+    "x:はぐむが救った女性"
+   ],
+   "page": false,
+   "group": "npc",
+   "short": "被魔女操縱、站在平交道上的女性，育夢以消滅那隻魔女為願望簽約救了她。"
+  },
+  {
+   "id": "e-hagumu-mother",
+   "kind": "npc",
+   "name": "安積育夢的母親",
+   "jp": "安積はぐむの母",
+   "aliases": [
+    "はぐむの母"
+   ],
+   "keys": [
+    "x:はぐむの母"
+   ],
+   "page": false,
+   "group": "npc",
+   "short": "看到育夢做雛人形，說明女兒節與雛人形寄託的祝福，以此祝福女兒健康成長。"
+  },
+  {
+   "id": "e-hagumu-drama-club-member",
+   "kind": "npc",
+   "name": "育夢的演劇社社員",
+   "jp": "はぐむの演劇部の部員",
+   "aliases": [],
+   "keys": [
+    "x:はぐむの演劇部の部員"
+   ],
+   "page": false,
+   "group": "npc",
+   "short": "育夢學校演劇社的成員，想以莎奈的動物繪本為原作寫劇本，請育夢演烏龜。"
+  },
+  {
+   "id": "e-miyuri-mother",
+   "kind": "npc",
+   "name": "遊狩美由利的母親",
+   "jp": "遊狩ミユリの母",
+   "aliases": [
+    "ミユリの母"
+   ],
+   "keys": [
+    "x:遊狩ミユリの母"
+   ],
+   "page": false,
+   "group": "npc",
+   "short": "陪美由利參加直排輪比賽的母親，告訴她不想參賽也沒關係，說「對媽媽來說ミユ最棒」。"
+  },
+  {
+   "id": "e-miyuri-father",
+   "kind": "npc",
+   "name": "遊狩美由利的父親",
+   "jp": "遊狩ミユリの父",
+   "aliases": [
+    "ミユリの父"
+   ],
+   "keys": [
+    "x:遊狩ミユリの父"
+   ],
+   "page": true,
+   "group": "npc",
+   "short": "經營公司、贊助光塚火祭的父親，被抗議後一度取消贊助；曾讓美由利加入青年會改善怯場。"
+  },
+  {
+   "id": "e-rabi-father",
+   "kind": "npc",
+   "name": "冰室拉比的父親",
+   "jp": "氷室ラビの父",
+   "aliases": [
+    "ラビの父"
+   ],
+   "keys": [
+    "x:ラビの父",
+    "x:氷室ラビの父"
+   ],
+   "page": true,
+   "group": "npc",
+   "short": "愛讀書的拉比亡父，留下滿屋哲學書與日記，日記裡的話成了拉比的依靠；長相與里見太助相似。"
+  },
+  {
+   "id": "e-rabi-mother",
+   "kind": "npc",
+   "name": "冰室拉比的母親",
+   "jp": "氷室ラビの母",
+   "aliases": [
+    "ラビの母"
+   ],
+   "keys": [
+    "x:ラビの母",
+    "x:氷室ラビの母"
+   ],
+   "page": true,
+   "group": "npc",
+   "short": "丈夫早逝後獨自經營民宿「大地的搖籃」的母親，感謝里見家讓拉比到神濱避開霸凌。"
+  },
+  {
+   "id": "e-rabi-grandfather",
+   "kind": "npc",
+   "name": "冰室拉比的祖父",
+   "jp": "氷室ラビの祖父",
+   "aliases": [
+    "ラビの祖父"
+   ],
+   "keys": [
+    "x:氷室ラビの祖父"
+   ],
+   "page": false,
+   "group": "npc",
+   "short": "在山上種有機蔬菜、讓體弱的拉比恢復健康的祖父；拉比的願望讓他被毀的田恢復。"
+  },
+  {
+   "id": "e-rabi-greengrocer",
+   "kind": "npc",
+   "name": "拉比常去的蔬果店老闆",
+   "jp": "八百屋",
+   "aliases": [],
+   "keys": [
+    "x:八百屋（ラビ行きつけ）"
+   ],
+   "page": false,
+   "group": "npc",
+   "short": "商店街蔬果店的老闆，常向拉比推薦蔬菜，因她的田地話題有參考價值而送她高麗菜。"
+  },
+  {
+   "id": "e-sasha-teacher",
+   "kind": "npc",
+   "name": "栗棲亞歷山德拉的初戀老師",
+   "jp": "アレクサンドラの初恋の先生",
+   "aliases": [
+    "声楽部顧問",
+    "合唱部の顧問",
+    "アレクサンドラの想い人"
+   ],
+   "keys": [
+    "x:アレクサンドラの初恋の先生",
+    "x:アレクサンドラの想い人",
+    "x:合唱部の顧問（栗栖アレクサンドラの先生）"
+   ],
+   "page": true,
+   "group": "npc",
+   "short": "沙夏學校的數學老師兼聲樂社顧問，沙夏的初戀；曾以師生為由拒絕她，因謠言面臨調職。"
+  },
+  {
+   "id": "e-sasha-confessor",
+   "kind": "npc",
+   "name": "向亞歷山德拉告白的男同學",
+   "jp": "アレクサンドラに告白した同級生",
+   "aliases": [
+    "サーシャに告白した男子"
+   ],
+   "keys": [
+    "x:アレクサンドラに告白した同級生"
+   ],
+   "page": false,
+   "group": "npc",
+   "short": "平常和沙夏一起玩的男同學，告白被拒後，在謠言傳開時對她口出惡言。"
+  },
+  {
+   "id": "e-sasha-club-mate",
+   "kind": "npc",
+   "name": "亞歷山德拉的聲樂社同學",
+   "jp": "アレクサンドラの部活仲間",
+   "aliases": [
+    "声楽部の同級生"
+   ],
+   "keys": [
+    "x:アレクサンドラの部活仲間"
+   ],
+   "page": false,
+   "group": "npc",
+   "short": "抱怨顧問太嚴厲的聲樂社同學，仍答應幫沙夏替顧問準備生日驚喜。"
+  },
+  {
+   "id": "e-urara-manager",
+   "kind": "npc",
+   "name": "有愛麗的經紀人",
+   "jp": "有愛うららのマネージャー",
+   "aliases": [
+    "うららのマネージャー"
+   ],
+   "keys": [
+    "x:うららのマネージャー"
+   ],
+   "page": false,
+   "group": "npc",
+   "short": "麗的前經紀人，從挽留她到支持她，替她安排扯鈴教室的教練工作。"
+  },
+  {
+   "id": "e-urara-family",
+   "kind": "npc",
+   "name": "有愛麗的家人",
+   "jp": "有愛うららの家族",
+   "aliases": [
+    "うららの家族"
+   ],
+   "keys": [
+    "x:うららの家族"
+   ],
+   "page": false,
+   "group": "npc",
+   "short": "麗的母親與弟妹，家計困難，麗以街頭表演與省錢購物補貼家用，最怕讓母親擔心。"
+  },
+  {
+   "id": "e-yozuru-ex-partner",
+   "kind": "npc",
+   "name": "篠目夜鶴的前搭檔",
+   "jp": "ヨヅルの元パートナー",
+   "aliases": [],
+   "keys": [
+    "x:ヨヅルの元パートナー"
+   ],
+   "page": false,
+   "group": "npc",
+   "short": "夜鶴剛成為魔法少女時與她並肩作戰的魔法少女，因夜鶴從不道謝而提出拆夥。"
+  },
+  {
+   "id": "e-yozuru-mother",
+   "kind": "npc",
+   "name": "篠目夜鶴的母親",
+   "jp": "篠目ヨヅルの母",
+   "aliases": [
+    "ヨヅルの母"
+   ],
+   "keys": [
+    "x:ヨヅルの母"
+   ],
+   "page": true,
+   "group": "npc",
+   "short": "溺愛又嚴厲的單親母親，女兒反抗後在恍神中車禍身亡；留下的日記讓夜鶴得知母愛而自責。"
+  },
+  {
+   "id": "e-yozuru-father",
+   "kind": "npc",
+   "name": "篠目夜鶴的父親",
+   "jp": "篠目ヨヅルの父",
+   "aliases": [
+    "ヨヅルの父"
+   ],
+   "keys": [
+    "x:ヨヅルの父"
+   ],
+   "page": false,
+   "group": "npc",
+   "short": "夜鶴的父親，妻子辭職後加倍工作，後來「累了」離開家庭，但仍會寄錢。"
+  },
+  {
+   "id": "e-sudachi-father",
+   "kind": "npc",
+   "name": "佐和月出里的父親",
+   "jp": "佐和月出里の父",
+   "aliases": [
+    "月出里の父"
+   ],
+   "keys": [
+    "x:佐和月出里の父"
+   ],
+   "page": false,
+   "group": "npc",
+   "short": "為女兒學手語的父親，提議賣房搬家被拒後明白「無法忘記與被囚禁不同」。"
+  },
+  {
+   "id": "e-sudachi-parents",
+   "kind": "npc",
+   "name": "佐和月出里的父母",
+   "jp": "佐和月出里の両親",
+   "aliases": [
+    "月出里の両親"
+   ],
+   "keys": [
+    "x:月出里の両親"
+   ],
+   "page": false,
+   "group": "npc",
+   "short": "月出里很愛的父母，家是她可以回去的地方；莉薇婭從他們身邊把她帶去照顧。"
+  },
+  {
+   "id": "e-sudachi-classmate-father",
+   "kind": "npc",
+   "name": "月出里同學的父親",
+   "jp": "月出里の同級生の父",
+   "aliases": [
+    "洋菓子店の店主"
+   ],
+   "keys": [
+    "x:月出里の同級生の父"
+   ],
+   "page": false,
+   "group": "npc",
+   "short": "經營小洋菓子店的男子，女兒死於月出里願望引發的事件，他卻把月出里當倖存者同情。"
+  },
+  {
+   "id": "e-sudachi-homeroom-teacher",
+   "kind": "npc",
+   "name": "佐和月出里的導師",
+   "jp": "月出里の担任",
+   "aliases": [
+    "月出里の担任教師"
+   ],
+   "keys": [
+    "x:月出里の担任"
+   ],
+   "page": false,
+   "group": "npc",
+   "short": "月出里的導師，事件中被犯人指控小時候霸凌同學，腳被刺傷仍要求犯人別對學生出手。"
+  },
+  {
+   "id": "e-sudachi-mother",
+   "kind": "npc",
+   "name": "佐和月出里的母親",
+   "jp": "佐和月出里の母",
+   "aliases": [
+    "月出里の母"
+   ],
+   "keys": [
+    "x:佐和月出里の母",
+    "x:月出里の母"
+   ],
+   "page": false,
+   "group": "npc",
+   "short": "與丈夫一起學手語的母親，提議搬家被拒後答應保留家作為月出里的歸處。"
+  },
+  {
+   "id": "e-sudachi-rescuer",
+   "kind": "npc",
+   "name": "救了月出里的魔法少女",
+   "jp": "月出里を助けた魔法少女",
+   "aliases": [],
+   "keys": [
+    "x:月出里を助けた魔法少女"
+   ],
+   "page": false,
+   "group": "npc",
+   "short": "在結界中救了月出里、認出她是事件倖存者的魔法少女，後來也是莉薇婭的客人。"
+  },
+  {
+   "id": "e-pb-girl-questioning-sudachi",
+   "kind": "npc",
+   "name": "質問月出里的Promised Blood魔法少女",
+   "jp": "月出里を問い詰めたプロミストブラッドの魔法少女",
+   "aliases": [],
+   "keys": [
+    "x:月出里を問い詰めたプロミストブラッドの魔法少女"
+   ],
+   "page": false,
+   "group": "npc",
+   "short": "懷疑月出里與御影破壞中立而質問她們的Promised Blood成員，被樹里斥責後道歉。"
+  },
+  {
+   "id": "e-mikoto-mother",
+   "kind": "npc",
+   "name": "瀨奈命的母親",
+   "jp": "瀬奈みことの母",
+   "aliases": [
+    "みことの母親"
+   ],
+   "keys": [
+    "x:瀬奈みことの母",
+    "x:みことの母親"
+   ],
+   "page": true,
+   "group": "npc",
+   "short": "為家計所苦的母親，命許願讓父親消失後，她也開始拋家外出；後來認為命已死。"
+  },
+  {
+   "id": "e-mikoto-father",
+   "kind": "npc",
+   "name": "瀨奈命的父親",
+   "jp": "瀬奈みことの父",
+   "aliases": [
+    "みことの父親",
+    "あの人"
+   ],
+   "keys": [
+    "x:瀬奈みことの父",
+    "x:みことの父親"
+   ],
+   "page": true,
+   "group": "npc",
+   "short": "奔放不顧家、揮霍家用的父親，命許願讓他從生活中消失，臨終前才後悔。"
+  },
+  {
+   "id": "e-mikoto-fake-family",
+   "kind": "npc",
+   "name": "被瀨奈命施暗示的團地夫婦",
+   "jp": "瀬奈みことが暗示をかけた団地の夫婦",
+   "aliases": [
+    "みことの偽りの家族"
+   ],
+   "keys": [
+    "x:瀬奈みことが暗示をかけた団地の夫婦",
+    "x:みことの偽りの家族"
+   ],
+   "page": true,
+   "group": "npc",
+   "short": "與命同住團地、女兒已離家的夫婦，被命以暗示改成她的「理想父母」，在帆奈面前扮演家人。"
+  },
+  {
+   "id": "e-mikoto-classmates",
+   "kind": "npc",
+   "name": "瀨奈命的同學",
+   "jp": "瀬奈みことのクラスメイト",
+   "aliases": [],
+   "keys": [
+    "x:瀬奈みことのクラスメイト"
+   ],
+   "page": false,
+   "group": "npc",
+   "short": "覺得命很有趣、常約她去可麗餅店的同學，命怕真面目被看穿而討厭，總是推說有事。"
+  },
+  {
+   "id": "e-uwasa-mikoto-cafe-master",
+   "kind": "npc",
+   "name": "咖啡店店長（謠命篇）",
+   "jp": "喫茶店のマスター",
+   "aliases": [],
+   "keys": [
+    "x:喫茶店のマスター（ウワサのみこと）"
+   ],
+   "page": true,
+   "group": "npc",
+   "short": "雇用命的咖啡店女店長，其實背地做非法交易並犯下強盜，散布謠言嫁禍命，最後自首。"
+  },
+  {
+   "id": "e-madoka-fate-chocolate",
+   "kind": "npc",
+   "name": "圓的命運巧克力",
+   "jp": "まどかの運命チョコ",
+   "aliases": [
+    "チョコ"
+   ],
+   "keys": [
+    "x:まどかの運命チョコ"
+   ],
+   "page": true,
+   "group": "npc",
+   "short": "情人節活動中像象蛋般巨大的會說話巧克力，自稱是鹿目圓的命運與分身，也是回到現世的車票。"
+  },
+  {
+   "id": "e-homura-collaborator-scene0",
+   "kind": "npc",
+   "name": "焰的協力者（Scene0）",
+   "jp": "ほむらの協力者",
+   "aliases": [
+    "？？？の声"
+   ],
+   "keys": [
+    "x:ほむらの協力者（scene0）"
+   ],
+   "page": false,
+   "group": "npc",
+   "short": "Scene0某一輪中與焰分工、以手機訊息聯絡的神秘人物；眩暗示自己知道其身分。"
+  },
+  {
+   "id": "e-homura-doctor",
+   "kind": "npc",
+   "name": "曉美焰的主治醫師",
+   "jp": "暁美ほむらの主治医",
+   "aliases": [
+    "医師"
+   ],
+   "keys": [
+    "x:暁美ほむらの主治医"
+   ],
+   "page": false,
+   "group": "npc",
+   "short": "Scene0中焰的主治醫師，對她前所未有的急速痊癒驚訝不已，准她出院但要定期回診。"
+  },
+  {
+   "id": "e-sayaka-aunt",
+   "kind": "npc",
+   "name": "美樹沙耶香的阿姨",
+   "jp": "さやかの叔母",
+   "aliases": [],
+   "keys": [
+    "x:さやかの叔母"
+   ],
+   "page": false,
+   "group": "npc",
+   "short": "在海邊經營民宿的親戚，邀沙耶香一行只付餐費入住，叮嚀她們別在松林附近逗留。"
+  },
+  {
+   "id": "e-kyosuke-nurse",
+   "kind": "npc",
+   "name": "恭介病房的護士",
+   "jp": "恭介の病院の看護師",
+   "aliases": [
+    "看護師"
+   ],
+   "keys": [
+    "x:恭介の病院の看護師"
+   ],
+   "page": false,
+   "group": "npc",
+   "short": "Scene0中告訴沙耶香恭介檢查延後、建議她餵恭介吃飯的護士。"
+  },
+  {
+   "id": "e-nurse-misc",
+   "kind": "npc",
+   "name": "無名護士",
+   "jp": "看護師",
+   "aliases": [],
+   "keys": [
+    "x:看護師"
+   ],
+   "page": false,
+   "group": "npc",
+   "short": "各劇情中零星出場的無名護士，例如告知眩焰已出院、向沙耶香說明恭介病情、祝籠目出院的人。"
+  },
+  {
+   "id": "e-nurse-alina-karin",
+   "kind": "npc",
+   "name": "阿莉娜與花凜的護士",
+   "jp": "アリナとかりんの担当看護師",
+   "aliases": [],
+   "keys": [
+    "x:看護師（アリナとかりんの担当）"
+   ],
+   "page": false,
+   "group": "npc",
+   "short": "負責阿莉娜與花凜的護士，原想當演員卻被父母反對，聽了阿莉娜的話決定再挑戰。"
+  },
+  {
+   "id": "e-nurse-satomi-mc",
+   "kind": "npc",
+   "name": "里見醫療中心的護士",
+   "jp": "里見メディカルセンターの看護師",
+   "aliases": [],
+   "keys": [
+    "x:里見メディカルセンターの看護師"
+   ],
+   "page": false,
+   "group": "npc",
+   "short": "燈花住院時勸她吃紅蘿蔔的里見醫療中心護士；另有曾負責花凜等人的前護士，是否同一人不明。"
+  },
+  {
+   "id": "e-mami-rescued-girl",
+   "kind": "npc",
+   "name": "被巴麻美救過的小女孩",
+   "jp": "マミに助けられた少女",
+   "aliases": [],
+   "keys": [
+    "x:マミに助けられた少女"
+   ],
+   "page": false,
+   "group": "npc",
+   "short": "Scene0中Récompense常客母女的女兒，相信魔法少女真實存在，學麻美的話主動幫助迷路孩子。"
+  },
+  {
+   "id": "e-mami-rescued-mother-daughter",
+   "kind": "npc",
+   "name": "被巴麻美救下的母女",
+   "jp": "マミに救われた母娘",
+   "aliases": [],
+   "keys": [
+    "x:マミに救われた母娘"
+   ],
+   "page": false,
+   "group": "npc",
+   "short": "受魔女之吻被引入結界、被麻美救出的母女，母親的傷由麻美包紮。"
+  },
+  {
+   "id": "e-mami-parents",
+   "kind": "npc",
+   "name": "巴麻美的雙親",
+   "jp": "巴マミの両親",
+   "aliases": [
+    "マミの両親"
+   ],
+   "keys": [
+    "x:巴マミの両親"
+   ],
+   "page": false,
+   "group": "npc",
+   "short": "巴麻美已故的父母；生前母親曾陪年幼的麻美做情人節巧克力給父親，父親收到很開心。"
+  },
+  {
+   "id": "e-kyoko-family",
+   "kind": "npc",
+   "name": "佐倉杏子的家人",
+   "jp": "佐倉杏子の家族",
+   "aliases": [
+    "杏子の家族"
+   ],
+   "keys": [
+    "x:佐倉杏子の家族"
+   ],
+   "page": false,
+   "group": "npc",
+   "short": "杏子的父親、母親與妹妹桃，杏子許願後父親帶著家人同歸於盡，只剩杏子。"
+  },
+  {
+   "id": "e-kyoko-father",
+   "kind": "npc",
+   "name": "佐倉杏子的父親",
+   "jp": "佐倉杏子の父",
+   "aliases": [
+    "佐倉先生",
+    "佐倉神父"
+   ],
+   "keys": [
+    "x:佐倉杏子の父"
+   ],
+   "page": true,
+   "group": "npc",
+   "short": "風見野教會的神父，杏子為他許願讓人們聽他講道，卻導致家破人亡、一家心中。"
+  },
+  {
+   "id": "e-kyoko-crying-child",
+   "kind": "npc",
+   "name": "杏子搭話的孩子",
+   "jp": "杏子が声をかけた子供",
+   "aliases": [],
+   "keys": [
+    "x:杏子が声をかけた子供"
+   ],
+   "page": false,
+   "group": "npc",
+   "short": "推測是被魔女事件波及的倖存孩子，杏子對他說「沒人會救你，自己站起來」。"
+  },
+  {
+   "id": "e-nagisa-teacher",
+   "kind": "npc",
+   "name": "百江渚的導師",
+   "jp": "百江なぎさの担任",
+   "aliases": [
+    "なぎさの先生"
+   ],
+   "keys": [
+    "x:なぎさの先生"
+   ],
+   "page": false,
+   "group": "npc",
+   "short": "百江渚的班導，擔心渚常受傷、問她是否被母親怎樣，說大家都是渚的夥伴。"
+  },
+  {
+   "id": "e-nagisa-father",
+   "kind": "npc",
+   "name": "百江渚的父親",
+   "jp": "百江なぎさの父",
+   "aliases": [
+    "なぎさの父"
+   ],
+   "keys": [
+    "x:なぎさの父"
+   ],
+   "page": false,
+   "group": "npc",
+   "short": "總是忙於工作不回家，最後完全不回來、拋棄病重妻子與女兒的父親；渚說不恨他。"
+  },
+  {
+   "id": "e-nagisa-mother",
+   "kind": "npc",
+   "name": "百江渚的母親",
+   "jp": "百江なぎさの母",
+   "aliases": [
+    "なぎさの母"
+   ],
+   "keys": [
+    "x:なぎさの母",
+    "x:百江なぎさの母"
+   ],
+   "page": true,
+   "group": "npc",
+   "short": "曾上電視、婚後病重住院的母親，對渚冷漠甚至說都是因為生了她；臨死前呼喚渚。"
+  },
+  {
+   "id": "e-mabayu-mother",
+   "kind": "npc",
+   "name": "愛生眩的母親",
+   "jp": "愛生まばゆの母",
+   "aliases": [
+    "まばゆの母"
+   ],
+   "keys": [
+    "x:愛生まばゆの母",
+    "x:まばゆの母"
+   ],
+   "page": true,
+   "group": "npc",
+   "short": "能預見未來的知名占卜師，預知自己死期後拒絕女兒；眩的願望消除了這段記憶，她臨終恢復溫柔。"
+  },
+  {
+   "id": "e-mabayu-father",
+   "kind": "npc",
+   "name": "愛生眩的父親",
+   "jp": "愛生まばゆの父",
+   "aliases": [
+    "まばゆの父"
+   ],
+   "keys": [
+    "x:愛生まばゆの父"
+   ],
+   "page": false,
+   "group": "npc",
+   "short": "眩的父親，死於事故；妻子事前預見並拚命阻止，卻沒能改變命運。"
+  },
+  {
+   "id": "e-scene0-mabayu-teacher",
+   "kind": "npc",
+   "name": "愛生眩的導師（Scene0）",
+   "jp": "見滝原中学校の先生",
+   "aliases": [
+    "先生",
+    "まばゆのクラスの先生"
+   ],
+   "keys": [
+    "x:まばゆのクラスの先生",
+    "x:先生",
+    "x:見滝原中学校の先生"
+   ],
+   "page": false,
+   "group": "npc",
+   "short": "Scene0中見瀧原中學三年級眩與麻美班上的男老師，舉行突擊測驗、帶隊參觀汽車工廠。"
+  },
+  {
+   "id": "e-scene0-factory-owner",
+   "kind": "npc",
+   "name": "小工廠老闆（Scene0）",
+   "jp": "工場の男",
+   "aliases": [
+    "小さな工場の経営者"
+   ],
+   "keys": [
+    "x:小さな工場の経営者"
+   ],
+   "page": false,
+   "group": "npc",
+   "short": "Scene0中受魔女影響而自暴自棄、說自己沒有容身之處的小工廠老闆，被杏子斥責。"
+  },
+  {
+   "id": "e-kanoko-classmates",
+   "kind": "npc",
+   "name": "矢宵鹿乃子的同學",
+   "jp": "矢宵かのこのクラスメイト",
+   "aliases": [
+    "かのこのクラスメイト"
+   ],
+   "keys": [
+    "x:かのこのクラスメイト"
+   ],
+   "page": false,
+   "group": "npc",
+   "short": "學園祭和鹿乃子一起擺香菇攤的同學，從不熱衷到對香菇產生感情，最後把長滿香菇的教室交給業者。"
+  },
+  {
+   "id": "e-kanoko-mother",
+   "kind": "npc",
+   "name": "矢宵鹿乃子的母親",
+   "jp": "矢宵かのこの母",
+   "aliases": [
+    "かのこの母"
+   ],
+   "keys": [
+    "x:かのこの母"
+   ],
+   "page": false,
+   "group": "npc",
+   "short": "與丈夫一起經營町工廠的母親，也是鹿乃子願望「再健康工作30年」的對象之一。"
+  },
+  {
+   "id": "e-kanoko-father",
+   "kind": "npc",
+   "name": "矢宵鹿乃子的父親",
+   "jp": "矢宵かのこの父",
+   "aliases": [
+    "かのこの父"
+   ],
+   "keys": [
+    "x:かのこの父",
+    "x:矢宵かのこの父"
+   ],
+   "page": true,
+   "group": "npc",
+   "short": "技術高超的矢宵板金工廠老闆，希望獨生女繼承家業，從小教她金屬加工，自認有點溺愛女兒。"
+  },
+  {
+   "id": "e-natsuki-jhs-teacher",
+   "kind": "npc",
+   "name": "空穗夏希國中的老師",
+   "jp": "空穂夏希の中学の先生",
+   "aliases": [
+    "夏希の中学の先生"
+   ],
+   "keys": [
+    "x:夏希の中学の先生"
+   ],
+   "page": false,
+   "group": "npc",
+   "short": "夏希國中時的老師，說棒球部不收女生當選手、只歡迎她當經理，讓她無法上場打球。"
+  },
+  {
+   "id": "e-natsuki-brother",
+   "kind": "npc",
+   "name": "空穗夏希的哥哥",
+   "jp": "空穂夏希の兄",
+   "aliases": [
+    "夏希の兄"
+   ],
+   "keys": [
+    "x:夏希の兄"
+   ],
+   "page": true,
+   "group": "npc",
+   "short": "棒球部王牌投手，縣大會決賽當天發高燒倒下，夏希為他許願；也是帶夏希認識棒球的人。"
+  },
+  {
+   "id": "e-natsuki-father",
+   "kind": "npc",
+   "name": "空穗夏希的父親",
+   "jp": "空穂夏希の父",
+   "aliases": [
+    "夏希の父"
+   ],
+   "keys": [
+    "x:夏希の父"
+   ],
+   "page": false,
+   "group": "npc",
+   "short": "空穗夏希的父親，夏希小學時常陪她玩傳接球，是她喜歡棒球的源頭之一。"
+  },
+  {
+   "id": "e-hinano-rejecter",
+   "kind": "npc",
+   "name": "拒絕雛乃告白的男生",
+   "jp": "ひなのが告白した男子",
+   "aliases": [],
+   "keys": [
+    "x:ひなのが告白した男子"
+   ],
+   "page": false,
+   "group": "npc",
+   "short": "雛乃的初戀對象，嫌她講不到重點，說自己喜歡性感系大姊姊而拒絕她。"
+  },
+  {
+   "id": "e-hinano-father",
+   "kind": "npc",
+   "name": "都雛乃的父親",
+   "jp": "都ひなのの父",
+   "aliases": [
+    "ひなのの父"
+   ],
+   "keys": [
+    "x:ひなのの父"
+   ],
+   "page": false,
+   "group": "npc",
+   "short": "在化學藥品工廠工作，帶雛乃看化學實驗活動、讓她迷上化學的父親。"
+  },
+  {
+   "id": "e-hinano-crush",
+   "kind": "npc",
+   "name": "都雛乃喜歡的同班男生",
+   "jp": "都ひなのの想い人",
+   "aliases": [],
+   "keys": [
+    "x:都ひなのの想い人"
+   ],
+   "page": false,
+   "group": "npc",
+   "short": "情人節活動中雛乃從魔女結界救下的同班男生，憧憬可靠的性感系學姊，收下雛乃的巧克力。"
+  },
+  {
+   "id": "e-sasara-father",
+   "kind": "npc",
+   "name": "美凪紗紗羅的父親",
+   "jp": "美凪ささらの父",
+   "aliases": [
+    "ささらの父"
+   ],
+   "keys": [
+    "x:ささらの父"
+   ],
+   "page": true,
+   "group": "npc",
+   "short": "特別救助隊（救難隊）隊員，紗紗羅最憧憬的人，也是她想救人的認同欲源頭。"
+  },
+  {
+   "id": "e-nanaka-father",
+   "kind": "npc",
+   "name": "常盤七香的父親",
+   "jp": "常盤ななかの父",
+   "aliases": [
+    "ななかの父"
+   ],
+   "keys": [
+    "x:ななかの父",
+    "x:常盤ななかの父"
+   ],
+   "page": true,
+   "group": "npc",
+   "short": "華心流宗家家主，病倒後一門被高弟奪走，臨終前反覆要七香「奪回一門」。"
+  },
+  {
+   "id": "e-emiri-class-boy",
+   "kind": "npc",
+   "name": "衣美里班上的男生",
+   "jp": "木崎衣美里のクラスの男子",
+   "aliases": [
+    "衣美里のクラスの男子"
+   ],
+   "keys": [
+    "x:衣美里のクラスの男子"
+   ],
+   "page": false,
+   "group": "npc",
+   "short": "衣美里的同班男生，在她宣傳東西學生會議連署網站的貼文下嘲諷「別了吧，好遜」。"
+  },
+  {
+   "id": "e-emiri-classmates",
+   "kind": "npc",
+   "name": "衣美里的同班同學",
+   "jp": "木崎衣美里のクラスメイト",
+   "aliases": [
+    "衣美里のクラスメイト"
+   ],
+   "keys": [
+    "x:衣美里のクラスメイト"
+   ],
+   "page": false,
+   "group": "npc",
+   "short": "參加衣美里化妝講座的兩位女同學，一度被誤會在說她壞話，澄清後希望她再辦講座。"
+  },
+  {
+   "id": "e-emiri-admired-girl",
+   "kind": "npc",
+   "name": "衣美里憧憬的大姊姊",
+   "jp": "衣美里の憧れのお姉ちゃん",
+   "aliases": [
+    "近所のお姉ちゃん"
+   ],
+   "keys": [
+    "x:衣美里の憧れのお姉ちゃん"
+   ],
+   "page": false,
+   "group": "npc",
+   "short": "衣美里憧憬的鄰居大姊姊，衣美里為了接近她而簽約；她升上高中後與衣美里疏遠。"
+  },
+  {
+   "id": "e-akira-confessor-junior",
+   "kind": "npc",
+   "name": "向晶告白的學妹",
+   "jp": "あきらに告白した後輩",
+   "aliases": [],
+   "keys": [
+    "x:あきらに告白した後輩"
+   ],
+   "page": false,
+   "group": "npc",
+   "short": "向晶告白被拒後失蹤、被困在魔女結界的學妹，晶為救她而簽約，她事後不記得失蹤的事。"
+  },
+  {
+   "id": "e-akira-father",
+   "kind": "npc",
+   "name": "志伸晶的父親",
+   "jp": "志伸あきらの父",
+   "aliases": [
+    "あきらの父"
+   ],
+   "keys": [
+    "x:あきらの父"
+   ],
+   "page": false,
+   "group": "npc",
+   "short": "經營空手道場的父親，教晶「義を見てせざるは勇無きなり」，肯定她自稱「ボク」。"
+  },
+  {
+   "id": "e-manaka-classmates",
+   "kind": "npc",
+   "name": "胡桃愛香的同學",
+   "jp": "胡桃まなかのクラスメイト",
+   "aliases": [
+    "まなかのクラスメイト"
+   ],
+   "keys": [
+    "x:まなかのクラスメイト"
+   ],
+   "page": false,
+   "group": "npc",
+   "short": "學園祭時一直依賴愛香、一度想讓她一個人做的同學們，後來重拾幹勁並讓她去休息。"
+  },
+  {
+   "id": "e-manaka-father",
+   "kind": "npc",
+   "name": "胡桃愛香的父親",
+   "jp": "胡桃まなかの父",
+   "aliases": [
+    "まなかの父"
+   ],
+   "keys": [
+    "x:胡桃まなかの父",
+    "x:まなかの父"
+   ],
+   "page": true,
+   "group": "npc",
+   "short": "洋食店「ウォールナッツ」的店主兼主廚，愛香的料理師傅；曾把重振店面的機會押在女兒身上。"
+  },
+  {
+   "id": "e-kako-mother",
+   "kind": "npc",
+   "name": "夏目佳子的母親",
+   "jp": "夏目かこの母",
+   "aliases": [
+    "かこの母"
+   ],
+   "keys": [
+    "x:かこの母"
+   ],
+   "page": false,
+   "group": "npc",
+   "short": "在國中教國文的母親，地上起事件期間與丈夫吵架；佳子目擊縱火後慶幸女兒沒事。"
+  },
+  {
+   "id": "e-kako-father",
+   "kind": "npc",
+   "name": "夏目佳子的父親",
+   "jp": "夏目かこの父",
+   "aliases": [
+    "かこの父"
+   ],
+   "keys": [
+    "x:かこの父",
+    "x:夏目かこの父"
+   ],
+   "page": true,
+   "group": "npc",
+   "short": "古書店「夏目書房」店主，帶頭反對地上起建設，店被縱火燒毀後消沉，佳子許願讓它恢復。"
+  },
+  {
+   "id": "e-meiyu-father",
+   "kind": "npc",
+   "name": "純美雨的父親",
+   "jp": "純美雨の父",
+   "aliases": [
+    "美雨の父"
+   ],
+   "keys": [
+    "x:美雨の父"
+   ],
+   "page": false,
+   "group": "npc",
+   "short": "蒼海幫成員，在美雨出生後不久赴香港協助親戚事業，從遠方支援蒼海幫。"
+  },
+  {
+   "id": "e-meiyu-grandfather",
+   "kind": "npc",
+   "name": "純美雨的祖父",
+   "jp": "純美雨の祖父",
+   "aliases": [
+    "美雨の祖父"
+   ],
+   "keys": [
+    "x:美雨の祖父"
+   ],
+   "page": false,
+   "group": "npc",
+   "short": "純美雨的祖父、蒼海幫成員，可能屬於創始世代，但文本未明說他是否就是初代。"
+  },
+  {
+   "id": "e-reira-classmates",
+   "kind": "npc",
+   "name": "伊吹麗良的同學",
+   "jp": "伊吹れいらの同級生",
+   "aliases": [
+    "れいらの同級生"
+   ],
+   "keys": [
+    "x:れいらの同級生"
+   ],
+   "page": false,
+   "group": "npc",
+   "short": "常拜託麗良代掃除值日、稱讚她「太天使」的同學，午餐時聊起團地的失蹤事件與不審者。"
+  },
+  {
+   "id": "e-reira-mother",
+   "kind": "npc",
+   "name": "伊吹麗良的母親",
+   "jp": "伊吹れいらの母",
+   "aliases": [
+    "れいらの母"
+   ],
+   "keys": [
+    "x:れいらの母"
+   ],
+   "page": true,
+   "group": "npc",
+   "short": "開朗隨和的單親母親，常忘記買關鍵食材，卻總能看出女兒的心事。"
+  },
+  {
+   "id": "e-reira-father",
+   "kind": "npc",
+   "name": "伊吹麗良的父親",
+   "jp": "伊吹れいらの父",
+   "aliases": [
+    "れいらの父"
+   ],
+   "keys": [
+    "x:れいらの父"
+   ],
+   "page": false,
+   "group": "npc",
+   "short": "伊吹麗良已過世的父親，母親說麗良什麼都往自己身上扛的個性像他。"
+  },
+  {
+   "id": "e-reira-neighbor-housewife",
+   "kind": "npc",
+   "name": "麗良家附近的主婦",
+   "jp": "れいらの近所の主婦",
+   "aliases": [
+    "近所の主婦"
+   ],
+   "keys": [
+    "x:れいらの近所の主婦"
+   ],
+   "page": false,
+   "group": "npc",
+   "short": "早上倒垃圾時遇到麗良的鄰居主婦，稱讚她每天負責倒垃圾，提醒她團地最近不安全。"
+  },
+  {
+   "id": "e-seika-classmate",
+   "kind": "npc",
+   "name": "桑水清佳的同學",
+   "jp": "桑水せいかの同級生",
+   "aliases": [
+    "せいかの同級生"
+   ],
+   "keys": [
+    "x:せいかの同級生"
+   ],
+   "page": false,
+   "group": "npc",
+   "short": "鼓起勇氣邀清佳吃午餐的同學，卻被她緊張的兇臉嚇到而道歉離開。"
+  },
+  {
+   "id": "e-seika-mother",
+   "kind": "npc",
+   "name": "桑水清佳的母親",
+   "jp": "桑水せいかの母",
+   "aliases": [
+    "せいかの母"
+   ],
+   "keys": [
+    "x:せいかの母"
+   ],
+   "page": false,
+   "group": "npc",
+   "short": "擔心女兒的母親，看到清佳獨自練冷笑話以為她有煩惱；清佳留字條出門時非常生氣。"
+  },
+  {
+   "id": "e-mito-classmate",
+   "kind": "npc",
+   "name": "相野未都的同學",
+   "jp": "相野みとの同級生",
+   "aliases": [
+    "みとの同級生"
+   ],
+   "keys": [
+    "x:みとの同級生"
+   ],
+   "page": false,
+   "group": "npc",
+   "short": "嘲笑未都哼歌奇怪、說她是「変わり種」的同學，被未都怒吼反擊。"
+  },
+  {
+   "id": "e-mito-mother",
+   "kind": "npc",
+   "name": "相野未都的母親",
+   "jp": "相野みとの母",
+   "aliases": [
+    "みとの母"
+   ],
+   "keys": [
+    "x:みとの母"
+   ],
+   "page": false,
+   "group": "npc",
+   "short": "愛操心的母親，因團地的不審者與失蹤事件決定搬家，認為這是未都重新開始的機會。"
+  },
+  {
+   "id": "e-mito-father",
+   "kind": "npc",
+   "name": "相野未都的父親",
+   "jp": "相野みとの父",
+   "aliases": [
+    "みとの父"
+   ],
+   "keys": [
+    "x:みとの父"
+   ],
+   "page": false,
+   "group": "npc",
+   "short": "相野未都的父親，因團地的不審者與失蹤事件，與妻子商量後決定搬家，未都也得轉學。"
+  },
+  {
+   "id": "e-mito-neighbor-woman",
+   "kind": "npc",
+   "name": "未都家附近的婦人",
+   "jp": "みとの近所の婦人",
+   "aliases": [
+    "近所の婦人"
+   ],
+   "keys": [
+    "x:みとの近所の婦人"
+   ],
+   "page": false,
+   "group": "npc",
+   "short": "告訴未都四葉幸運草是「変わり種」、說幸福沒那麼容易找到的鄰居婦人。"
+  },
+  {
+   "id": "e-kokoro-parents",
+   "kind": "npc",
+   "name": "粟根心的父母",
+   "jp": "粟根こころの両親",
+   "aliases": [
+    "こころの両親",
+    "粟根こころの家族"
+   ],
+   "keys": [
+    "x:こころの両親",
+    "x:粟根こころの家族"
+   ],
+   "page": false,
+   "group": "npc",
+   "short": "一度四分五裂的粟根家，心許願讓家人重新一起生活，但父母之間的問題仍然很多。"
+  },
+  {
+   "id": "e-kokoro-mother",
+   "kind": "npc",
+   "name": "粟根心的母親",
+   "jp": "粟根こころの母",
+   "aliases": [
+    "こころの母"
+   ],
+   "keys": [
+    "x:こころの母"
+   ],
+   "page": true,
+   "group": "npc",
+   "short": "曾丟下丈夫與心離家的母親，心的願望讓她回家；後來為離家道歉，說心是愛的結晶。"
+  },
+  {
+   "id": "e-kokoro-father",
+   "kind": "npc",
+   "name": "粟根心的父親",
+   "jp": "粟根こころの父",
+   "aliases": [
+    "こころの父"
+   ],
+   "keys": [
+    "x:こころの父"
+   ],
+   "page": true,
+   "group": "npc",
+   "short": "妻子離家後獨撐家計而對心發脾氣的父親，後來和心一起分擔家事。"
+  },
+  {
+   "id": "e-hanna-rescued-student",
+   "kind": "npc",
+   "name": "帆奈救過的學生",
+   "jp": "帆奈が助けた生徒",
+   "aliases": [],
+   "keys": [
+    "x:帆奈が助けた生徒"
+   ],
+   "page": false,
+   "group": "npc",
+   "short": "被一群人霸凌時帆奈出手相救的學生，之後卻在霸凌者面前撕了帆奈的課本。"
+  },
+  {
+   "id": "e-hanna-mother",
+   "kind": "npc",
+   "name": "更紗帆奈的母親",
+   "jp": "更紗帆奈の母",
+   "aliases": [
+    "帆奈の母親"
+   ],
+   "keys": [
+    "x:帆奈の母親"
+   ],
+   "page": true,
+   "group": "npc",
+   "short": "對帆奈被丈夫毆打視若無睹的母親，丈夫死後酗酒，醉酒時被車撞死。"
+  },
+  {
+   "id": "e-hanna-father",
+   "kind": "npc",
+   "name": "更紗帆奈的父親",
+   "jp": "更紗帆奈の父",
+   "aliases": [
+    "帆奈の父親"
+   ],
+   "keys": [
+    "x:帆奈の父親"
+   ],
+   "page": true,
+   "group": "npc",
+   "short": "在帆奈上小學前突然出現並賴在家的小混混，賭光錢、醉酒家暴帆奈，後與人起衝突被刺死。"
+  },
+  {
+   "id": "e-hanna-bullies",
+   "kind": "npc",
+   "name": "霸凌帆奈的學生們",
+   "jp": "帆奈をいじめた生徒たち",
+   "aliases": [
+    "帆奈をいじめた同級生"
+   ],
+   "keys": [
+    "x:帆奈をいじめた同級生",
+    "x:帆奈をいじめた生徒たち"
+   ],
+   "page": false,
+   "group": "npc",
+   "short": "拿出身霸凌帆奈的學生，帆奈許願讓他們連同存在過的事實一起從世上消失。"
+  },
+  {
+   "id": "e-hanna-parents",
+   "kind": "npc",
+   "name": "更紗帆奈的父母",
+   "jp": "更紗帆奈の両親",
+   "aliases": [],
+   "keys": [
+    "x:更紗帆奈の両親"
+   ],
+   "page": false,
+   "group": "npc",
+   "short": "更紗帆奈的雙親，帆奈說他們是「無可救藥的傢伙」，兩人都已死亡，詳情寫在交換日記裡。"
+  },
+  {
+   "id": "e-himika-sister",
+   "kind": "npc",
+   "name": "真尾日美香的妹妹",
+   "jp": "眞尾ひみかの妹",
+   "aliases": [
+    "ひみかの妹"
+   ],
+   "keys": [
+    "x:ひみかの妹"
+   ],
+   "page": false,
+   "group": "npc",
+   "short": "日美香的妹妹，當年提議尋找能治百病的幻之藍花，相信它能治好父親；很怕舞獅。"
+  },
+  {
+   "id": "e-himika-brother",
+   "kind": "npc",
+   "name": "真尾日美香的弟弟",
+   "jp": "眞尾ひみかの弟",
+   "aliases": [
+    "ひみかの弟"
+   ],
+   "keys": [
+    "x:ひみかの弟"
+   ],
+   "page": true,
+   "group": "npc",
+   "short": "嘴硬但會照顧人的日美香弟弟，叫十七夜「十七夜ねーちゃん」，曾變身「マオシシマイン」。"
+  },
+  {
+   "id": "e-himika-father",
+   "kind": "npc",
+   "name": "真尾日美香的父親",
+   "jp": "眞尾ひみかの父",
+   "aliases": [
+    "ひみかの父"
+   ],
+   "keys": [
+    "x:ひみかの父"
+   ],
+   "page": false,
+   "group": "npc",
+   "short": "因病的後遺症無法工作的父親，日美香的願望讓他的病好轉，現已能精神地工作。"
+  },
+  {
+   "id": "e-himika-siblings",
+   "kind": "npc",
+   "name": "真尾日美香的弟妹",
+   "jp": "眞尾ひみかの弟妹",
+   "aliases": [
+    "ひみかの弟妹",
+    "ひみお",
+    "ひみみ",
+    "ひみじ",
+    "ひめか"
+   ],
+   "keys": [
+    "x:ひみかの弟妹",
+    "x:眞尾ひみかの弟妹"
+   ],
+   "page": true,
+   "group": "npc",
+   "short": "日美香的六個弟妹，有名字的是ひみお、ひみみ、ひみじ、ひめか；愛吃姊姊和心做的點心。"
+  },
+  {
+   "id": "e-sakuya-club-junior",
+   "kind": "npc",
+   "name": "鈴鹿朔夜的社團學妹（戀愛諮詢）",
+   "jp": "さくやの後輩",
+   "aliases": [],
+   "keys": [
+    "x:さくやの後輩"
+   ],
+   "page": false,
+   "group": "npc",
+   "short": "仰慕朔夜的同社團學妹，暗戀青梅竹馬而找朔夜商量，在大家建議下成功約會。"
+  },
+  {
+   "id": "e-sakuya-track-junior",
+   "kind": "npc",
+   "name": "鈴鹿朔夜的田徑社學妹",
+   "jp": "さくやの陸上部の後輩",
+   "aliases": [],
+   "keys": [
+    "x:さくやの陸上部の後輩"
+   ],
+   "page": false,
+   "group": "npc",
+   "short": "一再請朔夜回田徑社的學妹，甚至混進朔夜班上的群組；朔夜歸隊後每天都很開心。"
+  },
+  {
+   "id": "e-sakuya-form-junior",
+   "kind": "npc",
+   "name": "觀察朔夜跑姿的田徑社學妹",
+   "jp": "鈴鹿さくやの後輩",
+   "aliases": [],
+   "keys": [
+    "x:鈴鹿さくやの後輩"
+   ],
+   "page": false,
+   "group": "npc",
+   "short": "為了參考跑姿一直觀察朔夜的田徑社學妹，最後稱轉任支援的朔夜是「最棒的教練」。"
+  },
+  {
+   "id": "e-sakuya-track-juniors",
+   "kind": "npc",
+   "name": "鈴鹿朔夜的田徑社學妹們",
+   "jp": "鈴鹿さくやの陸上部の後輩",
+   "aliases": [
+    "さくやの陸上部の後輩たち"
+   ],
+   "keys": [
+    "x:鈴鹿さくやの陸上部の後輩"
+   ],
+   "page": false,
+   "group": "npc",
+   "short": "崇拜朔夜的田徑社學妹們，在她每天陪練下首次奪冠，不知她已死，只當她失蹤。"
+  },
+  {
+   "id": "e-sakuya-best-friend",
+   "kind": "npc",
+   "name": "鈴鹿朔夜的大親友",
+   "jp": "鈴鹿さくやの親友",
+   "aliases": [],
+   "keys": [
+    "x:鈴鹿さくやの親友"
+   ],
+   "page": false,
+   "group": "npc",
+   "short": "血之慘劇最後決戰中與朔夜分屬敵對陣營的二木魔法少女，被朔夜親手踢殺，之後常出現在她夢中。"
+  },
+  {
+   "id": "e-ren-mother",
+   "kind": "npc",
+   "name": "五十鈴憐的母親",
+   "jp": "五十鈴れんの母",
+   "aliases": [
+    "れんの母"
+   ],
+   "keys": [
+    "x:れんの母"
+   ],
+   "page": false,
+   "group": "npc",
+   "short": "五十鈴憐的母親，會留字條、察覺女兒的異狀，擔心她在學校又出了事；憐後來才發現父母一直很溫柔。"
+  },
+  {
+   "id": "e-ren-parents",
+   "kind": "npc",
+   "name": "五十鈴憐的父母",
+   "jp": "五十鈴れんの両親",
+   "aliases": [],
+   "keys": [
+    "x:五十鈴れんの両親"
+   ],
+   "page": false,
+   "group": "npc",
+   "short": "五十鈴憐的雙親，把工作拿到的繪本展門票給憐，私下說女兒最近變開朗了。"
+  },
+  {
+   "id": "e-konoha-mother",
+   "kind": "npc",
+   "name": "靜海木葉的母親",
+   "jp": "静海このはの母",
+   "aliases": [
+    "このはの母"
+   ],
+   "keys": [
+    "x:このはの母"
+   ],
+   "page": false,
+   "group": "npc",
+   "short": "靜海木葉的母親，在丈夫死後也去世，留下沒有親戚可投靠的木葉。"
+  },
+  {
+   "id": "e-konoha-father",
+   "kind": "npc",
+   "name": "靜海木葉的父親",
+   "jp": "静海このはの父",
+   "aliases": [
+    "このはの父"
+   ],
+   "keys": [
+    "x:このはの父"
+   ],
+   "page": false,
+   "group": "npc",
+   "short": "靜海木葉已去世的父親、某公司社長，口頭禪是「在你出生之前一切都很順利」。"
+  },
+  {
+   "id": "e-hazuki-classmate",
+   "kind": "npc",
+   "name": "遊佐葉月的同班同學",
+   "jp": "遊佐葉月のクラスメイト",
+   "aliases": [],
+   "keys": [
+    "x:遊佐葉月のクラスメイト"
+   ],
+   "page": false,
+   "group": "npc",
+   "short": "被葉月從魔女之吻救下的隱性宅同學，看到變身後相信是cosplay，熱情替葉月拍照。"
+  },
+  {
+   "id": "e-masara-mothers-ex",
+   "kind": "npc",
+   "name": "真良母親的前戀人",
+   "jp": "加賀見まさらの母の元恋人",
+   "aliases": [
+    "まさらの母の元恋人"
+   ],
+   "keys": [
+    "x:まさらの母の元恋人"
+   ],
+   "page": false,
+   "group": "npc",
+   "short": "真良母親學生時代交往過的同學，當過班長，寄同學會邀請信給她。"
+  },
+  {
+   "id": "e-masara-father",
+   "kind": "npc",
+   "name": "加賀見真良的父親",
+   "jp": "加賀見まさらの父",
+   "aliases": [
+    "まさらの父"
+   ],
+   "keys": [
+    "x:まさらの父"
+   ],
+   "page": true,
+   "group": "npc",
+   "short": "與妻子相親結婚、不善言詞的父親，真良出生時哭了，也曾衝去救差點被車撞的她。"
+  },
+  {
+   "id": "e-masara-mother",
+   "kind": "npc",
+   "name": "加賀見真良的母親",
+   "jp": "加賀見まさらの母",
+   "aliases": [
+    "まさらの母"
+   ],
+   "keys": [
+    "x:まさらの母",
+    "x:加賀見まさらの母"
+   ],
+   "page": true,
+   "group": "npc",
+   "short": "相親結婚的母親，讓真良看日記，告訴她自己如何與丈夫「終於成為家人」。"
+  },
+  {
+   "id": "e-masara-swim-junior",
+   "kind": "npc",
+   "name": "加賀見真良的水泳社學妹",
+   "jp": "加賀見まさらの水泳部の後輩",
+   "aliases": [],
+   "keys": [
+    "x:加賀見まさらの水泳部の後輩"
+   ],
+   "page": true,
+   "group": "npc",
+   "short": "兼任沙灘踢球隊的中等部學妹，請真良與心代打比賽，決賽最後一局跑回本壘再見得分。"
+  },
+  {
+   "id": "e-konomi-aunt",
+   "kind": "npc",
+   "name": "春名木乃美的阿姨",
+   "jp": "春名このみのおばさん",
+   "aliases": [
+    "このみのおばさん"
+   ],
+   "keys": [
+    "x:このみのおばさん"
+   ],
+   "page": false,
+   "group": "npc",
+   "short": "經營花店「Flower Shop Blossom」的阿姨，木乃美在店裡幫忙。"
+  },
+  {
+   "id": "e-rika-crush",
+   "kind": "npc",
+   "name": "綾野梨花的心上人",
+   "jp": "綾野梨花の想い人",
+   "aliases": [
+    "梨花の想い人"
+   ],
+   "keys": [
+    "x:梨花の想い人",
+    "x:綾野梨花の想い人"
+   ],
+   "page": true,
+   "group": "npc",
+   "short": "梨花單戀約4年的青梅竹馬女孩，因梨花的願望忘了男友而與梨花交往，後來與男友重逢。"
+  },
+  {
+   "id": "e-ria-manager",
+   "kind": "npc",
+   "name": "阿見莉愛的經紀人",
+   "jp": "阿見莉愛のマネージャー",
+   "aliases": [
+    "莉愛のマネージャー",
+    "マネージャー"
+   ],
+   "keys": [
+    "x:莉愛のマネージャー"
+   ],
+   "page": false,
+   "group": "npc",
+   "short": "打電話通知莉愛獲邀擔任時裝秀壓軸、約她拍攝後到事務所詳談的經紀人。"
+  },
+  {
+   "id": "e-ria-mother",
+   "kind": "npc",
+   "name": "阿見莉愛的母親",
+   "jp": "阿見莉愛の母",
+   "aliases": [
+    "莉愛の母"
+   ],
+   "keys": [
+    "x:莉愛の母"
+   ],
+   "page": false,
+   "group": "npc",
+   "short": "兼任女兒經紀人的母親，香水廣告被撤時自責，保證不會讓莉愛失去工作。"
+  },
+  {
+   "id": "e-ui-homeroom-teacher",
+   "kind": "npc",
+   "name": "環憂的導師",
+   "jp": "環ういの担任の先生",
+   "aliases": [],
+   "keys": [
+    "x:環ういの担任の先生"
+   ],
+   "page": true,
+   "group": "npc",
+   "short": "幫長期住院的憂融入班級的導師，調校前在野餐時向憂坦白，說對她的心意會傳承下去。"
+  },
+  {
+   "id": "e-riko-teacher",
+   "kind": "npc",
+   "name": "千秋理子的老師",
+   "jp": "千秋理子の学校の先生",
+   "aliases": [
+    "理子の学校の先生",
+    "カルタ部顧問"
+   ],
+   "keys": [
+    "x:理子の学校の先生"
+   ],
+   "page": false,
+   "group": "npc",
+   "short": "理子班上的老師兼花牌社顧問，散播「モケオ」的故事以遏止情人節糾紛。"
+  },
+  {
+   "id": "e-fallen-girl-5050",
+   "kind": "npc",
+   "name": "跌倒的少女",
+   "jp": "転んだ少女",
+   "aliases": [],
+   "keys": [
+    "x:転んだ少女（5050十七夜編）"
+   ],
+   "page": false,
+   "group": "npc",
+   "short": "情人節活動中被十七夜與花凜幫助的少女，她的經歷讓十七夜思考「感謝的心意」。"
+  },
+  {
+   "id": "e-fake-attacker-girl",
+   "kind": "npc",
+   "name": "扮演襲擊者的魔法少女",
+   "jp": "襲撃役の魔法少女",
+   "aliases": [],
+   "keys": [
+    "x:？（いろはたちと交戦した襲撃役の魔法少女）"
+   ],
+   "page": false,
+   "group": "npc",
+   "short": "在巷子裡「襲擊」假受害者並與彩羽等人交戰的魔法少女，是誘拐憂的佯攻。"
+  }
+ ],
+ "map": {
+  "x:ほむらちゃん（マギレポ）": "c2002",
+  "x:さやかの幼馴染": "x:上条恭介",
+  "x:十七夜の弟": "x:和泉壮月",
+  "x:灯花の叔父": "x:里見太助",
+  "x:里見灯花の叔父": "x:里見太助",
+  "x:里見那由他の父": "x:里見太助",
+  "x:那由他の父": "x:里見太助",
+  "x:調査を続ける人物（かごめの協力者）": "x:里見太助"
+ }
+}

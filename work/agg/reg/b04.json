@@ -1,0 +1,2894 @@
+{
+ "entities": [
+  {
+   "id": "e-witch-walpurgisnacht",
+   "kind": "witch",
+   "name": "瓦爾普吉斯之夜",
+   "jp": "ワルプルギスの夜",
+   "aliases": [
+    "魔女之夜",
+    "瓦夜",
+    "ワルプルギス"
+   ],
+   "keys": [
+    "x:ワルプルギスの夜"
+   ],
+   "page": true,
+   "group": "",
+   "short": "傳說中最大的災厄魔女，能毀滅一座城市；瑪吉斯為讓胚胎夏娃孵化而把它召喚到神濱，最後被全體魔法少女合力擊倒。"
+  },
+  {
+   "id": "e-witch-embryo-eve",
+   "kind": "witch",
+   "name": "胚胎夏娃",
+   "jp": "エンブリオ・イブ",
+   "aliases": [
+    "イブ",
+    "夏娃",
+    "伊布",
+    "伊芙"
+   ],
+   "keys": [
+    "x:エンブリオ・イブ",
+    "x:イブ"
+   ],
+   "page": true,
+   "group": "",
+   "short": "瑪吉斯培育的半魔女，真身是環憂；吸收穢氣與能量，是解放計畫的核心，最後與小丘比融合，成為覆蓋神濱的自動淨化系統。"
+  },
+  {
+   "id": "e-witch-mirrors",
+   "kind": "witch",
+   "name": "鏡之魔女",
+   "jp": "鏡の魔女",
+   "aliases": [
+    "ミラーズの魔女",
+    "果てなしのミラーズの主",
+    "瀨奈命的魔女",
+    "鏡界魔女"
+   ],
+   "keys": [
+    "x:鏡の魔女",
+    "x:ミラーズの魔女",
+    "x:果てなしのミラーズの主",
+    "x:果てなしのミラーズの魔女",
+    "x:瀬奈みことの魔女"
+   ],
+   "page": true,
+   "group": "",
+   "short": "據說盤踞在無盡鏡界最深處的魔女，平時不主動害人；由瀨奈命在神濱大東團地魔女化而生，能干涉其他空間與時間。"
+  },
+  {
+   "id": "e-witch-kabuwake-mirrors",
+   "kind": "witch",
+   "name": "分株鏡界",
+   "jp": "株分けのミラーズ",
+   "aliases": [
+    "株分けの魔女",
+    "分株魔女",
+    "分株之魔女"
+   ],
+   "keys": [
+    "x:株分けのミラーズ",
+    "x:株分けの魔女"
+   ],
+   "page": true,
+   "group": "",
+   "short": "由鏡之魔女的使魔成長而成的分株魔女及其結界，與無盡鏡界相連、可無視距離往來各地，曾是往返二木與神濱的捷徑。"
+  },
+  {
+   "id": "e-witch-symbol",
+   "kind": "witch",
+   "name": "象徵之魔女",
+   "jp": "象徴の魔女",
+   "aliases": [
+    "水名城の魔女",
+    "潛伏於水名城的魔女"
+   ],
+   "keys": [
+    "x:象徴の魔女",
+    "x:水名城の魔女"
+   ],
+   "page": true,
+   "group": "",
+   "short": "自戰國時代扎根水名城下的親代魔女，由祈求繁榮的魔法少女化成；在Puella Historia終章被八千代貫穿弱點。"
+  },
+  {
+   "id": "e-witch-sweets",
+   "kind": "witch",
+   "name": "點心魔女",
+   "jp": "お菓子の魔女",
+   "aliases": [
+    "甜點魔女",
+    "元なぎさの魔女",
+    "前渚的魔女"
+   ],
+   "keys": [
+    "x:お菓子の魔女"
+   ],
+   "page": true,
+   "group": "",
+   "short": "百江渚在其他宇宙魔女化而成的魔女，渚稱之為「元渚」；沒有靈魂、會大量增殖又執著起司，在神濱多次成群出現。"
+  },
+  {
+   "id": "e-witch-chocolate-loving",
+   "kind": "witch",
+   "name": "愛巧克力的魔女",
+   "jp": "チョコ好きの魔女",
+   "aliases": [
+    "小さな魔女"
+   ],
+   "keys": [
+    "x:チョコ好きの魔女"
+   ],
+   "page": true,
+   "group": "",
+   "short": "許願要巧克力蛋糕的別宇宙百江渚魔女化而成的小型魔女，吸收鏡界魔力改造結界並吞噬渚，最後被巴麻美擊敗。"
+  },
+  {
+   "id": "e-witch-sweets-boss",
+   "kind": "witch",
+   "name": "頭目級點心魔女",
+   "jp": "ボス級の元なぎさの魔女",
+   "aliases": [],
+   "keys": [
+    "x:ボス級の元なぎさの魔女"
+   ],
+   "page": false,
+   "group": "",
+   "short": "活動〈Summer Pop Festival！〉中點心魔女群裡強到稱得上頭目的個體，霸佔泳池專吃起司，最後被渚獨自擊倒。"
+  },
+  {
+   "id": "e-witch-la-reine",
+   "kind": "witch",
+   "name": "女王的黃昏",
+   "jp": "ラ・レーヌの黄昏",
+   "aliases": [
+    "女王の黄昏"
+   ],
+   "keys": [
+    "x:ラ・レーヌの黄昏"
+   ],
+   "page": true,
+   "group": "",
+   "short": "伊莎貝拉的靈魂寶石誕生的規格外魔女，透過她的空殼操縱宮廷，誕生瞬間就把法國全境吞入結界，是〈傳說的終章〉的大敵。"
+  },
+  {
+   "id": "e-witch-locust",
+   "kind": "witch",
+   "name": "飛蝗魔女",
+   "jp": "飛蝗の魔女",
+   "aliases": [
+    "飛蝗",
+    "人の悪意を操る魔女"
+   ],
+   "keys": [
+    "x:飛蝗の魔女",
+    "x:地上げ騒動の魔女"
+   ],
+   "page": true,
+   "group": "",
+   "short": "常盤七香同盟追殺的共同仇敵，像蝗災般四處建立據點散播災厄，曾引發土地收購騷動與夏目書房火災，背後疑有更紗帆奈。"
+  },
+  {
+   "id": "e-witch-dependence-blue",
+   "kind": "witch",
+   "name": "吸聚穢氣的寶崎魔女",
+   "jp": "穢れを吸い寄せた魔女",
+   "aliases": [
+    "寶崎的新魔女",
+    "操縱光塚青年會的魔女",
+    "青年会を操った魔女"
+   ],
+   "keys": [
+    "x:穢れを吸い寄せた魔女",
+    "x:Dependence Blueの魔女",
+    "x:青年会を操った魔女"
+   ],
+   "page": true,
+   "group": "",
+   "short": "活動〈Dependence Blue〉中吸收其他魔女穢氣而壯大的寶崎魔女，操縱光塚青年會抗議作亂，並在戰鬥中害死飾利潤。"
+  },
+  {
+   "id": "e-witch-alina-collection",
+   "kind": "witch",
+   "name": "阿莉娜培育的魔女",
+   "jp": "アリナが育てた魔女",
+   "aliases": [
+    "アリナのコレクション",
+    "阿莉娜的魔女收藏"
+   ],
+   "keys": [
+    "x:アリナが育てた魔女",
+    "x:アリナの魔女コレクション"
+   ],
+   "page": true,
+   "group": "",
+   "short": "阿莉娜以固有魔法在結界中培育、收藏的魔女群，被她視為作品；瑪吉斯時期用於防衛，之後收在方塊中的個體被放出到寶崎。"
+  },
+  {
+   "id": "e-witch-meru",
+   "kind": "witch",
+   "name": "梅露化成的魔女",
+   "jp": "メルの魔女",
+   "aliases": [
+    "メルのソウルジェムから生まれた魔女"
+   ],
+   "keys": [
+    "x:メルの魔女"
+   ],
+   "page": true,
+   "group": "",
+   "short": "安名梅露魔女化後誕生的魔女，在外散播詛咒約一年，能把對手心底的不安拉出，最後被八千代與美冬擊敗。"
+  },
+  {
+   "id": "e-witch-room-516",
+   "kind": "witch",
+   "name": "516號室的魔女",
+   "jp": "516号室の魔女",
+   "aliases": [],
+   "keys": [
+    "x:516号室の魔女"
+   ],
+   "page": true,
+   "group": "",
+   "short": "盤踞神濱大東團地12號棟的魔女，曾操控伊吹麗良跳樓身亡；在〈拜拜，明天見〉中被麗良、清佳、未都合力打倒。"
+  },
+  {
+   "id": "e-witch-sandbox",
+   "kind": "witch",
+   "name": "沙坑魔女",
+   "jp": "砂場の魔女",
+   "aliases": [
+    "砂場魔女"
+   ],
+   "keys": [
+    "x:砂場の魔女"
+   ],
+   "page": true,
+   "group": "",
+   "short": "第I部第1章讓秋野楓陷入苦戰的魔女，彩羽在其結界中遇見小丘比；使魔叫聲像火車汽笛，被多人盯上就躲進深處。"
+  },
+  {
+   "id": "e-witch-yurayura-sama",
+   "kind": "witch",
+   "name": "搖曳大人",
+   "jp": "ユラユラサマ",
+   "aliases": [],
+   "keys": [
+    "x:ユラユラサマ"
+   ],
+   "page": true,
+   "group": "",
+   "short": "時女集落奉為守護神、徘徊於集落周邊的惡鬼，真身是被拋棄的巫所化的魔女；在〈深碧之巫〉中被三人以時女之刀解放。"
+  },
+  {
+   "id": "e-witch-shuraku-akki",
+   "kind": "witch",
+   "name": "集落的惡鬼",
+   "jp": "集落の悪鬼",
+   "aliases": [
+    "大神殿の悪鬼"
+   ],
+   "keys": [
+    "x:集落の悪鬼"
+   ],
+   "page": true,
+   "group": "",
+   "short": "盤踞時女集落大神殿地下、以結界包覆整個集落的魔女，由神子柴長年調教操控，在〈深碧之巫〉中被千春、靜香、沙緒打倒。"
+  },
+  {
+   "id": "e-witch-ougama",
+   "kind": "witch",
+   "name": "奧加馬大人",
+   "jp": "オウガマ様",
+   "aliases": [
+    "大釜大人"
+   ],
+   "keys": [
+    "x:オウガマ様"
+   ],
+   "page": true,
+   "group": "",
+   "short": "活動〈七彩夏日繪〉中傍晚來接屋外之人的存在，真身應是魔女；讓魔法少女忘記魔女、困在不斷延續的八月夢中消耗魔力。"
+  },
+  {
+   "id": "e-witch-manatsu",
+   "kind": "witch",
+   "name": "看不見的魔女",
+   "jp": "見えない魔女",
+   "aliases": [
+    "瑪納茲的魔女",
+    "マナツの魔女"
+   ],
+   "keys": [
+    "x:マナツの魔女"
+   ],
+   "page": true,
+   "group": "",
+   "short": "活動〈Unknown Story〉中瑪納茲絕望魔女化而生的隱形魔女，以結界包住整座水上樂園並操控遊客，最後被焰獨自擊敗。"
+  },
+  {
+   "id": "e-witch-liz-former-companion",
+   "kind": "witch",
+   "name": "莉茲昔日同伴化成的魔女",
+   "jp": "リズのかつての仲間の魔女",
+   "aliases": [
+    "記憶の結界の魔女"
+   ],
+   "keys": [
+    "x:リズのかつての仲間の魔女"
+   ],
+   "page": true,
+   "group": "",
+   "short": "莉茲遇見塔魯特前的旅伴在她眼前魔女化而成，能窺視記憶重建場景並迫人重歷過去，在夢中的法國再現後被莉茲擊敗。"
+  },
+  {
+   "id": "e-witch-black-cloud",
+   "kind": "witch",
+   "name": "黑雲魔女",
+   "jp": "黒雲の魔女",
+   "aliases": [],
+   "keys": [
+    "x:黒雲の魔女"
+   ],
+   "page": true,
+   "group": "",
+   "short": "塔魯特角色劇情中覆蓋天空、肉眼看不見的巨大魔女，原是被當作異端下獄的少女，率魔物侵擾城鎮，最後被塔魯特消滅。"
+  },
+  {
+   "id": "e-witch-drifted-ashore",
+   "kind": "witch",
+   "name": "漂流到海邊的魔女",
+   "jp": "海に流れ着いた魔女",
+   "aliases": [],
+   "keys": [
+    "x:海に流れ着いた魔女"
+   ],
+   "page": true,
+   "group": "",
+   "short": "活動〈海岸邊的緞帶〉中乘海流從遠方漂來、以中文尋找父親之船的魔女，每天與惠的殘念說話並分給她詛咒，是事件根源。"
+  },
+  {
+   "id": "e-witch-aobino",
+   "kind": "witch",
+   "name": "青火野的魔女",
+   "jp": "青火野の魔女",
+   "aliases": [],
+   "keys": [
+    "x:青火野の魔女"
+   ],
+   "page": true,
+   "group": "",
+   "short": "活動〈籠目的百怪波瀾〉中以藍火引誘獵物、把人拉進林中泉水結界的魔女，推測由嚮往異界的少女化成，被籠目等五人擊敗。"
+  },
+  {
+   "id": "e-witch-stalking-mitsuru",
+   "kind": "witch",
+   "name": "追殺伊並滿的魔女",
+   "jp": "伊並満を狙う魔女",
+   "aliases": [],
+   "keys": [
+    "x:伊並満を狙う魔女"
+   ],
+   "page": true,
+   "group": "",
+   "short": "活動〈想「普通」地活著的伊並滿〉中長年執拗追殺伊並滿的無名魔女，無視旁人只攻擊她，最後被首次主動出手的伊並打倒。"
+  },
+  {
+   "id": "e-witch-kabuwake-al-chan",
+   "kind": "witch",
+   "name": "分株之魔女（小阿魯警報篇）",
+   "jp": "株分けの魔女",
+   "aliases": [],
+   "keys": [
+    "x:株分けの魔女（5178）"
+   ],
+   "page": true,
+   "group": "",
+   "short": "活動〈不對勁！小阿魯警報！〉中會分出分株冒充本體、讓使魔偽裝魔法少女反應的魔女，名稱來自謎語，最後被小阿魯擊倒。"
+  },
+  {
+   "id": "e-witch-ayame-story-escaped",
+   "kind": "witch",
+   "name": "菖蒲篇開頭逃走的魔女",
+   "jp": "あやめの話の冒頭で逃げた魔女",
+   "aliases": [],
+   "keys": [
+    "x:3028冒頭の魔女"
+   ],
+   "page": false,
+   "group": "",
+   "short": "三栗菖蒲角色劇情開頭，葉月等人正要收拾時因菲莉希亞闖入互相干擾，只打倒使魔、讓它逃走的魔女。"
+  },
+  {
+   "id": "e-witch-valentine2-school",
+   "kind": "witch",
+   "name": "學校附近出現的魔女",
+   "jp": "学校の近くに現れた魔女",
+   "aliases": [],
+   "keys": [
+    "x:505003の魔女（学校付近）"
+   ],
+   "page": false,
+   "group": "",
+   "short": "活動〈繽紛情人節2nd〉中二月出現在學校附近、被八千代、美冬、梅露打倒的魔女，讓八千代察覺魔女正在增加。"
+  },
+  {
+   "id": "e-witch-valentine2-mitakihara",
+   "kind": "witch",
+   "name": "見瀧原的魔女（繽紛情人節2nd）",
+   "jp": "見滝原に現れた魔女",
+   "aliases": [],
+   "keys": [
+    "x:505005の魔女"
+   ],
+   "page": false,
+   "group": "",
+   "short": "活動〈繽紛情人節2nd〉中在魔女稀少的見瀧原出現的魔女，被杏子追擊時逃走，兩度困住李子，最後被杏子擊殺。"
+  },
+  {
+   "id": "e-witch-links-live",
+   "kind": "witch",
+   "name": "LinkS演唱會會場的魔女",
+   "jp": "LinkSライブ会場の魔女",
+   "aliases": [],
+   "keys": [
+    "x:LinkSライブ会場の魔女"
+   ],
+   "page": false,
+   "group": "",
+   "short": "十咎桃子角色劇情中在LinkS演唱會會場對觀眾施下魔女之吻的魔女，玲奈的攻擊因相性不佳無效，最後由桃子打倒。"
+  },
+  {
+   "id": "e-witch-akira-kouhai",
+   "kind": "witch",
+   "name": "擄走晶學妹的魔女",
+   "jp": "あきらの後輩をさらった魔女",
+   "aliases": [],
+   "keys": [
+    "x:あきらの後輩をさらった魔女と使い魔"
+   ],
+   "page": false,
+   "group": "",
+   "short": "志伸晶角色劇情中以魔女之吻造成多起失蹤、把人關進看不見的結界牢獄的魔女，其使魔曾痛毆晶，本體藏身別處。"
+  },
+  {
+   "id": "e-witch-ashitaya",
+   "kind": "witch",
+   "name": "明日屋附近的魔女",
+   "jp": "あした屋近くの魔女",
+   "aliases": [],
+   "keys": [
+    "x:あした屋の魔女"
+   ],
+   "page": false,
+   "group": "",
+   "short": "出沒在明日屋附近、擅長偽裝結界位置的強大魔女，都雛乃與木崎衣美里追了數天仍抓不到，瑪吉斯之翼也在留意。"
+  },
+  {
+   "id": "e-witch-asunaro-pursuer",
+   "kind": "witch",
+   "name": "從明日奈市追來的魔女",
+   "jp": "あすなろ市から追ってきた魔女",
+   "aliases": [],
+   "keys": [
+    "x:あすなろ市から追ってきた魔女"
+   ],
+   "page": false,
+   "group": "",
+   "short": "活動〈Another Daze〉中從明日奈市逃進神濱的魔女，以結界讓魔法少女在黑暗中失散、傳送各處，最後被和美等四人擊敗。"
+  },
+  {
+   "id": "e-witch-zekkou-reinvestigation",
+   "kind": "witch",
+   "name": "絕交規則再調查回程遇到的魔女",
+   "jp": "絶交ルール再調査の帰りに遭遇した魔女",
+   "aliases": [],
+   "keys": [
+    "x:かえでたちが遭遇した魔女"
+   ],
+   "page": false,
+   "group": "",
+   "short": "活動〈然後從此開始。〉中桃子隊重新調查絕交規則之謠後，在回程突然出現、打傷玲奈並逃走的魔女。"
+  },
+  {
+   "id": "e-witch-hide-and-seek",
+   "kind": "witch",
+   "name": "捉迷藏幻境的魔女",
+   "jp": "かくれんぼの幻覚を見せる魔女",
+   "aliases": [],
+   "keys": [
+    "x:かくれんぼの魔女"
+   ],
+   "page": false,
+   "group": "",
+   "short": "活動〈鏡之國的巧克力匠人〉中以魔法霧製造黑暗捉迷藏幻境、讓人浮現負面念頭的魔女，最後被巴麻美打倒。"
+  },
+  {
+   "id": "e-witch-kanae-kidnapping",
+   "kind": "witch",
+   "name": "引發綁架事件的魔女",
+   "jp": "誘拐事件の魔女",
+   "aliases": [],
+   "keys": [
+    "x:かなえとみふゆが追った魔女"
+   ],
+   "page": false,
+   "group": "",
+   "short": "雪野加奈惠角色劇情中以魔女之吻驅使男子綁架人的魔女，與加奈惠相性極差，在八千代趕到後被三人擊敗。"
+  },
+  {
+   "id": "e-witch-killed-kanae",
+   "kind": "witch",
+   "name": "害死加奈惠的魔女",
+   "jp": "かなえを死なせた魔女",
+   "aliases": [],
+   "keys": [
+    "x:かなえを死なせた魔女"
+   ],
+   "page": false,
+   "group": "",
+   "short": "八千代等人放走後一夜之間捕食大量人類而變強的魔女，擊碎了雪野加奈惠的靈魂寶石，最後由八千代收拾。"
+  },
+  {
+   "id": "e-witch-mitama-training-nanaka",
+   "kind": "witch",
+   "name": "七香隊伍交戰的魔女",
+   "jp": "ななかたちが戦った魔女",
+   "aliases": [],
+   "keys": [
+    "x:ななかたちが戦った魔女（5048）"
+   ],
+   "page": false,
+   "group": "",
+   "short": "御魂特訓七香篇中被逼到絕境就消失、再從死角突襲佳子的魔女，七香替佳子擋下一擊後昏倒，之後被晶等人打倒。"
+  },
+  {
+   "id": "e-witch-attacked-homura",
+   "kind": "witch",
+   "name": "襲擊焰的神濱魔女",
+   "jp": "ほむらを襲った神浜の魔女",
+   "aliases": [],
+   "keys": [
+    "x:ほむらを襲った神浜の魔女"
+   ],
+   "page": false,
+   "group": "",
+   "short": "御魂特訓焰（眼鏡ver.）篇中隱藏魔力裝弱的魔女，被圓擊中後現出耳朵如剪刀的真身，遭焰的魔女化身重創後被消滅。"
+  },
+  {
+   "id": "e-witch-masara-kokoro-chase",
+   "kind": "witch",
+   "name": "真良與心追捕的魔女",
+   "jp": "まさらとこころが追った魔女",
+   "aliases": [],
+   "keys": [
+    "x:まさらとこころが追った魔女"
+   ],
+   "page": false,
+   "group": "",
+   "short": "加賀見真良角色劇情中會突然消失再從別處突襲的魔女，曾讓保護粟根心的真良受傷，最後由真良主導打倒。"
+  },
+  {
+   "id": "e-witch-meguru-first",
+   "kind": "witch",
+   "name": "巡契約後遇到的魔女",
+   "jp": "めぐるが契約直後に遭遇した魔女",
+   "aliases": [],
+   "keys": [
+    "x:めぐるが最初に遭遇した魔女"
+   ],
+   "page": false,
+   "group": "",
+   "short": "枇枇木巡剛簽約時遭遇的魔女，本身不強卻屢屢閃避、硬撐而難以打倒，說著亂碼般的話並會放出必殺技。"
+  },
+  {
+   "id": "e-witch-killed-yuma-parents",
+   "kind": "witch",
+   "name": "殺死由麻父母的魔女",
+   "jp": "ゆまの両親を殺した魔女",
+   "aliases": [],
+   "keys": [
+    "x:ゆまの両親を殺した魔女"
+   ],
+   "page": false,
+   "group": "",
+   "short": "千歲由麻角色劇情中殺死她的父母並襲擊她的魔女，被佐倉杏子輕鬆打倒。"
+  },
+  {
+   "id": "e-witch-alina-ai-barrier",
+   "kind": "witch",
+   "name": "藏在愛結界中的阿莉娜魔女",
+   "jp": "アリナが育てていた魔女",
+   "aliases": [],
+   "keys": [
+    "x:アリナが育てていた魔女"
+   ],
+   "page": false,
+   "group": "",
+   "short": "阿莉娜藏在無名人工智慧之謠結界裡培育的魔女，愛消失後才現出強烈反應，最後被當成誘餌丟進去的菲莉希亞擊潰。"
+  },
+  {
+   "id": "e-witch-alina-tiger-cub",
+   "kind": "witch",
+   "name": "阿莉娜餵養的防衛魔女",
+   "jp": "アリナの育てた魔女",
+   "aliases": [],
+   "keys": [
+    "x:アリナの育てた魔女"
+   ],
+   "page": false,
+   "group": "",
+   "short": "第I部第9章阿莉娜為防衛據點而餵食其他魔女養大的魔女，台詞如佛經亂碼，最後被天音姊妹與見瀧原組合力擊倒。"
+  },
+  {
+   "id": "e-witch-alina-ch6",
+   "kind": "witch",
+   "name": "阿莉娜放出的魔女（第I部第6章）",
+   "jp": "アリナの魔女",
+   "aliases": [],
+   "keys": [
+    "x:アリナの魔女"
+   ],
+   "page": false,
+   "group": "",
+   "short": "第I部第6章阿莉娜打破結界放出、用來攻擊彩羽與八千代的培育魔女，被她稱為作品，最後被八千代獨自擊敗。"
+  },
+  {
+   "id": "e-witch-attacked-moeka",
+   "kind": "witch",
+   "name": "襲擊萌花的魔女",
+   "jp": "萌花を襲った魔女",
+   "aliases": [],
+   "keys": [
+    "x:萌花を襲った魔女"
+   ],
+   "page": false,
+   "group": "",
+   "short": "惠萌花剛成為魔法少女時在學校附近遭遇、讓她動彈不得的強大魔女，是阿莉娜收藏的魔女之一。"
+  },
+  {
+   "id": "e-witch-stalking-olga",
+   "kind": "witch",
+   "name": "纏上奧爾加的魔女",
+   "jp": "オルガをつけ狙う魔女",
+   "aliases": [],
+   "keys": [
+    "x:オルガをつけ狙う魔女"
+   ],
+   "page": false,
+   "group": "",
+   "short": "〈Puella Historia 維京的女武神篇〉中一再把奧爾加拉進同一結界的魔女，音夢說它專盯奧爾加，二木組暗中保護她。"
+  },
+  {
+   "id": "e-witch-gunhild",
+   "kind": "witch",
+   "name": "岡希爾德化成的魔女",
+   "jp": "ガンヒルトの魔女",
+   "aliases": [],
+   "keys": [
+    "x:ガンヒルトの魔女"
+   ],
+   "page": false,
+   "group": "",
+   "short": "斯坦福橋之戰中岡希爾德因夢想破滅而魔女化所生的魔女，一出現就攻擊結菜等人，最後被成為魔法少女的奧爾加親手打倒。"
+  },
+  {
+   "id": "e-witch-curry",
+   "kind": "witch",
+   "name": "咖哩魔女",
+   "jp": "カレーの魔女",
+   "aliases": [],
+   "keys": [
+    "x:カレーの魔女"
+   ],
+   "page": false,
+   "group": "",
+   "short": "CoCo壹番屋聯動劇情中把咖哩運送卡車拉進結界的魔女，極度執著咖哩，彩羽丟出咖哩時撲上去而被一擊打倒。"
+  },
+  {
+   "id": "e-witch-gas-leak",
+   "kind": "witch",
+   "name": "瓦斯外洩事故的魔女",
+   "jp": "ガス漏れ事故の魔女",
+   "aliases": [],
+   "keys": [
+    "x:ガス漏れ事故の魔女"
+   ],
+   "page": false,
+   "group": "",
+   "short": "Scene0中造成見瀧原瓦斯外洩事故的魔女，靈魂寶石在現場有反應；在不同循環中被圓、麻美、焰合力或焰以炸彈擊倒。"
+  },
+  {
+   "id": "e-witch-scene0-shopping-mall",
+   "kind": "witch",
+   "name": "購物中心附近的魔女",
+   "jp": "ショッピングモールの魔女",
+   "aliases": [],
+   "keys": [
+    "x:ショッピングモールの魔女"
+   ],
+   "page": false,
+   "group": "",
+   "short": "Scene0中第10天傍晚出現在購物中心與CD店附近的魔女，沙耶香在去CD店途中迷入其結界，同晚購物中心也發生搶案。"
+  },
+  {
+   "id": "e-witch-scene0-south-bridge",
+   "kind": "witch",
+   "name": "南方大橋的魔女",
+   "jp": "南の大橋の魔女",
+   "aliases": [],
+   "keys": [
+    "x:南の大橋の魔女"
+   ],
+   "page": false,
+   "group": "",
+   "short": "Scene0中第10天傍晚出現在通學路南方大橋對岸的魔女，焰把情報交給麻美後，被麻美以Tiro Finale擊殺。"
+  },
+  {
+   "id": "e-witch-scene0-wharf-factory",
+   "kind": "witch",
+   "name": "碼頭附近工廠的魔女",
+   "jp": "埠頭近くの工場の魔女",
+   "aliases": [],
+   "keys": [
+    "x:埠頭近くの工場の魔女"
+   ],
+   "page": false,
+   "group": "",
+   "short": "Scene0第22天圓與焰趁麻美不在時挑戰的魔女，圓被纏住後，焰停止時間找來麻美救援。"
+  },
+  {
+   "id": "e-witch-no-soulgem-reaction",
+   "kind": "witch",
+   "name": "靈魂寶石沒有反應的魔女",
+   "jp": "ソウルジェムに反応しない魔女",
+   "aliases": [],
+   "keys": [
+    "x:ソウルジェムに反応しない魔女"
+   ],
+   "page": false,
+   "group": "",
+   "short": "阿見莉愛角色劇情中出現在洋食胡桃亭附近、靈魂寶石起初毫無反應的魔女，把兩人吞進結界，最後被八千代消滅。"
+  },
+  {
+   "id": "e-witch-roman-time-paradox",
+   "kind": "witch",
+   "name": "引發時間悖論的魔女（羅馬篇）",
+   "jp": "タイムパラドクスの原因となった魔女",
+   "aliases": [],
+   "keys": [
+    "x:タイムパラドクスの魔女（5196）"
+   ],
+   "page": false,
+   "group": "",
+   "short": "〈Puella Historia 羅馬治世的戀人篇〉中引發時間悖論的強大魔女，自西元76年起活躍並分出分株，被六人連攜打倒。"
+  },
+  {
+   "id": "e-witch-roman-offshoots",
+   "kind": "witch",
+   "name": "時間悖論魔女的分株（羅馬篇）",
+   "jp": "株分けの魔女・使い魔",
+   "aliases": [],
+   "keys": [
+    "x:株分けの魔女・使い魔（5196）"
+   ],
+   "page": false,
+   "group": "",
+   "short": "〈Puella Historia 羅馬治世的戀人篇〉中在西元77至78年各處出現的魔女與使魔，音夢說它們都衍生自同一隻魔女。"
+  },
+  {
+   "id": "e-witch-mirrors-terminal",
+   "kind": "witch",
+   "name": "鏡界總站的魔女",
+   "jp": "ターミナルの魔女",
+   "aliases": [],
+   "keys": [
+    "x:ターミナルの魔女"
+   ],
+   "page": false,
+   "group": "",
+   "short": "支線劇情第II部第6章從鏡界總站出現的魔女，外殼堅硬、能遠距大範圍攻擊，最後被梨花等五人蓄力合擊打倒。"
+  },
+  {
+   "id": "e-witch-mirrors-hidden-room",
+   "kind": "witch",
+   "name": "鏡界隱藏房間的魔女",
+   "jp": "ミラーズ隠し部屋の魔女",
+   "aliases": [],
+   "keys": [
+    "x:隠し部屋の魔女"
+   ],
+   "page": false,
+   "group": "",
+   "short": "第II部第5章在鏡界總站隱藏房間出現的魔女，在穢氣充滿的總站中處於最佳狀態，讓御影嚇呆、月出里失神。"
+  },
+  {
+   "id": "e-witch-kabuwake-subway",
+   "kind": "witch",
+   "name": "地下鐵遺址的分株鏡之魔女",
+   "jp": "株分けのミラーズの魔女",
+   "aliases": [],
+   "keys": [
+    "x:株分けのミラーズの魔女（地下鉄跡）"
+   ],
+   "page": false,
+   "group": "",
+   "short": "第II部第6章盤踞地下鐵遺址分株鏡界深處的魔女，由使魔長成卻魔力極高，殺害了二木的魔法少女，最後被牧野郁美打倒。"
+  },
+  {
+   "id": "e-witch-tourelles",
+   "kind": "witch",
+   "name": "杜雷爾堡的魔女",
+   "jp": "トゥーレル砦の魔女",
+   "aliases": [],
+   "keys": [
+    "x:トゥーレル砦の魔女"
+   ],
+   "page": false,
+   "group": "",
+   "short": "1429年5月杜雷爾堡之戰勝負已分時出現、直接瞄準奧爾良的魔女，在正確歷史中由愛麗莎暗中出手打倒。"
+  },
+  {
+   "id": "e-witch-lapin",
+   "kind": "witch",
+   "name": "拉皮努化成的魔女",
+   "jp": "ラピヌの魔女",
+   "aliases": [],
+   "keys": [
+    "x:ラピヌの魔女"
+   ],
+   "page": false,
+   "group": "",
+   "short": "改寫歷史中拉皮努化成的魔女，目光一閃就能解除周圍魔法少女的變身並吸走武器，曾破壞杜雷爾堡，被打倒後拉皮努復原。"
+  },
+  {
+   "id": "e-witch-loches-castle",
+   "kind": "witch",
+   "name": "洛什城的魔女",
+   "jp": "ロッシュ城の魔女",
+   "aliases": [],
+   "keys": [
+    "x:ロッシュ城の魔女"
+   ],
+   "page": false,
+   "group": "",
+   "short": "隨洛什城斷章出現、被米諾稱為未來世界魔女的強大魔女，在改寫歷史中殺了拉·伊爾，最後被愛麗莎等三人同時擊殺。"
+  },
+  {
+   "id": "e-witch-truck",
+   "kind": "witch",
+   "name": "操控卡車司機的魔女",
+   "jp": "トラックの運転手を操った魔女",
+   "aliases": [],
+   "keys": [
+    "x:トラックを狙った魔女"
+   ],
+   "page": false,
+   "group": "",
+   "short": "以魔女之吻操控卡車司機闖紅燈暴衝的魔女，被杏子用鎖鏈纏住後遭渚轟飛，卡車與其他車輛奇蹟般未釀成事故。"
+  },
+  {
+   "id": "e-witch-trouble-seed",
+   "kind": "witch",
+   "name": "麻煩種子引出的魔女",
+   "jp": "トラブルのタネから現れた魔女",
+   "aliases": [],
+   "keys": [
+    "x:トラブルのタネから現れた魔女"
+   ],
+   "page": false,
+   "group": "",
+   "short": "活動〈詭計☆騷亂☆學園祭〉中犯人身上的麻煩種子發芽後出現、反應非常強大的魔女，最後被若菜紡打倒。"
+  },
+  {
+   "id": "e-witch-neo-magius-scattered",
+   "kind": "witch",
+   "name": "新瑪吉斯散布的魔女",
+   "jp": "ネオマギウスがばらまいた魔女",
+   "aliases": [],
+   "keys": [
+    "x:ネオマギウスがばらまいた魔女"
+   ],
+   "page": false,
+   "group": "",
+   "short": "1090放送作戰當夜新瑪吉斯在神濱各處大量散布的魔女，出現在店家後面、路的盡頭等處，讓明日香三人連戰到疲憊。"
+  },
+  {
+   "id": "e-witch-hiking-course",
+   "kind": "witch",
+   "name": "健行路線上的魔女",
+   "jp": "ハイキングコースに現れた魔女",
+   "aliases": [],
+   "keys": [
+    "x:ハイキングコースの魔女"
+   ],
+   "page": false,
+   "group": "",
+   "short": "活動〈超越昔日之最〉中出現在健行路線第12題檢查點的魔女，被粟根心與加賀見真良聯手迅速擊敗。"
+  },
+  {
+   "id": "e-witch-fest-accident",
+   "kind": "witch",
+   "name": "聯歡會事故的魔女",
+   "jp": "フェストの事故を起こした魔女",
+   "aliases": [],
+   "keys": [
+    "x:フェストの魔女"
+   ],
+   "page": false,
+   "group": "",
+   "short": "活動〈灰色革命〉中拉比等人放跑而造成聯歡會事故的魔女，生前是最早救過有愛麗的魔法少女，最後被拉比等三人擊敗。"
+  },
+  {
+   "id": "e-witch-killed-felicia-parents",
+   "kind": "witch",
+   "name": "殺死菲莉希亞父母的魔女",
+   "jp": "フェリシアの両親を殺した魔女",
+   "aliases": [],
+   "keys": [
+    "x:フェリシアの両親を殺した魔女"
+   ],
+   "page": false,
+   "group": "",
+   "short": "殺死深月菲莉希亞父母的魔女，在她的回憶中與母親的聲音交疊出現；菲莉希亞至今仍把它當仇敵四處尋找。"
+  },
+  {
+   "id": "e-witch-blossom-manager",
+   "kind": "witch",
+   "name": "操縱Blossom店長的魔女",
+   "jp": "ブロッサムの店長に口づけした魔女",
+   "aliases": [],
+   "keys": [
+    "x:ブロッサムの店長に口づけした魔女"
+   ],
+   "page": false,
+   "group": "",
+   "short": "春名木乃美角色劇情中對Blossom店長施下魔女之吻、讓她說出想引退關店的魔女，被木乃美、楓、佳子輕鬆打倒。"
+  },
+  {
+   "id": "e-witch-blocked-meru-fortune",
+   "kind": "witch",
+   "name": "妨礙梅露占卜的魔女",
+   "jp": "メルの占いを妨げた魔女",
+   "aliases": [],
+   "keys": [
+    "x:メルの占いを妨げた魔女"
+   ],
+   "page": false,
+   "group": "",
+   "short": "活動〈繽紛情人節2nd〉中躲在同學家後方、扭曲安名梅露占卜結果的魔女，梅露獨自深入後倒下，由八千代等三人打倒。"
+  },
+  {
+   "id": "e-witch-chased-meru",
+   "kind": "witch",
+   "name": "追殺梅露的魔女",
+   "jp": "メルを追った魔女",
+   "aliases": [],
+   "keys": [
+    "x:メルを追った魔女"
+   ],
+   "page": false,
+   "group": "",
+   "short": "安名梅露角色劇情中故意逃走、再操縱車輛追趕梅露的魔女，梅露逃到水名區時被它追上，由八千代介入救援。"
+  },
+  {
+   "id": "e-witch-yu-nagisa",
+   "kind": "witch",
+   "name": "夕與渚打倒的魔女",
+   "jp": "ユゥとなぎさが倒した魔女",
+   "aliases": [],
+   "keys": [
+    "x:ユゥとなぎさが倒した魔女"
+   ],
+   "page": false,
+   "group": "",
+   "short": "夕的角色劇情中渚察覺氣息後與夕一起討伐的魔女，戰鬥中扯斷夕的手臂並重創她，最後被兩人打倒。"
+  },
+  {
+   "id": "e-witch-nagisa-wish-hospital",
+   "kind": "witch",
+   "name": "伊津見尹縫化成的魔女",
+   "jp": "伊津見尹縫の魔女",
+   "aliases": [],
+   "keys": [
+    "x:伊津見尹縫の魔女"
+   ],
+   "page": false,
+   "group": "",
+   "short": "活動〈百江渚實現了願望〉中伊津見尹縫化成的魔女，結界吞沒整座醫院，丘比稱其意外強大，渚昏迷後被夕打倒。"
+  },
+  {
+   "id": "e-witch-hokuyo-mountain",
+   "kind": "witch",
+   "name": "北養區山中的魔女",
+   "jp": "北養区山中の魔女",
+   "aliases": [
+    "マギウスの置き土産"
+   ],
+   "keys": [
+    "x:北養区山中の魔女（マギウスの置き土産）"
+   ],
+   "page": false,
+   "group": "",
+   "short": "棲息在北養區山中、被稱為瑪吉斯遺產的魔女，以魔女之吻把大量居民引進山裡，最後被眾人以魔女化身合力打倒。"
+  },
+  {
+   "id": "e-witch-hokuyo-mountain-kushu",
+   "kind": "witch",
+   "name": "北養區山中的魔女（入名庫什篇）",
+   "jp": "北養区の山の魔女",
+   "aliases": [],
+   "keys": [
+    "x:北養区山中の魔女（330592）"
+   ],
+   "page": false,
+   "group": "",
+   "short": "入名庫什角色劇情中出現在北養區山中、神濱市界附近的魔女，由前一隻同型魔女的使魔長成，被庫什單獨打倒。"
+  },
+  {
+   "id": "e-witch-attacked-riko",
+   "kind": "witch",
+   "name": "襲擊千秋理子的魔女",
+   "jp": "千秋理子を襲った魔女",
+   "aliases": [],
+   "keys": [
+    "x:千秋理子を襲った魔女"
+   ],
+   "page": false,
+   "group": "",
+   "short": "活動〈千秋理子之笨手笨腳也沒關係啦〉中偷襲理子、讓她陷入便當盒般夢境的魔女，會唱歌嘲弄她，現實中被胡桃愛香打倒。"
+  },
+  {
+   "id": "e-witch-minaminagi-rika-hinano",
+   "kind": "witch",
+   "name": "梨花與雛乃在南凪打倒的魔女",
+   "jp": "南凪で梨花とひなのが倒した魔女",
+   "aliases": [],
+   "keys": [
+    "x:南凪の魔女"
+   ],
+   "page": false,
+   "group": "",
+   "short": "活動〈與你譜寫的日記〉中在南凪反擊都雛乃、被綾野梨花擋下後迅速打倒的魔女，梨花說可能是最短討伐紀錄。"
+  },
+  {
+   "id": "e-witch-rika-ren",
+   "kind": "witch",
+   "name": "梨花與憐打倒的魔女",
+   "jp": "梨花とれんが倒した魔女",
+   "aliases": [],
+   "keys": [
+    "x:梨花とれんが倒した魔女"
+   ],
+   "page": false,
+   "group": "",
+   "short": "活動〈與你譜寫的日記〉中讓一名女性想從屋頂跳下的魔女，梨花單擊無效，與五十鈴憐交替連續攻擊才打倒。"
+  },
+  {
+   "id": "e-witch-natsume-shobo-ruins",
+   "kind": "witch",
+   "name": "夏目書房火場遺址的魔女",
+   "jp": "夏目書房焼け跡の魔女",
+   "aliases": [],
+   "keys": [
+    "x:夏目書房焼け跡の魔女"
+   ],
+   "page": false,
+   "group": "",
+   "short": "夏目佳子角色劇情中在夏目書房火場遺址張開結界、把佳子捲入的魔女，以大批使魔困住七香，七香懷疑火災也與魔女有關。"
+  },
+  {
+   "id": "e-witch-drifted-from-daito",
+   "kind": "witch",
+   "name": "從大東區流竄而來的魔女",
+   "jp": "大東区から流れてきた魔女",
+   "aliases": [],
+   "keys": [
+    "x:大東区から流れてきた魔女"
+   ],
+   "page": false,
+   "group": "",
+   "short": "八千代回憶中從大東區一路流竄到新西區的魔女，擊中當誘餌的八千代，導致安名梅露魔女化，之後逃走。"
+  },
+  {
+   "id": "e-witch-hosaki-hidden-presence",
+   "kind": "witch",
+   "name": "寶崎市擅長隱藏氣息的魔女",
+   "jp": "宝崎市の気配を隠す魔女",
+   "aliases": [],
+   "keys": [
+    "x:宝崎市の気配を隠す魔女"
+   ],
+   "page": false,
+   "group": "",
+   "short": "彩羽·黑江劇情中擅長隱藏氣息的寶崎魔女，被打倒後又出現同類結界，彩羽推測是分株，第二隻由黑江擊倒。"
+  },
+  {
+   "id": "e-witch-hosaki-alley",
+   "kind": "witch",
+   "name": "寶崎小巷的魔女",
+   "jp": "宝崎で時雨たちが遭遇した魔女",
+   "aliases": [],
+   "keys": [
+    "x:宝崎駅周辺の魔女"
+   ],
+   "page": false,
+   "group": "",
+   "short": "活動〈Dependence Blue〉中時雨與育夢打倒其使魔後追來的魔女，被姬奈誘進小巷，與潤、光音等五人一起擊倒。"
+  },
+  {
+   "id": "e-witch-hosaki-meat-grilling",
+   "kind": "witch",
+   "name": "一直在烤肉的寶崎魔女",
+   "jp": "宝崎市の魔女",
+   "aliases": [],
+   "keys": [
+    "x:肉を焼く魔女（宝崎市の大物魔女）"
+   ],
+   "page": false,
+   "group": "",
+   "short": "活動〈情人節祝福〉中在寶崎存在數月、積聚大量穢氣的強大魔女，結界中一直在烤肉，曾把Puella Care三人引入結界。"
+  },
+  {
+   "id": "e-witch-elementary-science-room",
+   "kind": "witch",
+   "name": "小學理科室的魔女",
+   "jp": "小学校の理科室の魔女",
+   "aliases": [],
+   "keys": [
+    "x:小学校の理科室の魔女"
+   ],
+   "page": false,
+   "group": "",
+   "short": "都雛乃角色劇情中在小學化學活動出現的魔女，操縱孩子與老師拿取危險藥品，被雛乃單獨打倒並稱為化學笨蛋魔女。"
+  },
+  {
+   "id": "e-witch-mixed-summer",
+   "kind": "witch",
+   "name": "對小學生施下魔女之吻的魔女",
+   "jp": "小学生に口づけした魔女",
+   "aliases": [],
+   "keys": [
+    "x:小学生に口づけした魔女（5105）"
+   ],
+   "page": false,
+   "group": "",
+   "short": "活動〈Mixed Summer！〉中對交不到朋友的小學生施下魔女之吻、讓她冒用帳號散布壞話的魔女，被楓等五人連攜擊敗。"
+  },
+  {
+   "id": "e-witch-observatory",
+   "kind": "witch",
+   "name": "展望台的魔女",
+   "jp": "展望台に現れた魔女",
+   "aliases": [],
+   "keys": [
+    "x:展望台の魔女"
+   ],
+   "page": false,
+   "group": "",
+   "short": "活動〈Little Bird's Star〉定向越野途中在展望台出現、動作很快的魔女，由黑江當誘餌，彩羽將它擊倒。"
+  },
+  {
+   "id": "e-witch-hanna-confidant",
+   "kind": "witch",
+   "name": "聽帆奈講述過去的魔女",
+   "jp": "帆奈が過去を語った魔女",
+   "aliases": [],
+   "keys": [
+    "x:帆奈が過去を語った魔女"
+   ],
+   "page": false,
+   "group": "",
+   "short": "更紗帆奈角色劇情結尾，帆奈在結界中對它講述自己過去的魔女；帆奈本想殺它，又改變主意要利用它製造混亂。"
+  },
+  {
+   "id": "e-witch-hanna-pets",
+   "kind": "witch",
+   "name": "帆奈的寵物魔女",
+   "jp": "帆奈のペットの魔女",
+   "aliases": [],
+   "keys": [
+    "x:帆奈のペットの魔女"
+   ],
+   "page": false,
+   "group": "",
+   "short": "更紗帆奈以暗示控制、稱為寵物的數隻魔女，被她用來作惡、回收悲嘆之種與打發時間，帆奈死後去向不明。"
+  },
+  {
+   "id": "e-witch-happiness",
+   "kind": "witch",
+   "name": "幸福的魔女",
+   "jp": "幸福の魔女",
+   "aliases": [],
+   "keys": [
+    "x:幸福の魔女"
+   ],
+   "page": false,
+   "group": "",
+   "short": "心魔戰特別篇的主題魔女，本篇只有一段引言散文，暗示她為一人編織的明天會吞沒大地，真身沒有點明。"
+  },
+  {
+   "id": "e-witch-illusion-world",
+   "kind": "witch",
+   "name": "幻之世界中守花的魔女",
+   "jp": "幻の世界の魔女",
+   "aliases": [],
+   "keys": [
+    "x:幻の世界の魔女"
+   ],
+   "page": false,
+   "group": "",
+   "short": "活動〈Memorable Flower〉幻之世界中每當眾人接近鈴之花就出現妨礙的魔女，真良推測可能只是讓人看見威脅的幻影。"
+  },
+  {
+   "id": "e-witch-kindergarten-bus",
+   "kind": "witch",
+   "name": "幼稚園巴士的魔女",
+   "jp": "幼稚園バスの魔女",
+   "aliases": [],
+   "keys": [
+    "x:幼稚園バスの魔女"
+   ],
+   "page": false,
+   "group": "",
+   "short": "活動〈Homecoming〉第一天在見瀧原把幼稚園巴士上七人拉進無地面結界的魔女，被杏子綁住後由沙耶香給予最後一擊。"
+  },
+  {
+   "id": "e-witch-prologue",
+   "kind": "witch",
+   "name": "序章的魔女",
+   "jp": "序章の魔女",
+   "aliases": [
+    "電線上の魔女"
+   ],
+   "keys": [
+    "x:序章の魔女"
+   ],
+   "page": false,
+   "group": "",
+   "short": "第I部序章中焰、圓、麻美在電線上合力對付的魔女，周圍的守備被圓與麻美清掉後，被焰的炸彈炸毀。"
+  },
+  {
+   "id": "e-witch-abandoned-building",
+   "kind": "witch",
+   "name": "廢棄大樓的魔女",
+   "jp": "廃ビルの魔女",
+   "aliases": [],
+   "keys": [
+    "x:廃ビルの魔女"
+   ],
+   "page": false,
+   "group": "",
+   "short": "鹿目圓角色劇情中盤踞神濱廢棄大樓的魔女，被保澄雫獨自擊退後逃走，結界隨之消失。"
+  },
+  {
+   "id": "e-witch-abandoned-school",
+   "kind": "witch",
+   "name": "廢校的魔女",
+   "jp": "廃校の魔女",
+   "aliases": [],
+   "keys": [
+    "x:廃校の魔女"
+   ],
+   "page": false,
+   "group": "",
+   "short": "真良·心（花嫁ver.）劇情中讓廢校附近的人在教室燒炭、企圖集體自殺的魔女，相當頑強，最後被心與真良合力打倒。"
+  },
+  {
+   "id": "e-witch-malice",
+   "kind": "witch",
+   "name": "惡意的魔女",
+   "jp": "悪意の魔女",
+   "aliases": [],
+   "keys": [
+    "x:悪意の魔女"
+   ],
+   "page": false,
+   "group": "",
+   "short": "五十鈴憐所相信、散播人類惡意的根源魔女，她因此認為使魔都是惡意之芽；杏子認為若真存在必定非常強。"
+  },
+  {
+   "id": "e-witch-old-school-building",
+   "kind": "witch",
+   "name": "舊校舍的魔女",
+   "jp": "旧校舎の魔女",
+   "aliases": [],
+   "keys": [
+    "x:旧校舎の魔女"
+   ],
+   "page": false,
+   "group": "",
+   "short": "活動〈賞月就在優雅的茶會後〉中扎根水名女學園舊校舍四樓的強大魔女，殺死了一名白羽根，連使魔都比一般魔女強。"
+  },
+  {
+   "id": "e-witch-new-year-sale",
+   "kind": "witch",
+   "name": "明日香與紗紗羅放走的魔女",
+   "jp": "初売りの日に現れた魔女",
+   "aliases": [],
+   "keys": [
+    "x:明日香とささらが取り逃がした魔女"
+   ],
+   "page": false,
+   "group": "",
+   "short": "活動〈新年龍突猛進！〉中在初賣日把客人捲入結界、擊昏明日香後撤退的魔女，鏡開當天再現時被明日香等人擊倒。"
+  },
+  {
+   "id": "e-witch-homura",
+   "kind": "witch",
+   "name": "曉美焰的魔女",
+   "jp": "暁美ほむらの魔女",
+   "aliases": [],
+   "keys": [
+    "x:暁美ほむらの魔女"
+   ],
+   "page": false,
+   "group": "",
+   "short": "惡魔焰角色劇情中曉美焰在干涉遮斷力場裡魔女化的姿態，她叫大家停手，說自己必須死在這個世界。"
+  },
+  {
+   "id": "e-witch-worst",
+   "kind": "witch",
+   "name": "最惡魔女",
+   "jp": "最悪の魔女",
+   "aliases": [],
+   "keys": [
+    "x:最悪の魔女"
+   ],
+   "page": false,
+   "group": "",
+   "short": "美國織莉子預知中的凶惡存在，是鹿目圓耗盡力量後化成、無人能敵的魔女；織莉子因此決定在它誕生前殺死圓。"
+  },
+  {
+   "id": "e-witch-gekidou-village",
+   "kind": "witch",
+   "name": "村中魔女（壞結局）",
+   "jp": "村に現れた魔女",
+   "aliases": [],
+   "keys": [
+    "x:村の魔女"
+   ],
+   "page": false,
+   "group": "",
+   "short": "活動〈激盪之海的呼喚〉壞結局中村民全數失蹤時出現的魔女，被時女三人打倒，御魂擔心它就是桃子。"
+  },
+  {
+   "id": "e-witch-offshore-storm",
+   "kind": "witch",
+   "name": "外海暴風雨的魔女",
+   "jp": "沖の嵐の魔女",
+   "aliases": [],
+   "keys": [
+    "x:沖の嵐の魔女"
+   ],
+   "page": false,
+   "group": "",
+   "short": "活動〈激盪之海的呼喚〉真結局路線中，夜間出海時引發不自然暴風雨的魔女，被時女三人討伐後確認是暴風雨元兇。"
+  },
+  {
+   "id": "e-witch-poison-gas",
+   "kind": "witch",
+   "name": "毒氣魔女",
+   "jp": "毒ガスを作らせる魔女",
+   "aliases": [],
+   "keys": [
+    "x:毒ガスの魔女"
+   ],
+   "page": false,
+   "group": "",
+   "short": "殲滅戰〈魔女們的悖論〉中從過去見瀧原穿越而來的第七隻魔女，以魔女之吻讓人製造毒氣，五人合力才將它打倒。"
+  },
+  {
+   "id": "e-witch-past-mitakihara",
+   "kind": "witch",
+   "name": "來自過去見瀧原的魔女",
+   "jp": "過去の見滝原の魔女",
+   "aliases": [],
+   "keys": [
+    "x:過去の見滝原の魔女"
+   ],
+   "page": false,
+   "group": "",
+   "short": "殲滅戰〈魔女們的悖論〉中數月前在見瀧原被逼到絕境後消失、經鏡界穿越到現在神濱的七隻魔女，被兩城組合力打倒。"
+  },
+  {
+   "id": "e-witch-mizuna-hotel-sanbankan",
+   "kind": "witch",
+   "name": "水名飯店參番館的魔女",
+   "jp": "水名ホテル参番館の魔女",
+   "aliases": [],
+   "keys": [
+    "x:水名ホテル参番館の魔女"
+   ],
+   "page": false,
+   "group": "",
+   "short": "第I部第3章結界設在水名飯店參番館的強大魔女，一度逃到購物中心張開結界，被八千代重創後由彩羽補刀消滅。"
+  },
+  {
+   "id": "e-witch-mizuna-shrine-kite",
+   "kind": "witch",
+   "name": "水名神社附近的魔女",
+   "jp": "水名神社付近の魔女",
+   "aliases": [],
+   "keys": [
+    "x:水名神社付近の魔女"
+   ],
+   "page": false,
+   "group": "",
+   "short": "活動〈超越今天的夢〉中在水名神社附近張開結界的巨大魔女，擅長從上方攻擊，正月再現時被乘風箏的彩羽擊敗。"
+  },
+  {
+   "id": "e-witch-beach-contest",
+   "kind": "witch",
+   "name": "海灘會場的魔女",
+   "jp": "海水浴場の魔女",
+   "aliases": [],
+   "keys": [
+    "x:海水浴場の魔女"
+   ],
+   "page": false,
+   "group": "",
+   "short": "最佳搭檔大賽會場附近的魔女，以魔女之吻讓排隊的人陷入恍惚，引誘他們前往常夏的世界。"
+  },
+  {
+   "id": "e-witch-higashi-lake",
+   "kind": "witch",
+   "name": "湖之魔女",
+   "jp": "湖の魔女",
+   "aliases": [],
+   "keys": [
+    "x:湖の魔女"
+   ],
+   "page": false,
+   "group": "",
+   "short": "數十年前出現在東之湖、被封印在湖中的魔女，在〈神濱大東團地的黃昏〉中因封印被打破而復活，最後被麗良等四人擊倒。"
+  },
+  {
+   "id": "e-witch-yukuni-city",
+   "kind": "witch",
+   "name": "湯國市的魔女",
+   "jp": "湯国市の魔女",
+   "aliases": [],
+   "keys": [
+    "x:湯国市の魔女"
+   ],
+   "page": false,
+   "group": "",
+   "short": "活動〈灰色革命〉中湯國市近期出現的魔女群，都是當地同伴魔法少女魔女化而來，包括青梅竹馬、水泳部部長等人的魔女。"
+  },
+  {
+   "id": "e-witch-ch2-kaede",
+   "kind": "witch",
+   "name": "第2章楓遭遇的魔女",
+   "jp": "無名の魔女",
+   "aliases": [],
+   "keys": [
+    "x:無名の魔女（101202-5）"
+   ],
+   "page": false,
+   "group": "",
+   "short": "第I部第2章秋野楓獨自苦戰的無名魔女，情形與彩羽初遇楓時一模一樣，最後被彩羽與楓合力打倒。"
+  },
+  {
+   "id": "e-witch-dog-like",
+   "kind": "witch",
+   "name": "像狗一樣的魔女",
+   "jp": "犬のような魔女",
+   "aliases": [],
+   "keys": [
+    "x:犬のような魔女"
+   ],
+   "page": false,
+   "group": "",
+   "short": "活動〈鏡之國的巧克力匠人〉中讓沙耶香與杏子陷入跳舞遊戲之夢的魔女，獎品是巧克力蛋糕，最後被兩人聯手打倒。"
+  },
+  {
+   "id": "e-witch-riko-story",
+   "kind": "witch",
+   "name": "理子打倒的魔女",
+   "jp": "理子が戦った魔女",
+   "aliases": [],
+   "keys": [
+    "x:理子が戦った魔女"
+   ],
+   "page": false,
+   "group": "",
+   "short": "千秋理子角色劇情中登場的魔女（共兩隻），其中一隻在晚上九點後出現，被理子輕鬆打倒。"
+  },
+  {
+   "id": "e-witch-sand-play",
+   "kind": "witch",
+   "name": "玩沙的魔女",
+   "jp": "砂遊びの魔女",
+   "aliases": [],
+   "keys": [
+    "x:砂遊びの魔女"
+   ],
+   "page": false,
+   "group": "",
+   "short": "錦木千束角色劇情中結界裡有沙堡的魔女，因玩沙被千束打擾而前來報復，最後被觀鳥令與注入魔力的千束聯手打倒。"
+  },
+  {
+   "id": "e-witch-kamihama-strong-madoka",
+   "kind": "witch",
+   "name": "神濱的強大魔女（鹿目圓篇）",
+   "jp": "神浜の強力な魔女",
+   "aliases": [],
+   "keys": [
+    "x:神浜の強力な魔女"
+   ],
+   "page": false,
+   "group": "",
+   "short": "鹿目圓角色劇情中魔力波動強、擄人吸取生命力的頑強魔女，最後被巴麻美的Tiro Finale擊敗。"
+  },
+  {
+   "id": "e-witch-kamihama-generic",
+   "kind": "witch",
+   "name": "神濱的魔女",
+   "jp": "神浜の魔女",
+   "aliases": [],
+   "keys": [
+    "x:神浜の魔女"
+   ],
+   "page": false,
+   "group": "",
+   "short": "神濱的魔女普遍強大、言語如亂碼；支線劇情中巴麻美把它們帶進見瀧原，Puella Historia中也出現從記憶實體化的個體。"
+  },
+  {
+   "id": "e-witch-mitama-training-kyoko-felicia",
+   "kind": "witch",
+   "name": "杏子與菲莉希亞遭遇的魔女",
+   "jp": "杏子とフェリシアが遭遇した魔女",
+   "aliases": [],
+   "keys": [
+    "x:神浜の魔女（杏子とフェリシア）"
+   ],
+   "page": false,
+   "group": "",
+   "short": "御魂特訓杏子、菲莉希亞篇中動作靈活的魔女，被菲莉希亞一擊打倒，掉落的悲嘆之種由兩人分享。"
+  },
+  {
+   "id": "e-witch-outside-kamihama-strong",
+   "kind": "witch",
+   "name": "神濱市外的強大魔女",
+   "jp": "神浜市外の強力な魔女",
+   "aliases": [],
+   "keys": [
+    "x:神浜市外の強力な魔女"
+   ],
+   "page": false,
+   "group": "",
+   "short": "在神濱市外出現的強大魔女，香春優奈獨自迎戰苦戰，七瀨幸佳與柚希姊妹支援後擊敗，出結界時眾人已身在陌生山中。"
+  },
+  {
+   "id": "e-witch-nursery-rhyme",
+   "kind": "witch",
+   "name": "唱童謠的魔女",
+   "jp": "童唄を唄う魔女",
+   "aliases": [],
+   "keys": [
+    "x:童唄を唄う魔女"
+   ],
+   "page": false,
+   "group": "",
+   "short": "在祭典之夜以火焰燒死美琴椿雙親的魔女，椿為得到打倒它的力量而成為魔法少女，約一年後闖入其結界再戰。"
+  },
+  {
+   "id": "e-witch-attacked-sae",
+   "kind": "witch",
+   "name": "襲擊紗枝的魔女",
+   "jp": "紗枝を襲った魔女",
+   "aliases": [],
+   "keys": [
+    "x:紗枝を襲った魔女"
+   ],
+   "page": false,
+   "group": "",
+   "short": "活動〈始於反覆的夢〉中在分株鏡界深處出現、魔力與鏡之魔女完全不同的魔女，襲擊桐野紗枝並把人引誘到結界深處。"
+  },
+  {
+   "id": "e-witch-hatched-by-oriko",
+   "kind": "witch",
+   "name": "織莉子以悲嘆之種孵出的魔女",
+   "jp": "織莉子がグリーフシードから孵した魔女",
+   "aliases": [],
+   "keys": [
+    "x:織莉子が孵した魔女"
+   ],
+   "page": false,
+   "group": "",
+   "short": "美國織莉子角色劇情中，織莉子在神濱把用到極限的悲嘆之種孵回的魔女，其結界困住千歲由麻，使她苦戰重傷。"
+  },
+  {
+   "id": "e-witch-attacked-oriko",
+   "kind": "witch",
+   "name": "襲擊織莉子的魔女",
+   "jp": "織莉子を襲った魔女",
+   "aliases": [],
+   "keys": [
+    "x:織莉子を襲った魔女"
+   ],
+   "page": false,
+   "group": "",
+   "short": "活動〈My Only Salvation〉中在神濱攻擊美國織莉子的魔女，會念誦像倒唸阿彌陀經般的佛經文字。"
+  },
+  {
+   "id": "e-witch-trap-barrier",
+   "kind": "witch",
+   "name": "設陷阱結界的魔女",
+   "jp": "身動きを封じる結界の魔女",
+   "aliases": [],
+   "keys": [
+    "x:罠の結界の魔女"
+   ],
+   "page": false,
+   "group": "",
+   "short": "秋野楓角色劇情中讓使魔故意被發現、把魔法少女引到深處困住雙腳再從背後攻擊的魔女，楓說以前也遇過同樣情況。"
+  },
+  {
+   "id": "e-witch-tsubaki-foster",
+   "kind": "witch",
+   "name": "對養母女下魔女之吻的魔女",
+   "jp": "里親と里子に口づけした魔女",
+   "aliases": [],
+   "keys": [
+    "x:美琴椿ストーリーの魔女"
+   ],
+   "page": false,
+   "group": "",
+   "short": "美琴椿角色劇情中放大養母與養女之間自責與隔閡的魔女，把養女帶進結界，最後被椿識破佯攻後斬殺。"
+  },
+  {
+   "id": "e-witch-art-museum",
+   "kind": "witch",
+   "name": "美術館的魔女",
+   "jp": "美術館の魔女",
+   "aliases": [],
+   "keys": [
+    "x:美術館の魔女"
+   ],
+   "page": false,
+   "group": "",
+   "short": "梢麻友角色劇情中在神濱現代美術館特別展示室張開結界的魔女，專挑阿見莉愛攻擊，直到她魔力耗盡。"
+  },
+  {
+   "id": "e-witch-nature-center",
+   "kind": "witch",
+   "name": "自然中心森林的魔女",
+   "jp": "自然センターの森の魔女",
+   "aliases": [],
+   "keys": [
+    "x:自然センターの魔女"
+   ],
+   "page": false,
+   "group": "",
+   "short": "柚希步鳥角色劇情中在住宿研修地點附近森林張開結界、對柚希理音施下魔女之吻的魔女，步鳥覺得它是真正的怪物。"
+  },
+  {
+   "id": "e-witch-bride",
+   "kind": "witch",
+   "name": "對新娘下魔女之吻的魔女",
+   "jp": "花嫁に口づけした魔女",
+   "aliases": [],
+   "keys": [
+    "x:花嫁に口づけした魔女（5193）"
+   ],
+   "page": false,
+   "group": "",
+   "short": "活動〈為明天的幸福獻上花束〉中趁新娘婚前不安施下魔女之吻、讓她走進海中的魔女，被真良與心合力打倒。"
+  },
+  {
+   "id": "e-witch-young-women-disappearances",
+   "kind": "witch",
+   "name": "年輕女性失蹤事件的魔女",
+   "jp": "若い女性の失踪事件の魔女",
+   "aliases": [],
+   "keys": [
+    "x:若い女性失踪事件の魔女"
+   ],
+   "page": false,
+   "group": "",
+   "short": "活動〈離巢雛鳥仰望天空〉中造成年輕女性失蹤、被指定為環憂試驗目標的榮區魔女，最後由八千代親自打倒。"
+  },
+  {
+   "id": "e-witch-rose-garden",
+   "kind": "witch",
+   "name": "薔薇園的魔女",
+   "jp": "薔薇園の魔女",
+   "aliases": [],
+   "keys": [
+    "x:薔薇園の魔女"
+   ],
+   "page": false,
+   "group": "",
+   "short": "活動〈鏡之國的巧克力匠人〉中守護鏡之國薔薇園的魔女，讓麻美與渚陷入一起做蛋糕的幻覺並植入假記憶，最後被兩人擊敗。"
+  },
+  {
+   "id": "e-witch-from-mitakihara",
+   "kind": "witch",
+   "name": "從見瀧原來的魔女",
+   "jp": "見滝原から来た魔女",
+   "aliases": [],
+   "keys": [
+    "x:見滝原から来た魔女"
+   ],
+   "page": false,
+   "group": "",
+   "short": "活動〈Homecoming〉中在神濱作亂、擅長窺看人心的強大魔女，捕獲杏子後吸收其魔女化身之力，最後被杏子從內部消滅。"
+  },
+  {
+   "id": "e-witch-mitakihara-sturdy",
+   "kind": "witch",
+   "name": "見瀧原的堅硬魔女",
+   "jp": "頑丈な魔女",
+   "aliases": [],
+   "keys": [
+    "x:見滝原の頑丈な魔女"
+   ],
+   "page": false,
+   "group": "",
+   "short": "巴麻美（泳裝ver.）劇情中外殼硬到杏子的槍劃不開的魔女，杏子與渚打不過而撤退，最後被麻美打倒。"
+  },
+  {
+   "id": "e-witch-mitakihara-cuddly",
+   "kind": "witch",
+   "name": "見瀧原的魔女（The Cuddly Despairs）",
+   "jp": "見滝原の魔女",
+   "aliases": [],
+   "keys": [
+    "x:見滝原の魔女"
+   ],
+   "page": false,
+   "group": "",
+   "short": "活動〈The Cuddly Despairs〉中一名魔法少女追丘比時誤入其結界的魔女，被巴麻美以Tiro Finale一擊消滅。"
+  },
+  {
+   "id": "e-witch-mitakihara-lure",
+   "kind": "witch",
+   "name": "見瀧原引誘人的魔女",
+   "jp": "見滝原で人を誘い込んだ魔女",
+   "aliases": [],
+   "keys": [
+    "x:見滝原の魔女（5100）"
+   ],
+   "page": false,
+   "group": "",
+   "short": "在見瀧原以魔女之吻把一對母女引進結界的魔女，大量使魔阻擋優奈與知花，最後被巴麻美的Tiro Finale打倒。"
+  },
+  {
+   "id": "e-witch-mitakihara-school-dream",
+   "kind": "witch",
+   "name": "見瀧原中學夢境的魔女",
+   "jp": "見滝原中学の夢を見せる魔女",
+   "aliases": [],
+   "keys": [
+    "x:見滝原中学の夢の魔女"
+   ],
+   "page": false,
+   "group": "",
+   "short": "活動〈鏡之國的巧克力匠人〉中讓圓與焰困在焰轉學當天早上不斷重複的幻境的魔女，敲響放學鐘後被三人擊敗。"
+  },
+  {
+   "id": "e-witch-lost",
+   "kind": "witch",
+   "name": "迷路魔女",
+   "jp": "迷子の魔女",
+   "aliases": [],
+   "keys": [
+    "x:迷子の魔女（仮称）"
+   ],
+   "page": false,
+   "group": "",
+   "short": "支線劇情第I部第10章中在風見野與見瀧原四處移動造成失蹤的魔女，路線不規則像迷了路，最後被麻美與圓合擊打倒。"
+  },
+  {
+   "id": "e-witch-serial-theft",
+   "kind": "witch",
+   "name": "連續盜竊事件的魔女",
+   "jp": "連続盗難事件の魔女",
+   "aliases": [
+    "盗みの魔女"
+   ],
+   "keys": [
+    "x:連続盗難事件の魔女"
+   ],
+   "page": false,
+   "group": "",
+   "short": "活動〈呆萌少女要加油〉中派使魔奪走人們重要物品、以魔女之吻讓人起占有慾偷竊的魔女，最後被莉愛的Magia擊敗。"
+  },
+  {
+   "id": "e-witch-sports-day",
+   "kind": "witch",
+   "name": "運動之魔女",
+   "jp": "運動の魔女",
+   "aliases": [],
+   "keys": [
+    "x:運動の魔女"
+   ],
+   "page": false,
+   "group": "",
+   "short": "搞笑活動〈神濱大運動會〉中奪走大家幹勁的魔女，穿運動服、討厭團體行動，最後被小圓前輩與小彩羽打倒。"
+  },
+  {
+   "id": "e-witch-valentine-self-destruct",
+   "kind": "witch",
+   "name": "雛乃打倒的自爆魔女",
+   "jp": "バレンタインの魔女",
+   "aliases": [],
+   "keys": [
+    "x:都ひなのが倒した魔女"
+   ],
+   "page": false,
+   "group": "",
+   "short": "活動〈繽紛情人節〉中在情人節傍晚把都雛乃喜歡的男生捲進結界的魔女，被擊倒後自爆，讓雛乃險些喪命。"
+  },
+  {
+   "id": "e-witch-steel-tower",
+   "kind": "witch",
+   "name": "鐵塔頂端的魔女",
+   "jp": "鉄塔の上の結界の魔女",
+   "aliases": [],
+   "keys": [
+    "x:鉄塔の魔女"
+   ],
+   "page": false,
+   "group": "",
+   "short": "三栗菖蒲角色劇情中結界位於數十公尺高鐵塔上的魔女，讓菖蒲與菲莉希亞都受傷，最後被兩人同時攻擊打倒。"
+  },
+  {
+   "id": "e-witch-bewitched-elder",
+   "kind": "witch",
+   "name": "魅惑長老的魔女",
+   "jp": "長老を魅入った魔女",
+   "aliases": [],
+   "keys": [
+    "x:長老を魅入った魔女"
+   ],
+   "page": false,
+   "group": "",
+   "short": "〈Puella Historia 亞歷山德里亞的蜃樓篇〉中魅惑長老使其撞壁而死、再把眾人拉進結界的魔女，被旭等人擊倒。"
+  },
+  {
+   "id": "e-witch-radio-tower",
+   "kind": "witch",
+   "name": "電波塔的魔女",
+   "jp": "電波塔の魔女",
+   "aliases": [],
+   "keys": [
+    "x:電波塔の魔女"
+   ],
+   "page": false,
+   "group": "",
+   "short": "第I部第5章盤踞電波塔、以魔女之吻引誘多名受害者準備集體跳樓的魔女，被彩羽與圓集中一點的合射打倒。"
+  },
+  {
+   "id": "e-witch-reitouko",
+   "kind": "witch",
+   "name": "冷凍庫孵化的魔女群",
+   "jp": "レイトウコの魔女たち",
+   "aliases": [],
+   "keys": [
+    "x:レイトウコの魔女たち"
+   ],
+   "page": false,
+   "group": "",
+   "short": "活動〈The Cuddly Despairs〉中冷凍庫崩潰後，噴水池裡的黑寶石一齊孵化而成的魔女群，最後被和美等人一併消滅。"
+  },
+  {
+   "id": "e-familiar",
+   "kind": "concept",
+   "name": "使魔",
+   "jp": "使い魔",
+   "aliases": [
+    "手下",
+    "悪鬼の子分"
+   ],
+   "keys": [
+    "x:使い魔"
+   ],
+   "page": true,
+   "group": "",
+   "short": "魔女的手下，也會張開結界、操縱人類，吃人後會長成魔女，但不持有悲嘆之種；神濱的使魔比見瀧原的強得多。"
+  },
+  {
+   "id": "e-familiar-mirrors-copy",
+   "kind": "familiar",
+   "name": "鏡界複製體",
+   "jp": "ミラーズのコピー",
+   "aliases": [
+    "コピー",
+    "偽者"
+   ],
+   "keys": [
+    "x:ミラーズのコピー"
+   ],
+   "page": true,
+   "group": "",
+   "short": "鏡界中以闖入的魔法少女為模子造出的使魔，外表、固有魔法乃至部分記憶都能複製，但性格與自稱常和本人不同。"
+  },
+  {
+   "id": "e-familiar-mirrors",
+   "kind": "familiar",
+   "name": "鏡界使魔",
+   "jp": "ミラーズの使い魔",
+   "aliases": [
+    "鏡の魔女の使い魔"
+   ],
+   "keys": [
+    "x:ミラーズの使い魔"
+   ],
+   "page": true,
+   "group": "",
+   "short": "鏡之魔女的使魔，會到現實中發送招待狀把魔法少女引進鏡界並製作複製體，累積穢氣後可能長成新的鏡之魔女。"
+  },
+  {
+   "id": "e-familiar-magius-copies",
+   "kind": "familiar",
+   "name": "瑪吉斯的複製體",
+   "jp": "マギウスのコピー",
+   "aliases": [],
+   "keys": [
+    "x:マギウスのコピー"
+   ],
+   "page": false,
+   "group": "",
+   "short": "第I部第9章出現的冒牌燈花、音夢與阿莉娜，是無盡鏡界的複製體，從自稱等破綻被識破，實力遠不及本人。"
+  },
+  {
+   "id": "e-familiar-kaede-copy",
+   "kind": "familiar",
+   "name": "楓的複製體",
+   "jp": "かえでのコピー",
+   "aliases": [],
+   "keys": [
+    "x:かえでのコピー"
+   ],
+   "page": false,
+   "group": "",
+   "short": "在鏡界隱藏房間出現的秋野楓複製體，向花凜說明新瑪吉斯之戰已結束、大家都在找她，並說主人在等她。"
+  },
+  {
+   "id": "e-familiar-sayaka-copy",
+   "kind": "familiar",
+   "name": "沙耶香的複製體",
+   "jp": "さやかのコピー",
+   "aliases": [],
+   "keys": [
+    "x:さやかのコピー"
+   ],
+   "page": false,
+   "group": "",
+   "short": "美樹沙耶香（衝浪ver.）劇情中的鏡界複製體，說話方式與本人不同卻保有她數月前的記憶，狡猾地把圓與焰誘入陷阱。"
+  },
+  {
+   "id": "e-familiar-star2-shadows",
+   "kind": "familiar",
+   "name": "★2魔法少女之影",
+   "jp": "星２魔法少女の影",
+   "aliases": [],
+   "keys": [
+    "x:星２魔法少女の影"
+   ],
+   "page": false,
+   "group": "",
+   "short": "搞笑活動〈神濱末日決戰〉中從至高彩羽斗篷撒出的影子，每出現一次某個數字就增加，戲仿抽到★2的轉蛋。"
+  },
+  {
+   "id": "e-familiar-eve",
+   "kind": "familiar",
+   "name": "胚胎夏娃的使魔",
+   "jp": "イブの使い魔",
+   "aliases": [],
+   "keys": [
+    "x:イブの使い魔"
+   ],
+   "page": false,
+   "group": "",
+   "short": "胚胎夏娃散布到全神濱的使魔，會像砲彈般直線衝鋒、以龍捲風收集東西築巢，並與瓦爾普吉斯之夜的使魔互相吞食。"
+  },
+  {
+   "id": "e-familiar-walpurgisnacht",
+   "kind": "familiar",
+   "name": "瓦爾普吉斯之夜的使魔",
+   "jp": "ワルプルギスの夜の使い魔",
+   "aliases": [],
+   "keys": [
+    "x:ワルプルギスの夜の使い魔"
+   ],
+   "page": false,
+   "group": "",
+   "short": "瓦爾普吉斯之夜來襲時散布神濱的使魔，不需結界就能出現，強度遠超一般使魔，會直線衝鋒，也出現在灣岸以外地區。"
+  },
+  {
+   "id": "e-familiar-curry",
+   "kind": "familiar",
+   "name": "咖哩魔女的使魔",
+   "jp": "カレーの魔女の使い魔",
+   "aliases": [],
+   "keys": [
+    "x:カレーの魔女の使い魔"
+   ],
+   "page": false,
+   "group": "",
+   "short": "CoCo壹番屋聯動劇情中咖哩魔女的使魔，追擊搬運司機的八千代，大部分則群聚在卡車上搶奪咖哩貨物。"
+  },
+  {
+   "id": "e-familiar-manatsu",
+   "kind": "familiar",
+   "name": "看不見的使魔",
+   "jp": "見えない使い魔",
+   "aliases": [],
+   "keys": [
+    "x:マナツの魔女の使い魔"
+   ],
+   "page": false,
+   "group": "",
+   "short": "瑪納茲魔女的兩隻隱形使魔，比主人更小更難瞄準，被渚與焰丟出的游泳圈套住作記號後，由麻美與杏子合力擊敗。"
+  },
+  {
+   "id": "e-familiar-shinon",
+   "kind": "familiar",
+   "name": "襲擊詩音的使魔",
+   "jp": "しのんを襲った使い魔",
+   "aliases": [
+    "路地裏の使い魔"
+   ],
+   "keys": [
+    "x:しのんを襲った使い魔"
+   ],
+   "page": false,
+   "group": "",
+   "short": "佐倉杏子（scene0 ver.）劇情中在集團自殺現場巷子設下結界的使魔，以魔女之吻把詩音引進迷宮結界害死她，被杏子擊殺。"
+  },
+  {
+   "id": "e-familiar-serial-theft",
+   "kind": "familiar",
+   "name": "連續盜竊事件魔女的使魔",
+   "jp": "連続盗難事件の魔女の使い魔",
+   "aliases": [],
+   "keys": [
+    "x:連続盗難事件の魔女の使い魔"
+   ],
+   "page": false,
+   "group": "",
+   "short": "活動〈呆萌少女要加油〉中替盜竊魔女奪走人們重要物品的使魔，速度極快並執拗鎖定麻友，偷走誘餌吊墜而暴露魔女位置。"
+  },
+  {
+   "id": "e-familiar-daito-danchi",
+   "kind": "familiar",
+   "name": "神濱大東團地的使魔",
+   "jp": "神浜大東団地の使い魔",
+   "aliases": [],
+   "keys": [
+    "x:神浜大東団地の使い魔"
+   ],
+   "page": false,
+   "group": "",
+   "short": "活動〈拜拜，明天見〉中在團地商店街與屋頂反覆出現的使魔，會說「餌」之類簡短人話，並操控居民埋伏跟蹤者。"
+  },
+  {
+   "id": "e-familiar-venus-temple",
+   "kind": "familiar",
+   "name": "維納斯神殿的使魔",
+   "jp": "ウェヌス神殿の使い魔",
+   "aliases": [],
+   "keys": [
+    "x:ウェヌス神殿の使い魔"
+   ],
+   "page": false,
+   "group": "",
+   "short": "阿瑪琉莉絲角色劇情中在交易所前展開結界、魅惑蓋烏斯的使魔，是維納斯神殿幽靈騷動的正體，被阿瑪琉莉絲等人擊退。"
+  },
+  {
+   "id": "e-familiar-girls-in-the-hood",
+   "kind": "familiar",
+   "name": "襲擊光音的使魔",
+   "jp": "みつねを襲った使い魔",
+   "aliases": [],
+   "keys": [
+    "x:使い魔（5111）"
+   ],
+   "page": false,
+   "group": "",
+   "short": "活動〈Girls in the Hood〉中加奈惠追查的使魔，在她轉去對付更強的魔女時襲擊跟蹤的三輪光音，被趕來的潤擊倒。"
+  },
+  {
+   "id": "e-familiar-false-town-children",
+   "kind": "familiar",
+   "name": "偽街之子",
+   "jp": "偽街の子供たち",
+   "aliases": [],
+   "keys": [
+    "x:偽街の子供たち"
+   ],
+   "page": false,
+   "group": "",
+   "short": "惡魔焰角色劇情中曉美焰魔女化時出現的使魔群，反覆喊著「Fort! Da!」。"
+  },
+  {
+   "id": "e-familiar-hokuyo-mountain",
+   "kind": "familiar",
+   "name": "北養區山中魔女的使魔",
+   "jp": "北養区山中の魔女の使い魔",
+   "aliases": [],
+   "keys": [
+    "x:北養区山中の魔女の使い魔"
+   ],
+   "page": false,
+   "group": "",
+   "short": "活動〈離巢雛鳥仰望天空〉中北養區山中魔女的使魔，比一般使魔強一個等級且無窮無盡，會在魔女前築起厚牆。"
+  },
+  {
+   "id": "e-familiar-ghost-knight",
+   "kind": "familiar",
+   "name": "幽靈騎士",
+   "jp": "幽霊騎士",
+   "aliases": [],
+   "keys": [
+    "x:幽霊騎士"
+   ],
+   "page": false,
+   "group": "",
+   "short": "1429年前後在法國急增的盔甲型使魔，能張開結界製造幻術、冒充騎士團成員，在愛麗莎角色劇情中登場。"
+  },
+  {
+   "id": "e-familiar-old-school-building",
+   "kind": "familiar",
+   "name": "舊校舍魔女的使魔",
+   "jp": "旧校舎の魔女の使い魔",
+   "aliases": [],
+   "keys": [
+    "x:旧校舎の魔女の使い魔"
+   ],
+   "page": false,
+   "group": "",
+   "short": "舊校舍魔女的使魔，在七瀨幸佳接近水名女學園舊校舍時三度襲擊她，越接近妨害越激烈。"
+  },
+  {
+   "id": "e-familiar-kabuwake-al-chan",
+   "kind": "familiar",
+   "name": "分株之魔女的使魔（小阿魯警報篇）",
+   "jp": "株分けの魔女の使い魔",
+   "aliases": [],
+   "keys": [
+    "x:株分けの魔女の使い魔（5178）"
+   ],
+   "page": false,
+   "group": "",
+   "short": "活動〈不對勁！小阿魯警報！〉中能把自身魔力反應偽裝成特定魔法少女的使魔，全數被消滅後魔女位置因而暴露。"
+  },
+  {
+   "id": "e-familiar-hospital-front",
+   "kind": "familiar",
+   "name": "醫院前的使魔",
+   "jp": "病院前の使い魔",
+   "aliases": [],
+   "keys": [
+    "x:病院前の使い魔"
+   ],
+   "page": false,
+   "group": "",
+   "short": "曉美焰（scene0 ver.）劇情中趁焰打倒醫院附近魔女後入駐廢棄大樓的使魔，會迷住迷路的孩子並引進結界。"
+  },
+  {
+   "id": "e-familiar-symbol",
+   "kind": "familiar",
+   "name": "象徵之魔女的使魔",
+   "jp": "象徴の魔女の使い魔",
+   "aliases": [],
+   "keys": [
+    "x:象徴の魔女の使い魔"
+   ],
+   "page": false,
+   "group": "",
+   "short": "象徵之魔女的使魔，是神濱極常見的使魔，常掉落調整屋用來強化的魔力之塊，大家早已習慣其魔力而難以察覺魔女。"
+  },
+  {
+   "id": "e-familiar-fate-chocolate",
+   "kind": "familiar",
+   "name": "搶奪運命巧克力的魔女手下",
+   "jp": "運命チョコを奪う魔女の手下",
+   "aliases": [],
+   "keys": [
+    "x:運命チョコを奪う魔女の手下"
+   ],
+   "page": false,
+   "group": "",
+   "short": "活動〈繽紛情人節〉中動作極快、專門搶奪客人運命巧克力的魔女手下，被搶的人隨即昏迷，一般客人看不見它們。"
+  },
+  {
+   "id": "e-familiar-mizuna-ward",
+   "kind": "familiar",
+   "name": "水名區的使魔",
+   "jp": "水名区の使い魔",
+   "aliases": [],
+   "keys": [
+    "x:水名区の使い魔（子供を狙う男を操った使い魔）"
+   ],
+   "page": false,
+   "group": "",
+   "short": "活動〈離巢雛鳥仰望天空〉中在水名區觀光地操縱男子尋找孩子的使魔，被環憂引出結界後擊倒。"
+  },
+  {
+   "id": "e-familiar-name-less-ai",
+   "kind": "familiar",
+   "name": "無名人工智慧之謠的使魔",
+   "jp": "名無し人工知能のウワサの使い魔",
+   "aliases": [],
+   "keys": [
+    "x:名無し人工知能のウワサの使い魔"
+   ],
+   "page": false,
+   "group": "",
+   "short": "第I部第5章在電波世界中攻擊彩羽、圓、焰的謠方小怪物，彩羽說對付它們和對付使魔或魔女一樣即可。"
+  },
+  {
+   "id": "e-uwasa-name-less-ai",
+   "kind": "uwasa",
+   "name": "無名人工智慧之謠",
+   "jp": "名無し人工知能のウワサ",
+   "aliases": [
+    "アイ",
+    "愛",
+    "小愛",
+    "名無しさん",
+    "ひとりぼっちの最果てのウワサ",
+    "孤獨的最果之謠"
+   ],
+   "keys": [
+    "x:名無し人工知能のウワサ",
+    "x:アイ",
+    "x:ひとりぼっちの最果てのウワサ"
+   ],
+   "page": true,
+   "group": "",
+   "short": "柊音夢創造、漂流在電波塔附近電波中的謠，被二葉莎奈取名為「愛」；囚禁莎奈並與她成為摯友，最後主動請魔法少女消滅自己。"
+  },
+  {
+   "id": "e-uwasa-kuchiyose-shrine",
+   "kind": "uwasa",
+   "name": "口寄神社之謠",
+   "jp": "口寄せ神社のウワサ",
+   "aliases": [
+    "口寄せ神社",
+    "マチビト馬のウワサ",
+    "待人馬之謠"
+   ],
+   "keys": [
+    "x:口寄せ神社のウワサ",
+    "x:口寄せ神社",
+    "x:口寄せ神社のうわさ",
+    "x:マチビト馬のウワサ"
+   ],
+   "page": true,
+   "group": "",
+   "short": "在水名神社繪馬寫下想見之人並參拜，就能見到對方卻幸福得回不來的謠；被消除後以待人馬之謠之名留在音夢的書中。"
+  },
+  {
+   "id": "e-uwasa-zekkou-rule",
+   "kind": "uwasa",
+   "name": "絕交規則之謠",
+   "jp": "絶交ルールのウワサ",
+   "aliases": [
+    "絶交ルール",
+    "絶交階段のウワサ",
+    "絕交階梯之謠",
+    "階段さん"
+   ],
+   "keys": [
+    "x:絶交ルールのウワサ",
+    "x:絶交ルール",
+    "x:絶交ルールのうわさ",
+    "x:絶交階段のウワサ"
+   ],
+   "page": true,
+   "group": "",
+   "short": "吵架說了絕交後若道歉，就會被怪物抓去無止盡打掃階梯的謠；第I部初期擄走楓與玲奈，被消除後仍留在音夢的書中。"
+  },
+  {
+   "id": "e-uwasa-misery-water",
+   "kind": "uwasa",
+   "name": "悲慘之水之謠",
+   "jp": "ミザリーウォーターのウワサ",
+   "aliases": [
+    "ミザリーウォーター",
+    "ミザリーリュトンのウワサ",
+    "フクロウ印の給水屋さん",
+    "貓頭鷹印給水屋",
+    "苦難之水之謠"
+   ],
+   "keys": [
+    "x:ミザリーウォーターのウワサ",
+    "x:ミザリーウォーター",
+    "x:ミザリーウォーターのうわさ",
+    "x:ミザリーリュトンのウワサ",
+    "x:フクロウ印の給水屋さん"
+   ],
+   "page": true,
+   "group": "",
+   "short": "柊音夢製作的謠，以貓頭鷹印給水屋的免費好水誘人飲用，喝下者頭上會飄落倒數24小時的紙片並接連遭遇不幸。"
+  },
+  {
+   "id": "e-uwasa-misery-water-guard",
+   "kind": "uwasa",
+   "name": "悲慘之水的護衛謠",
+   "jp": "ミザリーウォーターを守るウワサ",
+   "aliases": [],
+   "keys": [
+    "x:ミザリーウォーターの護衛ウワサ"
+   ],
+   "page": false,
+   "group": "",
+   "short": "第I部第4章在悲慘之水之謠結界中出現、守護本體的小型謠，叫聲像貓頭鷹，名稱不明。"
+  },
+  {
+   "id": "e-uwasa-memory-museum",
+   "kind": "uwasa",
+   "name": "記憶博物館之謠",
+   "jp": "記憶ミュージアムのウワサ",
+   "aliases": [
+    "記憶ミュージアム",
+    "記憶キュレーターのウワサ",
+    "記憶策展人之謠"
+   ],
+   "keys": [
+    "x:記憶ミュージアムのウワサ",
+    "x:記憶ミュージアム",
+    "x:記憶キュレーターのウワサ"
+   ],
+   "page": true,
+   "group": "",
+   "short": "設在榮區廢棄神濱記錄博物館的謠，搖鈴即可進入書庫閱讀他人的記憶之書；瑪吉斯之翼用它洗腦新人，後來也留在音夢書中。"
+  },
+  {
+   "id": "e-uwasa-chelation-land",
+   "kind": "uwasa",
+   "name": "螯合樂園之謠",
+   "jp": "キレーションランドのウワサ",
+   "aliases": [
+    "Chelation Land之謠"
+   ],
+   "keys": [
+    "x:キレーションランドのウワサ"
+   ],
+   "page": true,
+   "group": "",
+   "short": "柊音夢設計、以由比鶴乃為管理人的遊樂園之謠，讓人流連不歸，客滿時把多出來的人「退場」以收集感情能量。"
+  },
+  {
+   "id": "e-uwasa-chelate-big-ferris",
+   "kind": "uwasa",
+   "name": "螯合大摩天輪之謠",
+   "jp": "キレートビッグフェリスのウワサ",
+   "aliases": [
+    "グル",
+    "古魯"
+   ],
+   "keys": [
+    "x:キレートビッグフェリスのウワサ",
+    "x:グル"
+   ],
+   "page": false,
+   "group": "",
+   "short": "螯合樂園裡會動會說話的摩天輪之謠，語尾加「グル」，關心管理人鶴乃；樂園消失後仍在音夢的書中與萬年櫻之謠交談。"
+  },
+  {
+   "id": "e-uwasa-chelate-mascot",
+   "kind": "uwasa",
+   "name": "螯合吉祥物之謠",
+   "jp": "キレートマスコットのウワサ",
+   "aliases": [
+    "パカ",
+    "帕卡"
+   ],
+   "keys": [
+    "x:キレートマスコットのウワサ",
+    "x:パカ"
+   ],
+   "page": false,
+   "group": "",
+   "short": "螯合樂園的旋轉木馬吉祥物之謠，自稱帕卡、語尾「パカ」，曾與鶴乃合體讓她成為謠的一部分，之後在音夢書中擔心鶴乃。"
+  },
+  {
+   "id": "e-uwasa-herald",
+   "kind": "uwasa",
+   "name": "謠的散播者",
+   "jp": "ウワサさん",
+   "aliases": [
+    "うわさを広める存在",
+    "うわさを広めるもの",
+    "謠的播報員"
+   ],
+   "keys": [
+    "x:うわさを広める存在",
+    "x:うわさを広めるもの",
+    "x:ウワサさん"
+   ],
+   "page": true,
+   "group": "",
+   "short": "貼在學生身邊反覆唱誦「アラもう聞いた？誰から聞いた？」散播謠內容的怪異存在，沒有結界，受瑪吉斯之翼保護。"
+  },
+  {
+   "id": "e-uwasa-seijo",
+   "kind": "uwasa",
+   "name": "聖女之謠",
+   "jp": "聖女のウワサ",
+   "aliases": [
+    "聖女のうわさ",
+    "神浜聖女のウワサ",
+    "神濱聖女之謠"
+   ],
+   "keys": [
+    "x:聖女のウワサ",
+    "x:巴マミに憑いていたウワサ",
+    "x:神浜聖女のウワサ"
+   ],
+   "page": true,
+   "group": "",
+   "short": "柊音夢為了讓巴麻美融合而想出的救濟之謠，融合者會替困擾的人解決煩惱，代價是價值觀逐漸扭曲、只為瑪吉斯行動。"
+  },
+  {
+   "id": "e-uwasa-kaze-no-dendoushi",
+   "kind": "uwasa",
+   "name": "風之傳道師之謠",
+   "jp": "風の伝道師のウワサ",
+   "aliases": [
+    "リィちゃん",
+    "莉醬",
+    "柊ねむの最後のウワサ"
+   ],
+   "keys": [
+    "x:風の伝道師のウワサ",
+    "x:柊ねむの最後のウワサ"
+   ],
+   "page": true,
+   "group": "",
+   "short": "柊音夢最後製造、要向世間傳播魔法少女之事的謠，半途生成後附在佐鳥籠目身上，保護她並讓她聽見眾人的心聲。"
+  },
+  {
+   "id": "e-uwasa-receiver-pendant",
+   "kind": "uwasa",
+   "name": "接收墜飾之謠",
+   "jp": "受信ペンダントのウワサ",
+   "aliases": [
+    "受信ペンダント",
+    "接收項鍊之謠"
+   ],
+   "keys": [
+    "x:受信ペンダントのウワサ"
+   ],
+   "page": true,
+   "group": "",
+   "short": "柊音夢製作並授予羽根的謠，戴上金色墜飾就會失去感情、對瑪吉斯言聽計從；強行毀掉墜飾會引出本體。"
+  },
+  {
+   "id": "e-uwasa-kegawa-gami",
+   "kind": "uwasa",
+   "name": "毛皮神之謠",
+   "jp": "毛皮神のウワサ",
+   "aliases": [],
+   "keys": [
+    "x:毛皮神のウワサ"
+   ],
+   "page": true,
+   "group": "",
+   "short": "以壽命為代價溫暖受凍之人的謠，奪走壽命即可剝奪自由；第I部第10章阿莉娜穿上它，藉此控制胚胎夏娃。"
+  },
+  {
+   "id": "e-uwasa-happy-stamp",
+   "kind": "uwasa",
+   "name": "快樂印章之謠",
+   "jp": "ハッピースタンプのウワサ",
+   "aliases": [],
+   "keys": [
+    "x:ハッピースタンプのウワサ"
+   ],
+   "page": true,
+   "group": "",
+   "short": "活動〈阿莉娜進城來〉中只在聖誕節發動的謠，以蓋著HAPPY印章的黑卡搶在毛皮神之謠之前，把目標的命運導向好運。"
+  },
+  {
+   "id": "e-uwasa-yakkami-coward",
+   "kind": "uwasa",
+   "name": "嫉妒膽小鬼之謠",
+   "jp": "やっかみカワードのウワサ",
+   "aliases": [],
+   "keys": [
+    "x:やっかみカワードのウワサ"
+   ],
+   "page": true,
+   "group": "",
+   "short": "柊音夢製作的新謠，借用對現狀不滿者的外形出現並詛咒被它嫉妒的人；附在黑江身上作亂，最後被黑江與彩羽消滅。"
+  },
+  {
+   "id": "e-uwasa-kongara-ruins",
+   "kind": "uwasa",
+   "name": "糾纏廢墟之謠",
+   "jp": "こんがら廃墟のウワサ",
+   "aliases": [],
+   "keys": [
+    "x:こんがら廃墟のウワサ"
+   ],
+   "page": true,
+   "group": "",
+   "short": "柊音夢為實驗煩惱轉為解決能得到多少感情能量而造的謠，把持有緞帶的人以夢的形式拉進廢墟，解決煩惱後才能離開。"
+  },
+  {
+   "id": "e-uwasa-denpa-shoujo",
+   "kind": "uwasa",
+   "name": "電波少女之謠",
+   "jp": "電波少女のウワサ",
+   "aliases": [
+    "新版電波少女之謠"
+   ],
+   "keys": [
+    "x:電波少女のウワサ"
+   ],
+   "page": true,
+   "group": "",
+   "short": "活動〈Bittersweet AI Memory〉中誕生、混入莎奈魔力而長得像她的不完全謠，會擄走人的意識，最後被莎奈親手打倒。"
+  },
+  {
+   "id": "e-uwasa-hakaba-no-utage",
+   "kind": "uwasa",
+   "name": "墓場之宴之謠",
+   "jp": "墓場の宴のウワサ",
+   "aliases": [],
+   "keys": [
+    "x:墓場の宴のウワサ"
+   ],
+   "page": true,
+   "group": "",
+   "short": "柊音夢在瑪吉斯時代創造的謠，以署名水德寺的書狀邀人赴宴，考試不合格者會被打入冥土，後經鏡界在水德寺周邊重現。"
+  },
+  {
+   "id": "e-uwasa-yumemi-kagami",
+   "kind": "uwasa",
+   "name": "夢見鏡之謠",
+   "jp": "ユメミカガミのウワサ",
+   "aliases": [],
+   "keys": [
+    "x:ユメミカガミのウワサ"
+   ],
+   "page": true,
+   "group": "",
+   "short": "柊音夢創造的謠，每週抽選一人招入「如果」之夢進行心之考試，落第者永遠醒不來；在〈Only Dreamers〉中選中庫什。"
+  },
+  {
+   "id": "e-uwasa-shiawase-suzuran",
+   "kind": "uwasa",
+   "name": "幸福鈴蘭之謠",
+   "jp": "幸せスズランのウワサ",
+   "aliases": [],
+   "keys": [
+    "x:幸せスズランのウワサ"
+   ],
+   "page": true,
+   "group": "",
+   "short": "活動〈Memorable Flower〉的元凶之謠，利用日向華華莉的寂寞建構她期望的世界，召來生前美琴椿的意識並化成椿。"
+  },
+  {
+   "id": "e-uwasa-chocolate-shop-zero",
+   "kind": "uwasa",
+   "name": "知古辣屋零號店之謠",
+   "jp": "知古辣屋零号店のウワサ",
+   "aliases": [],
+   "keys": [
+    "x:知古辣屋零号店のウワサ"
+   ],
+   "page": true,
+   "group": "",
+   "short": "活動〈繽紛情人節2nd〉中的謠，是一家把偷來的女孩可能性製成可可膏販賣的批發店，被偷的女孩只能過糟糕的情人節。"
+  },
+  {
+   "id": "e-uwasa-kazumi",
+   "kind": "uwasa",
+   "name": "謠和美",
+   "jp": "ウワサかずみ",
+   "aliases": [
+    "偽和美"
+   ],
+   "keys": [
+    "x:ウワサかずみ"
+   ],
+   "page": true,
+   "group": "",
+   "short": "活動〈Another Daze〉中與和美一模一樣、散發不祥氣息的謠，沉默不語卻使用和美的招式，執拗地追擊海香與薰。"
+  },
+  {
+   "id": "e-uwasa-irekawari-street",
+   "kind": "uwasa",
+   "name": "替換大道之謠",
+   "jp": "入れ替わり通りのウワサ",
+   "aliases": [],
+   "keys": [
+    "x:入れ替わり通りのウワサ"
+   ],
+   "page": true,
+   "group": "",
+   "short": "活動〈Another Daze〉中的謠，在不屬於八方位的第九個方角出現，兩人在此相遇後會被替換，進入後怎麼走都回到原路。"
+  },
+  {
+   "id": "e-uwasa-fm-kamihama",
+   "kind": "uwasa",
+   "name": "FM神濱之謠",
+   "jp": "FM神浜のウワサ",
+   "aliases": [],
+   "keys": [
+    "x:FM神浜のウワサ"
+   ],
+   "page": false,
+   "group": "",
+   "short": "《Magia Report》世界的廣播節目成為傳聞後化成的謠，以帶魔力的電波跨越次元干涉神濱，最後被包上鋁箔的眾人擊敗。"
+  },
+  {
+   "id": "e-uwasa-oshare-monster",
+   "kind": "uwasa",
+   "name": "時髦怪物之謠",
+   "jp": "おしゃれモンスターのウワサ",
+   "aliases": [],
+   "keys": [
+    "x:おしゃれモンスターのウワサ"
+   ],
+   "page": false,
+   "group": "",
+   "short": "出現在盛裝自信的女孩身邊、把人帶進巷子的謠，不承認對方比較時髦就會被剝掉衣服，第I部第7章提及。"
+  },
+  {
+   "id": "e-uwasa-kubinashi-gang",
+   "kind": "uwasa",
+   "name": "無頭暴走族之謠",
+   "jp": "クビナシ珍走団のウワサ",
+   "aliases": [],
+   "keys": [
+    "x:クビナシ珍走団のウワサ"
+   ],
+   "page": false,
+   "group": "",
+   "short": "趁沒人看時反覆飆車、只聽得見引擎聲的謠，發現它的人會被拉進暴走族；第I部第7章討伐時遭黑羽根阻撓。"
+  },
+  {
+   "id": "e-uwasa-puzzle-tile-lock",
+   "kind": "uwasa",
+   "name": "拼圖磁磚鎖之謠",
+   "jp": "パズルタイルロックのウワサ",
+   "aliases": [],
+   "keys": [
+    "x:パズルタイルロックのウワサ"
+   ],
+   "page": false,
+   "group": "",
+   "short": "把人孔蓋與地面圖案全部對齊，就會出現通往神濱市役所隱藏金庫之路的謠，據說裡面布滿各種陷阱。"
+  },
+  {
+   "id": "e-uwasa-nozokimi-jokamachi",
+   "kind": "uwasa",
+   "name": "窺視城下町之謠",
+   "jp": "覗き見城下町のウワサ",
+   "aliases": [],
+   "keys": [
+    "x:覗き見城下町のウワサ"
+   ],
+   "page": false,
+   "group": "",
+   "short": "繞城下町一圈後從胯下往後看就能看見古老街景，但看太久會變成那邊居民的謠，第I部第7章提及。"
+  },
+  {
+   "id": "e-uwasa-tekkazuka",
+   "kind": "uwasa",
+   "name": "鐵火塚之謠",
+   "jp": "鉄火塚のウワサ",
+   "aliases": [],
+   "keys": [
+    "x:鉄火塚のウワサ"
+   ],
+   "page": false,
+   "group": "",
+   "short": "嘲笑被供奉之人就會有燒焦的手把人拖進塚裡、道謝就會消失的謠，第I部第7章被八千代與彩羽消滅。"
+  },
+  {
+   "id": "e-uwasa-rarity-star",
+   "kind": "uwasa",
+   "name": "稀有度之星之謠",
+   "jp": "レアリティースターのウワサ",
+   "aliases": [],
+   "keys": [
+    "x:レアリティースターのウワサ"
+   ],
+   "page": false,
+   "group": "",
+   "short": "搞笑活動〈神濱稀有度之星〉中《Magia Report》世界的瑪吉斯培育的謠，表面上祈禱能增加星數，實際會把人困在體內。"
+  },
+  {
+   "id": "e-uwasa-hoshikuzu-time-viewer",
+   "kind": "uwasa",
+   "name": "星屑時間觀測器之謠",
+   "jp": "星屑タイムビューワのウワサ",
+   "aliases": [],
+   "keys": [
+    "x:星屑タイムビューワのウワサ"
+   ],
+   "page": false,
+   "group": "",
+   "short": "燈花、音夢、憂在病房創作的故事化成的謠，能播放人在意的未來；在活動〈做夢的櫻花〉中由音夢臨時重現。"
+  },
+  {
+   "id": "e-uwasa-isekai-phone",
+   "kind": "uwasa",
+   "name": "異世界電話之謠",
+   "jp": "異世界電話のウワサ",
+   "aliases": [],
+   "keys": [
+    "x:異世界電話のウワサ"
+   ],
+   "page": false,
+   "group": "",
+   "short": "柊音夢因危險而封存的謠，在〈Agent Magica〉中被燈花與音夢改寫並合成到無人機上，接通了另一個世界的胡桃。"
+  },
+  {
+   "id": "e-uwasa-chaos-villain",
+   "kind": "uwasa",
+   "name": "混沌惡棍之謠",
+   "jp": "混沌のヴィランのウワサ",
+   "aliases": [],
+   "keys": [
+    "x:混沌のヴィランのウワサ"
+   ],
+   "page": false,
+   "group": "",
+   "short": "瀨奈命借柊音夢之力從書中造出的謠，即復活的更紗帆奈；並非本人而是在履行謠的角色，會不斷吸入周遭的怒氣與憎恨。"
+  },
+  {
+   "id": "e-uwasa-hatenashi-kagami",
+   "kind": "uwasa",
+   "name": "無盡之鏡之謠",
+   "jp": "果てなし鏡のうわさ",
+   "aliases": [],
+   "keys": [
+    "x:果てなし鏡のうわさ"
+   ],
+   "page": false,
+   "group": "",
+   "short": "活動〈Omoide Drops〉中瀨奈命另外造的謠，凡尋找她的人都會被抓進無盡之鏡的結界，困住彩羽等人會持續消耗命的魔力。"
+  },
+  {
+   "id": "e-uwasa-hatenashi-kagami-minions",
+   "kind": "uwasa",
+   "name": "無盡之鏡之謠的手下",
+   "jp": "果てなし鏡のうわさの手下",
+   "aliases": [],
+   "keys": [
+    "x:果てなし鏡のうわさの手下"
+   ],
+   "page": false,
+   "group": "",
+   "short": "無盡之鏡之謠的手下謠，負責把尋找瀨奈命的人抓進鏡中；命複製手下放到城鎮，造成一連串使人昏迷的襲擊事件。"
+  },
+  {
+   "id": "e-doppel-mami",
+   "kind": "doppel",
+   "name": "芙蘿倫絲",
+   "jp": "フローレンス",
+   "aliases": [
+    "巴麻美的魔女化身",
+    "フロちゃん"
+   ],
+   "keys": [
+    "x:フローレンス"
+   ],
+   "page": true,
+   "group": "",
+   "short": "巴麻美的魔女化身，她稱之為「我可愛的芙蘿倫絲」；在阿莉娜的結界中因絕望首次發動，之後麻美靠它斬斷迷惘、投向解放。"
+  },
+  {
+   "id": "e-doppel-kyoko",
+   "kind": "doppel",
+   "name": "佐倉杏子的魔女化身",
+   "jp": "佐倉杏子のドッペル",
+   "aliases": [],
+   "keys": [
+    "x:佐倉杏子のドッペル"
+   ],
+   "page": true,
+   "group": "",
+   "short": "佐倉杏子潛意識中切割掉的過去自己所化的魔女化身，能用眩惑魔法；在〈Homecoming〉中被魔女操控，杏子接納後奪回主導權。"
+  },
+  {
+   "id": "e-doppel-sayaka",
+   "kind": "doppel",
+   "name": "美樹沙耶香的魔女化身",
+   "jp": "美樹さやかのドッペル",
+   "aliases": [],
+   "keys": [
+    "x:美樹さやかのドッペル"
+   ],
+   "page": false,
+   "group": "",
+   "short": "曉美焰（泳裝ver.）劇情中沙耶香溺水時冒出、外型像魚的魔女化身，游速極快，連帶拖著八千代滑水，沙耶香自己也控制不了。"
+  },
+  {
+   "id": "e-doppel-mitsune",
+   "kind": "doppel",
+   "name": "三輪光音的魔女化身",
+   "jp": "三輪みつねのドッペル",
+   "aliases": [],
+   "keys": [
+    "x:三輪みつねのドッペル"
+   ],
+   "page": false,
+   "group": "",
+   "short": "三輪光音在北養山上發動的魔女化身，竄改了潤、姬奈等六人的記憶，讓大家忘記光音並改寫她參與過的事。"
+  },
+  {
+   "id": "e-doppel-emiri",
+   "kind": "doppel",
+   "name": "木崎衣美里的魔女化身",
+   "jp": "木崎衣美里のドッペル",
+   "aliases": [],
+   "keys": [
+    "x:木崎衣美里のドッペル"
+   ],
+   "page": false,
+   "group": "",
+   "short": "御魂特訓衣美里篇中以另一個衣美里的心之姿態現身的魔女化身，代表她永遠追尋心跳的心，最後被衣美里接納。"
+  },
+  {
+   "id": "e-doppel-hinano",
+   "kind": "doppel",
+   "name": "都雛乃的魔女化身",
+   "jp": "都ひなののドッペル",
+   "aliases": [],
+   "keys": [
+    "x:都ひなののドッペル"
+   ],
+   "page": false,
+   "group": "",
+   "short": "御魂特訓雛乃篇中自稱雛乃欲望本身的魔女化身，是穿白袍、腿很長的女性，想打倒雛乃、取而代之。"
+  },
+  {
+   "id": "e-doppel-madoka-senpai-iroha-chan",
+   "kind": "doppel",
+   "name": "慈悲與沉默的魔女化身",
+   "jp": "慈悲と沈黙のドッペル",
+   "aliases": [],
+   "keys": [
+    "x:慈悲と沈黙のドッペル"
+   ],
+   "page": false,
+   "group": "",
+   "short": "搞笑活動〈神濱大運動會〉中小圓前輩·小彩羽組合卡的魔女化身，用來打倒運動之魔女，外觀與能力沒有描述。"
+  },
+  {
+   "id": "e-doppel-threat-letter-culprit",
+   "kind": "doppel",
+   "name": "脅迫信犯人的魔女化身",
+   "jp": "脅迫状の犯人のドッペル",
+   "aliases": [],
+   "keys": [
+    "x:脅迫状の犯人のドッペル"
+   ],
+   "page": false,
+   "group": "",
+   "short": "活動〈詭計☆騷亂☆學園祭〉中脅迫信犯人靈魂寶石濁透時出現的魔女化身，會生出寫著「トラブル」的種子引發大量麻煩。"
+  },
+  {
+   "id": "e-youma",
+   "kind": "concept",
+   "name": "妖魔",
+   "jp": "妖魔",
+   "aliases": [],
+   "keys": [
+    "x:妖魔"
+   ],
+   "page": true,
+   "group": "",
+   "short": "戰國時代相磨國對魔女的稱呼，指引人墮入奈落、以呪印使人失控的存在，是戰神子簽約後的戰鬥對象。"
+  }
+ ],
+ "map": {
+  "x:ベベ": "c2007",
+  "x:ホテルフェントホープのウワサ": "x:ホテルフェントホープ"
+ }
+}

@@ -1,0 +1,3567 @@
+{
+ "entities": [
+  {
+   "id": "e-soul-gem",
+   "kind": "item",
+   "name": "靈魂寶石",
+   "jp": "ソウルジェム",
+   "aliases": [],
+   "keys": [
+    "x:ソウルジェム"
+   ],
+   "page": true,
+   "group": "",
+   "short": "與丘比簽約時生成、承載魔法少女靈魂的寶石，會因戰鬥與心理打擊而污濁，需要用悲嘆之種淨化。"
+  },
+  {
+   "id": "e-grief-seed",
+   "kind": "item",
+   "name": "悲嘆之種",
+   "jp": "グリーフシード",
+   "aliases": [
+    "悪鬼の魂魄",
+    "惡鬼魂魄"
+   ],
+   "keys": [
+    "x:グリーフシード",
+    "x:悲嘆之種",
+    "x:悪鬼の魂魄"
+   ],
+   "page": true,
+   "group": "",
+   "short": "打倒魔女後掉落、用來淨化靈魂寶石污穢的種子，是魔法少女爭奪的資源；時女一族稱之為惡鬼的魂魄。"
+  },
+  {
+   "id": "e-kimochi-stone",
+   "kind": "item",
+   "name": "心魔之石",
+   "jp": "キモチの石",
+   "aliases": [
+    "イブの欠片",
+    "伊布的碎片",
+    "心緒之石",
+    "心意之石",
+    "キモチのブレスレット"
+   ],
+   "keys": [
+    "x:キモチの石",
+    "x:イブの欠片",
+    "x:いろはの腕に付いた謎の物体",
+    "x:時女のブレスレット"
+   ],
+   "page": true,
+   "group": "",
+   "short": "打倒心魔後附在擊倒者手環上、拔不下來的寶石，是自動淨化系統前身的能量碎片；共八顆，是第二部各方爭奪的焦點。"
+  },
+  {
+   "id": "e-garnet-kimochi-stone",
+   "kind": "item",
+   "name": "石榴石（心魔之石）",
+   "jp": "ガーネット",
+   "aliases": [
+    "ガーネットさん"
+   ],
+   "keys": [
+    "x:ガーネット（キモチ）"
+   ],
+   "page": false,
+   "group": "",
+   "short": "紅晴結菜交給環彩羽的那顆心魔之石，彩羽稱它「ガーネットさん」，之後轉交和泉十七夜作為結菜的贖罪。"
+  },
+  {
+   "id": "e-kagome-interview-records",
+   "kind": "item",
+   "name": "佐鳥籠目的取材記錄",
+   "jp": "取材記録",
+   "aliases": [
+    "佐鳥かごめの手記",
+    "籠目的手記",
+    "採訪紀錄"
+   ],
+   "keys": [
+    "x:取材記録",
+    "x:佐鳥かごめの手記",
+    "x:かごめの手記"
+   ],
+   "page": true,
+   "group": "",
+   "short": "佐鳥籠目採訪魔法少女寫成的手記，受訪者會注入魔力；第二部各章多以它作結，後來被命名為「マギアレコード」。"
+  },
+  {
+   "id": "e-kibou-to-zetsubou",
+   "kind": "item",
+   "name": "《魔法少女 其希望與絕望》",
+   "jp": "魔法少女　その希望と絶望",
+   "aliases": [
+    "里見太助的著作"
+   ],
+   "keys": [
+    "x:魔法少女　その希望と絶望",
+    "x:魔法少女 その希望と絶望",
+    "x:里見太助の著書"
+   ],
+   "page": true,
+   "group": "",
+   "short": "里見太助調查魔法少女歷史與文化的民俗學著作，分上下卷；里見燈花幼時讀到它，成為她接觸魔法少女世界的起點。"
+  },
+  {
+   "id": "e-black-magic-grimoire",
+   "kind": "item",
+   "name": "黑魔術的魔導書",
+   "jp": "黒魔術の魔導書",
+   "aliases": [
+    "魔導書"
+   ],
+   "keys": [
+    "x:黒魔術の魔導書",
+    "x:魔導書"
+   ],
+   "page": true,
+   "group": "",
+   "short": "米諾持有的古老拉丁文魔導書，記載讓人困在醒不來的惡夢中的黑魔術，後來在現代的古董店與調整屋現身。"
+  },
+  {
+   "id": "e-yachiyo-mifuyu-time-capsule",
+   "kind": "item",
+   "name": "八千代與美冬的時光膠囊",
+   "jp": "タイムカプセル",
+   "aliases": [
+    "時光膠囊",
+    "時間膠囊"
+   ],
+   "keys": [
+    "x:タイムカプセル",
+    "x:タイムカプセル（みかづき荘）",
+    "x:時光膠囊"
+   ],
+   "page": true,
+   "group": "",
+   "short": "七海八千代與梓美冬年少時用八千代祖母的點心罐做成的時光膠囊，收在三日月莊，朗讀其中劇本會讓人變成劇中角色。"
+  },
+  {
+   "id": "e-mikoto-hana-exchange-diary",
+   "kind": "item",
+   "name": "命與帆奈的交換日記",
+   "jp": "みことと帆奈の交換日記",
+   "aliases": [],
+   "keys": [
+    "x:みことと帆奈の交換日記",
+    "x:交換日記"
+   ],
+   "page": false,
+   "group": "",
+   "short": "更紗帆奈遞給瀨奈命的筆記本，名義上用來共享魔女情報，兩人在裡面寫下心事，也寫下謊言。"
+  },
+  {
+   "id": "e-sana-picture-book-tiger",
+   "kind": "item",
+   "name": "老虎、烏龜與小鳥的繪本",
+   "jp": "二葉さなの絵本",
+   "aliases": [
+    "二葉莎奈的第二本繪本",
+    "さなの絵本（トラ・トリ・カメ）"
+   ],
+   "keys": [
+    "x:二葉さなの絵本",
+    "x:トラとトリとカメの絵本"
+   ],
+   "page": true,
+   "group": "",
+   "short": "二葉莎奈的第二本繪本，以電子書走紅；講受罰的老虎被小鳥溫暖、烏龜學會溫柔，曾被用來喚醒時女靜香。"
+  },
+  {
+   "id": "e-magical-kirin",
+   "kind": "item",
+   "name": "《怪盜少女魔法麒麟》",
+   "jp": "怪盗少女マジカルきりん",
+   "aliases": [
+    "マジきり",
+    "マジカルきりん",
+    "魔法麒麟"
+   ],
+   "keys": [
+    "x:怪盗少女マジカルきりん",
+    "x:マジカルきりん"
+   ],
+   "page": true,
+   "group": "",
+   "short": "御園花凜從小最愛的少女漫畫，簡稱「マジきり」；主角怪盜少女麒麟會驅魔也救人，深深影響花凜的畫風與魔法少女服裝。"
+  },
+  {
+   "id": "e-super-tonakai-san",
+   "kind": "item",
+   "name": "超級馴鹿先生2號",
+   "jp": "スーパートナカイさん２号",
+   "aliases": [
+    "スーパートナカイさん"
+   ],
+   "keys": [
+    "x:スーパートナカイさん２号",
+    "x:スーパートナカイさん"
+   ],
+   "page": false,
+   "group": "",
+   "short": "由比鶴乃與深月菲莉希亞的馴鹿造型魔法機車，靠魔力燃料或笑容能量行駛，只能坐駕駛與導航兩人。"
+  },
+  {
+   "id": "e-homura-bombs",
+   "kind": "item",
+   "name": "曉美焰的自製炸彈",
+   "jp": "ほむらの爆弾",
+   "aliases": [
+    "焰的炸彈"
+   ],
+   "keys": [
+    "x:ほむらの爆弾",
+    "x:ほむらの手製爆弾"
+   ],
+   "page": false,
+   "group": "",
+   "short": "曉美焰自製的炸彈；scene0中她參考網站製作並在高架下試爆，第一部中美樹沙耶香借來炸毀了廢棄博物館。"
+  },
+  {
+   "id": "e-homura-shield",
+   "kind": "item",
+   "name": "曉美焰的盾",
+   "jp": "ほむらの盾",
+   "aliases": [
+    "砂時計"
+   ],
+   "keys": [
+    "x:ほむらの盾",
+    "x:砂時計"
+   ],
+   "page": false,
+   "group": "",
+   "short": "曉美焰戴在左手腕的盾，能收納武器並發動時間停止；盾上的砂時計流盡時可以回溯時間。"
+  },
+  {
+   "id": "e-gps-tracker",
+   "kind": "item",
+   "name": "GPS發信器",
+   "jp": "GPS発信器",
+   "aliases": [
+    "小型GPS機器"
+   ],
+   "keys": [
+    "x:GPS発信器",
+    "x:小型GPS機器"
+   ],
+   "page": false,
+   "group": "",
+   "short": "里見燈花改造、能駭入持有者手機盜取位置的小型GPS發信器；她曾用來追蹤誓約之血，其父也偷裝在里見太助身上。"
+  },
+  {
+   "id": "e-sakura-coasters",
+   "kind": "item",
+   "name": "櫻花杯墊",
+   "jp": "桜のコースター",
+   "aliases": [
+    "杯墊"
+   ],
+   "keys": [
+    "x:桜のコースター",
+    "x:コースター"
+   ],
+   "page": false,
+   "group": "",
+   "short": "環彩羽、鶴乃、菲莉希亞、莎奈挑選、印有各人代表色的櫻花杯墊，作為隊伍之證送給七海八千代。"
+  },
+  {
+   "id": "e-papa-search-party-badge",
+   "kind": "item",
+   "name": "爸爸搜索隊徽章",
+   "jp": "パパ捜索隊のバッジ",
+   "aliases": [
+    "徽章"
+   ],
+   "keys": [
+    "x:パパ捜索隊バッジ",
+    "x:バッジ"
+   ],
+   "page": false,
+   "group": "",
+   "short": "里見那由他熬夜做的樹脂徽章，畫著她、冰室拉比與八雲御影三人，作為護身符送給拉比。"
+  },
+  {
+   "id": "e-kumanosuke",
+   "kind": "item",
+   "name": "熊乃介",
+   "jp": "熊乃介",
+   "aliases": [
+    "グロかわなテディベア"
+   ],
+   "keys": [
+    "x:熊乃介",
+    "x:ダディのテディベア"
+   ],
+   "page": true,
+   "group": "",
+   "short": "阿什莉·泰勒的泰迪熊，是父親生前寄出的最後禮物；她視之為重要的朋友，拍片和戰鬥時都帶著。"
+  },
+  {
+   "id": "e-song-watashi-mo-issho",
+   "kind": "item",
+   "name": "〈#我也一樣、有我陪你〉",
+   "jp": "#私も一緒、私が一緒",
+   "aliases": [],
+   "keys": [
+    "x:#私も一緒、私が一緒"
+   ],
+   "page": false,
+   "group": "",
+   "short": "史乃沙優希的新曲，寄託想貼近許多人心情的偶像心意；標題在快閃演唱會上當場決定，靈感來自阿見莉愛的一句話。"
+  },
+  {
+   "id": "e-hundred-yen-kitchen-knife",
+   "kind": "item",
+   "name": "百圓商店的萬能菜刀",
+   "jp": "100円ショップの万能包丁",
+   "aliases": [],
+   "keys": [
+    "x:100円ショップの万能包丁"
+   ],
+   "page": false,
+   "group": "",
+   "short": "瀨奈命想殺父親時在百圓商店拿起的萬能菜刀；她想起祭典的回憶後把它放回架上，逃離了店面。"
+  },
+  {
+   "id": "e-four-girls-and-white-rabbit",
+   "kind": "item",
+   "name": "《四個女孩與白兔》",
+   "jp": "4人の女の子と白いうさぎ",
+   "aliases": [],
+   "keys": [
+    "x:4人の女の子と白いうさぎ"
+   ],
+   "page": false,
+   "group": "",
+   "short": "詩音千里融合四人點子創作的繪本，講住在不同村子的四個女孩得到白兔精靈的魔法，必須聚在一起才能打倒魔王。"
+  },
+  {
+   "id": "e-bibi",
+   "kind": "item",
+   "name": "BiBi",
+   "jp": "BiBi",
+   "aliases": [
+    "《BiBi》"
+   ],
+   "keys": [
+    "x:BiBi"
+   ],
+   "page": false,
+   "group": "",
+   "short": "七海八千代與阿見莉愛擔任模特兒的時尚雜誌，有紙本本誌與任何人都能看的WEB版。"
+  },
+  {
+   "id": "e-the-sun-video",
+   "kind": "item",
+   "name": "《The Sun》",
+   "jp": "The Sun",
+   "aliases": [],
+   "keys": [
+    "x:The Sun"
+   ],
+   "page": false,
+   "group": "",
+   "short": "阿莉娜·格雷傳給御園花凜的影片，畫面是夜晚森林中浮著巨大的LED燈，花凜看出那其實是戰場。"
+  },
+  {
+   "id": "e-vr-gun-shooting-game",
+   "kind": "item",
+   "name": "VR槍戰對戰遊戲",
+   "jp": "VRガンシューティングゲーム",
+   "aliases": [],
+   "keys": [
+    "x:VRガンシューティングゲーム"
+   ],
+   "page": false,
+   "group": "",
+   "short": "附近遊樂場新推出的二對二VR槍戰對戰遊戲，玩家必須親自閃躲子彈，以難度高著稱。"
+  },
+  {
+   "id": "e-wanted-poster",
+   "kind": "item",
+   "name": "WANTED告示",
+   "jp": "WANTED張り紙",
+   "aliases": [],
+   "keys": [
+    "x:WANTED張り紙"
+   ],
+   "page": false,
+   "group": "",
+   "short": "深月菲莉希亞在調整屋貼出的懸賞告示，徵求八雲御魂與調整屋祕密的情報，獎品是漫畫貼紙。"
+  },
+  {
+   "id": "e-scene0-story-tape",
+   "kind": "item",
+   "name": "scene0魔法少女故事（錄影帶）",
+   "jp": "scene0魔法少女ストーリー",
+   "aliases": [],
+   "keys": [
+    "x:scene0魔法少女ストーリー"
+   ],
+   "page": false,
+   "group": "",
+   "short": "愛生眩觀看的錄影帶，片名是「鹿目圓篇」；她認為看別人的魔法少女故事，或許能接近伏筆的真相。"
+  },
+  {
+   "id": "e-akari-valentine-brownie",
+   "kind": "item",
+   "name": "燈的情人節布朗尼",
+   "jp": "あかりのバレンタインブラウニー",
+   "aliases": [],
+   "keys": [
+    "x:あかりのバレンタインブラウニー"
+   ],
+   "page": false,
+   "group": "",
+   "short": "真井燈要給二階堂陽斗的驚喜情人節布朗尼，特地用苦巧克力讓味道顯得成熟，還另買了一份備用材料。"
+  },
+  {
+   "id": "e-ashitaya-handdrawn-map",
+   "kind": "item",
+   "name": "明日屋的手繪地圖",
+   "jp": "あした屋の手書き地図",
+   "aliases": [],
+   "keys": [
+    "x:あした屋の手書き地図"
+   ],
+   "page": false,
+   "group": "",
+   "short": "夾在里見太助專門書裡的手繪地圖，×記號標在駄菓子屋明日屋的遊戲機附近，後來證實是店裡爺爺的私房錢藏寶圖。"
+  },
+  {
+   "id": "e-ayame-finger-puppets",
+   "kind": "item",
+   "name": "菖蒲的手指玩偶",
+   "jp": "あやめの指人形",
+   "aliases": [],
+   "keys": [
+    "x:あやめの指人形"
+   ],
+   "page": false,
+   "group": "",
+   "short": "三栗菖蒲和夏目佳子等人在河堤撿到的三個手指玩偶，分別取名アヤメ、カコ、ふぇりしあ。"
+  },
+  {
+   "id": "e-rabi-handmade-scarves",
+   "kind": "item",
+   "name": "拉比手織的同款圍巾",
+   "jp": "おそろいの手作りマフラー",
+   "aliases": [],
+   "keys": [
+    "x:おそろいの手作りマフラー"
+   ],
+   "page": false,
+   "group": "",
+   "short": "冰室拉比為爸爸搜索隊三人手織的圍巾，仿里見那由他父親的圍巾設計，改成女孩的款式。"
+  },
+  {
+   "id": "e-mikoto-hana-matching-pens",
+   "kind": "item",
+   "name": "命與帆奈的成對筆",
+   "jp": "お揃いのペン",
+   "aliases": [],
+   "keys": [
+    "x:お揃いのペン"
+   ],
+   "page": false,
+   "group": "",
+   "short": "瀨奈命為答謝交換日記而買、和更紗帆奈成對的筆，帆奈那支是紫色星星圖案，在兩人的故事裡一再出現。"
+  },
+  {
+   "id": "e-sugar-skull",
+   "kind": "item",
+   "name": "砂糖骷髏",
+   "jp": "お砂糖ガイコツ",
+   "aliases": [],
+   "keys": [
+    "x:お砂糖ガイコツ"
+   ],
+   "page": true,
+   "group": "",
+   "short": "萬聖節之城裡要獻給城主和泉十七夜的砂糖骷髏，被咬的人要在上面刻下自己希望如何被弔唁。"
+  },
+  {
+   "id": "e-flower-birthday-cake",
+   "kind": "item",
+   "name": "花朵生日蛋糕",
+   "jp": "お花のバースデーケーキ",
+   "aliases": [],
+   "keys": [
+    "x:お花のバースデーケーキ"
+   ],
+   "page": false,
+   "group": "",
+   "short": "春名木乃美、秋野楓、夏目佳子合作的花藝作品，用花做成蛋糕外形、內裝巧克力與糖果，一共做了五十個。"
+  },
+  {
+   "id": "e-okashi-no-mura-donguri",
+   "kind": "item",
+   "name": "點心村的橡實",
+   "jp": "お菓子の村のどんぐり",
+   "aliases": [],
+   "keys": [
+    "x:お菓子の村のどんぐり"
+   ],
+   "page": false,
+   "group": "",
+   "short": "點心品牌哈姆魯魯的巧克力點心，七海八千代一家、史乃沙優希、七瀨幸佳等人都是它的支持者。"
+  },
+  {
+   "id": "e-kadokko-panda",
+   "kind": "item",
+   "name": "角落熊貓",
+   "jp": "かどっこパンダ",
+   "aliases": [],
+   "keys": [
+    "x:かどっこパンダ"
+   ],
+   "page": false,
+   "group": "",
+   "short": "雜誌Terapichi上總是把頭埋在角落的角色，也有布偶；八雲御影想要的布偶由綾野梨花夾給她。"
+  },
+  {
+   "id": "e-pumpkin-king",
+   "kind": "item",
+   "name": "《南瓜國王與幽靈從者》",
+   "jp": "かぼちゃの王様と幽霊従者",
+   "aliases": [],
+   "keys": [
+    "x:かぼちゃの王様と幽霊従者"
+   ],
+   "page": true,
+   "group": "",
+   "short": "御園花凜的萬聖節漫畫，溫柔的南瓜國王背負亡魂的罪孽守護死者的祭典，靈感來自《怪盜少女魔法麒麟》。"
+  },
+  {
+   "id": "e-kamihama-fushigi-note",
+   "kind": "item",
+   "name": "神濱不可思議筆記",
+   "jp": "かみはまふしぎノート",
+   "aliases": [],
+   "keys": [
+    "x:かみはまふしぎノート"
+   ],
+   "page": false,
+   "group": "",
+   "short": "環彩羽模仿七海八千代的神濱傳聞檔案自製的筆記本，掉在地上被看到時她謊稱是作業。"
+  },
+  {
+   "id": "e-kamihamanju",
+   "kind": "item",
+   "name": "神濱饅頭",
+   "jp": "かみはまんじゅう",
+   "aliases": [],
+   "keys": [
+    "x:かみはまんじゅう"
+   ],
+   "page": false,
+   "group": "",
+   "short": "神濱的名產點心，純美雨很喜歡；小丘比曾把它當禮物送給美雨與遊佐葉月。"
+  },
+  {
+   "id": "e-kendama",
+   "kind": "item",
+   "name": "劍玉",
+   "jp": "けん玉",
+   "aliases": [],
+   "keys": [
+    "x:けん玉"
+   ],
+   "page": false,
+   "group": "",
+   "short": "公園裡兄弟吵架起因的劍玉，靜香把它洗乾淨歸還，被視為她無意識、不求回報的善行的象徵。"
+  },
+  {
+   "id": "e-sasami-kyuri-umeae",
+   "kind": "item",
+   "name": "雞柳小黃瓜梅肉拌",
+   "jp": "ささみときゅうりの梅肉和え",
+   "aliases": [],
+   "keys": [
+    "x:ささみときゅうりの梅肉和え"
+   ],
+   "page": false,
+   "group": "",
+   "short": "七海八千代與寄宿姊姊共同的最愛；姊姊失戀那晚它又出現在餐桌上，八千代覺得比平常更酸。"
+  },
+  {
+   "id": "e-sana-picture-book-wip",
+   "kind": "item",
+   "name": "莎奈創作中的繪本",
+   "jp": "さなの絵本",
+   "aliases": [],
+   "keys": [
+    "x:さなの絵本"
+   ],
+   "page": false,
+   "group": "",
+   "short": "二葉莎奈創作中的繪本，想拯救處境和她相同的人；柊音夢提議請里見燈花把它做成電子書公開。"
+  },
+  {
+   "id": "e-sayusayu-signed-tsuba",
+   "kind": "item",
+   "name": "さゆさゆ簽名刀鍔",
+   "jp": "さゆさゆの銘入り刀鍔",
+   "aliases": [],
+   "keys": [
+    "x:さゆさゆの銘入り刀鍔"
+   ],
+   "page": false,
+   "group": "",
+   "short": "請真正的工匠刻上史乃沙優希簽名的特製刀鍔，原是她的私物，最後水波玲奈與成見亞里紗各得一個。"
+  },
+  {
+   "id": "e-seira-kaiju-film",
+   "kind": "item",
+   "name": "星羅的短篇怪獸電影",
+   "jp": "せいらの短編怪獣映画",
+   "aliases": [],
+   "keys": [
+    "x:せいらの短編怪獣映画"
+   ],
+   "page": false,
+   "group": "",
+   "short": "三穗野星羅拍的短篇怪獸電影，以地震中救人的人間劇為主，最後用監視器畫面切換讓怪獸全身亮相。"
+  },
+  {
+   "id": "e-taiyaki-earrings",
+   "kind": "item",
+   "name": "鯛魚燒耳環",
+   "jp": "たい焼きのイヤリング",
+   "aliases": [],
+   "keys": [
+    "x:たい焼きのイヤリング"
+   ],
+   "page": false,
+   "group": "",
+   "short": "日向茉莉在矢宵鹿乃子家親手做的鯛魚燒造型耳環，祈願它能引導自己找到好吃的鯛魚燒。"
+  },
+  {
+   "id": "e-tareimimi-usagi-mascot",
+   "kind": "item",
+   "name": "迷糊垂耳兔吉祥物",
+   "jp": "たれ耳ウサギのマスコット",
+   "aliases": [],
+   "keys": [
+    "x:たれ耳ウサギのマスコット"
+   ],
+   "page": false,
+   "group": "",
+   "short": "十咎桃子同學間流行的新角色吊飾；桃子嘴上說太可愛不適合自己，其實早已偷偷掛在書包內袋的拉鍊上。"
+  },
+  {
+   "id": "e-daidaikko",
+   "kind": "item",
+   "name": "橙橙子",
+   "jp": "だいだいっこ",
+   "aliases": [],
+   "keys": [
+    "x:だいだいっこ"
+   ],
+   "page": true,
+   "group": "",
+   "short": "時女集落特有的甜味水果，外形似柿子卻不太一樣，採收時要連枝剪下；大豐收時曾在町上超市辦物產展販售。"
+  },
+  {
+   "id": "e-chiisana-deai",
+   "kind": "item",
+   "name": "《小小的相遇》",
+   "jp": "ちいさなであい",
+   "aliases": [],
+   "keys": [
+    "x:ちいさなであい"
+   ],
+   "page": false,
+   "group": "",
+   "short": "二葉莎奈完成的第一本繪本，講沒人察覺的孤單女孩踏上旅程後遇見アオイ、得名サナ，投射她與アイ的相遇。"
+  },
+  {
+   "id": "e-chokotto-bar",
+   "kind": "item",
+   "name": "小巧克力棒",
+   "jp": "ちょこっとバー",
+   "aliases": [],
+   "keys": [
+    "x:ちょこっとバー"
+   ],
+   "page": false,
+   "group": "",
+   "short": "scene0中咲笑送給美樹沙耶香的限定巧克力棒，沙耶香後來用它改寫了醫院訊息牌上的字。"
+  },
+  {
+   "id": "e-tsutsuji-necklaces",
+   "kind": "item",
+   "name": "杜鵑之家的成對項鍊",
+   "jp": "つつじの家のネックレス",
+   "aliases": [],
+   "keys": [
+    "x:つつじの家のネックレス"
+   ],
+   "page": false,
+   "group": "",
+   "short": "杜鵑之家院長為靜海木葉、遊佐葉月、三栗菖蒲三姊妹親手做的成對項鍊；木葉收下時決心保護兩個妹妹。"
+  },
+  {
+   "id": "e-tsuruno-karuta",
+   "kind": "item",
+   "name": "鶴乃歌留多",
+   "jp": "つるのかるた",
+   "aliases": [],
+   "keys": [
+    "x:つるのかるた"
+   ],
+   "page": false,
+   "group": "",
+   "short": "由比鶴乃年底靈光一閃自製的原創歌留多，簡稱「つるた」，句子和圖都由她創作。"
+  },
+  {
+   "id": "e-tetsuhau",
+   "kind": "item",
+   "name": "鐵炮（てつはう）",
+   "jp": "てつはう",
+   "aliases": [],
+   "keys": [
+    "x:てつはう"
+   ],
+   "page": false,
+   "group": "",
+   "short": "蒙古軍的爆炸火器，尼僧院繳獲後用於訓練；赫露迦把它當成談判破裂時同歸於盡的最後手段。"
+  },
+  {
+   "id": "e-phantom-blue-flower",
+   "kind": "item",
+   "name": "能治百病的幻之藍花",
+   "jp": "どんな病も治す幻の青い花",
+   "aliases": [],
+   "keys": [
+    "x:どんな病も治す幻の青い花"
+   ],
+   "page": false,
+   "group": "",
+   "short": "杜鵑之家念給孩子聽的繪本裡能治好任何疾病的藍花，現實中並不存在；真尾日美香家曾因它引發風波。"
+  },
+  {
+   "id": "e-nemu-magazine-interview",
+   "kind": "item",
+   "name": "音夢的雜誌採訪",
+   "jp": "ねむの雑誌記事",
+   "aliases": [],
+   "keys": [
+    "x:ねむの雑誌記事"
+   ],
+   "page": false,
+   "group": "",
+   "short": "雜誌刊出的匿名人氣網路作家訊息採訪，柊音夢在其中說寫作是愛情的表現，也是走向未來的步伐。"
+  },
+  {
+   "id": "e-hinano-medicine-a-b",
+   "kind": "item",
+   "name": "雛乃的A藥與B藥",
+   "jp": "ひなののA薬・B薬",
+   "aliases": [],
+   "keys": [
+    "x:ひなののA薬・B薬"
+   ],
+   "page": false,
+   "group": "",
+   "short": "都雛乃藏在白袍內側試管裡、以魔法加了機關的兩種藥劑，原本用於對魔女戰，也能用來對付黑羽根。"
+  },
+  {
+   "id": "e-himena-device",
+   "kind": "item",
+   "name": "姬奈的裝置",
+   "jp": "ひめなの仕掛け",
+   "aliases": [],
+   "keys": [
+    "x:ひめなの仕掛け"
+   ],
+   "page": false,
+   "group": "",
+   "short": "藍家姬奈在新瑪吉斯之戰中設下、可能讓新瑪吉斯成員喪命的機關，和泉十七夜與八雲御魂等人前往破壞。"
+  },
+  {
+   "id": "e-puchiusa",
+   "kind": "item",
+   "name": "小兔兔（ぷちうさ）",
+   "jp": "ぷちうさ",
+   "aliases": [],
+   "keys": [
+    "x:ぷちうさ"
+   ],
+   "page": true,
+   "group": "",
+   "short": "二階堂陽斗為幼時的真井燈畫的兔子角色，後來被商品化而大受歡迎，燈隨身帶著它的吊飾。"
+  },
+  {
+   "id": "e-himena-broom",
+   "kind": "item",
+   "name": "姬奈的掃帚",
+   "jp": "ほうき",
+   "aliases": [],
+   "keys": [
+    "x:ほうき"
+   ],
+   "page": false,
+   "group": "",
+   "short": "藍家姬奈合成特訓用的掃帚，長期使用中被灌注她的魔力，成為第一個成功合成固有魔法的物體。"
+  },
+  {
+   "id": "e-aijou-hyougen-100",
+   "kind": "item",
+   "name": "連步鳥都懂的愛情表現100",
+   "jp": "ほとりんレベルでもわかる愛情表現100",
+   "aliases": [],
+   "keys": [
+    "x:ほとりんレベルでもわかる愛情表現100"
+   ],
+   "page": false,
+   "group": "",
+   "short": "柚希理音熬夜寫的筆記，列出讓遲鈍的柚希步鳥也能感受到愛的一百種愛情表現。"
+  },
+  {
+   "id": "e-homu-launcher",
+   "kind": "item",
+   "name": "焰發射器",
+   "jp": "ほむランチャー",
+   "aliases": [],
+   "keys": [
+    "x:ほむランチャー"
+   ],
+   "page": false,
+   "group": "",
+   "short": "搞笑劇情「まどキャノン」篇中曉美焰交出的武器，名稱由「焰」與「發射器」組合而成。"
+  },
+  {
+   "id": "e-madoka-notebook",
+   "kind": "item",
+   "name": "鹿目圓的筆記本",
+   "jp": "まどかのノート",
+   "aliases": [],
+   "keys": [
+    "x:まどかのノート"
+   ],
+   "page": false,
+   "group": "",
+   "short": "scene0中鹿目圓畫了自己和魔女戰鬥、以及曉美焰變身模樣的筆記本，焰看了說好帥、簡直不像自己。"
+  },
+  {
+   "id": "e-manaka-special",
+   "kind": "item",
+   "name": "愛香特製（暫定）",
+   "jp": "まなかスペシャル（仮）",
+   "aliases": [],
+   "keys": [
+    "x:まなかスペシャル（仮）"
+   ],
+   "page": false,
+   "group": "",
+   "short": "胡桃愛香改編自家洋食店傳統蛋包飯的新菜，淋上略帶異國風的甜辣醬，經木崎衣美里鼓勵後被父親採用。"
+  },
+  {
+   "id": "e-manaka-special-bento",
+   "kind": "item",
+   "name": "愛香特製便當",
+   "jp": "まなか特製弁当",
+   "aliases": [],
+   "keys": [
+    "x:まなか特製弁当"
+   ],
+   "page": false,
+   "group": "",
+   "short": "胡桃愛香在水名女學園販售的限量便當，午休一開始就引發搶購，後來她改成多留一份給二葉莎奈。"
+  },
+  {
+   "id": "e-mikage-pendant",
+   "kind": "item",
+   "name": "御影特製墜子",
+   "jp": "みかげのペンダント",
+   "aliases": [],
+   "keys": [
+    "x:みかげのペンダント"
+   ],
+   "page": false,
+   "group": "",
+   "short": "八雲御影在矢宵鹿乃子的工作坊試做的獨一無二墜子，和好時送給八雲御魂，御魂一直戴著。"
+  },
+  {
+   "id": "e-mikazuki-milky-way",
+   "kind": "item",
+   "name": "三日月莊的天之川",
+   "jp": "みかづき荘の天の川",
+   "aliases": [],
+   "keys": [
+    "x:みかづき荘の天の川"
+   ],
+   "page": false,
+   "group": "",
+   "short": "因城裡看不到真正的天之川，三日月莊眾人照環憂在影片上看到的方法，熄燈後做出天之川送給八千代。"
+  },
+  {
+   "id": "e-mitama-musubi",
+   "kind": "item",
+   "name": "御魂飯糰",
+   "jp": "みたまむすび",
+   "aliases": [],
+   "keys": [
+    "x:みたまむすび"
+   ],
+   "page": false,
+   "group": "",
+   "short": "八雲御魂親手做的飯糰，梓美冬吃了舌頭發麻，水波玲奈與秋野楓吃了直接昏倒到傍晚。"
+  },
+  {
+   "id": "e-yachiyo-mifuyu-letters",
+   "kind": "item",
+   "name": "八千代與美冬的信",
+   "jp": "やちよとみふゆの手紙",
+   "aliases": [],
+   "keys": [
+    "x:やちよとみふゆの手紙"
+   ],
+   "page": false,
+   "group": "",
+   "short": "七海八千代與梓美冬搭檔後每年交換、當作遺書的信，寫下萬一死去時希望對方做的事與不想消失的心意。"
+  },
+  {
+   "id": "e-yusurinbou-shogun",
+   "kind": "item",
+   "name": "《抖腳將軍》",
+   "jp": "ゆすりんぼう将軍",
+   "aliases": [],
+   "keys": [
+    "x:ゆすりんぼう将軍"
+   ],
+   "page": false,
+   "group": "",
+   "short": "廣江千春推薦的作品，推測是致敬知名時代劇《暴れん坊将軍》的戲仿之作。"
+  },
+  {
+   "id": "e-alina-past-works",
+   "kind": "item",
+   "name": "阿莉娜·格雷的過去作品",
+   "jp": "アリナ・グレイの過去作品",
+   "aliases": [],
+   "keys": [
+    "x:アリナ・グレイの過去作品"
+   ],
+   "page": false,
+   "group": "",
+   "short": "阿莉娜·格雷打動人心的舊作，包括〈生きるモノクロ〉〈絶叫羅漢〉等，共同主題是生與死的象徵。"
+  },
+  {
+   "id": "e-ave-maria-cd",
+   "kind": "item",
+   "name": "收錄〈聖母頌〉的CD",
+   "jp": "アヴェ・マリアのCD",
+   "aliases": [],
+   "keys": [
+    "x:アヴェ・マリアのCD"
+   ],
+   "page": false,
+   "group": "",
+   "short": "scene0中已絕版的小提琴名演CD，最後一曲是古諾〈聖母頌〉；最後一張被早乙女和子買走，美樹沙耶香撲了空。"
+  },
+  {
+   "id": "e-strawberry-risotto",
+   "kind": "item",
+   "name": "草莓燉飯",
+   "jp": "イチゴリゾット",
+   "aliases": [],
+   "keys": [
+    "x:イチゴリゾット"
+   ],
+   "page": false,
+   "group": "",
+   "short": "米琪從祖母學來、再傳給和美的拿手菜，和美稱之為超越絕望的希望食譜，特別的日子就會做。"
+  },
+  {
+   "id": "e-intelligent-device",
+   "kind": "item",
+   "name": "智能裝置",
+   "jp": "インテリジェントデバイス",
+   "aliases": [],
+   "keys": [
+    "x:インテリジェントデバイス"
+   ],
+   "page": false,
+   "group": "",
+   "short": "聯動《魔法少女奈葉》世界中有智慧、會說話的魔法裝置，Raising Heart 就屬於這一類。"
+  },
+  {
+   "id": "e-miyuri-inline-skates",
+   "kind": "item",
+   "name": "美由利的直排輪",
+   "jp": "インラインスケート",
+   "aliases": [],
+   "keys": [
+    "x:インラインスケート"
+   ],
+   "page": false,
+   "group": "",
+   "short": "遊狩美由利的興趣兼專長，也是她魔法少女型態的武器；她曾在街頭型比賽打進縣大會。"
+  },
+  {
+   "id": "e-wedding-photo",
+   "kind": "item",
+   "name": "婚紗照",
+   "jp": "ウェディングフォト",
+   "aliases": [],
+   "keys": [
+    "x:ウェディングフォト"
+   ],
+   "page": false,
+   "group": "",
+   "short": "粟根心與加賀見真良不久前擔任模特兒拍攝的婚紗照，引出一場沒有劇本的戲。"
+  },
+  {
+   "id": "e-mikage-web-news",
+   "kind": "item",
+   "name": "御影的網路新聞",
+   "jp": "ウェブ新聞",
+   "aliases": [],
+   "keys": [
+    "x:ウェブ新聞"
+   ],
+   "page": false,
+   "group": "",
+   "short": "八雲御影的學校作業，主題是採訪工作中的人；她採訪冰室拉比，影片中稱拉比為「超級使用人」。"
+  },
+  {
+   "id": "e-walnuts-cake",
+   "kind": "item",
+   "name": "胡桃蛋糕",
+   "jp": "ウォールナッツケーキ",
+   "aliases": [],
+   "keys": [
+    "x:ウォールナッツケーキ"
+   ],
+   "page": false,
+   "group": "",
+   "short": "胡桃愛香家洋食店Walnuts特別菜單上的甜點，名字直接取自店名。"
+  },
+  {
+   "id": "e-ushi-majin",
+   "kind": "item",
+   "name": "牛魔人",
+   "jp": "ウシ魔人",
+   "aliases": [],
+   "keys": [
+    "x:ウシ魔人"
+   ],
+   "page": false,
+   "group": "",
+   "short": "深月菲莉希亞和環憂用牛奶盒做的玩具，有角有鳥嘴，被菲莉希亞稱為「最強之敵」。"
+  },
+  {
+   "id": "e-uwasa-book",
+   "kind": "item",
+   "name": "謠之書",
+   "jp": "ウワサの本",
+   "aliases": [
+    "柊音夢的書",
+    "うわさの本"
+   ],
+   "keys": [
+    "x:ウワサの本"
+   ],
+   "page": false,
+   "group": "",
+   "short": "柊音夢以魔力創造的書，被消除的謠以故事形式留在書中並能彼此交談；音夢消失時書也會一起消失。"
+  },
+  {
+   "id": "e-otranto-no-umibe-de",
+   "kind": "item",
+   "name": "《在奧特朗托的海邊》",
+   "jp": "オトラントのうみべで",
+   "aliases": [],
+   "keys": [
+    "x:オトラントのうみべで"
+   ],
+   "page": false,
+   "group": "",
+   "short": "以民間故事為本、裝幀考究的稀有童書；冰室拉比誤買了兩本，其中一本經八雲御影轉給一直在找的入名庫什。"
+  },
+  {
+   "id": "e-kiyomaro-legend",
+   "kind": "item",
+   "name": "《書呆子小和尚·清麻呂傳說》",
+   "jp": "ガリ勉ボウズ・キヨマロ伝説",
+   "aliases": [],
+   "keys": [
+    "x:ガリ勉ボウズ・キヨマロ伝説"
+   ],
+   "page": false,
+   "group": "",
+   "short": "大庭樹里愛看的搞笑不良漫畫，公家出身的書呆子清麻呂想靠苦讀的知識作戰，最後總要靠祖先的威光。"
+  },
+  {
+   "id": "e-kimochi-map",
+   "kind": "item",
+   "name": "心魔地圖",
+   "jp": "キモチの地図",
+   "aliases": [],
+   "keys": [
+    "x:キモチの地図"
+   ],
+   "page": false,
+   "group": "",
+   "short": "環憂持有的心魔所在地圖，她被擄時遭紅晴結菜抽走，大庭樹里與笠音青因此找到並取得心魔之石。"
+  },
+  {
+   "id": "e-kubinashi-usachan",
+   "kind": "item",
+   "name": "《無頭兔兔》",
+   "jp": "クビナシうさちゃん",
+   "aliases": [],
+   "keys": [
+    "x:クビナシうさちゃん"
+   ],
+   "page": false,
+   "group": "",
+   "short": "日向茉莉以包包上的兔頭鑰匙圈為靈感編的故事，講無頭村的動物們和想加入村子的山羊。"
+  },
+  {
+   "id": "e-christma-chuka",
+   "kind": "item",
+   "name": "聖誕中華",
+   "jp": "クリスマ中華",
+   "aliases": [],
+   "keys": [
+    "x:クリスマ中華"
+   ],
+   "page": false,
+   "group": "",
+   "short": "由比鶴乃與父親為聖誕派對構思的萬萬歲料理，最後依彩羽的配色點子以紅、綠、黃三色菜組成。"
+  },
+  {
+   "id": "e-clovis-sword",
+   "kind": "item",
+   "name": "克洛維之劍",
+   "jp": "クロヴィスの剣",
+   "aliases": [],
+   "keys": [
+    "x:クロヴィスの剣"
+   ],
+   "page": false,
+   "group": "",
+   "short": "佩爾內勒為克洛維一世冶鍊的劍，鏽蝕後由她以新秘術重鍊交給塔魯特，連結法王正統性的傳統。"
+  },
+  {
+   "id": "e-getemono-sweets",
+   "kind": "item",
+   "name": "獵奇甜點",
+   "jp": "ゲテモノスイーツ",
+   "aliases": [],
+   "keys": [
+    "x:ゲテモノスイーツ"
+   ],
+   "page": false,
+   "group": "",
+   "short": "某一帶好幾家獵奇料理專門店推出的甜點，例如蟋蟀泡芙，惠萌花與純美雨都點了。"
+  },
+  {
+   "id": "e-coin-boy-book",
+   "kind": "item",
+   "name": "《變成硬幣的少年》",
+   "jp": "コインになった少年",
+   "aliases": [],
+   "keys": [
+    "x:コインになった少年"
+   ],
+   "page": false,
+   "group": "",
+   "short": "推測是童話或小說的書，講少年變成十圓硬幣，聽到別人議論自己卻無法反駁。"
+  },
+  {
+   "id": "e-gonogonoichi-nikuman",
+   "kind": "item",
+   "name": "五之五之一的究極肉包",
+   "jp": "ゴノゴノイチの究極肉まん",
+   "aliases": [],
+   "keys": [
+    "x:ゴノゴノイチの究極肉まん"
+   ],
+   "page": false,
+   "group": "",
+   "short": "上過電視、大受歡迎而缺貨的極品肉包，大庭樹里從老主顧那裡收到兩個。"
+  },
+  {
+   "id": "e-sagaribana",
+   "kind": "item",
+   "name": "玉蕊",
+   "jp": "サガリバナ",
+   "aliases": [],
+   "keys": [
+    "x:サガリバナ"
+   ],
+   "page": false,
+   "group": "",
+   "short": "夜晚開花、清晨就落下，一晚只開一次的花；南國度假村附近要預約遊船才看得到。"
+  },
+  {
+   "id": "e-sarasupa",
+   "kind": "item",
+   "name": "沙拉義大利麵",
+   "jp": "サラスパ",
+   "aliases": [],
+   "keys": [
+    "x:サラスパ"
+   ],
+   "page": false,
+   "group": "",
+   "short": "外觀像沙拉的義大利麵，名稱取自「實驗順暢進行」的諧音，是一道討吉利的料理。"
+  },
+  {
+   "id": "e-circulator",
+   "kind": "item",
+   "name": "循環扇",
+   "jp": "サーキュレーター",
+   "aliases": [],
+   "keys": [
+    "x:サーキュレーター"
+   ],
+   "page": false,
+   "group": "",
+   "short": "毬子亞彌華原本要用在腹語段子的沉重循環扇，送給日向茉莉後又轉送都雛乃用於兒童科學教室。"
+  },
+  {
+   "id": "e-shii-diary",
+   "kind": "item",
+   "name": "椎的日記",
+   "jp": "シィの日記",
+   "aliases": [],
+   "keys": [
+    "x:シィの日記"
+   ],
+   "page": false,
+   "group": "",
+   "short": "椎每天醒來記下夢中加害者與被害者詳情的日記，她再把加害者整理成名單交給夕。"
+  },
+  {
+   "id": "e-charlotte-cake",
+   "kind": "item",
+   "name": "夏洛特蛋糕",
+   "jp": "シャルロット",
+   "aliases": [],
+   "keys": [
+    "x:シャルロット（ケーキ）"
+   ],
+   "page": false,
+   "group": "",
+   "short": "scene0中咲笑為美樹沙耶香出院做的蛋糕，外觀像王冠，名字與原作的點心魔女相同。"
+  },
+  {
+   "id": "e-kanoko-mushroom-scrunchie",
+   "kind": "item",
+   "name": "鹿乃子設計的香菇髮圈",
+   "jp": "シュシュ",
+   "aliases": [],
+   "keys": [
+    "x:シュシュ（かのこデザイン）"
+   ],
+   "page": false,
+   "group": "",
+   "short": "矢宵鹿乃子設計、長著看起來很好吃的香菇的髮圈，成見亞里紗與詩音千里各有一個掛在包包上。"
+  },
+  {
+   "id": "e-shield-machine",
+   "kind": "item",
+   "name": "盾構機",
+   "jp": "シールドマシン",
+   "aliases": [],
+   "keys": [
+    "x:シールドマシン"
+   ],
+   "page": false,
+   "group": "",
+   "short": "挖隧道用的盾構機，誓約之血以魔力強化後堵住電氣街側的隧道，深月菲莉希亞全力一擊只打出凹痕。"
+  },
+  {
+   "id": "e-jungle-jaguar-plush",
+   "kind": "item",
+   "name": "叢林霸者美洲豹",
+   "jp": "ジャングルの覇者ジャガー",
+   "aliases": [],
+   "keys": [
+    "x:ジャングルの覇者ジャガー"
+   ],
+   "page": false,
+   "group": "",
+   "short": "參京區遊樂場夾娃娃機的布偶獎品，有神濱限定色；ひばり已經收齊了其他顏色。"
+  },
+  {
+   "id": "e-sukajan",
+   "kind": "item",
+   "name": "限量復刻橫須賀外套",
+   "jp": "スカジャン",
+   "aliases": [],
+   "keys": [
+    "x:スカジャン"
+   ],
+   "page": false,
+   "group": "",
+   "short": "大庭樹里父親以前穿過的超稀有橫須賀外套的限量復刻版，只在店頭抽選販售，樹里一口氣買了六件。"
+  },
+  {
+   "id": "e-step-up-saki-chan",
+   "kind": "item",
+   "name": "《進階吧！咲醬》",
+   "jp": "ステップアップサキちゃん",
+   "aliases": [],
+   "keys": [
+    "x:ステップアップサキちゃん"
+   ],
+   "page": false,
+   "group": "",
+   "short": "柚希理音借給香春優奈的少女漫畫，主角咲醬為了配得上憧憬的學姐，一邊解決身邊的煩惱一邊成長。"
+  },
+  {
+   "id": "e-strike-bar",
+   "kind": "item",
+   "name": "Strike Bar",
+   "jp": "ストライクバー",
+   "aliases": [],
+   "keys": [
+    "x:ストライクバー"
+   ],
+   "page": false,
+   "group": "",
+   "short": "冰棒品牌，不是葡萄口味；由比鶴乃說隔天特價，想買來代替被吃光的葡萄冰。"
+  },
+  {
+   "id": "e-snowdrop",
+   "kind": "item",
+   "name": "雪花蓮",
+   "jp": "スノードロップ",
+   "aliases": [],
+   "keys": [
+    "x:スノードロップ"
+   ],
+   "page": false,
+   "group": "",
+   "short": "瀨奈命與更紗帆奈逃亡時沿途撒下的花種，冬末開白花，象徵兩人的足跡與對「普通」的憧憬。"
+  },
+  {
+   "id": "e-super-alissa",
+   "kind": "item",
+   "name": "《超級亞莉莎》",
+   "jp": "スーパーアリッサー",
+   "aliases": [],
+   "keys": [
+    "x:スーパーアリッサー"
+   ],
+   "page": false,
+   "group": "",
+   "short": "成見亞里紗編的故事，美少女亞莉莎其實是魔法使者，用大鐮刀斬殺在城裡作亂的怪物。"
+  },
+  {
+   "id": "e-saint-science-14",
+   "kind": "item",
+   "name": "聖科學14號（暫定）",
+   "jp": "セントサイエンス14号（仮）",
+   "aliases": [],
+   "keys": [
+    "x:セントサイエンス14号（仮）"
+   ],
+   "page": false,
+   "group": "",
+   "short": "都雛乃以小蘇打氣泡巧克力實驗做成的本命巧克力，名字是聖瓦倫丁與科學的雙關。"
+  },
+  {
+   "id": "e-meru-tarot",
+   "kind": "item",
+   "name": "梅露的塔羅牌",
+   "jp": "タロット",
+   "aliases": [],
+   "keys": [
+    "x:タロット"
+   ],
+   "page": false,
+   "group": "",
+   "short": "安名梅露占卜時使用的塔羅牌，在第一部第六章中作為她的占卜工具出現。"
+  },
+  {
+   "id": "e-choco-no-mori-kurumi",
+   "kind": "item",
+   "name": "巧克力森林的胡桃",
+   "jp": "チョコの森のくるみ",
+   "aliases": [],
+   "keys": [
+    "x:チョコの森のくるみ"
+   ],
+   "page": false,
+   "group": "",
+   "short": "點心品牌哈姆魯魯的巧克力點心，胡桃愛香是支持者，今年由阿見莉愛代言並在決選中勝出。"
+  },
+  {
+   "id": "e-tsun-maroyaka-pudding",
+   "kind": "item",
+   "name": "濃郁滑順焗布丁",
+   "jp": "ツンとまろやか焼プリン",
+   "aliases": [],
+   "keys": [
+    "x:ツンとまろやか焼プリン"
+   ],
+   "page": false,
+   "group": "",
+   "short": "木漏れ日小屋每週限定二十份的焗布丁，用天然食材飼養的雞所產的蛋製作。"
+  },
+  {
+   "id": "e-terapichi",
+   "kind": "item",
+   "name": "Terapichi",
+   "jp": "テラピチ",
+   "aliases": [],
+   "keys": [
+    "x:テラピチ"
+   ],
+   "page": true,
+   "group": "",
+   "short": "八雲御影每月必買、佐和月出里也喜歡的月刊少女時尚雜誌，附有附錄與平價搭配等單元。"
+  },
+  {
+   "id": "e-diabolo",
+   "kind": "item",
+   "name": "扯鈴",
+   "jp": "ディアボロ",
+   "aliases": [
+    "Diabolo"
+   ],
+   "keys": [
+    "x:ディアボロ"
+   ],
+   "page": false,
+   "group": "",
+   "short": "有愛麗最擅長的大道藝道具，起初是她自己做的；她與くらら的街頭雜技搭檔也以此為名。"
+  },
+  {
+   "id": "e-torrone",
+   "kind": "item",
+   "name": "杜隆",
+   "jp": "トローネ",
+   "aliases": [
+    "Torrone"
+   ],
+   "keys": [
+    "x:トローネ"
+   ],
+   "page": false,
+   "group": "",
+   "short": "十五世紀中葉源自義大利的甜點；scene0中美樹沙耶香自掏腰包訂購，慶祝上條恭介出院。"
+  },
+  {
+   "id": "e-dogudora",
+   "kind": "item",
+   "name": "ドグドラ跳舞機",
+   "jp": "ドグドラ",
+   "aliases": [],
+   "keys": [
+    "x:ドグドラ"
+   ],
+   "page": false,
+   "group": "",
+   "short": "遊樂場的跳舞遊戲，有極限模式；水波玲奈以些微差距險勝讓了五秒的智珠蘭華。"
+  },
+  {
+   "id": "e-nadeshiko-konomi",
+   "kind": "item",
+   "name": "撫子花",
+   "jp": "ナデシコ",
+   "aliases": [],
+   "keys": [
+    "x:ナデシコ"
+   ],
+   "page": false,
+   "group": "",
+   "short": "春名木乃美為答謝佐倉杏子送的花，說最適合她；杏子離開後偷偷插在頭髮上試了試。"
+  },
+  {
+   "id": "e-navi-terminal",
+   "kind": "item",
+   "name": "導航終端",
+   "jp": "ナビ端末",
+   "aliases": [],
+   "keys": [
+    "x:ナビ端末"
+   ],
+   "page": false,
+   "group": "",
+   "short": "由比鶴乃與深月菲莉希亞從魔法外送箱得到的導航終端，能指示方向、顯示時間日期，也能查附近的地點。"
+  },
+  {
+   "id": "e-nicoteen",
+   "kind": "item",
+   "name": "Nicoteen",
+   "jp": "ニコティーン",
+   "aliases": [],
+   "keys": [
+    "x:ニコティーン"
+   ],
+   "page": false,
+   "group": "",
+   "short": "另一本少女時尚雜誌，綾野梨花以前是它的讀者，八雲御影有興趣但零用錢不夠。"
+  },
+  {
+   "id": "e-herbarium",
+   "kind": "item",
+   "name": "浮游花",
+   "jp": "ハーバリウム",
+   "aliases": [],
+   "keys": [
+    "x:ハーバリウム"
+   ],
+   "page": false,
+   "group": "",
+   "short": "把乾燥花放進殺菌過的瓶子、注入專用油封蓋而成的植物標本瓶，對著光會閃閃發亮。"
+  },
+  {
+   "id": "e-bucket-parfait",
+   "kind": "item",
+   "name": "水桶聖代",
+   "jp": "バケツパフェ",
+   "aliases": [],
+   "keys": [
+    "x:バケツパフェ"
+   ],
+   "page": false,
+   "group": "",
+   "short": "和美硬推上雷帕·馬丘卡菜單、真的用水桶裝的聖代，御崎海香斷言絕對不划算。"
+  },
+  {
+   "id": "e-butter-tea",
+   "kind": "item",
+   "name": "酥油茶",
+   "jp": "バター茶",
+   "aliases": [],
+   "keys": [
+    "x:バター茶"
+   ],
+   "page": false,
+   "group": "",
+   "short": "把煮好的茶與犛牛奶油、奶和鹽混合而成的鹹味飲料，出現在赫露迦與尼僧院的故事中。"
+  },
+  {
+   "id": "e-baribari-kun",
+   "kind": "item",
+   "name": "巴里巴里君",
+   "jp": "バリバリ君",
+   "aliases": [],
+   "keys": [
+    "x:バリバリ君"
+   ],
+   "page": false,
+   "group": "",
+   "short": "冰棒品牌，煌里光事先買好讓紅晴結菜冷靜，結菜稱讚是最佳選擇。"
+  },
+  {
+   "id": "e-bardiche",
+   "kind": "item",
+   "name": "Bardiche",
+   "jp": "バルディッシュ",
+   "aliases": [
+    "閃光戰斧"
+   ],
+   "keys": [
+    "x:バルディッシュ"
+   ],
+   "page": false,
+   "group": "",
+   "short": "聯動《魔法少女奈葉》中菲特的愛機，是莉妮絲所贈的會說話的武器，由菲特的姊姊親手交給她。"
+  },
+  {
+   "id": "e-hero-strategy-book",
+   "kind": "item",
+   "name": "成為英雄的作戰書",
+   "jp": "ヒーローになるための作戦書",
+   "aliases": [],
+   "keys": [
+    "x:ヒーローになるための作戦書"
+   ],
+   "page": false,
+   "group": "",
+   "short": "柚希步鳥的筆記本，寫滿她喜歡的特攝英雄的台詞與行動，她相信照著做就能變得像英雄一樣強。"
+  },
+  {
+   "id": "e-pink-medal-chocolate",
+   "kind": "item",
+   "name": "粉紅勳章巧克力",
+   "jp": "ピンクのメダルチョコ",
+   "aliases": [],
+   "keys": [
+    "x:ピンクのメダルチョコ"
+   ],
+   "page": false,
+   "group": "",
+   "short": "粉紅貘的情人節限定勳章巧克力，平時另有金色版本，百江渚稱它是宇宙第二好吃的巧克力。"
+  },
+  {
+   "id": "e-felicia-cow-plush",
+   "kind": "item",
+   "name": "菲莉希亞的牛布偶",
+   "jp": "フェリシアの牛のぬいぐるみ",
+   "aliases": [],
+   "keys": [
+    "x:フェリシアの牛のぬいぐるみ"
+   ],
+   "page": false,
+   "group": "",
+   "short": "深月菲莉希亞的父母在牧場買給她的牛布偶，是她的寶物；彩羽曾以它說服菲莉希亞回頭。"
+  },
+  {
+   "id": "e-fukuro-momonga",
+   "kind": "item",
+   "name": "《蜜袋鼯的憂鬱》",
+   "jp": "フクロモモンガの憂鬱",
+   "aliases": [],
+   "keys": [
+    "x:フクロモモンガの憂鬱"
+   ],
+   "page": false,
+   "group": "",
+   "short": "古屋敷大八郎的小說，夏目佳子說它明明是推理懸疑，卻混進了科幻與時代劇元素。"
+  },
+  {
+   "id": "e-homura-flowchart",
+   "kind": "item",
+   "name": "焰的作戰流程圖",
+   "jp": "フローチャート",
+   "aliases": [],
+   "keys": [
+    "x:フローチャート"
+   ],
+   "page": false,
+   "group": "",
+   "short": "scene0中曉美焰把輪迴經歷整理成的作戰流程圖，最終輪版本連戰鬥機都計畫偷出來。"
+  },
+  {
+   "id": "e-blend-no-18",
+   "kind": "item",
+   "name": "18號綜合茶",
+   "jp": "ブレンドの18番",
+   "aliases": [],
+   "keys": [
+    "x:ブレンドの18番"
+   ],
+   "page": false,
+   "group": "",
+   "short": "神濱某家紅茶專門店的原創綜合茶，適合午後飲用，香春優奈和巴麻美都愛喝。"
+  },
+  {
+   "id": "e-baby-moon-snack",
+   "kind": "item",
+   "name": "Baby Moon點心",
+   "jp": "ベビームーン",
+   "aliases": [],
+   "keys": [
+    "x:ベビームーン"
+   ],
+   "page": false,
+   "group": "",
+   "short": "神樂燦小時候愛吃、曾吃到肚子痛的點心，タツ想把它拿來當作給燦的點心。"
+  },
+  {
+   "id": "e-perenelle-sword",
+   "kind": "item",
+   "name": "佩爾內勒之劍",
+   "jp": "ペレネルの剣",
+   "aliases": [],
+   "keys": [
+    "x:ペレネルの剣"
+   ],
+   "page": false,
+   "group": "",
+   "short": "佩爾內勒託付給塔魯特的劍，在活動〈超越時空的鐘聲〉中舉起它，能讓引導莉茲的希望之光更加明亮。"
+  },
+  {
+   "id": "e-perenelle-firearm",
+   "kind": "item",
+   "name": "佩爾內勒特製火器",
+   "jp": "ペレネル特製の火器",
+   "aliases": [],
+   "keys": [
+    "x:ペレネル特製の火器"
+   ],
+   "page": false,
+   "group": "",
+   "short": "愛麗莎的武器，由佩爾內勒以冶金術打造、有砲身會噴火；她曾謊稱裡面裝著只淨化邪惡的魔彈來虛張聲勢。"
+  },
+  {
+   "id": "e-cat-penlight",
+   "kind": "item",
+   "name": "貓用筆燈",
+   "jp": "ペンライト",
+   "aliases": [],
+   "keys": [
+    "x:ペンライト"
+   ],
+   "page": false,
+   "group": "",
+   "short": "scene0中鹿目圓在寵物店買的貓用筆燈，照向陰影處貓咪艾咪就會追著光點跑。"
+  },
+  {
+   "id": "e-prison-whistle",
+   "kind": "item",
+   "name": "哨子",
+   "jp": "ホイッスル",
+   "aliases": [],
+   "keys": [
+    "x:ホイッスル"
+   ],
+   "page": false,
+   "group": "",
+   "short": "七海八千代為監獄作戰準備的哨子，在魔力探測無效時以聲音傳遞位置、引導援軍。"
+  },
+  {
+   "id": "e-hoshiika-seijin",
+   "kind": "item",
+   "name": "星魷星人",
+   "jp": "ホシイカ星人",
+   "aliases": [],
+   "keys": [
+    "x:ホシイカ星人"
+   ],
+   "page": false,
+   "group": "",
+   "short": "角色商品，駄菓子屋抽籤與夾娃娃機都有它的布偶，巨大布偶被視為稀有品。"
+  },
+  {
+   "id": "e-bone-headdress",
+   "kind": "item",
+   "name": "骨頭造型頭飾",
+   "jp": "ホネのヘッドドレス",
+   "aliases": [],
+   "keys": [
+    "x:ホネのヘッドドレス"
+   ],
+   "page": false,
+   "group": "",
+   "short": "牧野郁美店裡新人誤進的狗狗款頭飾，郁美送給日向茉莉，茉莉再轉送毬子亞彌華當搞笑道具。"
+  },
+  {
+   "id": "e-pocket-gourmet-manners",
+   "kind": "item",
+   "name": "《口袋版美食禮儀》",
+   "jp": "ポケットサイズのグルメなマナー",
+   "aliases": [],
+   "keys": [
+    "x:ポケットサイズのグルメなマナー"
+   ],
+   "page": false,
+   "group": "",
+   "short": "林裕著的口袋版餐桌禮儀書，胡桃愛香在聖莉莉安娜應付上流禮儀時翻閱。"
+  },
+  {
+   "id": "e-pottoderu-dog",
+   "kind": "item",
+   "name": "點子蹦出熱狗",
+   "jp": "ポットデルドッグ",
+   "aliases": [],
+   "keys": [
+    "x:ポットデルドッグ"
+   ],
+   "page": false,
+   "group": "",
+   "short": "外觀是普通熱狗的料理，名稱取自「點子砰地冒出來」的諧音，與沙拉義大利麵同屬諧音菜名。"
+  },
+  {
+   "id": "e-pop-cute-parfait",
+   "kind": "item",
+   "name": "波普可愛聖代",
+   "jp": "ポップキュートパフェ",
+   "aliases": [],
+   "keys": [
+    "x:ポップキュートパフェ"
+   ],
+   "page": false,
+   "group": "",
+   "short": "當紅甜點店外觀可愛但非常甜的聖代，配有米果與草莓；智珠蘭華等四人在店裡覺得格格不入。"
+  },
+  {
+   "id": "e-portable-video-player",
+   "kind": "item",
+   "name": "攜帶型影片播放器",
+   "jp": "ポータブルビデオプレイヤー",
+   "aliases": [],
+   "keys": [
+    "x:ポータブルビデオプレイヤー"
+   ],
+   "page": false,
+   "group": "",
+   "short": "愛生眩隨身帶著的圓形攜帶型播放器，避難時借給小男孩，咲笑因此問到了她的去向。"
+  },
+  {
+   "id": "e-mikazuki-mugs",
+   "kind": "item",
+   "name": "三日月莊的馬克杯",
+   "jp": "マグカップ",
+   "aliases": [],
+   "keys": [
+    "x:マグカップ"
+   ],
+   "page": false,
+   "group": "",
+   "short": "七海八千代提議為同住者各買一個的馬克杯；鶴乃稱之為夥伴的證明，八千代堅稱是協力關係的證明。"
+  },
+  {
+   "id": "e-magical-nurse-mint",
+   "kind": "item",
+   "name": "魔法護士☆薄荷",
+   "jp": "マジカルナース☆ミント",
+   "aliases": [],
+   "keys": [
+    "x:マジカルナース☆ミント"
+   ],
+   "page": false,
+   "group": "",
+   "short": "御園花凜住院時構思的漫畫分鏡，見習護理師少女薄荷用魔法治癒人們心中的黑暗。"
+  },
+  {
+   "id": "e-aimi-delusion-notebook",
+   "kind": "item",
+   "name": "極祕妄想筆記",
+   "jp": "マル秘妄想ノート",
+   "aliases": [
+    "妄想ノート"
+   ],
+   "keys": [
+    "x:マル秘妄想ノート"
+   ],
+   "page": false,
+   "group": "",
+   "short": "江利愛實記錄想和隼人去的地方與理想約會計畫的筆記本，一度遺失而被隼人撿到。"
+  },
+  {
+   "id": "e-mandragora-adventure",
+   "kind": "item",
+   "name": "《曼德拉草歷險記》",
+   "jp": "マンドラゴラの冒険",
+   "aliases": [],
+   "keys": [
+    "x:マンドラゴラの冒険"
+   ],
+   "page": false,
+   "group": "",
+   "short": "孤單的曼德拉草以大聲吶喊結交真正朋友的故事，是籠目與ひばり友情的契機。"
+  },
+  {
+   "id": "e-maringi-miracle-swimmer",
+   "kind": "item",
+   "name": "杏鮑菇人魚奇蹟泳裝",
+   "jp": "マーリンギ・ミラクルスイマー",
+   "aliases": [],
+   "keys": [
+    "x:マーリンギ・ミラクルスイマー"
+   ],
+   "page": false,
+   "group": "",
+   "short": "矢宵鹿乃子的夏季新作泳裝，結合杏鮑菇與人魚，穿上後只露出臉。"
+  },
+  {
+   "id": "e-mitakihara-langue-de-chat",
+   "kind": "item",
+   "name": "見瀧原貓舌餅",
+   "jp": "ミタキハラングドシャ",
+   "aliases": [],
+   "keys": [
+    "x:ミタキハラングドシャ"
+   ],
+   "page": false,
+   "group": "",
+   "short": "見瀧原市的土產點心貓舌餅，佐倉杏子因為很久沒吃到，潛入飯店偷拿。"
+  },
+  {
+   "id": "e-miyuri-smartphone",
+   "kind": "item",
+   "name": "美由利的手機",
+   "jp": "ミユリのスマホ",
+   "aliases": [],
+   "keys": [
+    "x:ミユリのスマホ"
+   ],
+   "page": false,
+   "group": "",
+   "short": "遊狩美由利帶到沒有訊號的古代的手機，為了遊戲自動周回而不設鎖。"
+  },
+  {
+   "id": "e-mirrors-coin",
+   "kind": "item",
+   "name": "鏡界硬幣",
+   "jp": "ミラーズコイン",
+   "aliases": [],
+   "keys": [
+    "x:ミラーズコイン"
+   ],
+   "page": false,
+   "group": "",
+   "short": "在鏡界打倒使魔與複製體時掉落、帶有魔力的硬幣，只有八雲御魂能處理，可在調整屋兌換成長道具。"
+  },
+  {
+   "id": "e-moondust-carnation",
+   "kind": "item",
+   "name": "月塵康乃馨",
+   "jp": "ムーンダスト",
+   "aliases": [],
+   "keys": [
+    "x:ムーンダスト"
+   ],
+   "page": false,
+   "group": "",
+   "short": "罕見的紫色康乃馨品種，夏目佳子因為小說裡出現而到處尋找，花店最近剛好進貨。"
+  },
+  {
+   "id": "e-maid-nagitan",
+   "kind": "item",
+   "name": "《女僕なぎたん》",
+   "jp": "メイドのなぎたん",
+   "aliases": [],
+   "keys": [
+    "x:メイドのなぎたん"
+   ],
+   "page": false,
+   "group": "",
+   "short": "御園花凜構思的漫畫，主角在女僕咖啡廳工作，那其實是掩護身分，真正使命是與世間邪惡戰鬥。"
+  },
+  {
+   "id": "e-mocha-usagi",
+   "kind": "item",
+   "name": "摩卡兔",
+   "jp": "モカウサギ",
+   "aliases": [],
+   "keys": [
+    "x:モカウサギ"
+   ],
+   "page": true,
+   "group": "",
+   "short": "圍著圍巾的兔子吉祥物；秋野楓夾到後送給水波玲奈與十咎桃子，成為三人隊伍的證明。"
+  },
+  {
+   "id": "e-medieval-mont-blanc",
+   "kind": "item",
+   "name": "梅麗莎的蒙布朗",
+   "jp": "モンブラン",
+   "aliases": [],
+   "keys": [
+    "x:モンブラン"
+   ],
+   "page": false,
+   "group": "",
+   "short": "當時的法國還沒有蒙布朗，梅麗莎僅憑環彩羽與七海八千代的描述，用蜂蜜與栗子重現了它。"
+  },
+  {
+   "id": "e-yossha-men",
+   "kind": "item",
+   "name": "好耶麵",
+   "jp": "ヨッシャー麺",
+   "aliases": [],
+   "keys": [
+    "x:ヨッシャー麺"
+   ],
+   "page": false,
+   "group": "",
+   "short": "一個十圓、附中獎的駄菓子，是八雲御影的最愛，她常拿它當金額單位，還因太常中獎被禁止購買。"
+  },
+  {
+   "id": "e-ramune",
+   "kind": "item",
+   "name": "彈珠汽水",
+   "jp": "ラムネ",
+   "aliases": [],
+   "keys": [
+    "x:ラムネ"
+   ],
+   "page": false,
+   "group": "",
+   "short": "環憂用零用錢買來和佐倉杏子分喝的彈珠汽水，瓶中的彈珠成了杏子陪練的報酬。"
+  },
+  {
+   "id": "e-hachamecha-life-game",
+   "kind": "item",
+   "name": "改版亂七八糟人生遊戲",
+   "jp": "リニューアル版ハチャメチャ人生遊戯",
+   "aliases": [],
+   "keys": [
+    "x:リニューアル版ハチャメチャ人生遊戯"
+   ],
+   "page": false,
+   "group": "",
+   "short": "笠音青在遊樂場轉盤機中獎得到的大型人生雙六桌遊，非常重，最後被留在紅晴結菜的房間。"
+  },
+  {
+   "id": "e-livia-ring",
+   "kind": "item",
+   "name": "莉薇婭的戒指",
+   "jp": "リヴィアの指輪",
+   "aliases": [],
+   "keys": [
+    "x:リヴィアの指輪"
+   ],
+   "page": false,
+   "group": "",
+   "short": "莉薇婭·梅黛洛斯的寶物兼自我告誡，是她為「お天道様」而活的理由；掉落時由佐和月出里幫忙找回。"
+  },
+  {
+   "id": "e-ludus",
+   "kind": "item",
+   "name": "盧杜斯",
+   "jp": "ルドゥス",
+   "aliases": [],
+   "keys": [
+    "x:ルドゥス"
+   ],
+   "page": false,
+   "group": "",
+   "short": "古羅馬的知性盤上遊戲，以骰子決定步數，棋子可以重疊成塊來防守或一次推進。"
+  },
+  {
+   "id": "e-raising-heart",
+   "kind": "item",
+   "name": "不屈之心",
+   "jp": "レイジングハート",
+   "aliases": [
+    "Raising Heart"
+   ],
+   "keys": [
+    "x:レイジングハート"
+   ],
+   "page": true,
+   "group": "",
+   "short": "聯動《魔法少女奈葉》中尤諾交給高町奈葉的智能裝置，平時是圓形寶石、戰鬥時化為武器，會說英語並指導奈葉。"
+  },
+  {
+   "id": "e-rental-slasher-movie",
+   "kind": "item",
+   "name": "租片殺人魔電影",
+   "jp": "レンタルビデオ殺人鬼の映画",
+   "aliases": [],
+   "keys": [
+    "x:レンタルビデオ殺人鬼の映画"
+   ],
+   "page": false,
+   "group": "",
+   "short": "愛生眩每一周的假日都會重看的租片殺人魔電影，她說會被殺的只有這部電影的主角。"
+  },
+  {
+   "id": "e-rone-brand",
+   "kind": "item",
+   "name": "Rone",
+   "jp": "ロネ",
+   "aliases": [],
+   "keys": [
+    "x:ロネ"
+   ],
+   "page": false,
+   "group": "",
+   "short": "高級品牌，其護髮噴霧是八雲御魂想試卻買不起、里見那由他平時愛用的東西。"
+  },
+  {
+   "id": "e-wild-dress-kanoko",
+   "kind": "item",
+   "name": "狂野禮服‧鹿乃子特別版‧自然之夏",
+   "jp": "ワイルドドレスかのこスペシャルイン・サマー・オブ・ネイチャー",
+   "aliases": [],
+   "keys": [
+    "x:ワイルドドレスかのこスペシャルイン・サマー・オブ・ネイチャー"
+   ],
+   "page": false,
+   "group": "",
+   "short": "矢宵鹿乃子設計、飾滿真正鴻喜菇的禮服，鴻喜菇代表大自然的雄偉，看得眾人無言。"
+  },
+  {
+   "id": "e-wakkuru",
+   "kind": "item",
+   "name": "瓦庫魯鬆餅",
+   "jp": "ワックル",
+   "aliases": [],
+   "keys": [
+    "x:ワックル"
+   ],
+   "page": false,
+   "group": "",
+   "short": "外觀是鬆餅的點心，名稱取自「成功的預感湧上來」的諧音，與沙拉義大利麵同屬諧音菜名。"
+  },
+  {
+   "id": "e-walpurgis-countermeasure-weapons",
+   "kind": "item",
+   "name": "對抗瓦爾普吉斯之夜的兵器",
+   "jp": "ワルプルギスの夜対策の兵器",
+   "aliases": [],
+   "keys": [
+    "x:ワルプルギスの夜対策の兵器"
+   ],
+   "page": false,
+   "group": "",
+   "short": "scene0中佐倉杏子提議利用曉美焰的時間停止，從軍事基地搬出戰車與戰鬥機來對抗瓦爾普吉斯之夜。"
+  },
+  {
+   "id": "e-banbanzai-okamochi-box",
+   "kind": "item",
+   "name": "萬萬歲魔法外送箱",
+   "jp": "万々歳マジカルオカモチBOX",
+   "aliases": [],
+   "keys": [
+    "x:万々歳マジカルオカモチBOX"
+   ],
+   "page": true,
+   "group": "",
+   "short": "由比鶴乃說能變出讓人笑的禮物的魔法外送箱，實際多給出謎語式提示，並從笑容回收能量當機車燃料。"
+  },
+  {
+   "id": "e-senpai-fountain-pen",
+   "kind": "item",
+   "name": "前輩的萬年筆",
+   "jp": "万年筆",
+   "aliases": [],
+   "keys": [
+    "x:万年筆"
+   ],
+   "page": false,
+   "group": "",
+   "short": "前輩在別校擔任學生會長時愛用的萬年筆，送給紅晴結菜作為慰勞與就任賀禮，結菜發誓好好珍惜。"
+  },
+  {
+   "id": "e-worlds-best-cheesecake",
+   "kind": "item",
+   "name": "世界第一的起司蛋糕",
+   "jp": "世界一のチーズケーキ",
+   "aliases": [],
+   "keys": [
+    "x:世界一のチーズケーキ"
+   ],
+   "page": false,
+   "group": "",
+   "short": "百江渚想吃的世界第一起司蛋糕，咲笑花了一週挑戰製作，眾人懷疑它就是渚的留戀。"
+  },
+  {
+   "id": "e-chuka-osechi",
+   "kind": "item",
+   "name": "中華年菜",
+   "jp": "中華おせち",
+   "aliases": [],
+   "keys": [
+    "x:中華おせち"
+   ],
+   "page": false,
+   "group": "",
+   "short": "由比鶴乃元旦帶來的萬萬歲特製三層年菜，三層全是不同做法的炒飯。"
+  },
+  {
+   "id": "e-otome-picture",
+   "kind": "item",
+   "name": "古書中的乙女插畫",
+   "jp": "乙女の絵",
+   "aliases": [],
+   "keys": [
+    "x:乙女の絵"
+   ],
+   "page": false,
+   "group": "",
+   "short": "環彩羽在古書中看到的「乙女」貞德插畫，旁邊畫著彩羽與七海八千代的魔法少女模樣。"
+  },
+  {
+   "id": "e-arasoi-no-nai-kanseihin",
+   "kind": "item",
+   "name": "《沒有紛爭的完成品》",
+   "jp": "争いのない完成品",
+   "aliases": [],
+   "keys": [
+    "x:争いのない完成品"
+   ],
+   "page": false,
+   "group": "",
+   "short": "阿莉娜·格雷的得獎油畫，畫的是她滿身顏料站在折斷木材間的樣子，只在自己的部分塗了沙。"
+  },
+  {
+   "id": "e-mirror-to-futagi",
+   "kind": "item",
+   "name": "通往二木的鏡子",
+   "jp": "二木に繋がる鏡",
+   "aliases": [],
+   "keys": [
+    "x:二木に繋がる鏡"
+   ],
+   "page": false,
+   "group": "",
+   "short": "誓約之血攜帶、連接二木市的鏡子，大庭樹里打算必要時把鏡之魔女裝進去送回二木。"
+  },
+  {
+   "id": "e-rei-smartphone",
+   "kind": "item",
+   "name": "觀鳥令的手機",
+   "jp": "令のスマホ",
+   "aliases": [],
+   "keys": [
+    "x:令のスマホ"
+   ],
+   "page": false,
+   "group": "",
+   "short": "觀鳥令留下的手機，里見燈花設法解開它的鎖，柊音夢也提到其中的照片。"
+  },
+  {
+   "id": "e-yasashii-koudou-memo",
+   "kind": "item",
+   "name": "溫柔行動筆記",
+   "jp": "優しい行動のメモ",
+   "aliases": [],
+   "keys": [
+    "x:優しい行動のメモ"
+   ],
+   "page": false,
+   "group": "",
+   "short": "莉薇婭為缺少溫柔的篠目夜鶴提議的筆記本，記載溫柔的人會採取的行動，夜鶴照著做並持續更新。"
+  },
+  {
+   "id": "e-mitsuzuka-no-shinkou",
+   "kind": "item",
+   "name": "《光塚的信仰》",
+   "jp": "光塚の信仰",
+   "aliases": [],
+   "keys": [
+    "x:光塚の信仰"
+   ],
+   "page": false,
+   "group": "",
+   "short": "把神社古老資料與地方傳承整理得淺顯易懂的書，神樂燦與遊狩美由利從中讀到火祭的起源。"
+  },
+  {
+   "id": "e-kamihama-cafe-feature",
+   "kind": "item",
+   "name": "全國雜誌的神濱咖啡特集",
+   "jp": "全国誌の神浜カフェ特集",
+   "aliases": [],
+   "keys": [
+    "x:全国誌の神浜カフェ特集"
+   ],
+   "page": false,
+   "group": "",
+   "short": "全國知名雜誌以神濱咖啡店為題的特集，選中神濱出身的七海八千代，應驗了梅露的占卜。"
+  },
+  {
+   "id": "e-hatsukoi-milky-way",
+   "kind": "item",
+   "name": "《初戀是銀河》",
+   "jp": "初恋はミルキーウェイ",
+   "aliases": [],
+   "keys": [
+    "x:初恋はミルキーウェイ"
+   ],
+   "page": false,
+   "group": "",
+   "short": "和美最近迷上的戀愛喜劇作品，至少有十七集，她說第十七集以後的發展很精彩。"
+  },
+  {
+   "id": "e-naturalis-historia",
+   "kind": "item",
+   "name": "《博物誌》",
+   "jp": "博物誌",
+   "aliases": [],
+   "keys": [
+    "x:博物誌"
+   ],
+   "page": false,
+   "group": "",
+   "short": "古羅馬時代仍在撰寫中的《博物誌》；柊音夢提醒若寫進手機的記述，會引發兩千年規模的時間悖論。"
+  },
+  {
+   "id": "e-prisoner-game",
+   "kind": "item",
+   "name": "囚犯遊戲機",
+   "jp": "囚人ゲーム",
+   "aliases": [],
+   "keys": [
+    "x:囚人ゲーム"
+   ],
+   "page": false,
+   "group": "",
+   "short": "駄菓子屋的老遊戲機，一次三十圓、沒有螢幕，玩家按鈕讓燈光從牢房一路移到出口。"
+  },
+  {
+   "id": "e-book-of-darkness",
+   "kind": "item",
+   "name": "夜天之書",
+   "jp": "夜天の書",
+   "aliases": [],
+   "keys": [
+    "x:夜天の書"
+   ],
+   "page": false,
+   "group": "",
+   "short": "聯動《魔法少女奈葉》中載滿古代貝爾卡式魔法的魔導書，被選為主人的疾風使用魔法時會打開它。"
+  },
+  {
+   "id": "e-daikoku-hon-shimeji",
+   "kind": "item",
+   "name": "大黑本占地菇",
+   "jp": "大黒本しめじ",
+   "aliases": [],
+   "keys": [
+    "x:大黒本しめじ"
+   ],
+   "page": false,
+   "group": "",
+   "short": "矢宵鹿乃子稱為幻之香菇的昂貴本占地菇，與一般的鴻喜菇品種完全不同。"
+  },
+  {
+   "id": "e-angel-banner",
+   "kind": "item",
+   "name": "天使大人軍旗",
+   "jp": "天使様の軍旗",
+   "aliases": [],
+   "keys": [
+    "x:天使様の軍旗"
+   ],
+   "page": false,
+   "group": "",
+   "short": "塔魯特親手刺繡、想讓大家看見天使大人模樣的軍旗，圖案讓莉茲與環彩羽都看傻了眼。"
+  },
+  {
+   "id": "e-amane-sisters-exchange-diary",
+   "kind": "item",
+   "name": "天音姊妹的交換日記",
+   "jp": "天音姉妹の交換日記",
+   "aliases": [],
+   "keys": [
+    "x:天音姉妹の交換日記"
+   ],
+   "page": false,
+   "group": "",
+   "short": "天音月夜與月咲的黃色環裝交換日記，封面不寫字以免祕密見面曝光；弄丟後曾被江利愛實撿到。"
+  },
+  {
+   "id": "e-homura-lottery",
+   "kind": "item",
+   "name": "曉美焰記下的彩券號碼",
+   "jp": "宝くじ",
+   "aliases": [],
+   "keys": [
+    "x:宝くじ"
+   ],
+   "page": false,
+   "group": "",
+   "short": "scene0中曉美焰記下的一等獎號碼3951，打算在下次回溯時用來籌錢，但大額兌獎另有手續門檻。"
+  },
+  {
+   "id": "e-small-stone",
+   "kind": "item",
+   "name": "小石頭",
+   "jp": "小さな石",
+   "aliases": [],
+   "keys": [
+    "x:小さな石"
+   ],
+   "page": false,
+   "group": "",
+   "short": "簽約前的環彩羽某天早上走近路時碰到的一顆小石頭，是這個宇宙與其他所有宇宙之間唯一的差異。"
+  },
+  {
+   "id": "e-sangetsuki",
+   "kind": "item",
+   "name": "《山月記》",
+   "jp": "山月記",
+   "aliases": [],
+   "keys": [
+    "x:山月記"
+   ],
+   "page": false,
+   "group": "",
+   "short": "中島敦的短篇小說，主角李徵化為老虎；scene0中巴麻美在課堂上朗讀其中一段。"
+  },
+  {
+   "id": "e-giant-mirror-minagi",
+   "kind": "item",
+   "name": "南凪的巨大鏡子",
+   "jp": "巨大な鏡",
+   "aliases": [],
+   "keys": [
+    "x:巨大な鏡"
+   ],
+   "page": false,
+   "group": "",
+   "short": "第二部終章位於南凪、讓鏡之魔女本體通往過去的巨大入口，以兩層屏障守護，最後被環彩羽一箭擊碎。"
+  },
+  {
+   "id": "e-abandoned-school-fire-door",
+   "kind": "item",
+   "name": "廢校的防火門",
+   "jp": "防火扉",
+   "aliases": [],
+   "keys": [
+    "x:廃校の防火扉"
+   ],
+   "page": false,
+   "group": "",
+   "short": "火災警報啟動後自動降下的廢校防火門，把參加者分隔成四組，各自行動。"
+  },
+  {
+   "id": "e-karin-treasure-island-manga",
+   "kind": "item",
+   "name": "花凜的無人島尋寶漫畫",
+   "jp": "御園かりんの無人島宝探し漫画",
+   "aliases": [],
+   "keys": [
+    "x:御園かりんの無人島宝探し漫画"
+   ],
+   "page": false,
+   "group": "",
+   "short": "御園花凜構思的漫畫，戰國時代慘死的主公與家臣們轉生為現代女性，為奪回失落的寶藏而戰。"
+  },
+  {
+   "id": "e-rei-last-video",
+   "kind": "item",
+   "name": "觀鳥令的遺言影片",
+   "jp": "必ず再生してください",
+   "aliases": [],
+   "keys": [
+    "x:必ず再生してください"
+   ],
+   "page": false,
+   "group": "",
+   "short": "觀鳥令在教室錄下、存在手機裡的影片〈請務必播放〉，說明監獄照片的看法，並留話給都雛乃與和泉十七夜等人。"
+  },
+  {
+   "id": "e-ars-amatoria",
+   "kind": "item",
+   "name": "《愛的藝術》",
+   "jp": "恋の技法",
+   "aliases": [
+    "Ars Amatoria"
+   ],
+   "keys": [
+    "x:恋の技法"
+   ],
+   "page": false,
+   "group": "",
+   "short": "古羅馬詩人奧維德的作品，劇中引用「少女應當玩遊戲，戀情也可能由此萌芽」等段落。"
+  },
+  {
+   "id": "e-nightmare-device",
+   "kind": "item",
+   "name": "惡夢裝置",
+   "jp": "悪夢の仕掛け",
+   "aliases": [],
+   "keys": [
+    "x:悪夢の仕掛け"
+   ],
+   "page": false,
+   "group": "",
+   "short": "藍家姬奈預備的機關，能讓神濱所有魔法少女陷入惡夢走向魔女化；她已丟棄，卻被瀨奈命拿去使用。"
+  },
+  {
+   "id": "e-newspaper-insert-flyer",
+   "kind": "item",
+   "name": "報紙夾頁傳單",
+   "jp": "折り込みチラシ",
+   "aliases": [],
+   "keys": [
+    "x:折り込みチラシ"
+   ],
+   "page": false,
+   "group": "",
+   "short": "藍家姬奈在異變前安排的報紙夾頁傳單，宣稱將揭露異變真相，附有連到笠音青頻道的QR碼。"
+  },
+  {
+   "id": "e-maneki-neko-waltz",
+   "kind": "item",
+   "name": "《招財貓的華爾滋》",
+   "jp": "招き猫のワルツ",
+   "aliases": [],
+   "keys": [
+    "x:招き猫のワルツ"
+   ],
+   "page": false,
+   "group": "",
+   "short": "鹿目圓與夏目佳子都最喜歡的小說，招財貓奔過星空的場面是名場面，知道的人很少。"
+  },
+  {
+   "id": "e-old-500-yen-coin",
+   "kind": "item",
+   "name": "舊版500日圓硬幣",
+   "jp": "旧500円玉",
+   "aliases": [],
+   "keys": [
+    "x:旧500円玉"
+   ],
+   "page": false,
+   "group": "",
+   "short": "真尾日美香撿到、和泉十七夜認出的舊版500日圓硬幣，至今仍可使用。"
+  },
+  {
+   "id": "e-time-crossing-mirror",
+   "kind": "item",
+   "name": "穿越時間之鏡",
+   "jp": "時を越える鏡",
+   "aliases": [],
+   "keys": [
+    "x:時を越える鏡"
+   ],
+   "page": false,
+   "group": "",
+   "short": "環彩羽吸收鏡之魔女後能製作、通往過去的鏡子，在第二部終戰與歷史篇章中被用來穿越時代。"
+  },
+  {
+   "id": "e-tokime-ritual-costume",
+   "kind": "item",
+   "name": "時女儀式衣裝",
+   "jp": "儀式の衣装",
+   "aliases": [],
+   "keys": [
+    "x:時女の儀式衣装"
+   ],
+   "page": false,
+   "group": "",
+   "short": "時女集落為元旦儀式代代相傳的衣裝，由下擺有花紋的上衣與袴構成。"
+  },
+  {
+   "id": "e-tokime-roster",
+   "kind": "item",
+   "name": "時女神社的名冊",
+   "jp": "時女の名簿",
+   "aliases": [],
+   "keys": [
+    "x:時女の名簿"
+   ],
+   "page": false,
+   "group": "",
+   "short": "時女神社裡的舊名冊，記載「為日之本獻出性命的人」的名字，時女稱他們為英雄。"
+  },
+  {
+   "id": "e-spacetime-door",
+   "kind": "item",
+   "name": "穿越時空的門",
+   "jp": "時空を超えるドア",
+   "aliases": [],
+   "keys": [
+    "x:時空を超えるドア"
+   ],
+   "page": false,
+   "group": "",
+   "short": "小圓前輩拿出的道具，能從《Magia☆Report》的世界穿越到魔法紀錄本篇的世界。"
+  },
+  {
+   "id": "e-saikyou-jouju",
+   "kind": "item",
+   "name": "最強成就",
+   "jp": "最強成就",
+   "aliases": [],
+   "keys": [
+    "x:最強成就"
+   ],
+   "page": false,
+   "group": "",
+   "short": "由比鶴乃把三個護身符合體，再裝上角與勾玉而成的專屬護身符，她相信再加上參拜機率就加倍。"
+  },
+  {
+   "id": "e-amane-moon-keychain",
+   "kind": "item",
+   "name": "天音姊妹的月形鑰匙圈",
+   "jp": "月のキーホルダー",
+   "aliases": [],
+   "keys": [
+    "x:月のキーホルダー（天音姉妹）"
+   ],
+   "page": false,
+   "group": "",
+   "short": "海水浴場紀念品店的月形鑰匙圈，顏色像把海封在裡面，天音姊妹買來作為那天的回憶。"
+  },
+  {
+   "id": "e-limited-candy-can",
+   "kind": "item",
+   "name": "期間限定罐裝糖果",
+   "jp": "期間限定の飴",
+   "aliases": [],
+   "keys": [
+    "x:期間限定の飴"
+   ],
+   "page": false,
+   "group": "",
+   "short": "每年只在特定時期販售的罐裝糖果，環彩羽每年都買，曾送給緊張的黑江。"
+  },
+  {
+   "id": "e-banbanzai-almond-tofu",
+   "kind": "item",
+   "name": "萬萬歲的杏仁豆腐",
+   "jp": "杏仁豆腐",
+   "aliases": [],
+   "keys": [
+    "x:杏仁豆腐（万々歳）"
+   ],
+   "page": false,
+   "group": "",
+   "short": "萬萬歲原本不受歡迎、預定撤下的杏仁豆腐，和美提出搭配水果果凍做成夾層的改良方案。"
+  },
+  {
+   "id": "e-new-year-date-feature",
+   "kind": "item",
+   "name": "正月約會晴着魅力舉止特輯",
+   "jp": "正月デートでキメる晴着モテしぐさ特集",
+   "aliases": [],
+   "keys": [
+    "x:正月デートでキメる晴着モテしぐさ特集"
+   ],
+   "page": false,
+   "group": "",
+   "short": "見瀧原女生在教室翻閱的雜誌專題，介紹正月約會穿晴着的魅力舉止，讓美樹沙耶香開始在意晴着。"
+  },
+  {
+   "id": "e-mizuna-sacred-tree",
+   "kind": "place",
+   "name": "水名的御神木",
+   "jp": "水名のご神木",
+   "aliases": [],
+   "keys": [
+    "x:水名のご神木"
+   ],
+   "page": true,
+   "group": "",
+   "short": "水德寺附近、水名家自古擁有的山丘上的巨木，被視為祖靈寄宿的神木，水名露以願望守住了它。"
+  },
+  {
+   "id": "e-mizuna-ofuda",
+   "kind": "item",
+   "name": "水名大神札",
+   "jp": "水名大神札",
+   "aliases": [],
+   "keys": [
+    "x:水名大神札"
+   ],
+   "page": false,
+   "group": "",
+   "short": "水名神社最大的所願成就神札，曉美焰認為小護身符承載不了自己的心意而選了它。"
+  },
+  {
+   "id": "e-mizuna-literary-magazine",
+   "kind": "item",
+   "name": "水名女學園文藝誌",
+   "jp": "水名女学園の文芸誌",
+   "aliases": [],
+   "keys": [
+    "x:水名女学園の文芸誌"
+   ],
+   "page": false,
+   "group": "",
+   "short": "舊刊中把八雲御魂的樓梯事件寫成出於怨恨所為的文藝誌，保存在視聽室。"
+  },
+  {
+   "id": "e-suitokuji-sunglasses",
+   "kind": "item",
+   "name": "水德寺住持的太陽眼鏡",
+   "jp": "住職のサングラス",
+   "aliases": [],
+   "keys": [
+    "x:水徳寺の住職のサングラス"
+   ],
+   "page": false,
+   "group": "",
+   "short": "水德寺住持外出巡迴時用的太陽眼鏡，南津涼子以搭配泳裝為由借來掛在胸前。"
+  },
+  {
+   "id": "e-ice-flower",
+   "kind": "item",
+   "name": "冰之花",
+   "jp": "氷の花",
+   "aliases": [],
+   "keys": [
+    "x:氷の花"
+   ],
+   "page": false,
+   "group": "",
+   "short": "再熱的火焰也融化不了的冰之花，普通剪刀剪不斷莖，所以店裡不賣。"
+  },
+  {
+   "id": "e-shooting-star-prince",
+   "kind": "item",
+   "name": "《乘著流星的王子》",
+   "jp": "流れ星に乗った王子様",
+   "aliases": [],
+   "keys": [
+    "x:流れ星に乗った王子様"
+   ],
+   "page": false,
+   "group": "",
+   "short": "遙香的故事草案，王子被壞家臣騙到遙遠的國度，與旅藝人們展開冒險。"
+  },
+  {
+   "id": "e-ryoko-mother-sun-visor",
+   "kind": "item",
+   "name": "涼子母親的遮陽帽",
+   "jp": "サンバイザー",
+   "aliases": [],
+   "keys": [
+    "x:涼子の母のサンバイザー"
+   ],
+   "page": false,
+   "group": "",
+   "short": "南津涼子母親遺物中的遮陽帽，狀態完好，涼子掛在腰間說水邊很刺眼。"
+  },
+  {
+   "id": "e-ryoko-mother-tops",
+   "kind": "item",
+   "name": "涼子母親遺留的上衣",
+   "jp": "涼子の母の形見のトップス",
+   "aliases": [],
+   "keys": [
+    "x:涼子の母の形見のトップス"
+   ],
+   "page": false,
+   "group": "",
+   "short": "南津涼子母親遺留、原為沙灘網球用的上衣，價格標籤還沒拆，涼子把它穿在泳裝外面。"
+  },
+  {
+   "id": "e-mikoto-diary",
+   "kind": "item",
+   "name": "瀨奈命的日記",
+   "jp": "瀬奈みことの日記",
+   "aliases": [],
+   "keys": [
+    "x:瀬奈みことの日記"
+   ],
+   "page": false,
+   "group": "",
+   "short": "八雲御魂調查失蹤魔法少女時找到的日記，寫滿對悲慘環境的詛咒與許願的後悔，中斷於御魂許願那天。"
+  },
+  {
+   "id": "e-touka-hospital-song",
+   "kind": "item",
+   "name": "燈花住院時聽到的歌",
+   "jp": "灯花が病院で聞いた歌",
+   "aliases": [],
+   "keys": [
+    "x:灯花が病院で聞いた歌"
+   ],
+   "page": false,
+   "group": "",
+   "short": "里見燈花住院時聽到的歌，歌詞說想哭就哭、痛苦就喊出來；她曾用電波望遠鏡把它傳給病中的梓美冬。"
+  },
+  {
+   "id": "e-touka-nemu-bracelets",
+   "kind": "item",
+   "name": "燈花與音夢的腕輪",
+   "jp": "灯花とねむの腕輪",
+   "aliases": [],
+   "keys": [
+    "x:灯花とねむの腕輪"
+   ],
+   "page": false,
+   "group": "",
+   "short": "里見燈花與柊音夢因身為瑪吉斯作惡而受罰戴上的腕輪，一變身就會爆炸，兩人刻意引爆以推廣魔法少女。"
+  },
+  {
+   "id": "e-touka-server",
+   "kind": "item",
+   "name": "燈花的伺服器",
+   "jp": "灯花のサーバー",
+   "aliases": [],
+   "keys": [
+    "x:灯花のサーバー"
+   ],
+   "page": false,
+   "group": "",
+   "short": "里見燈花準備的伺服器，萬年櫻之謠連上後獲得一般知識並能在外活動；她另外準備了保存謠用的伺服器。"
+  },
+  {
+   "id": "e-touka-speech-video",
+   "kind": "item",
+   "name": "燈花的演說影片",
+   "jp": "灯花の演説動画",
+   "aliases": [],
+   "keys": [
+    "x:灯花の演説動画"
+   ],
+   "page": false,
+   "group": "",
+   "short": "只有魔法少女看得見的里見燈花演說影片，呼籲獨自戰鬥的魔法少女：想逃、想得救的心並沒有錯。"
+  },
+  {
+   "id": "e-yakiimo-maker",
+   "kind": "item",
+   "name": "烤番薯機",
+   "jp": "焼き芋メーカー",
+   "aliases": [],
+   "keys": [
+    "x:焼き芋メーカー"
+   ],
+   "page": false,
+   "group": "",
+   "short": "智珠蘭華瞄準攜帶型遊戲機時，遊戲機掉下砸中它，結果意外夾到的烤番薯機。"
+  },
+  {
+   "id": "e-monogatari-no-tsukurikata",
+   "kind": "item",
+   "name": "《故事的寫法》",
+   "jp": "物語のつくりかた",
+   "aliases": [],
+   "keys": [
+    "x:物語のつくりかた"
+   ],
+   "page": false,
+   "group": "",
+   "short": "二葉莎奈喜歡的作家所寫的寫作指南，建議寫不出故事的人先決定一個主題。"
+  },
+  {
+   "id": "e-hinano-dish-soap",
+   "kind": "item",
+   "name": "特製洗碗精",
+   "jp": "特製の食器用洗剤",
+   "aliases": [],
+   "keys": [
+    "x:特製食器用洗剤"
+   ],
+   "page": false,
+   "group": "",
+   "short": "都雛乃在實驗教室做的去油污洗碗精，日向茉莉把它送給洗碗精剛好用完的八雲御魂。"
+  },
+  {
+   "id": "e-dog-reincarnation-movie",
+   "kind": "item",
+   "name": "狗不斷轉生的電影",
+   "jp": "犬が生まれ変わる映画",
+   "aliases": [],
+   "keys": [
+    "x:犬が生まれ変わる映画"
+   ],
+   "page": false,
+   "group": "",
+   "short": "scene0中主角一再轉生、想再見到最愛飼主的外國電影，咲笑以為主角是貓。"
+  },
+  {
+   "id": "e-hotaru-painting",
+   "kind": "item",
+   "name": "由良螢的畫",
+   "jp": "由良蛍の絵",
+   "aliases": [],
+   "keys": [
+    "x:由良蛍の絵"
+   ],
+   "page": false,
+   "group": "",
+   "short": "貼在美術室前的由良螢畫作，阿莉娜·格雷評為接受死亡卻不否定生的夢之景色。"
+  },
+  {
+   "id": "e-town-building-game",
+   "kind": "item",
+   "name": "手機建城遊戲",
+   "jp": "町作りゲーム",
+   "aliases": [],
+   "keys": [
+    "x:町作りゲーム"
+   ],
+   "page": false,
+   "group": "",
+   "short": "三日月莊眾人都在玩的手機建城遊戲，各人的城鎮反映個性，例如菲莉希亞全是牧場、八千代全是警察。"
+  },
+  {
+   "id": "e-kanoko-costume-revision",
+   "kind": "item",
+   "name": "鹿乃子的衣裝修改案",
+   "jp": "衣装の修正案",
+   "aliases": [],
+   "keys": [
+    "x:矢宵かのこの衣装修正案"
+   ],
+   "page": false,
+   "group": "",
+   "short": "矢宵鹿乃子、若菜紡、二葉莎奈、時女靜香合作的儀式衣裝修改設計圖，加上了蘑菇蕾絲與貓咪蕾絲。"
+  },
+  {
+   "id": "e-kamikiri-sword",
+   "kind": "item",
+   "name": "神切",
+   "jp": "神切",
+   "aliases": [],
+   "keys": [
+    "x:神切"
+   ],
+   "page": false,
+   "group": "",
+   "short": "刀匠上桐的處女作名刀，通稱取自「連神都能斬斷的美麗鋒利度」，又與上桐的名字諧音。"
+  },
+  {
+   "id": "e-kamihama-rumor-file",
+   "kind": "item",
+   "name": "神濱傳聞檔案",
+   "jp": "神浜うわさファイル",
+   "aliases": [
+    "神濱謠言檔案"
+   ],
+   "keys": [
+    "x:神浜うわさファイル"
+   ],
+   "page": true,
+   "group": "",
+   "short": "七海八千代整理神濱各種謎樣傳聞的檔案，記載規則與解法，是第一部追查謠的重要線索。"
+  },
+  {
+   "id": "e-ui-kamihama-map",
+   "kind": "item",
+   "name": "憂、燈花與音夢的神濱地圖",
+   "jp": "神浜の地図",
+   "aliases": [],
+   "keys": [
+    "x:神浜の地図"
+   ],
+   "page": false,
+   "group": "",
+   "short": "環憂住院時與里見燈花、柊音夢一起畫的神濱地圖，標著聽來的地點與她們創作的謠，包括幻之地下道。"
+  },
+  {
+   "id": "e-nagisa-kamihama-diary",
+   "kind": "item",
+   "name": "神濱日記",
+   "jp": "神浜日記",
+   "aliases": [],
+   "keys": [
+    "x:神浜日記"
+   ],
+   "page": false,
+   "group": "",
+   "short": "百江渚為記錄重獲自由後的足跡而寫的日記，她後悔取了地區限定的名字，覺得該叫「渚日記」。"
+  },
+  {
+   "id": "e-kamihama-urban-legend-dictionary",
+   "kind": "item",
+   "name": "神濱都市傳說辭典",
+   "jp": "神浜都市伝説辞典",
+   "aliases": [],
+   "keys": [
+    "x:神浜都市伝説辞典"
+   ],
+   "page": false,
+   "group": "",
+   "short": "需要密碼的網頁，收錄神濱的都市傳說；愛好者間講究要自己找到入口才有意義。"
+  },
+  {
+   "id": "e-mikoto-festival-mirror",
+   "kind": "item",
+   "name": "祭典的小手鏡",
+   "jp": "祭りの手鏡",
+   "aliases": [],
+   "keys": [
+    "x:祭りの手鏡"
+   ],
+   "page": false,
+   "group": "",
+   "short": "瀨奈命小時候父親在祭典抽籤為她抽到的便宜手鏡，推測與她後來化成的鏡之魔女形象有關。"
+  },
+  {
+   "id": "e-hihou-komonjo",
+   "kind": "item",
+   "name": "藏寶古文書",
+   "jp": "古文書",
+   "aliases": [],
+   "keys": [
+    "x:秘宝の古文書"
+   ],
+   "page": false,
+   "group": "",
+   "short": "裝在箱中的古卷軸，箱上寫明這是指示秘寶所在之物，寶藏就在團地周邊。"
+  },
+  {
+   "id": "e-kyuukyoku-omikuji",
+   "kind": "item",
+   "name": "究極神籤",
+   "jp": "究極のおみくじ",
+   "aliases": [],
+   "keys": [
+    "x:究極のおみくじ"
+   ],
+   "page": false,
+   "group": "",
+   "short": "水名神社自元旦起推出、號稱超越一般神籤的神籤，抽號碼取籤，在新年故事中登場。"
+  },
+  {
+   "id": "e-floating-mirrors",
+   "kind": "item",
+   "name": "浮在空中的小鏡子",
+   "jp": "空に浮かぶ鏡",
+   "aliases": [],
+   "keys": [
+    "x:空に浮かぶ鏡"
+   ],
+   "page": false,
+   "group": "",
+   "short": "第二部終章浮在神濱上空、可通往其他時代的小鏡子，彼此作用在巨大鏡子周圍形成屏障。"
+  },
+  {
+   "id": "e-amane-shinobue",
+   "kind": "item",
+   "name": "天音姊妹的篠笛",
+   "jp": "篠笛",
+   "aliases": [],
+   "keys": [
+    "x:篠笛"
+   ],
+   "page": false,
+   "group": "",
+   "short": "天音姊妹父親製作的兩支同款篠笛，各塗半圓印，並排即成滿月，也是兩人戰鬥時的武器。"
+  },
+  {
+   "id": "e-shuuyaku-seisho",
+   "kind": "item",
+   "name": "《終約聖書》系列",
+   "jp": "終約聖書シリーズ",
+   "aliases": [],
+   "keys": [
+    "x:終約聖書シリーズ"
+   ],
+   "page": false,
+   "group": "",
+   "short": "真九位院創作的同人遊戲系列，水樹壘因它染上中二病，遊狩美由利也是粉絲。"
+  },
+  {
+   "id": "e-kekkai-anzen-omamori",
+   "kind": "item",
+   "name": "結界安全御守",
+   "jp": "結界安全のお守り",
+   "aliases": [],
+   "keys": [
+    "x:結界安全のお守り"
+   ],
+   "page": false,
+   "group": "",
+   "short": "空穗夏希手工刺繡的御守，是魔法少女版的「交通安全」，送給志伸晶與秋野楓。"
+  },
+  {
+   "id": "e-yuna-handkerchief",
+   "kind": "item",
+   "name": "結菜的手帕",
+   "jp": "結菜のハンカチ",
+   "aliases": [],
+   "keys": [
+    "x:結菜のハンカチ"
+   ],
+   "page": false,
+   "group": "",
+   "short": "紅晴結菜在空教室借給哭泣的煌里光的手帕，光去歸還時成為她加入助選的契機。"
+  },
+  {
+   "id": "e-kuchiyose-ema",
+   "kind": "item",
+   "name": "繪馬",
+   "jp": "絵馬",
+   "aliases": [],
+   "keys": [
+    "x:絵馬"
+   ],
+   "page": false,
+   "group": "",
+   "short": "觸發口寄神社之謠的繪馬，要寫上想見之人的名字；七海八千代準備了兩塊。"
+  },
+  {
+   "id": "e-enmusubi-omamori",
+   "kind": "item",
+   "name": "結緣御守",
+   "jp": "縁結びのお守り",
+   "aliases": [],
+   "keys": [
+    "x:縁結びのお守り"
+   ],
+   "page": false,
+   "group": "",
+   "short": "水名神社集章活動的獎品，環彩羽與七海八千代在神社互訴心意後一起拿到。"
+  },
+  {
+   "id": "e-consecrated-bell",
+   "kind": "item",
+   "name": "聖別之鐘",
+   "jp": "聖別された鐘",
+   "aliases": [],
+   "keys": [
+    "x:聖別された鐘"
+   ],
+   "page": true,
+   "group": "",
+   "short": "魔導書記載讓塔魯特從惡夢醒來的方法：由本人在夢中敲響入睡前聽到的那座教會的鐘。"
+  },
+  {
+   "id": "e-growth-medicine",
+   "kind": "item",
+   "name": "長高藥",
+   "jp": "背伸び薬",
+   "aliases": [],
+   "keys": [
+    "x:背伸び薬"
+   ],
+   "page": false,
+   "group": "",
+   "short": "都雛乃為擺脫幼小體型而研究的藥，第一次製作時她瀕死而簽約；之後再試仍失敗，只換來劇烈腹痛。"
+  },
+  {
+   "id": "e-tsutsuji-oyakodon",
+   "kind": "item",
+   "name": "杜鵑之家的親子丼",
+   "jp": "親子丼",
+   "aliases": [],
+   "keys": [
+    "x:親子丼"
+   ],
+   "page": false,
+   "group": "",
+   "short": "杜鵑之家院長的招牌菜，靜海木葉領悟料理是心意後用心重現，成為她唯一不會被抱怨的料理。"
+  },
+  {
+   "id": "e-rei-camera",
+   "kind": "item",
+   "name": "觀鳥令的相機",
+   "jp": "観鳥令のカメラ",
+   "aliases": [],
+   "keys": [
+    "x:観鳥令のカメラ"
+   ],
+   "page": false,
+   "group": "",
+   "short": "被誓約之血破壞到看不出原形的觀鳥令相機，牧野郁美把它帶回社辦，照片則已自動傳到手機。"
+  },
+  {
+   "id": "e-rei-black-photo",
+   "kind": "item",
+   "name": "觀鳥令的黑色照片",
+   "jp": "観鳥令の黒い写真",
+   "aliases": [],
+   "keys": [
+    "x:観鳥令の黒い写真"
+   ],
+   "page": false,
+   "group": "",
+   "short": "觀鳥令手機裡看似全黑的照片，里見燈花解析後顯示出神濱監獄牆上的隱藏通道。"
+  },
+  {
+   "id": "e-kandori-news",
+   "kind": "item",
+   "name": "觀鳥報",
+   "jp": "観鳥報",
+   "aliases": [],
+   "keys": [
+    "x:観鳥報"
+   ],
+   "page": true,
+   "group": "",
+   "short": "觀鳥令在南凪自由學園新聞部發行的校內報紙，不論善惡都報導，創刊號就揭發了全班霸凌。"
+  },
+  {
+   "id": "e-mifuyu-memory-book",
+   "kind": "item",
+   "name": "美冬的記憶之書",
+   "jp": "記憶の本",
+   "aliases": [],
+   "keys": [
+    "x:記憶の本"
+   ],
+   "page": false,
+   "group": "",
+   "short": "梓美冬拿出的書，裡面是她的記憶，也是她所講故事的原型，看過的人會被送進記憶之中。"
+  },
+  {
+   "id": "e-pledge-document",
+   "kind": "item",
+   "name": "誓約書",
+   "jp": "誓約書",
+   "aliases": [],
+   "keys": [
+    "x:誓約書"
+   ],
+   "page": false,
+   "group": "",
+   "short": "寫著「我發誓要滅亡魔法少女」的紙，鏡之魔女的使魔曾逼佐鳥籠目簽名，是第二部的伏筆之一。"
+  },
+  {
+   "id": "e-tsujigiri-princess",
+   "kind": "item",
+   "name": "〈辻斬☆公主〉",
+   "jp": "辻斬り☆プリンセス",
+   "aliases": [],
+   "keys": [
+    "x:辻斬り☆プリンセス"
+   ],
+   "page": false,
+   "group": "",
+   "short": "史乃沙優希的出道曲，歌詞滿是「戀之斬擊」「傳家寶刀」之類的刀劍雙關語。"
+  },
+  {
+   "id": "e-kaeriuchi-innocence",
+   "kind": "item",
+   "name": "〈反殺☆Innocence〉",
+   "jp": "返り討ち☆イノセンス",
+   "aliases": [],
+   "keys": [
+    "x:返り討ち☆イノセンス"
+   ],
+   "page": false,
+   "group": "",
+   "short": "史乃沙優希在活動前兩天發表的新歌，歌詞以刀劍與鏡子比喻不會改變的自我。"
+  },
+  {
+   "id": "e-tsuioku-no-kakera",
+   "kind": "item",
+   "name": "追憶碎片",
+   "jp": "追憶の欠片",
+   "aliases": [],
+   "keys": [
+    "x:追憶の欠片"
+   ],
+   "page": false,
+   "group": "",
+   "short": "遊戲系統中的道具，用它可以在活動期間以外重新閱覽相關的活動故事。"
+  },
+  {
+   "id": "e-unmei-choco",
+   "kind": "item",
+   "name": "命運巧克力",
+   "jp": "運命チョコ",
+   "aliases": [],
+   "keys": [
+    "x:運命チョコ"
+   ],
+   "page": false,
+   "group": "",
+   "short": "神濱學校間流傳的傳聞，某處的祕密點心店能買到抄寫自己命運的巧克力，還能和別人交換。"
+  },
+  {
+   "id": "e-hinano-perfume",
+   "kind": "item",
+   "name": "雛乃特製香水",
+   "jp": "都ひなの特製香水",
+   "aliases": [],
+   "keys": [
+    "x:都ひなの特製香水"
+   ],
+   "page": false,
+   "group": "",
+   "short": "都雛乃用化學實驗的香料調成、店裡買不到的香水，送給美樹沙耶香作為解決事件的謝禮。"
+  },
+  {
+   "id": "e-tasuke-letter",
+   "kind": "item",
+   "name": "里見太助的信",
+   "jp": "里見太助の手紙",
+   "aliases": [],
+   "keys": [
+    "x:里見太助の手紙"
+   ],
+   "page": false,
+   "group": "",
+   "short": "直接投進信箱、筆跡是里見太助的信，寫著爸爸決定放棄，拯救魔法少女的方法哪裡都沒有。"
+  },
+  {
+   "id": "e-tasuke-yukuni-report",
+   "kind": "item",
+   "name": "里見太助在湯國市行動的調查資料",
+   "jp": "里見太助の湯国市における行動について",
+   "aliases": [],
+   "keys": [
+    "x:里見太助の湯国市における行動について"
+   ],
+   "page": false,
+   "group": "",
+   "short": "里見那由他的母親在太助失蹤後委託調查的資料，記載他失蹤時在湯國市的行動，促使那由他前往湯國。"
+  },
+  {
+   "id": "e-nojiru",
+   "kind": "item",
+   "name": "野汁",
+   "jp": "野汁",
+   "aliases": [],
+   "keys": [
+    "x:野汁"
+   ],
+   "page": false,
+   "group": "",
+   "short": "真尾家直傳、用野草做成的營養飲料，會讓人眼睛刺痛，真尾日美香常拿來送人。"
+  },
+  {
+   "id": "e-suzu-omamori",
+   "kind": "item",
+   "name": "鈴鐺護身符",
+   "jp": "鈴のお守り",
+   "aliases": [],
+   "keys": [
+    "x:鈴のお守り"
+   ],
+   "page": false,
+   "group": "",
+   "short": "美琴椿帶回的柳賴子遺物；椿也把寫上亡者名字收進護身符、就能永遠不忘的咒語教給了鈴音。"
+  },
+  {
+   "id": "e-disaster-radio",
+   "kind": "item",
+   "name": "防災無線",
+   "jp": "防災無線",
+   "aliases": [],
+   "keys": [
+    "x:防災無線"
+   ],
+   "page": false,
+   "group": "",
+   "short": "能把聲音傳遍神濱全市、引導人群的系統，環彩羽與由比鶴乃擔心它會被用來施加暗示。"
+  },
+  {
+   "id": "e-security-camera-footage",
+   "kind": "item",
+   "name": "防盜攝影機影像",
+   "jp": "防犯カメラの映像",
+   "aliases": [],
+   "keys": [
+    "x:防犯カメラの映像"
+   ],
+   "page": false,
+   "group": "",
+   "short": "業者解析完成的影像，可隱約看到里見太助手持書或檔案，那由他判斷那是著作的下卷。"
+  },
+  {
+   "id": "e-shizuku-tableware-gift",
+   "kind": "item",
+   "name": "送給雫的餐具組",
+   "jp": "食器セット",
+   "aliases": [],
+   "keys": [
+    "x:雫への食器セット"
+   ],
+   "page": false,
+   "group": "",
+   "short": "三日月莊眾人為保澄雫的歡迎會準備的禮物，藏在八千代房間的衣櫥，但雫沒有回來，禮物沒有送出。"
+  },
+  {
+   "id": "e-denpa-okoshi",
+   "kind": "item",
+   "name": "電波米香",
+   "jp": "電波おこし",
+   "aliases": [],
+   "keys": [
+    "x:電波おこし"
+   ],
+   "page": false,
+   "group": "",
+   "short": "電波塔的名產米香，小彩羽原以為是擅自加的設定，結果本篇世界真的有，還推出了起司口味。"
+  },
+  {
+   "id": "e-banbanzai-phonebook",
+   "kind": "item",
+   "name": "萬萬歲的電話簿",
+   "jp": "電話帳",
+   "aliases": [],
+   "keys": [
+    "x:電話帳"
+   ],
+   "page": false,
+   "group": "",
+   "short": "萬萬歲店裡沾滿油漬的電話簿，七海八千代用它在參京區查到四戶柊姓人家。"
+  },
+  {
+   "id": "e-dyed-blue-flowers",
+   "kind": "item",
+   "name": "染藍的花",
+   "jp": "青く染めた花",
+   "aliases": [],
+   "keys": [
+    "x:青く染めた花"
+   ],
+   "page": false,
+   "group": "",
+   "short": "用藍色食用色素讓白花吸水變藍的手法，真尾日美香稱之為不是魔法少女也能用的魔法。"
+  },
+  {
+   "id": "e-shizukanaru-jinrui",
+   "kind": "item",
+   "name": "《寂靜的人類報酬》",
+   "jp": "静かなる人類の報酬",
+   "aliases": [],
+   "keys": [
+    "x:静かなる人類の報酬"
+   ],
+   "page": false,
+   "group": "",
+   "short": "阿莉娜·格雷在國際高中美術展的參與型作品，設在美術館食堂，觀眾必須先用餐才能參加。"
+  },
+  {
+   "id": "e-sasara-knight-picturebook",
+   "kind": "item",
+   "name": "騎士繪本",
+   "jp": "騎士の絵本",
+   "aliases": [],
+   "keys": [
+    "x:騎士の絵本"
+   ],
+   "page": false,
+   "group": "",
+   "short": "美凪紗紗羅的父親買給她的繪本，講白鎧騎士打倒為害村民的惡龍，她至今仍隨身攜帶。"
+  },
+  {
+   "id": "e-soul-vessel",
+   "kind": "item",
+   "name": "魂之器",
+   "jp": "魂の器",
+   "aliases": [],
+   "keys": [
+    "x:魂の器"
+   ],
+   "page": true,
+   "group": "",
+   "short": "里見燈花與柊音夢為環彩羽製作的器具，能連同空間攜帶靈魂寶石，並在各時代回收彩羽的概念碎片。"
+  },
+  {
+   "id": "e-homura-magic-ribbon",
+   "kind": "item",
+   "name": "注入魔力的緞帶",
+   "jp": "魔力のこもったリボン",
+   "aliases": [],
+   "keys": [
+    "x:魔力のこもったリボン"
+   ],
+   "page": false,
+   "group": "",
+   "short": "scene0中曉美焰用來連結他人的緞帶，讓對方不必直接碰觸就能共享停止的時間。"
+  },
+  {
+   "id": "e-mana-lump",
+   "kind": "item",
+   "name": "魔力之塊",
+   "jp": "魔力の塊",
+   "aliases": [],
+   "keys": [
+    "x:魔力の塊"
+   ],
+   "page": false,
+   "group": "",
+   "short": "調整屋提升魔力時使用的素材，常由象徵之魔女的使魔掉落；魔法少女的身體因此被這種魔力馴化。"
+  },
+  {
+   "id": "e-pb-mana-stones",
+   "kind": "item",
+   "name": "注入魔力的石頭",
+   "jp": "魔力を込めた石",
+   "aliases": [],
+   "keys": [
+    "x:魔力を込めた石"
+   ],
+   "page": false,
+   "group": "",
+   "short": "誓約之血的慣用手段，用注入魔力的石頭偽裝據點、讓人數看起來變多，或干擾魔力探測。"
+  },
+  {
+   "id": "e-witch-hand-mirror",
+   "kind": "item",
+   "name": "魔女的手鏡",
+   "jp": "魔女の手鏡",
+   "aliases": [],
+   "keys": [
+    "x:魔女の手鏡"
+   ],
+   "page": false,
+   "group": "",
+   "short": "使魔變成魔女時由親魔女給予、能連接其他時空的鏡子；御園花凜無意間偷到，可用來回到約一天前。"
+  },
+  {
+   "id": "e-witch-gathering-device",
+   "kind": "item",
+   "name": "瑪吉斯的魔女收集裝置",
+   "jp": "マギウスが魔女を集めていた装置",
+   "aliases": [],
+   "keys": [
+    "x:魔女を集める装置"
+   ],
+   "page": false,
+   "group": "",
+   "short": "動畫版中瑪吉斯用來收集魔女的裝置，被環彩羽與鹿目圓聯手破壞。"
+  },
+  {
+   "id": "e-mabayu-scissors",
+   "kind": "item",
+   "name": "魔法剪刀",
+   "jp": "魔法のハサミ",
+   "aliases": [],
+   "keys": [
+    "x:魔法のハサミ"
+   ],
+   "page": false,
+   "group": "",
+   "short": "scene0中愛生眩帶有魔力的武器，除了實體攻擊，也能剪去他人記憶的底片。"
+  },
+  {
+   "id": "e-magic-growth-potion",
+   "kind": "item",
+   "name": "魔法成長藥",
+   "jp": "魔法の成長薬",
+   "aliases": [],
+   "keys": [
+    "x:魔法の成長薬"
+   ],
+   "page": false,
+   "group": "",
+   "short": "遊戲世界中都雛乃調配、能推進肉體時間的藥，因為那個世界的人身體不會成長。"
+  },
+  {
+   "id": "e-magical-girl-books",
+   "kind": "item",
+   "name": "魔法少女之書",
+   "jp": "魔法少女の本",
+   "aliases": [],
+   "keys": [
+    "x:魔法少女の本"
+   ],
+   "page": false,
+   "group": "",
+   "short": "歷史篇章中為各時代魔法少女編纂的記錄之書，寄宿著柊音夢的分身並提供解說；也指佐鳥籠目在寫的書。"
+  },
+  {
+   "id": "e-magical-girl-cake",
+   "kind": "item",
+   "name": "魔法少女蛋糕",
+   "jp": "魔法少女ケーキ",
+   "aliases": [],
+   "keys": [
+    "x:魔法少女ケーキ"
+   ],
+   "page": false,
+   "group": "",
+   "short": "scene0中鹿目圓、曉美焰與愛生眩為鼓勵百江渚手作的草莓鮮奶油蛋糕。"
+  },
+  {
+   "id": "e-perenelle-magic-stones",
+   "kind": "item",
+   "name": "魔法石",
+   "jp": "魔法石",
+   "aliases": [],
+   "keys": [
+    "x:魔法石"
+   ],
+   "page": false,
+   "group": "",
+   "short": "佩爾內勒等人使用的多種魔法石，能欺騙人眼、讓人隱形或跨語言溝通，也是修理魔法武器的觸媒。"
+  },
+  {
+   "id": "e-kuroe-essay",
+   "kind": "item",
+   "name": "黑江的小論文",
+   "jp": "黒江の小論文",
+   "aliases": [],
+   "keys": [
+    "x:黒江の小論文"
+   ],
+   "page": false,
+   "group": "",
+   "short": "黑江為推薦入學準備的小論文，題目是怎樣讓所有學生平等地享受學校。"
+  },
+  {
+   "id": "e-oriko-father-notebook",
+   "kind": "item",
+   "name": "黑皮手帳",
+   "jp": "黒革の手帳",
+   "aliases": [],
+   "keys": [
+    "x:黒革の手帳"
+   ],
+   "page": false,
+   "group": "",
+   "short": "美國織莉子父親留下的手帳，寫著他害怕女兒、想逃離織莉子，是她被拋下的理由。"
+  }
+ ],
+ "map": {
+  "x:かなえとメルの遺品の箱": "x:かなえとメルの遺品",
+  "x:悪い人のリスト": "x:ユゥのリスト",
+  "x:災厄を封じた盃": "x:災いを呼ぶ盃",
+  "x:神子柴の音声ファイル": "x:神子柴の録音",
+  "x:青い花": "x:青いケシの花",
+  "x:夢のロウソク": "x:赤と青のロウソク"
+ }
+}

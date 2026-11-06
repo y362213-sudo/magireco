@@ -1,0 +1,3963 @@
+{
+ "entities": [
+  {
+   "id": "e-incident-one-year-ago",
+   "kind": "event",
+   "name": "一年前的那件事",
+   "jp": "1年前の出来事",
+   "aliases": [],
+   "keys": [
+    "x:1年前の出来事"
+   ],
+   "page": false,
+   "group": "",
+   "short": "七海八千代與梓美冬之間提到的「一年前那件事」，同時改變了兩人；第一部第4章時內容尚未揭露。"
+  },
+  {
+   "id": "e-embezzlement-70-million-yen",
+   "kind": "event",
+   "name": "七千萬日圓侵占案",
+   "jp": "7000万円着服事件",
+   "aliases": [],
+   "keys": [
+    "x:7000万円着服事件"
+   ],
+   "page": false,
+   "group": "",
+   "short": "神濱市團體帳戶約七千萬日圓遭職員侵占的案件；犯人挾持幼童後，被里見那由他說服投降。"
+  },
+  {
+   "id": "e-event-another-daze",
+   "kind": "event",
+   "name": "Another Daze～魔法少女和美～",
+   "jp": "Another Daze～魔法少女かずみ～",
+   "aliases": [
+    "Another Daze"
+   ],
+   "keys": [
+    "x:Another Daze"
+   ],
+   "page": false,
+   "group": "",
+   "short": "與《魔法少女和美☆魔法》合作的活動劇情；5109 是 51008 的復刻版，內容相同。"
+  },
+  {
+   "id": "e-event-dream-halloween-festa",
+   "kind": "event",
+   "name": "Dream Halloween Festa～阿莉娜前輩！要當好孩子！～",
+   "jp": "Dream Halloween Festa",
+   "aliases": [
+    "Dream Halloween Festa"
+   ],
+   "keys": [
+    "x:Dream Halloween Festa"
+   ],
+   "page": false,
+   "group": "",
+   "short": "萬聖節活動劇情（5148），描寫御園花凜繼續設法讓阿莉娜改心；5175 是它的復刻版。"
+  },
+  {
+   "id": "e-puella-historia",
+   "kind": "event",
+   "name": "Puella Historia",
+   "jp": "Puella Historia",
+   "aliases": [
+    "魔法少女史"
+   ],
+   "keys": [
+    "x:Puella Historia"
+   ],
+   "page": true,
+   "group": "",
+   "short": "穿越各時代回收環彩羽概念碎片的系列活動，以彩羽的紀錄作為「正確歷史」的基準，避免過度干涉。"
+  },
+  {
+   "id": "e-sakae-halloween-festa",
+   "kind": "event",
+   "name": "SAKAE萬聖節祭",
+   "jp": "SAKAEハロウィンフェスタ",
+   "aliases": [],
+   "keys": [
+    "x:SAKAEハロウィンフェスタ"
+   ],
+   "page": true,
+   "group": "",
+   "short": "栄總合學園為回饋地方居民、開放校庭舉辦的傳統萬聖節活動，御園花凜擔任執行委員並推薦阿莉娜當門面。"
+  },
+  {
+   "id": "e-toka-sns-disclosure-plan",
+   "kind": "event",
+   "name": "燈花的魔法少女發布計畫",
+   "jp": "魔法少女の存在の発信",
+   "aliases": [
+    "SNS擴散計畫"
+   ],
+   "keys": [
+    "x:SNS拡散計画",
+    "x:灯花の魔法少女発信計画"
+   ],
+   "page": false,
+   "group": "",
+   "short": "里見燈花、柊音夢與佐鳥籠目想透過SNS把魔法少女的真相公諸於世的計畫，燈花扮演天才創作者，反應遠低於預期。"
+  },
+  {
+   "id": "e-message-from-earth-project",
+   "kind": "event",
+   "name": "「來自地球的訊息」計畫",
+   "jp": "“地球からのメッセージ”プロジェクト",
+   "aliases": [],
+   "keys": [
+    "x:“地球からのメッセージ”プロジェクト"
+   ],
+   "page": false,
+   "group": "",
+   "short": "瑪納茲父母參與的地外智慧生命探索計畫，向遙遠星體發送訊息；解散數年後，UFO以相同格式回訊。"
+  },
+  {
+   "id": "e-operation-make-asuka-reliable",
+   "kind": "event",
+   "name": "讓明日香變可靠大作戰",
+   "jp": "あすきゃんをしっかりさせよう大作戦",
+   "aliases": [],
+   "keys": [
+    "x:あすきゃんをしっかりさせよう大作戦"
+   ],
+   "page": false,
+   "group": "",
+   "short": "木崎衣美里命名的作戰：讓龍城明日香在表妹面前展現可靠，並到千秋屋打工賺取給表妹的壓歲錢。"
+  },
+  {
+   "id": "e-iroha-ui-welcome-home-party",
+   "kind": "event",
+   "name": "彩羽與憂的歸來派對",
+   "jp": "いろはとういのお帰りパーティー",
+   "aliases": [],
+   "keys": [
+    "x:いろはとういのお帰りパーティー"
+   ],
+   "page": false,
+   "group": "",
+   "short": "八雲御魂發起、對三日月莊全員保密的驚喜派對，在竜真館舉行；一度被安排成送別會，最後成為真正的歸來派對。"
+  },
+  {
+   "id": "e-ui-field-exam",
+   "kind": "event",
+   "name": "憂的實戰試驗",
+   "jp": "踏み出せ！最強魔法少女への第一歩！in神浜！",
+   "aliases": [
+    "最浜"
+   ],
+   "keys": [
+    "x:ういの実戦試験"
+   ],
+   "page": false,
+   "group": "",
+   "short": "七海八千代為環憂舉行的實戰試驗，要她查出並打倒造成年輕女性失蹤的魔女，最後憑北養區的表現合格。"
+  },
+  {
+   "id": "e-urara-diabolo-playroom",
+   "kind": "event",
+   "name": "麗的扯鈴遊戲室",
+   "jp": "うららのディアボロプレイルーム",
+   "aliases": [],
+   "keys": [
+    "x:うららのディアボロプレイルーム"
+   ],
+   "page": false,
+   "group": "",
+   "short": "湯國市的一日兒童扯鈴教室，冰室拉比等人臨時當工作人員；之後有愛麗持續擔任這類教室的教練。"
+  },
+  {
+   "id": "e-urara-farewell-party",
+   "kind": "event",
+   "name": "麗的送別會",
+   "jp": "うららの送別会",
+   "aliases": [],
+   "keys": [
+    "x:うららの送別会"
+   ],
+   "page": false,
+   "group": "",
+   "short": "Promised Blood 在紅晴結菜家為有愛麗舉辦的送別會，成員幾乎全員到場，最後送她全員的寄語簽名板。"
+  },
+  {
+   "id": "e-fun-chemistry-experiment-event",
+   "kind": "event",
+   "name": "有趣的化學實驗活動",
+   "jp": "おもしろ化学実験イベント",
+   "aliases": [],
+   "keys": [
+    "x:おもしろ化学実験イベント"
+   ],
+   "page": false,
+   "group": "",
+   "short": "都雛乃小時候看過的化學實驗活動，主持人是她憧憬的白袍大姊姊，也是她走上化學之路的原點。"
+  },
+  {
+   "id": "e-toy-shop-hanetsuki-event",
+   "kind": "event",
+   "name": "玩具店羽根突活動",
+   "jp": "おもちゃ屋の羽根突きイベント",
+   "aliases": [],
+   "keys": [
+    "x:おもちゃ屋の羽根突きイベント"
+   ],
+   "page": false,
+   "group": "",
+   "short": "玩具店前的元旦羽根突擂台活動，自由參加、勝者留場；環彩羽在此連勝五人，由比鶴乃揮空落敗。"
+  },
+  {
+   "id": "e-welcome-back-party-east",
+   "kind": "event",
+   "name": "歡迎回來會",
+   "jp": "お帰りなさい会",
+   "aliases": [],
+   "keys": [
+    "x:お帰りなさい会"
+   ],
+   "page": false,
+   "group": "",
+   "short": "和泉十七夜為歡迎宮尾時雨與安積育夢回到東區而提議的懇親會，因預算有限，最後在公園野餐舉行。"
+  },
+  {
+   "id": "e-mifuyu-koto-recital",
+   "kind": "event",
+   "name": "美冬的箏發表會",
+   "jp": "お箏の発表会",
+   "aliases": [],
+   "keys": [
+    "x:お箏の発表会"
+   ],
+   "page": false,
+   "group": "",
+   "short": "梓美冬的箏發表會；她緊張失誤後一週都聯絡不上，引發七海八千代闖進梓家、初遇美冬母親的事件。"
+  },
+  {
+   "id": "e-ozoni-event",
+   "kind": "event",
+   "name": "元旦兒童雜煮活動",
+   "jp": "元旦限定！集まれキッズ！☆お雑煮イベント☆",
+   "aliases": [],
+   "keys": [
+    "x:お雑煮イベント"
+   ],
+   "page": false,
+   "group": "",
+   "short": "元旦在大東神社由町內會舉辦的兒童活動：解開境內課題取得食材，集滿三樣後加進雜煮一起吃。"
+  },
+  {
+   "id": "e-kako-neighborhood-mochitsuki",
+   "kind": "event",
+   "name": "佳子町內會搗年糕大會",
+   "jp": "かこの町内会の餅つき大会",
+   "aliases": [],
+   "keys": [
+    "x:かこの町内会の餅つき大会"
+   ],
+   "page": false,
+   "group": "",
+   "short": "夏目佳子町內會在元旦舉行的搗年糕大會，深月菲莉希亞第一次搗年糕，由三栗菖蒲負責翻麻糬。"
+  },
+  {
+   "id": "e-coffee-tasting-championship",
+   "kind": "event",
+   "name": "品咖啡冠軍賽",
+   "jp": "チキチキ！ききコーヒーチャンピオンシップ！",
+   "aliases": [],
+   "keys": [
+    "x:ききコーヒーチャンピオンシップ"
+   ],
+   "page": false,
+   "group": "",
+   "short": "因龍城明日香訂貨出錯而舉辦的猜咖啡比賽，喝五杯猜產地或品牌，保澄雫的隊伍全部答對。"
+  },
+  {
+   "id": "e-konoha-hallucination",
+   "kind": "event",
+   "name": "木葉的幻覺",
+   "jp": "このはの幻覚",
+   "aliases": [],
+   "keys": [
+    "x:このはの幻覚"
+   ],
+   "page": false,
+   "group": "",
+   "short": "靜海木葉看見的幻覺，內容幾乎都是之後各分支實際出現的台詞；丘比揭露那其實是催眠。"
+  },
+  {
+   "id": "e-sayusayu-survival-date",
+   "kind": "event",
+   "name": "小沙優與你的無人島生存約會",
+   "jp": "さゆさゆとサバイバルデートin無人島",
+   "aliases": [],
+   "keys": [
+    "x:さゆさゆとサバイバルデートin無人島"
+   ],
+   "page": true,
+   "group": "",
+   "short": "史乃沙優希節目「さゆ辻」夏季特別番外篇的最終企劃，由她與觀眾「你」一起挑戰無人島生存。"
+  },
+  {
+   "id": "e-soba-making-experience",
+   "kind": "event",
+   "name": "蕎麥手打體驗",
+   "jp": "そば打ち体験",
+   "aliases": [],
+   "keys": [
+    "x:そば打ち体験"
+   ],
+   "page": false,
+   "group": "",
+   "short": "可學手打蕎麥並獲贈蕎麥粉的體驗活動，廣江千春與土岐沙緒經胡桃愛香介紹的蕎麥店參加。"
+  },
+  {
+   "id": "e-tomosa-short-movie-project",
+   "kind": "event",
+   "name": "ともサー夏季短片企劃",
+   "jp": "ともサーの夏のショートムービー企画",
+   "aliases": [],
+   "keys": [
+    "x:ともサーのショートムービー企画"
+   ],
+   "page": false,
+   "group": "",
+   "short": "App「ともサー」的夏季短片投稿企劃，條件是六名學生入鏡，影片獲得高評價就可能拿到想要的獎品。"
+  },
+  {
+   "id": "e-acorn-walnut-wars",
+   "kind": "event",
+   "name": "橡實・胡桃大戰",
+   "jp": "どんぐり・くるみウォーズ",
+   "aliases": [],
+   "keys": [
+    "x:どんぐり・くるみウォーズ"
+   ],
+   "page": false,
+   "group": "",
+   "short": "神濱每年情人節前的人氣點心論戰，甜點連鎖店「はむるる」為此舉辦九區官方投票，贏五區者勝。"
+  },
+  {
+   "id": "e-ryo-hit-and-run",
+   "kind": "event",
+   "name": "觀鳥令目擊的肇事逃逸事件",
+   "jp": "ひき逃げ事件",
+   "aliases": [],
+   "keys": [
+    "x:ひき逃げ事件（観鳥令）"
+   ],
+   "page": false,
+   "group": "",
+   "short": "觀鳥令是唯一目擊者的肇逃案；她簽約後拍下肇逃車的照片使犯人落網，這也是她許願的直接契機。"
+  },
+  {
+   "id": "e-mikazuki-christmas-party",
+   "kind": "event",
+   "name": "三日月莊聖誕會",
+   "jp": "みかづき荘のクリスマス会",
+   "aliases": [],
+   "keys": [
+    "x:みかづき荘のクリスマス会"
+   ],
+   "page": false,
+   "group": "",
+   "short": "三日月莊過去每年舉辦的聖誕慶祝，七海八千代與梓美冬曾在會上演出「火之魔王與冰之女王」。"
+  },
+  {
+   "id": "e-event-mitama-training",
+   "kind": "event",
+   "name": "御魂的特訓",
+   "jp": "みたまの特訓",
+   "aliases": [],
+   "keys": [
+    "x:みたまの特訓"
+   ],
+   "page": false,
+   "group": "",
+   "short": "以八雲御魂為不同魔法少女進行「特訓」為主題的系列活動劇情，每篇以一兩位角色為主角。"
+  },
+  {
+   "id": "e-mitama-thanksgiving-quiz",
+   "kind": "event",
+   "name": "御魂大感謝祭",
+   "jp": "みたま大感謝祭",
+   "aliases": [],
+   "keys": [
+    "x:みたま大感謝祭"
+   ],
+   "page": false,
+   "group": "",
+   "short": "八雲御魂舉辦、以她自己為題的選擇題問答大會，答錯或說了失禮話的人會從地板陷阱掉落。"
+  },
+  {
+   "id": "e-mitama-cup-fishing",
+   "kind": "event",
+   "name": "御魂杯釣魚大賽",
+   "jp": "みたま杯フィッシング魔法少女チャンピオン決定戦",
+   "aliases": [
+    "御魂杯"
+   ],
+   "keys": [
+    "x:みたま杯"
+   ],
+   "page": false,
+   "group": "",
+   "short": "調整屋主辦的魔法少女釣魚冠軍賽，第一屆冠軍是七海八千代；第二屆加入挑戰者對前屆冠軍的決賽。"
+  },
+  {
+   "id": "e-warashibe-choja-operation",
+   "kind": "event",
+   "name": "稻草富翁作戰",
+   "jp": "わらしべ長者作戦",
+   "aliases": [],
+   "keys": [
+    "x:わらしべ長者作戦"
+   ],
+   "page": false,
+   "group": "",
+   "short": "八雲御影為準備情人節禮物而發起的以物易物計畫，從冰棒獎棒一路換到護髮噴霧送給姊姊御魂。"
+  },
+  {
+   "id": "e-ao-rebirth",
+   "kind": "event",
+   "name": "青的重生",
+   "jp": "アオの生まれ直し",
+   "aliases": [],
+   "keys": [
+    "x:アオの生まれ直し"
+   ],
+   "page": false,
+   "group": "",
+   "short": "紅晴結菜為讓笠音青放棄戰鬥登頂而提出的條件：青以魔法回溯、重新出生，三人陪她過一段暫時的生活。"
+  },
+  {
+   "id": "e-battle-of-actium",
+   "kind": "event",
+   "name": "亞克興海戰",
+   "jp": "アクティウムの海戦",
+   "aliases": [],
+   "keys": [
+    "x:アクティウムの海戦"
+   ],
+   "page": false,
+   "group": "",
+   "short": "西元前31年屋大維與克麗奧佩脫拉之間的海戰；在 Puella Historia 中，埃博妮的魔法在亂戰中無效。"
+  },
+  {
+   "id": "e-battle-of-agincourt",
+   "kind": "event",
+   "name": "阿金庫爾之戰",
+   "jp": "アジャンクールの戦い",
+   "aliases": [],
+   "keys": [
+    "x:アジャンクールの戦い"
+   ],
+   "page": false,
+   "group": "",
+   "short": "百年戰爭中法軍騎士盲目衝鋒、被英格蘭弓兵擊潰的大敗，伊莎貝拉以此嘲笑法國騎士沒學到教訓。"
+  },
+  {
+   "id": "e-ayu-rice-vs-shioyaki",
+   "kind": "event",
+   "name": "香魚飯派與鹽烤派的對決",
+   "jp": "アユ飯派と塩焼き派の対決",
+   "aliases": [],
+   "keys": [
+    "x:アユ飯派と塩焼き派の対決"
+   ],
+   "page": false,
+   "group": "",
+   "short": "時女靜香等人分成香魚飯派與鹽烤派的比賽；第一戰釣香魚由靜香對南津涼子，含讓分以十五比十五平手。"
+  },
+  {
+   "id": "e-treaty-of-arras",
+   "kind": "event",
+   "name": "阿拉斯和約",
+   "jp": "アラスの和約",
+   "aliases": [],
+   "keys": [
+    "x:アラスの和約"
+   ],
+   "page": false,
+   "group": "",
+   "short": "1435年締結的和約，之後英格蘭在法國的影響力大幅削弱；在塔魯特相關劇情中作為時代背景提及。"
+  },
+  {
+   "id": "e-alina-reform-plan",
+   "kind": "event",
+   "name": "阿莉娜·格雷改心計畫",
+   "jp": "アリナ・グレイ改心計画",
+   "aliases": [
+    "改心計畫"
+   ],
+   "keys": [
+    "x:アリナ・グレイ改心計画",
+    "x:改心計画"
+   ],
+   "page": false,
+   "group": "",
+   "short": "御園花凜想讓阿莉娜·格雷領悟溫柔、改過向善的長期計畫，起點是花凜畫的漫畫，阿莉娜始終不起勁。"
+  },
+  {
+   "id": "e-alina-civilian-rescue-operation",
+   "kind": "event",
+   "name": "阿莉娜前輩一般人救出作戰",
+   "jp": "アリナ先輩一般人救出作戦",
+   "aliases": [],
+   "keys": [
+    "x:アリナ先輩一般人救出作戦"
+   ],
+   "page": false,
+   "group": "",
+   "short": "花凜安排阿莉娜從「魔女」手中救出一般人以獲得成功體驗的作戰，舞台設在由良螢的夢中，最後失敗。"
+  },
+  {
+   "id": "e-anthony-cat-exhibition",
+   "kind": "event",
+   "name": "安東尼貓展",
+   "jp": "アンソニーキャット展",
+   "aliases": [],
+   "keys": [
+    "x:アンソニーキャット展"
+   ],
+   "page": false,
+   "group": "",
+   "short": "神濱現代美術館舉辦的繪本展；五十鈴憐用父親拿到的兩張票邀綾野梨花週六同去，被婉拒。"
+  },
+  {
+   "id": "e-eruption-of-vesuvius",
+   "kind": "event",
+   "name": "維蘇威火山噴發",
+   "jp": "ウェスウィウス山の噴火",
+   "aliases": [
+    "龐貝的災禍",
+    "ポンペイの災禍"
+   ],
+   "keys": [
+    "x:ウェスウィウス山の噴火（西暦79年）",
+    "x:ポンペイの災禍"
+   ],
+   "page": true,
+   "group": "",
+   "short": "西元79年毀滅龐貝的火山噴發；阿瑪琉莉絲預知這場災禍，在 Puella Historia 中與眾人設法讓居民避難。"
+  },
+  {
+   "id": "e-wedding-photo-shoot",
+   "kind": "event",
+   "name": "海邊婚紗照拍攝",
+   "jp": "ウェディングフォト撮影",
+   "aliases": [],
+   "keys": [
+    "x:ウェディングフォト撮影（5193）"
+   ],
+   "page": false,
+   "group": "",
+   "short": "活動〈為明天的幸福獻上花束〉中，加賀見真良與粟根心擔任模特兒的免費海邊婚紗照拍攝。"
+  },
+  {
+   "id": "e-hana-x-day",
+   "kind": "event",
+   "name": "帆奈的X日",
+   "jp": "エックスデー",
+   "aliases": [],
+   "keys": [
+    "x:エックスデー"
+   ],
+   "page": false,
+   "group": "",
+   "short": "更紗帆奈依庫存魔女數算出自己能撐住的最後一天而定下的執行日；當夜城市燈光拼出「HAPPY BIRTHDAY」。"
+  },
+  {
+   "id": "e-omurice-festival",
+   "kind": "event",
+   "name": "蛋包飯祭",
+   "jp": "オムライス祭り",
+   "aliases": [],
+   "keys": [
+    "x:オムライス祭り"
+   ],
+   "page": false,
+   "group": "",
+   "short": "若菜紡企劃、在胡桃愛香家的餐廳ウォールナッツ舉辦的集客活動，來客多半是因為阿見莉愛的推薦。"
+  },
+  {
+   "id": "e-siege-of-orleans",
+   "kind": "event",
+   "name": "奧爾良包圍戰",
+   "jp": "オルレアン包囲戦",
+   "aliases": [],
+   "keys": [
+    "x:オルレアン包囲戦"
+   ],
+   "page": false,
+   "group": "",
+   "short": "1428年起英軍對王太子派要地奧爾良的包圍；伊莎貝拉三姊妹在此擊潰法軍，並刻意留城作為誘餌。"
+  },
+  {
+   "id": "e-orleans-recapture-operation",
+   "kind": "event",
+   "name": "奧爾良奪還作戰",
+   "jp": "オルレアン奪還作戦",
+   "aliases": [
+    "奧爾良解放"
+   ],
+   "keys": [
+    "x:オルレアン奪還作戦"
+   ],
+   "page": false,
+   "group": "",
+   "short": "1429年5月法軍收復奧爾良的作戰；塔魯特擔任旗手打頭陣，杜雷爾堡陷落後英軍放棄奧爾良。"
+  },
+  {
+   "id": "e-cafe-joint-event",
+   "kind": "event",
+   "name": "咖啡店聯合活動",
+   "jp": "カフェの合同イベント",
+   "aliases": [],
+   "keys": [
+    "x:カフェ合同イベント"
+   ],
+   "page": false,
+   "group": "",
+   "short": "女僕咖啡、電影咖啡、桌遊咖啡、童話咖啡等店家的聯合活動，都雛乃推薦給黑江參加。"
+  },
+  {
+   "id": "e-kamike",
+   "kind": "event",
+   "name": "神濱同人誌即賣會",
+   "jp": "カミケ",
+   "aliases": [
+    "Kamike",
+    "夏カミケ",
+    "神展"
+   ],
+   "keys": [
+    "x:カミケ",
+    "x:夏カミケ"
+   ],
+   "page": true,
+   "group": "",
+   "short": "在神濱市南凪區舉辦的大型同人誌即賣會，夏季場是全市最大；坊間流傳「Kamike的和平背後有魔法少女」。"
+  },
+  {
+   "id": "e-kyubey-hunt",
+   "kind": "event",
+   "name": "狩獵丘比",
+   "jp": "キュゥべえ狩り",
+   "aliases": [],
+   "keys": [
+    "x:キュゥべえ狩り"
+   ],
+   "page": false,
+   "group": "",
+   "short": "紅晴結菜散播魔女化真相後，二木市魔法少女一起展開的殺丘比行動；之後魔女開始從二木消失。"
+  },
+  {
+   "id": "e-christmas-cosplay-contest",
+   "kind": "event",
+   "name": "聖誕Cosplay大賽",
+   "jp": "クリスマスコスプレコンテスト",
+   "aliases": [],
+   "keys": [
+    "x:クリスマスコスプレコンテスト"
+   ],
+   "page": false,
+   "group": "",
+   "short": "百貨公司舉辦的聖誕變裝比賽，里見那由他與八雲御影以貝法娜之姿壓倒性奪得雙打組冠軍。"
+  },
+  {
+   "id": "e-cornelia-marius-engagement",
+   "kind": "event",
+   "name": "柯爾涅莉亞與馬留斯的婚約",
+   "jp": "コルネリアとマリウスの婚約",
+   "aliases": [],
+   "keys": [
+    "x:コルネリアとマリウスの婚約"
+   ],
+   "page": false,
+   "group": "",
+   "short": "阿瑪琉莉絲推動的婚約，盼藉交易商家族遷移據點帶動龐貝居民避難；西元78年夏獲馬留斯父親同意。"
+  },
+  {
+   "id": "e-battle-of-compiegne",
+   "kind": "event",
+   "name": "貢比涅之戰",
+   "jp": "コンピエーニュの戦い",
+   "aliases": [],
+   "keys": [
+    "x:コンピエーニュの戦い"
+   ],
+   "page": false,
+   "group": "",
+   "short": "1430年5月的戰役；米諾分隔乙女一行，莉茲與拉皮努一同沉入影之牢獄，塔魯特獨自倖存被俘。"
+  },
+  {
+   "id": "e-psychedelic-youth-anthem",
+   "kind": "event",
+   "name": "迷幻青春讚歌",
+   "jp": "サイケデリック青春賛歌",
+   "aliases": [],
+   "keys": [
+    "x:サイケデリック青春賛歌"
+   ],
+   "page": false,
+   "group": "",
+   "short": "把阿莉娜·格雷破壞自身作品一事包裝成的企劃展，頗受年輕觀眾歡迎；阿莉娜說是美術館擅自舉辦的。"
+  },
+  {
+   "id": "e-tsuruno-surprise-tour",
+   "kind": "event",
+   "name": "鶴乃的驚喜之旅計畫",
+   "jp": "サプライズツアー計画",
+   "aliases": [],
+   "keys": [
+    "x:サプライズツアー計画"
+   ],
+   "page": false,
+   "group": "",
+   "short": "由比鶴乃為三日月莊旅行第五天準備的尋寶冒險驚喜；筆記其實早被眾人發現，大家主動配合演出。"
+  },
+  {
+   "id": "e-summer-pop-festival",
+   "kind": "event",
+   "name": "夏日流行祭",
+   "jp": "サマーポップフェスティバル",
+   "aliases": [
+    "Summer Pop Festival",
+    "ポップフェス"
+   ],
+   "keys": [
+    "x:サマーポップフェスティバル"
+   ],
+   "page": true,
+   "group": "",
+   "short": "零食廠商在水上樂園舉辦的學生向試吃與舞台活動，主題是「吃零食，解放自己」，讓各校學生交流。"
+  },
+  {
+   "id": "e-bal-des-ardents",
+   "kind": "event",
+   "name": "聖馬塞爾舞會",
+   "jp": "サンマルシュの舞踏会",
+   "aliases": [
+    "火人舞會"
+   ],
+   "keys": [
+    "x:サンマルシュの舞踏会"
+   ],
+   "page": false,
+   "group": "",
+   "short": "1393年在巴黎近郊為伊莎貝拉侍女婚禮舉辦的舞會，國王在餘興中身上起火而發瘋，暗示是伊莎貝拉策劃。"
+  },
+  {
+   "id": "e-coronation-of-charles-vii",
+   "kind": "event",
+   "name": "查理七世加冕禮",
+   "jp": "シャルル７世の戴冠式",
+   "aliases": [],
+   "keys": [
+    "x:シャルル７世の戴冠式"
+   ],
+   "page": false,
+   "group": "",
+   "short": "1429年7月17日在蘭斯聖母大教堂舉行的加冕禮；當夜伊莎貝拉首次現身，預告乙女一年後的死。"
+  },
+  {
+   "id": "e-shopping-mall-robbery",
+   "kind": "event",
+   "name": "購物中心搶案",
+   "jp": "ショッピングモールの強盗事件",
+   "aliases": [],
+   "keys": [
+    "x:ショッピングモール強盗事件"
+   ],
+   "page": false,
+   "group": "",
+   "short": "Scene0 某一輪第十日晚上發生的搶案，與美樹沙耶香失蹤是同一晚；曉美焰懷疑也是魔女所為。"
+  },
+  {
+   "id": "e-battle-of-stamford-bridge",
+   "kind": "event",
+   "name": "斯坦福橋之戰",
+   "jp": "スタンフォード・ブリッジの戦い",
+   "aliases": [],
+   "keys": [
+    "x:スタンフォード・ブリッジの戦い"
+   ],
+   "page": false,
+   "group": "",
+   "short": "1066年哈羅德二世大破哈拉爾三世的戰役；Puella Historia 中岡希爾德在此魔女化，奧爾加在此簽約。"
+  },
+  {
+   "id": "e-soul-gem-affair",
+   "kind": "event",
+   "name": "靈魂寶石事件",
+   "jp": "ソウルジェムの件",
+   "aliases": [],
+   "keys": [
+    "x:ソウルジェムの件"
+   ],
+   "page": false,
+   "group": "",
+   "short": "阿莉娜在第一部第9章提到的先前事件之一，瑪吉斯刻意讓美冬、天音姊妹與羽根們在其中戰鬥消耗。"
+  },
+  {
+   "id": "e-teddy-bear-exhibition",
+   "kind": "event",
+   "name": "泰迪熊展",
+   "jp": "テディベア展",
+   "aliases": [],
+   "keys": [
+    "x:テディベア展"
+   ],
+   "page": false,
+   "group": "",
+   "short": "中央區美術館的「世界泰迪熊大集合」展覽；五十鈴憐約綾野梨花週日同去，梨花以補習為由拒絕。"
+  },
+  {
+   "id": "e-decagon-stamp-rally",
+   "kind": "event",
+   "name": "德卡貢集章活動",
+   "jp": "デカゴンスタンプラリー",
+   "aliases": [],
+   "keys": [
+    "x:デカゴンスタンプラリー"
+   ],
+   "page": false,
+   "group": "",
+   "short": "多家鐵路聯合舉辦、印章散佈神濱各站的集章活動；環彩羽以此為掩護，讓環憂一天跑完全程偵測心魔。"
+  },
+  {
+   "id": "e-despair-drawing",
+   "kind": "event",
+   "name": "絕望素描",
+   "jp": "デスペアドローイング",
+   "aliases": [],
+   "keys": [
+    "x:デスペアドローイング"
+   ],
+   "page": false,
+   "group": "",
+   "short": "阿莉娜把「畫出魔法少女化為魔女的畫」做成的無償生意，唯一條件是讓她看見委託人心中的糾葛。"
+  },
+  {
+   "id": "e-treaty-of-troyes",
+   "kind": "event",
+   "name": "特魯瓦條約",
+   "jp": "トロワ条約",
+   "aliases": [],
+   "keys": [
+    "x:トロワ条約"
+   ],
+   "page": false,
+   "group": "",
+   "short": "1420年締結，讓伊莎貝拉的女兒嫁給英格蘭國王、其子繼承法國王位，拉·伊爾說等於把法國賣給英格蘭。"
+  },
+  {
+   "id": "e-novel-convention-france",
+   "kind": "event",
+   "name": "法國小說大會",
+   "jp": "ノベルコンベンション",
+   "aliases": [],
+   "keys": [
+    "x:ノベルコンベンション"
+   ],
+   "page": false,
+   "group": "",
+   "short": "御崎海香出席、含旅程為期約一個月的法國小說大會，她在會上感受到當地對日本作品的熱情。"
+  },
+  {
+   "id": "e-hiking-quiz-rally",
+   "kind": "event",
+   "name": "健行猜謎拉力賽",
+   "jp": "ハイキングクイズラリー",
+   "aliases": [],
+   "keys": [
+    "x:ハイキングクイズラリー"
+   ],
+   "page": false,
+   "group": "",
+   "short": "週末舉辦、偏向大人的健行活動，沿路尋找檢查點作答猜謎，禁止上網搜尋，一等獎是超高級品牌米。"
+  },
+  {
+   "id": "e-futagi-halloween-volunteer",
+   "kind": "event",
+   "name": "二木市萬聖節地域貢獻活動",
+   "jp": "ハロウィンの地域貢献活動",
+   "aliases": [],
+   "keys": [
+    "x:ハロウィンの地域貢献活動（二木市）"
+   ],
+   "page": false,
+   "group": "",
+   "short": "二木市穿萬聖節扮裝撿垃圾、探訪高齡者的志工活動；紅晴結菜與大庭樹里分別被指派參加。"
+  },
+  {
+   "id": "e-halloween-party-play",
+   "kind": "event",
+   "name": "萬聖節派對話劇",
+   "jp": "ハロウィンパーティーの演劇",
+   "aliases": [
+    "吸血鬼與修女"
+   ],
+   "keys": [
+    "x:ハロウィンパーティーの演劇",
+    "x:吸血鬼とシスター"
+   ],
+   "page": false,
+   "group": "",
+   "short": "御園花凜編導、在萬聖節派對上演的話劇，十咎桃子飾修女、和泉十七夜飾吸血鬼，兩人是宿命對手。"
+  },
+  {
+   "id": "e-futagi-catacomb-halloween-party",
+   "kind": "event",
+   "name": "二木地下墓穴萬聖節派對",
+   "jp": "カタコンベのハロウィンパーティー",
+   "aliases": [],
+   "keys": [
+    "x:ハロウィンパーティー（二木のカタコンベ）"
+   ],
+   "page": false,
+   "group": "",
+   "short": "紅晴結菜等人在二木地下墓穴臨時舉辦的萬聖節派對，大家吵鬧到深夜，事後被傳成吸血鬼都市傳說。"
+  },
+  {
+   "id": "e-union-halloween-party",
+   "kind": "event",
+   "name": "神濱魔法聯盟萬聖節派對",
+   "jp": "神浜マギアユニオンのハロウィンパーティー",
+   "aliases": [],
+   "keys": [
+    "x:神浜マギアユニオンのハロウィンパーティー",
+    "x:ハロウィンパーティー（調整屋）"
+   ],
+   "page": false,
+   "group": "",
+   "short": "御園花凜提議、八雲御魂等人籌備的萬聖節派對，中午起在調整屋舉行，傍晚上演話劇；彩排日發生事件。"
+  },
+  {
+   "id": "e-halloween-feel-contest",
+   "kind": "event",
+   "name": "萬聖節感大賽",
+   "jp": "ハロウィン感コンテスト",
+   "aliases": [],
+   "keys": [
+    "x:ハロウィン感コンテスト"
+   ],
+   "page": false,
+   "group": "",
+   "short": "木崎衣美里在調整屋提議的比賽，大家以魔法少女姿態互評萬聖節感，前三名可登上花凜的萬聖節漫畫。"
+  },
+  {
+   "id": "e-harotesu",
+   "kind": "event",
+   "name": "萬聖節變裝比賽",
+   "jp": "ハロウィンコンテスト",
+   "aliases": [
+    "ハロテス"
+   ],
+   "keys": [
+    "x:ハロテス"
+   ],
+   "page": false,
+   "group": "",
+   "short": "商店街配合月末市企劃的萬聖節自製變裝比賽，因準備不及、報名人數少而中止，改為發點心與集章。"
+  },
+  {
+   "id": "e-bypass-road-plan",
+   "kind": "event",
+   "name": "繞道道路計畫",
+   "jp": "バイパス道路計画",
+   "aliases": [],
+   "keys": [
+    "x:バイパス道路計画"
+   ],
+   "page": false,
+   "group": "",
+   "short": "要剷平工匠學舍後山修建繞道的計畫；古町美倉許願後，市議員出面讓計畫中止，改由市立大學發掘。"
+  },
+  {
+   "id": "e-valentine-memory-incident",
+   "kind": "event",
+   "name": "情人節那件事",
+   "jp": "バレンタインの一件",
+   "aliases": [],
+   "keys": [
+    "x:バレンタインの一件"
+   ],
+   "page": false,
+   "group": "",
+   "short": "情人節時見瀧原組請木崎衣美里施法刷新心情，效果過強，使佐倉杏子殘留不該在場的麻美的記憶。"
+  },
+  {
+   "id": "e-valentine-giri-operation",
+   "kind": "event",
+   "name": "情人節義理作戰",
+   "jp": "バレンタインの義理作戦",
+   "aliases": [],
+   "keys": [
+    "x:バレンタインの義理作戦"
+   ],
+   "page": false,
+   "group": "",
+   "short": "莉薇婭為洗刷調整屋負面形象而發起的情人節宣傳作戰，由佐和月出里擔任宣傳，最後迎來第一位常客。"
+  },
+  {
+   "id": "e-valentines-day",
+   "kind": "event",
+   "name": "情人節",
+   "jp": "バレンタインデー",
+   "aliases": [],
+   "keys": [
+    "x:バレンタインデー"
+   ],
+   "page": false,
+   "group": "",
+   "short": "懷著心意送禮的節日，劇中有友情巧克力、本命巧克力等習俗，也被說成表達日常感謝的日子。"
+  },
+  {
+   "id": "e-ikumi-valentine-party",
+   "kind": "event",
+   "name": "郁美的情人節巧克力交換會",
+   "jp": "バレンタイン会",
+   "aliases": [],
+   "keys": [
+    "x:バレンタイン会"
+   ],
+   "page": false,
+   "group": "",
+   "short": "牧野郁美召集、在她工作的女僕咖啡廳舉行的巧克力交換會，因郁美工作的關係晚於情人節舉行。"
+  },
+  {
+   "id": "e-valentine-wrapping-workshop",
+   "kind": "event",
+   "name": "情人節特別包裝講習會",
+   "jp": "バレンタイン特別ラッピング講習会",
+   "aliases": [],
+   "keys": [
+    "x:バレンタイン特別ラッピング講習会"
+   ],
+   "page": false,
+   "group": "",
+   "short": "任何人都能免費參加的情人節包裝講習會，環憂、紅晴結菜、大庭樹里等八人分成兩組參加。"
+  },
+  {
+   "id": "e-valentine-cake-workshop",
+   "kind": "event",
+   "name": "情人節前巧克力蛋糕講習",
+   "jp": "バレンタイン直前講習",
+   "aliases": [],
+   "keys": [
+    "x:バレンタイン直前講習"
+   ],
+   "page": false,
+   "group": "",
+   "short": "由甜點師教做正統巧克力蛋糕的兩人一組講習，成品可帶回當情人節禮物，伊吹麗良與篠目夜鶴同組。"
+  },
+  {
+   "id": "e-nemu-pajama-party",
+   "kind": "event",
+   "name": "音夢家睡衣派對",
+   "jp": "パジャマパーティー",
+   "aliases": [],
+   "keys": [
+    "x:パジャマパーティー"
+   ],
+   "page": false,
+   "group": "",
+   "short": "環憂、里見燈花、柊音夢在音夢家舉行的睡衣派對，燈花讓三人共享同一個夢，卻因此被捲入魔女的世界。"
+  },
+  {
+   "id": "e-battle-of-patay",
+   "kind": "event",
+   "name": "帕提之戰",
+   "jp": "パテーの戦い",
+   "aliases": [],
+   "keys": [
+    "x:パテーの戦い"
+   ],
+   "page": false,
+   "group": "",
+   "short": "1429年6月18日的戰役；在塔魯特劇情的改寫歷史中，米諾隔離塔魯特與愛麗莎，使正史面臨被改寫。"
+  },
+  {
+   "id": "e-himiko-kukuchihiko-elopement",
+   "kind": "event",
+   "name": "卑彌呼與久久智彥的私奔",
+   "jp": "ヒミコとククチヒコの逃避行",
+   "aliases": [],
+   "keys": [
+    "x:ヒミコとククチヒコの逃避行"
+   ],
+   "page": false,
+   "group": "",
+   "short": "卑彌呼與敵國的久久智彥在和議中相戀並相約出逃，卻被兩國追兵拆散；不久卑彌呼得知懷了台與。"
+  },
+  {
+   "id": "e-beach-summer-cooking-contest",
+   "kind": "event",
+   "name": "海灘心跳！夏季創作料理大賽",
+   "jp": "ビーチでドキドキ！夏の創作料理大会",
+   "aliases": [],
+   "keys": [
+    "x:ビーチでドキドキ！夏の創作料理大会"
+   ],
+   "page": false,
+   "group": "",
+   "short": "在南凪區海灘舉辦、參賽者穿泳裝以海鮮做菜的料理大賽，由八雲御魂與和泉十七夜組合優勝。"
+  },
+  {
+   "id": "e-beach-kickball-tournament",
+   "kind": "event",
+   "name": "沙灘踢球大會",
+   "jp": "ビーチキックベース大会",
+   "aliases": [],
+   "keys": [
+    "x:ビーチキックベース大会"
+   ],
+   "page": false,
+   "group": "",
+   "short": "在沙灘上進行的踢球淘汰賽，粟根心等人的隊伍在決賽最後一局逆轉再見勝，阻止對手七連霸。"
+  },
+  {
+   "id": "e-beach-flags",
+   "kind": "event",
+   "name": "海灘搶旗",
+   "jp": "ビーチ・フラッグス",
+   "aliases": [],
+   "keys": [
+    "x:ビーチ・フラッグス"
+   ],
+   "page": false,
+   "group": "",
+   "short": "三日月莊旅行中在沙灘進行的搶旗賽跑，決賽深月菲莉希亞連戰連勝由比鶴乃。"
+  },
+  {
+   "id": "e-beach-play-campaign",
+   "kind": "event",
+   "name": "海灘遊戲器材出借活動",
+   "jp": "ビーチ遊びキャンペーン",
+   "aliases": [],
+   "keys": [
+    "x:ビーチ遊びキャンペーン"
+   ],
+   "page": false,
+   "group": "",
+   "short": "海水浴場管理事務所免費出借海灘遊戲器材的活動，眾人去借時只剩海灘搶旗的器材。"
+  },
+  {
+   "id": "e-battle-of-fulford",
+   "kind": "event",
+   "name": "福爾福德之戰",
+   "jp": "フルフォードの戦い",
+   "aliases": [],
+   "keys": [
+    "x:フルフォードの戦い"
+   ],
+   "page": false,
+   "group": "",
+   "short": "1066年哈拉爾三世在英格蘭的第一戰，擊敗北方伯爵並拿下約克；岡希爾德的姊妹戰士團立下大功。"
+  },
+  {
+   "id": "e-praguerie",
+   "kind": "event",
+   "name": "普拉格里之亂",
+   "jp": "プラグリーの乱",
+   "aliases": [],
+   "keys": [
+    "x:プラグリーの乱"
+   ],
+   "page": false,
+   "group": "",
+   "short": "1440年貴族擁立路易王太子發動的叛亂，因路易投降而早早平定；多名昔日乙女戰友參與其中。"
+  },
+  {
+   "id": "e-promised-blood-assassination-plot",
+   "kind": "event",
+   "name": "Promised Blood的同步暗殺布局",
+   "jp": "プロミストブラッドの仕掛け",
+   "aliases": [],
+   "keys": [
+    "x:プロミストブラッドの仕掛け"
+   ],
+   "page": false,
+   "group": "",
+   "short": "Promised Blood 調查神濱魔法少女住址後，以一鍵訊息觸發同步暗殺的布局；送出後執行者被結界吞沒。"
+  },
+  {
+   "id": "e-heliport-battle",
+   "kind": "event",
+   "name": "停機坪之戰",
+   "jp": "ヘリポートでの戦い",
+   "aliases": [],
+   "keys": [
+    "x:ヘリポートの戦い"
+   ],
+   "page": false,
+   "group": "",
+   "short": "第一部中深月菲莉希亞參與過的停機坪戰鬥，她在聖堂虛脫時拿這場戰鬥來對比。"
+  },
+  {
+   "id": "e-hoozuki-serial-murders",
+   "kind": "event",
+   "name": "酸漿市連續殺人事件",
+   "jp": "ホオズキ市連続殺人事件",
+   "aliases": [],
+   "keys": [
+    "x:ホオズキ市連続殺人事件"
+   ],
+   "page": false,
+   "group": "",
+   "short": "《魔法少女鈴音》中酸漿市周邊專殺十多歲少女的連續殺人案，傷口比刀子大得多，被懷疑是魔女或魔法少女殺手所為。"
+  },
+  {
+   "id": "e-magius-explanation-meeting",
+   "kind": "event",
+   "name": "瑪吉斯所作所為說明會",
+   "jp": "マギウスがしたことの説明会",
+   "aliases": [],
+   "keys": [
+    "x:マギウスがしたことの説明会"
+   ],
+   "page": false,
+   "group": "",
+   "short": "第一部結束後預定在神濱舉辦、向魔法少女說明瑪吉斯做過哪些事的說明會。"
+  },
+  {
+   "id": "e-magius-trial",
+   "kind": "event",
+   "name": "瑪吉斯審判",
+   "jp": "マギウスの裁判",
+   "aliases": [],
+   "keys": [
+    "x:マギウス裁判"
+   ],
+   "page": true,
+   "group": "",
+   "short": "柊音夢提議、萬年櫻之謠擔任法官，審理瑪吉斯罪責的審判，二審會徵詢神濱魔法少女的意見。"
+  },
+  {
+   "id": "e-mami-chocolat-party",
+   "kind": "event",
+   "name": "麻美的巧克力派對",
+   "jp": "マミのショコラパーティー",
+   "aliases": [],
+   "keys": [
+    "x:マミのショコラパーティー"
+   ],
+   "page": false,
+   "group": "",
+   "short": "情人節晚上在巴麻美家舉辦的派對，百江渚與佐倉杏子等人參加，餘興以勳章巧克力當籌碼玩撲克。"
+  },
+  {
+   "id": "e-kaede-apartment-construction",
+   "kind": "event",
+   "name": "楓家門前大樓建設計畫",
+   "jp": "マンション建設計画",
+   "aliases": [],
+   "keys": [
+    "x:マンション建設計画（かえでの家の前）"
+   ],
+   "page": false,
+   "group": "",
+   "short": "秋野楓家門前空地預定興建的三十八層大樓，已經開工、噪音很大，因楓的願望而中止。"
+  },
+  {
+   "id": "e-mirrors-cup",
+   "kind": "event",
+   "name": "鏡界盃",
+   "jp": "ミラーズカップ",
+   "aliases": [
+    "最強魔法少女隊伍決定戰"
+   ],
+   "keys": [
+    "x:ミラーズカップ",
+    "x:最強魔法少女チーム決定戦"
+   ],
+   "page": false,
+   "group": "",
+   "short": "八雲御魂在鏡界主辦的第一屆魔法少女團體戰，奈葉隊也參賽；決賽因事件中斷，兩隊並列優勝。"
+  },
+  {
+   "id": "e-mirrors-ranking",
+   "kind": "event",
+   "name": "鏡界排名戰",
+   "jp": "ミラーズランキング",
+   "aliases": [],
+   "keys": [
+    "x:ミラーズランキング"
+   ],
+   "page": false,
+   "group": "",
+   "short": "八雲御魂主辦、至今規模最大的鏡界活動，比較各隊與複製體戰鬥對鏡界調查的貢獻，市外魔法少女也能參加。"
+  },
+  {
+   "id": "e-mirrors-paper-sumo",
+   "kind": "event",
+   "name": "魔法紙相撲・鏡場所",
+   "jp": "マジカル紙相撲鏡場所",
+   "aliases": [],
+   "keys": [
+    "x:ミラーズ紙相撲鏡場所"
+   ],
+   "page": false,
+   "group": "",
+   "short": "搞笑劇情中舉辦的魔法紙相撲大賽，獎品只有一年份的「名譽」，決賽是究極小圓前輩對至高彩羽。"
+  },
+  {
+   "id": "e-union-promised-blood-negotiation",
+   "kind": "event",
+   "name": "神濱魔法聯盟與Promised Blood的交涉",
+   "jp": "ユニオンとプロミストブラッドの交渉",
+   "aliases": [],
+   "keys": [
+    "x:ユニオンとプロミストブラッドの交渉"
+   ],
+   "page": false,
+   "group": "",
+   "short": "第二部中雙方在保澄雫工作的咖啡店交涉，因觀鳥令與阿莉娜在神濱監獄的行動曝光而宣告破裂。"
+  },
+  {
+   "id": "e-loire-campaign",
+   "kind": "event",
+   "name": "羅亞爾作戰",
+   "jp": "ロワール作戦",
+   "aliases": [],
+   "keys": [
+    "x:ロワール作戦"
+   ],
+   "page": false,
+   "group": "",
+   "short": "進軍蘭斯、讓王太子加冕前奪回羅亞爾河流域要衝的前置作戰，改寫後的歷史中由塔魯特一行執行。"
+  },
+  {
+   "id": "e-local-idol-gathering",
+   "kind": "event",
+   "name": "地方偶像大集合祭典",
+   "jp": "ローカルアイドル大集合のお祭り企画",
+   "aliases": [],
+   "keys": [
+    "x:ローカルアイドル大集合イベント"
+   ],
+   "page": false,
+   "group": "",
+   "short": "在二木舉辦、地方偶像齊聚的祭典企劃，史乃沙優希也出演；鈴鹿朔夜受偶像迷學妹推薦前往。"
+  },
+  {
+   "id": "e-battle-of-verneuil",
+   "kind": "event",
+   "name": "韋爾訥伊之戰",
+   "jp": "ヴェルヌイユの戦い",
+   "aliases": [],
+   "keys": [
+    "x:ヴェルヌイユの戦い"
+   ],
+   "page": false,
+   "group": "",
+   "short": "1424年英法爭奪韋爾訥伊的決戰；伊莎貝拉抹殺法方魔法少女，英格蘭陣營大勝，阿朗松公被俘。"
+  },
+  {
+   "id": "e-festival-seven-wonders",
+   "kind": "event",
+   "name": "祭典七不思議",
+   "jp": "七不思議",
+   "aliases": [],
+   "keys": [
+    "x:七不思議（佐鳥かごめの夢）"
+   ],
+   "page": false,
+   "group": "",
+   "short": "佐鳥籠目的劇情中，魔法少女們在祭典當天為一名女孩演出的七個不可思議，由藍家姬奈主導企劃。"
+  },
+  {
+   "id": "e-three-nation-economic-dialogue",
+   "kind": "event",
+   "name": "三國經濟對話",
+   "jp": "三カ国経済対話",
+   "aliases": [],
+   "keys": [
+    "x:三カ国経済対話"
+   ],
+   "page": false,
+   "group": "",
+   "short": "兩年前預定舉行、將發表共同聲明的三國經濟會議，因時女靜香的願望而沒有舉行。"
+  },
+  {
+   "id": "e-kyosuke-discharge-party",
+   "kind": "event",
+   "name": "上條恭介的出院慶祝會",
+   "jp": "上条恭介の退院祝い",
+   "aliases": [],
+   "keys": [
+    "x:上条恭介の退院祝い"
+   ],
+   "page": false,
+   "group": "",
+   "short": "Scene0 某一輪第二十日由美樹沙耶香主辦的出院慶祝，鹿目圓、志筑仁美與恭介參加。"
+  },
+  {
+   "id": "e-chuo-summer-festival",
+   "kind": "event",
+   "name": "中央夏日祭典",
+   "jp": "中央夏祭り",
+   "aliases": [],
+   "keys": [
+    "x:中央夏祭り"
+   ],
+   "page": false,
+   "group": "",
+   "short": "每年舉辦、規模頗大的夏日祭典，調整屋貼出第38回的傳單；加賀見真良與粟根心約好一起去。"
+  },
+  {
+   "id": "e-futagi-nightmare",
+   "kind": "event",
+   "name": "二木市的惡夢",
+   "jp": "二木市の悪夢",
+   "aliases": [],
+   "keys": [
+    "x:二木市の悪夢"
+   ],
+   "page": false,
+   "group": "",
+   "short": "二木組看見的惡夢：地下墓穴曝光、紅晴結菜被帶走、大庭樹里要對一般人動手；結菜後來說那全是夢。"
+  },
+  {
+   "id": "e-futagi-road-widening",
+   "kind": "event",
+   "name": "二木市道路拓寬工程",
+   "jp": "二木市の道路拡張工事",
+   "aliases": [],
+   "keys": [
+    "x:二木市の道路拡張工事"
+   ],
+   "page": false,
+   "group": "",
+   "short": "二木市都市計畫中位於地下墓穴正上方的河岸道路拓寬工程，因吸血鬼都市傳說而重新檢討開工。"
+  },
+  {
+   "id": "e-futagi-witch-disappearance",
+   "kind": "event",
+   "name": "二木市魔女失蹤",
+   "jp": "二木市の魔女失踪",
+   "aliases": [],
+   "keys": [
+    "x:二木市の魔女失踪"
+   ],
+   "page": true,
+   "group": "",
+   "short": "丘比從二木市消失後，當地魔女某日突然移動並消失的異變，悲嘆之種枯竭成為血之慘劇的導火線。"
+  },
+  {
+   "id": "e-futagi-station-pincer",
+   "kind": "event",
+   "name": "二木市站挾擊作戰",
+   "jp": "二木市駅での挟撃",
+   "aliases": [],
+   "keys": [
+    "x:二木市駅での挟撃"
+   ],
+   "page": false,
+   "group": "",
+   "short": "Promised Blood 在二木市站挾擊七海八千代一行的作戰，現場由鈴鹿朔夜統籌，她刻意讓作戰失敗。"
+  },
+  {
+   "id": "e-nikaido-kaharu-engagement",
+   "kind": "event",
+   "name": "二階堂家與香春家的婚約",
+   "jp": "二階堂家と香春家の縁談",
+   "aliases": [],
+   "keys": [
+    "x:二階堂家と香春家の縁談"
+   ],
+   "page": false,
+   "group": "",
+   "short": "雙方父親早年口頭約定的婚事，二階堂陽斗上高中後正式推進；香春優奈與陽斗私下同意讓婚事回到白紙。"
+  },
+  {
+   "id": "e-nikaido-kaharu-dinner",
+   "kind": "event",
+   "name": "兩家聯誼餐會",
+   "jp": "両家の親睦を深める食事会",
+   "aliases": [],
+   "keys": [
+    "x:二階堂家と香春家の食事会"
+   ],
+   "page": false,
+   "group": "",
+   "short": "二階堂家與香春家在水名區料亭包場舉行的餐會，真井燈闖入後，以香春優奈請求解除婚約收場。"
+  },
+  {
+   "id": "e-operation-nakayoshi",
+   "kind": "event",
+   "name": "和睦大作戰",
+   "jp": "仲良し大作戦",
+   "aliases": [],
+   "keys": [
+    "x:仲良し大作戦"
+   ],
+   "page": false,
+   "group": "",
+   "short": "八雲御影發起的作戰，要證明東西兩區的人能和睦，讓御魂與十七夜放棄毀滅，後來發展成連署與學生會議。"
+  },
+  {
+   "id": "e-homura-mami-truce",
+   "kind": "event",
+   "name": "焰與麻美的休戰協定",
+   "jp": "休戦協定",
+   "aliases": [],
+   "keys": [
+    "x:休戦協定"
+   ],
+   "page": false,
+   "group": "",
+   "short": "Scene0 某一輪中曉美焰向巴麻美提出的協定：焰提供魔女出現的時間地點，麻美則暫停勸誘新魔法少女。"
+  },
+  {
+   "id": "e-event-tart-3",
+   "kind": "event",
+   "name": "傳說的終章，光輝的盡頭",
+   "jp": "伝説の終わり、光の果て",
+   "aliases": [],
+   "keys": [
+    "x:伝説の終わり、光の果て"
+   ],
+   "page": false,
+   "group": "",
+   "short": "與《魔法少女塔魯特☆魔法》合作的第三彈活動；之後的聖乙女學園篇被定位為三彈之後的IF番外。"
+  },
+  {
+   "id": "e-familiar-disguised-as-magical-girl",
+   "kind": "event",
+   "name": "使魔化身魔法少女事件",
+   "jp": "使い魔が魔法少女に化けた事件",
+   "aliases": [],
+   "keys": [
+    "x:使い魔が魔法少女に化けた事件"
+   ],
+   "page": false,
+   "group": "",
+   "short": "由比鶴乃提到神濱以前發生過的事件，使魔化成了魔法少女的模樣；她認為偽和美與此不同。"
+  },
+  {
+   "id": "e-sasha-school-trip",
+   "kind": "event",
+   "name": "亞歷山德拉學校的修學旅行",
+   "jp": "修学旅行",
+   "aliases": [],
+   "keys": [
+    "x:修学旅行（アレクサンドラの学校）"
+   ],
+   "page": false,
+   "group": "",
+   "short": "栗栖亞歷山德拉學校的修學旅行，目的地是有公園和複合設施的大都市神濱，老師假日到南凪做最後勘查。"
+  },
+  {
+   "id": "e-wakoku-tairan",
+   "kind": "event",
+   "name": "倭國大亂",
+   "jp": "倭国大乱",
+   "aliases": [],
+   "keys": [
+    "x:倭国大乱"
+   ],
+   "page": false,
+   "group": "",
+   "short": "卑彌呼即位前的激烈戰亂，因卑彌呼建立女王國而收束；台與稱母親是平定此亂、與民一體建國的人。"
+  },
+  {
+   "id": "e-fake-magical-girl-rumor",
+   "kind": "event",
+   "name": "偽魔法少女傳聞",
+   "jp": "偽魔法少女の噂",
+   "aliases": [],
+   "keys": [
+    "x:偽魔法少女の噂"
+   ],
+   "page": false,
+   "group": "",
+   "short": "相談所成員與八雲御魂設計的計畫，讓水波玲奈假扮「偽紗枝」逼桐野紗枝依靠大家，結果她一個人就解開了謎。"
+  },
+  {
+   "id": "e-shoko-no-gi",
+   "kind": "event",
+   "name": "曙光之儀",
+   "jp": "曙光の儀",
+   "aliases": [
+    "元旦儀式"
+   ],
+   "keys": [
+    "x:曙光の儀",
+    "x:元旦の儀式（時女集落）",
+    "x:元旦の儀式"
+   ],
+   "page": true,
+   "group": "",
+   "short": "時女集落數年一次在元旦黎明舉行的傳統儀式，以儀式用劍觸碰封有災厄之盃，迎來元旦日出。"
+  },
+  {
+   "id": "e-mitsuzuka-fire-festival",
+   "kind": "event",
+   "name": "光塚火祭",
+   "jp": "光塚の火祭り",
+   "aliases": [
+    "火祭"
+   ],
+   "keys": [
+    "x:光塚の火祭り",
+    "x:火祭り",
+    "x:宝崎市の火祭り",
+    "x:燦とミユリの地元の祭り"
+   ],
+   "page": true,
+   "group": "",
+   "short": "寶崎市光塚的傳統火祭，青年會衝入烈火取出御神體；神樂燦在廢除危機中想成為火祭之神讓它復活。"
+  },
+  {
+   "id": "e-zenshin-festival",
+   "kind": "event",
+   "name": "全神祭",
+   "jp": "全神祭",
+   "aliases": [],
+   "keys": [
+    "x:全神祭"
+   ],
+   "page": true,
+   "group": "",
+   "short": "神濱市的傳統祭典，全市同時熱鬧起來，公園神社擺攤、商店街促銷並有舞台活動，據說起源於花火大會。"
+  },
+  {
+   "id": "e-zenshin-fireworks",
+   "kind": "event",
+   "name": "全神祭花火大會",
+   "jp": "全神祭の花火大会",
+   "aliases": [],
+   "keys": [
+    "x:全神祭花火大会"
+   ],
+   "page": false,
+   "group": "",
+   "short": "全神祭的花火大會，傳說看到最後一發特大花火，之後一年都會健康平安；近年也有網路直播。"
+  },
+  {
+   "id": "e-ruin-everything-plan",
+   "kind": "event",
+   "name": "「把一切搞砸」計畫",
+   "jp": "全部台なしにするぞ計画",
+   "aliases": [],
+   "keys": [
+    "x:全部台なしにするぞ計画"
+   ],
+   "page": false,
+   "group": "",
+   "short": "更紗帆奈與瀨奈命要毀掉束縛命的一切的計畫；第二次是在全鎮放炸彈，結果炸彈全是假的。"
+  },
+  {
+   "id": "e-isabeau-advent-ritual",
+   "kind": "event",
+   "name": "再臨儀式",
+   "jp": "再臨の儀式",
+   "aliases": [],
+   "keys": [
+    "x:再臨の儀式"
+   ],
+   "page": false,
+   "group": "",
+   "short": "米諾在御堂以賢者之石讓伊莎貝拉以「女王的黃昏」姿態再臨的儀式，據說即使被闖入也無法中止。"
+  },
+  {
+   "id": "e-daito-redevelopment-opposition",
+   "kind": "event",
+   "name": "大東團地再開發反對運動",
+   "jp": "再開発反対運動",
+   "aliases": [],
+   "keys": [
+    "x:再開発反対運動"
+   ],
+   "page": false,
+   "group": "",
+   "short": "神濱大東團地高齡住戶以8號棟大竹為中心發起的反再開發連署運動，伊吹麗良等人協助發傳單。"
+  },
+  {
+   "id": "e-winter-game-tournament",
+   "kind": "event",
+   "name": "冬季遊戲大會",
+   "jp": "冬のゲーム大会",
+   "aliases": [],
+   "keys": [
+    "x:冬のゲーム大会"
+   ],
+   "page": false,
+   "group": "",
+   "short": "市外商店街舉辦的遊戲大會，傳聞獎品是火鍋食材，實際優勝獎品是暖桌，由時女靜香與紅晴結菜奪冠。"
+  },
+  {
+   "id": "e-cold-pasta-endless-battle",
+   "kind": "event",
+   "name": "冷製義大利麵無限大胃王戰",
+   "jp": "冷製パスタエンドレスバトル",
+   "aliases": [],
+   "keys": [
+    "x:冷製パスタエンドレスバトル"
+   ],
+   "page": false,
+   "group": "",
+   "short": "海之家舉辦的三人接力大胃王比賽，小盤冷製義大利麵無限續盤，以團隊總盤數決勝。"
+  },
+  {
+   "id": "e-kite-flying-contest",
+   "kind": "event",
+   "name": "放風箏大會",
+   "jp": "凧揚げ大会",
+   "aliases": [],
+   "keys": [
+    "x:凧揚げ大会"
+   ],
+   "page": false,
+   "group": "",
+   "short": "水名神社正月在附近公園主辦的放風箏大會，壓軸是香春家捐贈、曾被帶進魔女結界的大風箏。"
+  },
+  {
+   "id": "e-mikazuki-study-camp",
+   "kind": "event",
+   "name": "三日月莊讀書集訓",
+   "jp": "勉強合宿",
+   "aliases": [],
+   "keys": [
+    "x:勉強合宿"
+   ],
+   "page": false,
+   "group": "",
+   "short": "三日月莊與桃子隊在海邊合宿所的三天兩夜讀書集訓，起因是深月菲莉希亞不肯寫暑假作業。"
+  },
+  {
+   "id": "e-survival-quiz",
+   "kind": "event",
+   "name": "淘汰制生存問答",
+   "jp": "勝ち抜きサバイバルクイズ",
+   "aliases": [],
+   "keys": [
+    "x:勝ち抜きサバイバルクイズ"
+   ],
+   "page": false,
+   "group": "",
+   "short": "史乃沙優希提出的粉絲同場問答企劃，只出刀劍題、錯一題淘汰，後來改成觀眾投票作答的形式。"
+  },
+  {
+   "id": "e-hinano-chemistry-class",
+   "kind": "event",
+   "name": "雛乃的化學實驗教室",
+   "jp": "化学実験教室",
+   "aliases": [],
+   "keys": [
+    "x:化学実験教室"
+   ],
+   "page": false,
+   "group": "",
+   "short": "都雛乃假日為兒童舉辦的化學實驗教室，木崎衣美里曾擔任助手，也拿雛乃自己的爆炸事故當教材。"
+  },
+  {
+   "id": "e-chemistry-room-accident-if",
+   "kind": "event",
+   "name": "化學教室事故",
+   "jp": "化学室の事故",
+   "aliases": [],
+   "keys": [
+    "x:化学室の事故"
+   ],
+   "page": false,
+   "group": "",
+   "short": "IF世界中多年前學校化學教室實驗產生毒氣、一名學生死亡的事故，此後化學社一直不存在。"
+  },
+  {
+   "id": "e-ward-comedy-contest",
+   "kind": "event",
+   "name": "區內搞笑比賽",
+   "jp": "区内お笑いコンテスト",
+   "aliases": [],
+   "keys": [
+    "x:区内お笑いコンテスト"
+   ],
+   "page": false,
+   "group": "",
+   "short": "毬子亞彌華要參加的區內搞笑比賽；目前已知的規則是會場不能使用電源。"
+  },
+  {
+   "id": "e-minagi-port-incident",
+   "kind": "event",
+   "name": "南凪港事件",
+   "jp": "南凪区の港の事件",
+   "aliases": [],
+   "keys": [
+    "x:南凪港の事件"
+   ],
+   "page": false,
+   "group": "",
+   "short": "約三年前南凪港涉及走私的犯罪組織衝突與殺人案，蒼海幇成員遭栽贓被捕，促成純美雨與丘比簽約。"
+  },
+  {
+   "id": "e-vintage-coordinate-contest",
+   "kind": "event",
+   "name": "古著穿搭比賽",
+   "jp": "古着コーデコンテスト",
+   "aliases": [],
+   "keys": [
+    "x:古着コーデコンテスト"
+   ],
+   "page": false,
+   "group": "",
+   "short": "海濱公園古著活動附設的穿搭比賽，阿什莉·泰勒奪冠；活動中接連發生魔女操控他人行竊的事件。"
+  },
+  {
+   "id": "e-unscripted-drama",
+   "kind": "event",
+   "name": "沒有劇本的連續劇",
+   "jp": "台本のないドラマ",
+   "aliases": [],
+   "keys": [
+    "x:台本のないドラマ"
+   ],
+   "page": false,
+   "group": "",
+   "short": "以死亡遊戲為題材、參加者兩人一組比拚羈絆的即興劇拍攝，由粟根心與加賀見真良主演。"
+  },
+  {
+   "id": "e-quiz-sekigahara",
+   "kind": "event",
+   "name": "合戰☆猜謎關原",
+   "jp": "合戦☆クイズ関ケ原",
+   "aliases": [],
+   "keys": [
+    "x:合戦☆クイズ関ケ原"
+   ],
+   "page": false,
+   "group": "",
+   "short": "沙優希演唱會第二部的粉絲猜謎活動，成見亞里紗與水波玲奈同分並列冠軍，各得一個簽名刀鍔。"
+  },
+  {
+   "id": "e-doujin-event-miyuri",
+   "kind": "event",
+   "name": "同人誌即賣會",
+   "jp": "同人即売会",
+   "aliases": [],
+   "keys": [
+    "x:同人即売会"
+   ],
+   "page": false,
+   "group": "",
+   "short": "遊狩美由利與水樹壘要參加的同人誌即賣會，規模比Kamike小但仍相當大，美由利向新瑪吉斯說明。"
+  },
+  {
+   "id": "e-amane-bamboo-competition",
+   "kind": "event",
+   "name": "天音竹工房品評會",
+   "jp": "品評会",
+   "aliases": [],
+   "keys": [
+    "x:品評会"
+   ],
+   "page": false,
+   "group": "",
+   "short": "與天音竹工房相關的品評會，推定是竹工藝品的品評；老闆招待參加者到工房設宴。"
+  },
+  {
+   "id": "e-shopping-street-lottery",
+   "kind": "event",
+   "name": "商店街抽獎大會",
+   "jp": "商店街の福引大会",
+   "aliases": [],
+   "keys": [
+    "x:商店街の福引大会"
+   ],
+   "page": false,
+   "group": "",
+   "short": "環彩羽與深月菲莉希亞在商店街抽獎的最後一天抽中特賞住宿券，成為三日月莊夏季旅行的開端。"
+  },
+  {
+   "id": "e-lycoreco-mikazuki-swap",
+   "kind": "event",
+   "name": "莉可莉可與三日月莊互換事件",
+   "jp": "喫茶リコリコとみかづき荘の入れ替わり",
+   "aliases": [],
+   "keys": [
+    "x:喫茶リコリコとみかづき荘の入れ替わり"
+   ],
+   "page": false,
+   "group": "",
+   "short": "《Lycoris Recoil》聯動設定：喫茶莉可莉可與三日月莊的內部互換，錦木千束與井之上瀧奈因此來到神濱。"
+  },
+  {
+   "id": "e-danchi-cafe",
+   "kind": "event",
+   "name": "團地咖啡",
+   "jp": "団地カフェ",
+   "aliases": [],
+   "keys": [
+    "x:団地カフェ"
+   ],
+   "page": false,
+   "group": "",
+   "short": "復活後第一屆月例祭的內容，附設舞台的咖啡空間，高潮是伊吹麗良三人演唱〈レッツ・団地ング〉。"
+  },
+  {
+   "id": "e-international-high-school-art-exhibition",
+   "kind": "event",
+   "name": "國際高中美術展",
+   "jp": "国際高等学校美術展",
+   "aliases": [],
+   "keys": [
+    "x:国際高等学校美術展"
+   ],
+   "page": false,
+   "group": "",
+   "short": "匯集各國學生作品的美術展，阿莉娜·格雷最後出品參與型作品《静かなる人類の報酬》。"
+  },
+  {
+   "id": "e-kubee-kagura",
+   "kind": "event",
+   "name": "國兵衛神樂",
+   "jp": "國兵衛神楽",
+   "aliases": [],
+   "keys": [
+    "x:國兵衛神楽"
+   ],
+   "page": false,
+   "group": "",
+   "short": "與巫之儀一起舉行、召喚久兵衛（丘比）為新巫締約的神樂，據神子柴之書是神子柴所創的儀式。"
+  },
+  {
+   "id": "e-kamihama-land-grab",
+   "kind": "event",
+   "name": "神濱強行收購土地騷動",
+   "jp": "地上げ騒動",
+   "aliases": [
+    "土地收購騷動"
+   ],
+   "keys": [
+    "x:土地買収騒動",
+    "x:地上げ（夏目書房一帯）"
+   ],
+   "page": false,
+   "group": "",
+   "short": "神濱市內一連串強行收購土地的騷動，波及夏目書房與純美雨；常盤七香認為是魔女帶來的災厄。"
+  },
+  {
+   "id": "e-subway-ruins-battle",
+   "kind": "event",
+   "name": "地下鐵遺址之戰",
+   "jp": "地下鉄跡の戦い",
+   "aliases": [],
+   "keys": [
+    "x:地下鉄跡の戦い"
+   ],
+   "page": false,
+   "group": "",
+   "short": "第二部中紅晴結菜提到的先前戰役；里見燈花也曾想公開這場戰鬥的影片，被眾人勸阻。"
+  },
+  {
+   "id": "e-promise-to-tour-the-map",
+   "kind": "event",
+   "name": "走遍地圖的約定",
+   "jp": "地図を巡る約束",
+   "aliases": [],
+   "keys": [
+    "x:地図を巡る約束"
+   ],
+   "page": false,
+   "group": "",
+   "short": "環彩羽、環憂、里見燈花、柊音夢四人要一起走遍地圖的約定；戰後四人聚齊並向萬年櫻之謠致意。"
+  },
+  {
+   "id": "e-hell-boot-camp",
+   "kind": "event",
+   "name": "地獄新兵訓練營",
+   "jp": "地獄のブートキャンプ",
+   "aliases": [],
+   "keys": [
+    "x:地獄のブートキャンプ"
+   ],
+   "page": false,
+   "group": "",
+   "short": "神樂燦在神濱露營場主持的兩天一夜訓練營，有模擬戰與連帶懲罰，培養為組織保持緊張的意識。"
+  },
+  {
+   "id": "e-press-photo-exhibition",
+   "kind": "event",
+   "name": "新聞攝影展",
+   "jp": "報道写真展",
+   "aliases": [],
+   "keys": [
+    "x:報道写真展"
+   ],
+   "page": false,
+   "group": "",
+   "short": "一年多前在神濱舉辦的新聞攝影展，八雲御魂在這裡看過佐和月出里的照片。"
+  },
+  {
+   "id": "e-summer-territory-battle",
+   "kind": "event",
+   "name": "夏之陣地爭奪戰",
+   "jp": "夏の陣取り合戦",
+   "aliases": [],
+   "keys": [
+    "x:夏の陣取り合戦"
+   ],
+   "page": false,
+   "group": "",
+   "short": "見瀧原組在度假村進行的兩人一組水槍陣地戰，禁止魔法，由巴麻美與百江渚隊奪得第一。"
+  },
+  {
+   "id": "e-natsume-shobo-arson",
+   "kind": "event",
+   "name": "夏目書房縱火事件",
+   "jp": "夏目書房放火事件",
+   "aliases": [],
+   "keys": [
+    "x:夏目書房放火事件"
+   ],
+   "page": false,
+   "group": "",
+   "short": "強行收購土地與反對運動期間，夏目書房遭男子縱火燒毀，夏目佳子目擊；七香等人認為與魔女有關。"
+  },
+  {
+   "id": "e-ria-festival",
+   "kind": "event",
+   "name": "莉愛祭",
+   "jp": "リアフェスティバル",
+   "aliases": [
+    "夏祭り"
+   ],
+   "keys": [
+    "x:リアフェスティバル",
+    "x:夏祭り（リアフェスティバル）"
+   ],
+   "page": false,
+   "group": "",
+   "short": "三日月莊旅行地的夏日祭典，由木崎衣美里重新包裝，以祭典女神阿見莉愛命名，攤位多半很古怪。"
+  },
+  {
+   "id": "e-kamihama-summer-festival-kuroe",
+   "kind": "event",
+   "name": "神濱的夏日祭典",
+   "jp": "夏祭り",
+   "aliases": [],
+   "keys": [
+    "x:夏祭り（神浜）"
+   ],
+   "page": false,
+   "group": "",
+   "short": "木崎衣美里等人帶黑江去的附近夏日祭典，人潮擁擠，有巧克力香蕉、撈水球、射擊等攤位。"
+  },
+  {
+   "id": "e-daito-charity-bazaar",
+   "kind": "event",
+   "name": "大東慈善義賣會",
+   "jp": "大東のチャリティバザー",
+   "aliases": [],
+   "keys": [
+    "x:大東のチャリティバザー"
+   ],
+   "page": false,
+   "group": "",
+   "short": "接近情人節時在大東舉辦的兒童慈善義賣，粟根心等人合辦出張店舖，向大人募款捐給福利團體。"
+  },
+  {
+   "id": "e-great-blank",
+   "kind": "event",
+   "name": "大空白",
+   "jp": "大空白",
+   "aliases": [],
+   "keys": [
+    "x:大空白"
+   ],
+   "page": false,
+   "group": "",
+   "short": "活動〈Angels on the Road〉遊戲世界中的大事件，記憶喪失、時間倒轉；真相是燈花因願星bug重置伺服器。"
+  },
+  {
+   "id": "e-goddess-challenge",
+   "kind": "event",
+   "name": "女神挑戰",
+   "jp": "女神チャレンジ",
+   "aliases": [],
+   "keys": [
+    "x:女神チャレンジ"
+   ],
+   "page": false,
+   "group": "",
+   "short": "莉愛祭的舞台活動，與「女神」阿見莉愛比遊戲，贏了有獎品；報名者幾乎沒來，只有菲莉希亞挑戰。"
+  },
+  {
+   "id": "e-christmas-kids-chemistry-show",
+   "kind": "event",
+   "name": "聖誕兒童化學教室",
+   "jp": "子ども化学教室",
+   "aliases": [],
+   "keys": [
+    "x:子ども化学教室"
+   ],
+   "page": false,
+   "group": "",
+   "short": "都雛乃、桐野紗枝、由貴真里愛為聖誕節舉辦的兒童化學表演，最後改成英雄秀，雖接連出狀況仍大成功。"
+  },
+  {
+   "id": "e-hinano-kids-science-class",
+   "kind": "event",
+   "name": "兒童科學教室",
+   "jp": "子ども向け科学教室",
+   "aliases": [],
+   "keys": [
+    "x:子ども向け科学教室"
+   ],
+   "page": false,
+   "group": "",
+   "short": "都雛乃與木崎衣美里主辦的兒童科學教室，需要用到電扇；先前的實驗教室也做過洗碗精實驗。"
+  },
+  {
+   "id": "e-student-picture-book-contest",
+   "kind": "event",
+   "name": "學生繪本比賽",
+   "jp": "学生向けの絵本コンクール",
+   "aliases": [],
+   "keys": [
+    "x:学生向け絵本コンクール"
+   ],
+   "page": false,
+   "group": "",
+   "short": "環彩羽在學校公布欄看到的學生繪本徵稿比賽，二葉莎奈決定自己查查是否趕得上投稿。"
+  },
+  {
+   "id": "e-universe-reconstruction",
+   "kind": "event",
+   "name": "宇宙再編",
+   "jp": "宇宙の再編",
+   "aliases": [],
+   "keys": [
+    "x:宇宙の再編"
+   ],
+   "page": false,
+   "group": "",
+   "short": "鹿目圓許願後宇宙依新法則重組的過程，曉美焰在其中被代表神濱時間軸的不穩定光球吸入。"
+  },
+  {
+   "id": "e-takarazaki-anomaly",
+   "kind": "event",
+   "name": "寶崎異變",
+   "jp": "宝崎の異変",
+   "aliases": [],
+   "keys": [
+    "x:宝崎の異変"
+   ],
+   "page": false,
+   "group": "",
+   "short": "寶崎近一個月輕罪與事故激增的異變，真兇是三輪光音在車站例行公事中無意識發動的認識改竄。"
+  },
+  {
+   "id": "e-takarazaki-magical-girl-assembly",
+   "kind": "event",
+   "name": "寶崎市魔法少女集會",
+   "jp": "宝崎市の魔法少女集会",
+   "aliases": [],
+   "keys": [
+    "x:宝崎市の魔法少女集会"
+   ],
+   "page": false,
+   "group": "",
+   "short": "神樂燦主持、在河岸舉行的集會，用來交換各區情報、指導不擅打魔女的人並共同巡邏。"
+  },
+  {
+   "id": "e-treasure-orienteering",
+   "kind": "event",
+   "name": "尋寶定向越野",
+   "jp": "宝探しオリエンテーリング",
+   "aliases": [],
+   "keys": [
+    "x:宝探しオリエンテーリング"
+   ],
+   "page": false,
+   "group": "",
+   "short": "露營地主辦、以兒童為對象的尋寶活動，特別關卡的寶箱裡是印有露營地標誌的飛盤。"
+  },
+  {
+   "id": "e-elementary-school-hostage-if",
+   "kind": "event",
+   "name": "小學挾持事件",
+   "jp": "小学校の立てこもり事件",
+   "aliases": [],
+   "keys": [
+    "x:小学校立てこもり事件"
+   ],
+   "page": false,
+   "group": "",
+   "short": "IF世界新聞報導的小學挾持案，犯人要學生投票選出生贄，一名女童遇害；被推斷對應佐和月出里的遭遇。"
+  },
+  {
+   "id": "e-observatory-parking-ceremony",
+   "kind": "event",
+   "name": "展望停車場和解典禮",
+   "jp": "展望駐車場のセレモニー",
+   "aliases": [],
+   "keys": [
+    "x:展望駐車場のセレモニー"
+   ],
+   "page": false,
+   "group": "",
+   "short": "湯國市撲滅派與魔法少女、擁護派的和解典禮，三浦旭召喚死者時魔法暴走，又逢巴士墜落，以慘劇收場。"
+  },
+  {
+   "id": "e-takumi-riverbank-drowning",
+   "kind": "event",
+   "name": "工匠區河岸集體投河騷動",
+   "jp": "工匠区河川敷の入水騒動",
+   "aliases": [],
+   "keys": [
+    "x:工匠区河川敷の入水騒動"
+   ],
+   "page": false,
+   "group": "",
+   "short": "大批受魔女之吻的西區居民背著重物聚集大河邊準備集體投河，純美雨與江利愛實打倒魔女後解除。"
+  },
+  {
+   "id": "e-mitakihara-factory-tour",
+   "kind": "event",
+   "name": "見瀧原中學工廠參觀",
+   "jp": "工場見学",
+   "aliases": [],
+   "keys": [
+    "x:工場見学"
+   ],
+   "page": false,
+   "group": "",
+   "short": "Scene0 中見瀧原中學每年的校外參觀，鹿目圓與美樹沙耶香每年都在同一處迷路，丘比趁機接近。"
+  },
+  {
+   "id": "e-kannagi-no-gi",
+   "kind": "event",
+   "name": "巫之儀",
+   "jp": "巫の儀",
+   "aliases": [],
+   "keys": [
+    "x:巫の儀"
+   ],
+   "page": false,
+   "group": "",
+   "short": "時女一族讓候補少女向久兵衛許願成為巫的夜間儀式，在神社舉行、母親靜默列席，由神子柴所創。"
+  },
+  {
+   "id": "e-event-tart-2",
+   "kind": "event",
+   "name": "常夜之國的叛亂者",
+   "jp": "常夜の国の叛乱者",
+   "aliases": [],
+   "keys": [
+    "x:常夜の国の叛乱者"
+   ],
+   "page": false,
+   "group": "",
+   "short": "與《魔法少女塔魯特☆魔法》合作的第二彈活動；在IF世界中，它是拉皮努正在玩的遊戲活動。"
+  },
+  {
+   "id": "e-tokoyami-tour",
+   "kind": "event",
+   "name": "常闇之旅",
+   "jp": "常闇ツアー",
+   "aliases": [],
+   "keys": [
+    "x:常闇ツアー"
+   ],
+   "page": false,
+   "group": "",
+   "short": "闇色萬聖節派對的壓軸項目，由扮成「什麼都不是之物」的學生帶來像鬼屋般的小小恐怖體驗。"
+  },
+  {
+   "id": "e-asuka-year-end-training",
+   "kind": "event",
+   "name": "明日香的年末特訓",
+   "jp": "年末特訓",
+   "aliases": [],
+   "keys": [
+    "x:年末特訓（竜城明日香）"
+   ],
+   "page": false,
+   "group": "",
+   "short": "龍城明日香主持的年末例行訓練，這次因她心不在焉而失控，伏地挺身做了三百多下。"
+  },
+  {
+   "id": "e-mitakihara-robbery",
+   "kind": "event",
+   "name": "見瀧原強盜事件",
+   "jp": "強盗事件",
+   "aliases": [],
+   "keys": [
+    "x:強盗事件"
+   ],
+   "page": false,
+   "group": "",
+   "short": "Scene0 中曉美焰轉學當天發生、傳出死傷的商店強盜事件，被懷疑與魔女或焰在時停中取得武器有關。"
+  },
+  {
+   "id": "e-mizuna-after-party",
+   "kind": "event",
+   "name": "水名女學園後夜祭",
+   "jp": "後夜祭",
+   "aliases": [],
+   "keys": [
+    "x:後夜祭（水名女学園）"
+   ],
+   "page": false,
+   "group": "",
+   "short": "水名女學園學園祭的傳統壓軸串燒烤肉大會，竹籤意外全部折斷，需要想辦法補救。"
+  },
+  {
+   "id": "e-heart-essay-contest",
+   "kind": "event",
+   "name": "心之散文比賽",
+   "jp": "心のエッセイコンクール",
+   "aliases": [],
+   "keys": [
+    "x:心のエッセイコンクール"
+   ],
+   "page": false,
+   "group": "",
+   "short": "里見太助擔任評審的散文比賽，佐鳥籠目從學校投稿；太助藉比賽找出可能與丘比契約的孩子。"
+  },
+  {
+   "id": "e-memory-photo-rally",
+   "kind": "event",
+   "name": "回憶照片拉力賽",
+   "jp": "思い出写真ラリー",
+   "aliases": [],
+   "keys": [
+    "x:思い出写真ラリー"
+   ],
+   "page": false,
+   "group": "",
+   "short": "度假村酒店主辦的合照集點活動，全部通過就能搭夜間遊船，但當晚遊船因強風取消。"
+  },
+  {
+   "id": "e-aohino-ghost-story-uproar",
+   "kind": "event",
+   "name": "青火野怪談騷動",
+   "jp": "怪談騒ぎ",
+   "aliases": [],
+   "keys": [
+    "x:怪談騒ぎ"
+   ],
+   "page": false,
+   "group": "",
+   "short": "佐鳥籠目與里見太助對青火野事件的稱呼：外人會被非人之物拐走的怪談，太助推論是魔女藉怪談作亂。"
+  },
+  {
+   "id": "e-chouseiya-temaki-party",
+   "kind": "event",
+   "name": "調整屋手卷壽司會",
+   "jp": "手巻き寿司の会",
+   "aliases": [],
+   "keys": [
+    "x:手巻き寿司の会（調整屋）"
+   ],
+   "page": false,
+   "group": "",
+   "short": "環彩羽一行為報答八雲御魂準備的驚喜，帶來大量手卷壽司材料，在調整屋一起享用到很晚。"
+  },
+  {
+   "id": "e-stone-throwing-incident",
+   "kind": "event",
+   "name": "投石事件",
+   "jp": "投石事件",
+   "aliases": [
+    "選舉演說投石事件"
+   ],
+   "keys": [
+    "x:投石事件"
+   ],
+   "page": true,
+   "group": "",
+   "short": "神濱市長選舉支持演說中有人向燈花的父親投石並嫁禍東區，實為新市長一方的陰謀，加深東西對立。"
+  },
+  {
+   "id": "e-exterminationist-shooting",
+   "kind": "event",
+   "name": "撲滅派槍擊事件",
+   "jp": "撲滅派の銃撃",
+   "aliases": [],
+   "keys": [
+    "x:撲滅派の銃撃"
+   ],
+   "page": false,
+   "group": "",
+   "short": "湯國市撲滅派夜裡在山中用舊獵槍射擊三浦旭，里見太助衝出保護而肩膀擦傷。"
+  },
+  {
+   "id": "e-water-spray-live",
+   "kind": "event",
+   "name": "放水演唱會",
+   "jp": "放水ライブ",
+   "aliases": [],
+   "keys": [
+    "x:放水ライブ"
+   ],
+   "page": false,
+   "group": "",
+   "short": "史乃沙優希已經辦過的一種演唱會形式；經紀人說若不是已經辦過，很想在新企劃中採用。"
+  },
+  {
+   "id": "e-takumi-culture-festival",
+   "kind": "event",
+   "name": "工匠學舍文化祭",
+   "jp": "文化祭",
+   "aliases": [],
+   "keys": [
+    "x:文化祭"
+   ],
+   "page": false,
+   "group": "",
+   "short": "工匠學舍的文化祭，歷史研究部原本要上映電影作為活動實績，後來放棄參展。"
+  },
+  {
+   "id": "e-new-couple-welcome",
+   "kind": "event",
+   "name": "新情侶歡迎光臨",
+   "jp": "新カップルさんいらっしゃい",
+   "aliases": [],
+   "keys": [
+    "x:新カップルさんいらっしゃい"
+   ],
+   "page": false,
+   "group": "",
+   "short": "八雲御魂為學生會議誕生的跨東西情侶企劃的訪問單元，實際是拿冰室拉比與里見那由他當實驗台逼問。"
+  },
+  {
+   "id": "e-new-year-hanetsuki-dream",
+   "kind": "event",
+   "name": "新春羽根毽大會",
+   "jp": "新春羽根つき大会",
+   "aliases": [],
+   "keys": [
+    "x:新春羽根つき大会"
+   ],
+   "page": false,
+   "group": "",
+   "short": "活動〈新春☆初夢Scramble〉夢中雙六的一格雙打羽根毽比賽，由空穗夏希主持，敗者退回前一格。"
+  },
+  {
+   "id": "e-japan-survival-trip",
+   "kind": "event",
+   "name": "日本列島生存之旅",
+   "jp": "日本列島サバイバルの旅",
+   "aliases": [],
+   "keys": [
+    "x:日本列島サバイバルの旅"
+   ],
+   "page": false,
+   "group": "",
+   "short": "毬子亞彌華為保澄雫企劃、以擲飛鏢決定目的地的旅行遊戲，這次八雲御魂擲中了日本海溝。"
+  },
+  {
+   "id": "e-asahi-urara-video",
+   "kind": "event",
+   "name": "旭與麗的影片",
+   "jp": "旭とうららの動画",
+   "aliases": [],
+   "keys": [
+    "x:旭とうららの動画"
+   ],
+   "page": false,
+   "group": "",
+   "short": "湯國市祭典爆炸後在學生間擴散的影片，畫面只拍到三浦旭，使她被誤會唆使魔女。"
+  },
+  {
+   "id": "e-event-tart-1",
+   "kind": "event",
+   "name": "超越時空的鐘聲",
+   "jp": "時を超えて鳴らす鐘",
+   "aliases": [],
+   "keys": [
+    "x:時を超えて鳴らす鐘"
+   ],
+   "page": false,
+   "group": "",
+   "short": "與《魔法少女塔魯特☆魔法》合作的第一彈活動；IF世界中梅麗莎玩過，記得敲響教堂的鐘就能回到原本世界。"
+  },
+  {
+   "id": "e-tokime-dress-up-show",
+   "kind": "event",
+   "name": "時女一族打扮秀",
+   "jp": "時女一族おめかしショー",
+   "aliases": [],
+   "keys": [
+    "x:時女一族おめかしショー"
+   ],
+   "page": false,
+   "group": "",
+   "short": "藍家姬奈在水德寺舉辦的換裝展示，時女靜香發現自己被捉弄後強制結束，姬奈被趕出去。"
+  },
+  {
+   "id": "e-tokime-products-fair",
+   "kind": "event",
+   "name": "時女物產展",
+   "jp": "時女物産展",
+   "aliases": [],
+   "keys": [
+    "x:時女物産展"
+   ],
+   "page": false,
+   "group": "",
+   "short": "在町上超市一角舉辦兩天的時女特產展，由時女三人代表集落協助，第二天生意變得熱絡。"
+  },
+  {
+   "id": "e-hana-tag-game",
+   "kind": "event",
+   "name": "更紗帆奈的鬼抓人",
+   "jp": "鬼ごっこ",
+   "aliases": [],
+   "keys": [
+    "x:更紗帆奈の鬼ごっこ"
+   ],
+   "page": false,
+   "group": "",
+   "short": "更紗帆奈以暗示定住眾人後逃走的「鬼抓人」遊戲，最後被常盤七香壓制，帆奈自盡。"
+  },
+  {
+   "id": "e-hana-mysterious-death",
+   "kind": "event",
+   "name": "更紗帆奈怪死事件",
+   "jp": "更紗帆奈の怪死事件",
+   "aliases": [],
+   "keys": [
+    "x:更紗帆奈怪死事件"
+   ],
+   "page": false,
+   "group": "",
+   "short": "常盤七香把帆奈遺體移到易被發現處並報警，警方因死因無法特定而調查，最終成為懸案。"
+  },
+  {
+   "id": "e-daito-monthly-festival",
+   "kind": "event",
+   "name": "月例祭",
+   "jp": "月例祭",
+   "aliases": [],
+   "keys": [
+    "x:月例祭"
+   ],
+   "page": false,
+   "group": "",
+   "short": "神濱大東團地過去每月由各棟合辦的小型活動，伊吹麗良等人為了團地的未來將它復活。"
+  },
+  {
+   "id": "e-hideri-classroom-hostage-incident",
+   "kind": "event",
+   "name": "佐和月出里班級挾持事件",
+   "jp": "佐和月出里の学級立てこもり事件",
+   "aliases": [
+    "教室槍擊事件"
+   ],
+   "keys": [
+    "x:月出里の事件",
+    "x:月出里のクラスの立てこもり事件",
+    "x:教室銃撃事件"
+   ],
+   "page": true,
+   "group": "",
+   "short": "一年多前男子持獵槍挾持佐和月出里全班，同學選她當生贄；她向丘比許願後成為唯一倖存者。"
+  },
+  {
+   "id": "e-month-end-market",
+   "kind": "event",
+   "name": "月末市集",
+   "jp": "月末市",
+   "aliases": [],
+   "keys": [
+    "x:月末市"
+   ],
+   "page": false,
+   "group": "",
+   "short": "夏目佳子所在商店街每月底的市集，當年與萬聖節同日，佳子等人的發點心企劃讓它大盛況。"
+  },
+  {
+   "id": "e-future-idol-challenge",
+   "kind": "event",
+   "name": "未來偶像挑戰",
+   "jp": "未来のアイドルチャレンジ",
+   "aliases": [],
+   "keys": [
+    "x:未来のアイドルチャレンジ"
+   ],
+   "page": false,
+   "group": "",
+   "short": "全神祭傍晚在主舞台舉行的偶像新秀選拔，由沙優希所屬經紀公司主辦，她擔任評審之一。"
+  },
+  {
+   "id": "e-east-west-division-rumor",
+   "kind": "event",
+   "name": "分化東西的傳聞",
+   "jp": "東西を分断する噂",
+   "aliases": [],
+   "keys": [
+    "x:東西分断の噂"
+   ],
+   "page": false,
+   "group": "",
+   "short": "第二部中東區流傳「東區魔法少女內通Promised Blood」等分化東西的傳聞，桃子等人認為源頭在神濱外。"
+  },
+  {
+   "id": "e-juri-yuna-duel",
+   "kind": "event",
+   "name": "樹里與結菜的決鬥",
+   "jp": "樹里と結菜のタイマン",
+   "aliases": [],
+   "keys": [
+    "x:樹里と結菜の決闘"
+   ],
+   "page": false,
+   "group": "",
+   "short": "大庭樹里向紅晴結菜發起的單挑，一名虎屋町少女被誤殺，竜ケ崎因而脫離虎屋町。"
+  },
+  {
+   "id": "e-wings-annihilation-of-kamihama",
+   "kind": "event",
+   "name": "神濱魔法少女殲滅作戰",
+   "jp": "神浜の魔法少女殲滅",
+   "aliases": [
+    "殲滅作戰"
+   ],
+   "keys": [
+    "x:神浜魔法少女殲滅",
+    "x:殲滅作戦"
+   ],
+   "page": true,
+   "group": "",
+   "short": "第一部中瑪吉斯之翼經巴麻美宣戰後，在各區無差別襲擊神濱魔法少女的作戰，意在讓對手分散後各個擊破。"
+  },
+  {
+   "id": "e-mizuna-tanabata-festival",
+   "kind": "event",
+   "name": "水名七夕祭",
+   "jp": "水名の七夕祭り",
+   "aliases": [],
+   "keys": [
+    "x:水名の七夕祭り"
+   ],
+   "page": false,
+   "group": "",
+   "short": "水名區的七夕祭典，有行人徒步區、七夕裝飾、流水麵與笹船，祭典到傍晚就結束。"
+  },
+  {
+   "id": "e-mizuna-matchmaking-stamp-rally",
+   "kind": "event",
+   "name": "水名區結緣集章活動",
+   "jp": "水名区縁結びスタンプラリー",
+   "aliases": [],
+   "keys": [
+    "x:水名区縁結びスタンプラリー"
+   ],
+   "page": false,
+   "group": "",
+   "short": "第一部中環彩羽與七海八千代參加的集章活動，沿悲戀傳說的足跡集章，終點水名神社可得結緣御守。"
+  },
+  {
+   "id": "e-lilianna-mizuna-exchange",
+   "kind": "event",
+   "name": "聖莉莉安娜與水名女學園交流會",
+   "jp": "水名女学園との交流会",
+   "aliases": [],
+   "keys": [
+    "x:水名女学園との交流会"
+   ],
+   "page": false,
+   "group": "",
+   "short": "聖莉莉安娜與水名女學園學生會輪流主辦的慣例交流會，這次由柚希步鳥籌辦，大獲好評。"
+  },
+  {
+   "id": "e-mizuna-seaside-school",
+   "kind": "event",
+   "name": "水名女學園臨海學校",
+   "jp": "水名女学園の臨海学校",
+   "aliases": [],
+   "keys": [
+    "x:水名女学園の臨海学校"
+   ],
+   "page": false,
+   "group": "",
+   "short": "水名女學園的臨海學校，初日發生阿見莉愛被西瓜與木刀擊中而昏倒的意外。"
+  },
+  {
+   "id": "e-mizuna-school-festival",
+   "kind": "event",
+   "name": "水名女學園學園祭",
+   "jp": "水名女学園の学園祭",
+   "aliases": [],
+   "keys": [
+    "x:水名女学園学園祭"
+   ],
+   "page": false,
+   "group": "",
+   "short": "水名女學園中等部與高等部合辦的多日學園祭，有各班攤位與野外舞台，最後有後夜祭。"
+  },
+  {
+   "id": "e-mizuna-swimsuit-collection",
+   "kind": "event",
+   "name": "水名泳裝秀",
+   "jp": "水名水着コレクション",
+   "aliases": [],
+   "keys": [
+    "x:水名水着コレクション"
+   ],
+   "page": false,
+   "group": "",
+   "short": "阿見莉愛為史乃沙優希節目提出的粉絲泳裝時裝秀企劃，未被採用，但粉絲交流的想法獲得肯定。"
+  },
+  {
+   "id": "e-mizuna-shrine-hanetsuki",
+   "kind": "event",
+   "name": "水名神社羽根突大賽",
+   "jp": "水名神社の羽根突き大会",
+   "aliases": [],
+   "keys": [
+    "x:水名神社の羽根突き大会"
+   ],
+   "page": false,
+   "group": "",
+   "short": "睽違數年復辦的雙打羽根突淘汰賽，十咎桃子與水波玲奈奪冠，挑戰賽則由曾五連霸的八千代勝出。"
+  },
+  {
+   "id": "e-suitoku-gourmet-festa",
+   "kind": "event",
+   "name": "水德美食節",
+   "jp": "水徳おいしいものフェスタ",
+   "aliases": [],
+   "keys": [
+    "x:水徳おいしいものフェスタ"
+   ],
+   "page": false,
+   "group": "",
+   "short": "水德商店街主辦的地域振興活動，神濱甜點大賽就是在這個活動中舉辦。"
+  },
+  {
+   "id": "e-suitoku-year-end-lottery",
+   "kind": "event",
+   "name": "水德商店街年末抽獎大會",
+   "jp": "水徳商店街年末福引大会",
+   "aliases": [],
+   "keys": [
+    "x:水徳商店街年末福引大会"
+   ],
+   "page": false,
+   "group": "",
+   "short": "水德商店街的年末抽獎，由比鶴乃一抽就中一等商品券三萬圓，補足了付給骨董商的差額。"
+  },
+  {
+   "id": "e-swimsuit-adjustment-campaign",
+   "kind": "event",
+   "name": "泳裝調整活動",
+   "jp": "水着調整キャンペーン",
+   "aliases": [],
+   "keys": [
+    "x:水着調整キャンペーン"
+   ],
+   "page": false,
+   "group": "",
+   "short": "八雲御魂的調整屋把魔法少女服調整成泳裝的活動，傳單發給了前黑羽根們。"
+  },
+  {
+   "id": "e-sayuki-year-end-live",
+   "kind": "event",
+   "name": "史乃沙優希的年末演唱會",
+   "jp": "史乃沙優希の年末ライブ",
+   "aliases": [],
+   "keys": [
+    "x:沙優希の年末ライブ"
+   ],
+   "page": false,
+   "group": "",
+   "short": "史乃沙優希的年末演唱會，臨時缺人手而雇用梢麻友等高中生打工，時女靜香與空穗夏希在後台應援。"
+  },
+  {
+   "id": "e-seaside-overnight-trip",
+   "kind": "event",
+   "name": "海邊過夜旅行",
+   "jp": "海へのお泊り旅行",
+   "aliases": [],
+   "keys": [
+    "x:海へのお泊り旅行"
+   ],
+   "page": false,
+   "group": "",
+   "short": "櫻子、環憂、里見燈花、柊音夢四人預定的海邊過夜旅行，環彩羽因學校的事不能同行。"
+  },
+  {
+   "id": "e-sea-calming-god-ceremony",
+   "kind": "event",
+   "name": "迎請鎮海之神的儀式",
+   "jp": "海を鎮める神さまを招く式典",
+   "aliases": [],
+   "keys": [
+    "x:海を鎮める神を招く式典"
+   ],
+   "page": false,
+   "group": "",
+   "short": "分家村子舊時把鎮海之神請進村裡的儀式，祭具保管在丘上的祠堂，因故現已停辦。"
+  },
+  {
+   "id": "e-beach-best-combi-contest",
+   "kind": "event",
+   "name": "海灘最佳搭檔大賽",
+   "jp": "渚のベストコンビコンテスト",
+   "aliases": [],
+   "keys": [
+    "x:渚のベストコンビコンテスト"
+   ],
+   "page": false,
+   "group": "",
+   "short": "海邊舉辦的兩人一組說故事比賽，由觀眾投票排名，十咎桃子與八雲御魂組合優勝。"
+  },
+  {
+   "id": "e-yukuni-bus-crash",
+   "kind": "event",
+   "name": "湯國市巴士墜落事件",
+   "jp": "バスの転落事件",
+   "aliases": [
+    "巴士起火事故"
+   ],
+   "keys": [
+    "x:湯国市のバス転落事件",
+    "x:バスの炎上事故"
+   ],
+   "page": true,
+   "group": "",
+   "short": "湯國市和解典禮當天，載著擁護派與聲樂部的巴士在山路墜落起火；有愛麗以願望救下久良良而成為魔法少女。"
+  },
+  {
+   "id": "e-yukuni-tragedy",
+   "kind": "event",
+   "name": "湯國市事件",
+   "jp": "湯国市の事件",
+   "aliases": [
+    "湯國市的悲劇"
+   ],
+   "keys": [
+    "x:湯国市の事件"
+   ],
+   "page": true,
+   "group": "",
+   "short": "冰室拉比、三浦旭等人在湯國市推廣魔法少女，反而釀成連串死傷與排斥的悲劇，是她們諦念思想的來源。"
+  },
+  {
+   "id": "e-yukuni-avalanche",
+   "kind": "event",
+   "name": "湯國市雪崩與土石流",
+   "jp": "湯国市の雪崩と土砂崩れ",
+   "aliases": [],
+   "keys": [
+    "x:湯国市の雪崩と土砂崩れ"
+   ],
+   "page": false,
+   "group": "",
+   "short": "湯國市冬天發生的雪崩與土石流，造成多人死亡，撲滅派也把它歸咎於魔法少女。"
+  },
+  {
+   "id": "e-yukuni-all-star-fest",
+   "kind": "event",
+   "name": "湯國市全明星祭",
+   "jp": "湯国市オールスターフェスト",
+   "aliases": [
+    "聯歡會"
+   ],
+   "keys": [
+    "x:湯国市オールスターフェスト",
+    "x:フェスト"
+   ],
+   "page": true,
+   "group": "",
+   "short": "湯國市為振興雪崩後低迷的城鎮舉辦的大型活動，當天卡車衝入會場爆炸，三浦旭的朋友灰谷等人死亡。"
+  },
+  {
+   "id": "e-waterfall-training-tour",
+   "kind": "event",
+   "name": "瀑布修行體驗團",
+   "jp": "滝行体験ツアー",
+   "aliases": [],
+   "keys": [
+    "x:滝行体験ツアー"
+   ],
+   "page": false,
+   "group": "",
+   "short": "遊狩美由利上網搜尋「修行」找到並參加的瀑布修行體驗，她撐不住大喊後被工作人員救起。"
+  },
+  {
+   "id": "e-urashima-parody-play",
+   "kind": "event",
+   "name": "演劇部的浦島太郎模仿劇",
+   "jp": "演劇部の浦島太郎パロディ劇",
+   "aliases": [],
+   "keys": [
+    "x:演劇部の浦島太郎パロディ"
+   ],
+   "page": false,
+   "group": "",
+   "short": "劇作家好友以桐野紗枝為原型寫的現代版浦島太郎劇，首演前結局臨時從悲戀改為幸福重逢。"
+  },
+  {
+   "id": "e-desert-island-treasure-hunt",
+   "kind": "event",
+   "name": "無人島尋寶企劃",
+   "jp": "無人島で宝探し",
+   "aliases": [],
+   "keys": [
+    "x:無人島で宝探し企画"
+   ],
+   "page": false,
+   "group": "",
+   "short": "「さゆ辻」原訂的夏季特別番外篇，讓史乃沙優希在無人島尋找打刀，因洞窟孳生大量蚊子而中止。"
+  },
+  {
+   "id": "e-kumai-genun-conspiracy",
+   "kind": "event",
+   "name": "熊井與玄雲的陰謀",
+   "jp": "熊井と玄雲の陰謀",
+   "aliases": [],
+   "keys": [
+    "x:熊井と玄雲の陰謀"
+   ],
+   "page": false,
+   "group": "",
+   "short": "Puella Historia 神濱戰神子篇中，熊井與玄雲打算在第二次泰黨征討中殺害守護隅谷的陰謀。"
+  },
+  {
+   "id": "e-overpass-bomb-scare",
+   "kind": "event",
+   "name": "高架下爆炸騷動",
+   "jp": "高架下の爆弾騒ぎ",
+   "aliases": [
+    "炸彈騷動"
+   ],
+   "keys": [
+    "x:高架下の爆弾騒ぎ",
+    "x:高架下の爆発",
+    "x:爆弾騒ぎ"
+   ],
+   "page": false,
+   "group": "",
+   "short": "Scene0 中見瀧原高架橋下的爆炸騷動，與工廠瓦斯外洩一起成為話題，起因是曉美焰試爆自製炸彈。"
+  },
+  {
+   "id": "e-ikumi-memorial-event",
+   "kind": "event",
+   "name": "牧野郁美追悼活動",
+   "jp": "郁美の追悼イベント",
+   "aliases": [],
+   "keys": [
+    "x:牧野郁美の追悼イベント"
+   ],
+   "page": false,
+   "group": "",
+   "short": "預定在牧野郁美工作的店舉辦的追悼演唱會，和泉十七夜稱之為「為了不忘記的弔唁」。"
+  },
+  {
+   "id": "e-plan-to-kill-iroha",
+   "kind": "event",
+   "name": "殺害環彩羽計畫",
+   "jp": "環いろは殺害計画",
+   "aliases": [],
+   "keys": [
+    "x:環いろは殺害計画"
+   ],
+   "page": false,
+   "group": "",
+   "short": "Promised Blood 殺害環彩羽與環憂的計畫，因鈴鹿朔夜的洩密與暗中破壞而失敗。"
+  },
+  {
+   "id": "e-student-council-lunch-exchange",
+   "kind": "event",
+   "name": "學生會交流餐會",
+   "jp": "生徒会交流会",
+   "aliases": [],
+   "keys": [
+    "x:生徒会交流会（水名・リリアンナ）"
+   ],
+   "page": false,
+   "group": "",
+   "short": "五月舉辦的水名女學園與聖莉莉安娜學生會交流餐會，料理臨時由胡桃愛香負責，大獲好評。"
+  },
+  {
+   "id": "e-otherworld-faith-ceremony",
+   "kind": "event",
+   "name": "異界信仰的式典",
+   "jp": "異界信仰の式典",
+   "aliases": [],
+   "keys": [
+    "x:異界信仰の式典"
+   ],
+   "page": false,
+   "group": "",
+   "short": "某村祭典中招請異界之神並表達謝意的式典；今年被扭曲成「鎮海神之儀」，一對姊妹被當成供品。"
+  },
+  {
+   "id": "e-trial-of-joan",
+   "kind": "event",
+   "name": "異端審判",
+   "jp": "異端裁判",
+   "aliases": [
+    "復權審判"
+   ],
+   "keys": [
+    "x:異端裁判"
+   ],
+   "page": false,
+   "group": "",
+   "short": "1431年在盧昂將塔魯特判為異端、處以火刑的審判；1456年的復權審判判定原判決無效。"
+  },
+  {
+   "id": "e-hospital-valentine-charity",
+   "kind": "event",
+   "name": "醫院情人節慈善活動",
+   "jp": "病院のバレンタインチャリティイベント",
+   "aliases": [],
+   "keys": [
+    "x:病院のバレンタインチャリティイベント"
+   ],
+   "page": false,
+   "group": "",
+   "short": "在醫院大廳藏粉紅勳章巧克力讓孩子尋找的情人節活動，百江渚在那裡第一次吃到這種巧克力。"
+  },
+  {
+   "id": "e-hundred-years-war",
+   "kind": "event",
+   "name": "百年戰爭",
+   "jp": "百年戦争",
+   "aliases": [],
+   "keys": [
+    "x:百年戦争"
+   ],
+   "page": false,
+   "group": "",
+   "short": "英法之間持續一百多年的戰爭，於1453年實質結束，是塔魯特相關劇情的時代背景。"
+  },
+  {
+   "id": "e-compatibility-challenge",
+   "kind": "event",
+   "name": "默契挑戰",
+   "jp": "人生相談相性チャレンジ",
+   "aliases": [],
+   "keys": [
+    "x:相性チャレンジ"
+   ],
+   "page": false,
+   "group": "",
+   "short": "活動〈新春☆初夢Scramble〉中在相談所進行的默契問答，兩人同時作答，答案相同才能前進。"
+  },
+  {
+   "id": "e-soma-famine",
+   "kind": "event",
+   "name": "相磨大飢荒",
+   "jp": "相磨の飢饉",
+   "aliases": [
+    "飢荒"
+   ],
+   "keys": [
+    "x:相磨の飢饉",
+    "x:飢饉"
+   ],
+   "page": false,
+   "group": "",
+   "short": "約1540年相磨國發生的大飢荒，路邊有餓死者，農民爭奪水源；水名露相信是泰黨操縱妖魔所致。"
+  },
+  {
+   "id": "e-glasses-magical-girl-meeting",
+   "kind": "event",
+   "name": "眼鏡魔法少女定例會",
+   "jp": "眼鏡魔法少女定例会",
+   "aliases": [],
+   "keys": [
+    "x:眼鏡魔法少女定例会"
+   ],
+   "page": false,
+   "group": "",
+   "short": "搞笑劇情中曉美焰與古町美倉兩位戴眼鏡的魔法少女的定期聚會，神濱被隔離那天正好在開。"
+  },
+  {
+   "id": "e-mabayu-divine-oracle",
+   "kind": "event",
+   "name": "愛生眩的假神諭",
+   "jp": "神様のお告げ",
+   "aliases": [],
+   "keys": [
+    "x:神様のお告げ"
+   ],
+   "page": false,
+   "group": "",
+   "short": "Scene0 中愛生眩對丘比謊稱的夢中神諭，配合焰在時停中射殺丘比，使丘比不再靠近鹿目圓。"
+  },
+  {
+   "id": "e-kamihama-cheese-party",
+   "kind": "event",
+   "name": "神濱☆起司派對",
+   "jp": "神浜☆チーズパーリィ",
+   "aliases": [],
+   "keys": [
+    "x:神浜☆チーズパーリィ"
+   ],
+   "page": false,
+   "group": "",
+   "short": "百江渚想出的作戰：在河邊舉辦起司BBQ派對，把散佈全城的魔女引到一處集中殲滅。"
+  },
+  {
+   "id": "e-kamihama-happiness-delivery",
+   "kind": "event",
+   "name": "神濱幸福宅配便",
+   "jp": "神浜しあわせ宅配便",
+   "aliases": [],
+   "keys": [
+    "x:神浜しあわせ宅配便"
+   ],
+   "page": false,
+   "group": "",
+   "short": "聖誕夜前魔法少女通訊App上出現的謎之帳號，其實是環彩羽、由比鶴乃、水波玲奈三人挨家送禮物。"
+  },
+  {
+   "id": "e-kamihama-blackout",
+   "kind": "event",
+   "name": "神濱大停電",
+   "jp": "神浜の大停電",
+   "aliases": [],
+   "keys": [
+    "x:神浜の大停電"
+   ],
+   "page": false,
+   "group": "",
+   "short": "另一時間軸中另一個曉美焰經歷的神濱全市大停電，她在此與空穗夏希、矢宵鹿乃子重逢。"
+  },
+  {
+   "id": "e-kamihama-tea-ware-exhibition",
+   "kind": "event",
+   "name": "「神濱的茶器」展",
+   "jp": "「神浜の茶器」展",
+   "aliases": [],
+   "keys": [
+    "x:神浜の茶器展"
+   ],
+   "page": false,
+   "group": "",
+   "short": "神濱現代美術館舉辦的特別展，重頭戲是一件下落不明多年的戰國時代茶器。"
+  },
+  {
+   "id": "e-kamihama-fishing-contest",
+   "kind": "event",
+   "name": "神濱釣魚大會",
+   "jp": "神浜の釣り大会",
+   "aliases": [],
+   "keys": [
+    "x:神浜の釣り大会"
+   ],
+   "page": false,
+   "group": "",
+   "short": "美樹沙耶香與曉美焰參加過的神濱釣魚大會，沙耶香差點溺水，從此拒絕釣魚。"
+  },
+  {
+   "id": "e-himena-kill-all-plan",
+   "kind": "event",
+   "name": "殺光神濱魔法少女計畫",
+   "jp": "神浜の魔法少女皆殺し計画",
+   "aliases": [],
+   "keys": [
+    "x:神浜の魔法少女皆殺し計画"
+   ],
+   "page": false,
+   "group": "",
+   "short": "藍家姬奈排除神濱魔法聯盟等魔法少女的最終手段，和泉十七夜默許，卻在最後關頭阻止。"
+  },
+  {
+   "id": "e-kamihama-idol-fes-miyuri",
+   "kind": "event",
+   "name": "神濱偶像祭",
+   "jp": "アイドルフェス",
+   "aliases": [],
+   "keys": [
+    "x:神浜アイドルフェス"
+   ],
+   "page": false,
+   "group": "",
+   "short": "在神濱市舉辦、史乃沙優希等人演出的偶像祭，遊狩美由利為了看大量的腿而前往。"
+  },
+  {
+   "id": "e-kamifes-2020",
+   "kind": "event",
+   "name": "神Fes 神濱偶像祭",
+   "jp": "神浜アイドルフェスティバル",
+   "aliases": [
+    "神Fes"
+   ],
+   "keys": [
+    "x:神浜アイドルフェスティバル"
+   ],
+   "page": false,
+   "group": "",
+   "short": "活動〈神Fes 神濱偶像節2020〉中的偶像淘汰賽，主辦者其實是丘比，想勸誘優勝者簽約。"
+  },
+  {
+   "id": "e-kamihama-winter-fashion-contest",
+   "kind": "event",
+   "name": "神濱冬季時裝大賽",
+   "jp": "神浜ウインターファッションコンテスト",
+   "aliases": [],
+   "keys": [
+    "x:神浜ウインターファッションコンテスト"
+   ],
+   "page": false,
+   "group": "",
+   "short": "神濱的冬季時裝比賽，設有高中組，矢宵鹿乃子打算投稿參加。"
+  },
+  {
+   "id": "e-kamihama-sweets-contest",
+   "kind": "event",
+   "name": "神濱甜點大賽",
+   "jp": "神浜スイーツコンテスト",
+   "aliases": [],
+   "keys": [
+    "x:神浜スイーツコンテスト"
+   ],
+   "page": true,
+   "group": "",
+   "short": "水德美食節中舉辦的甜點比賽，邀請在地店家客座參賽，由比鶴乃、眞尾日美香等人都推出作品。"
+  },
+  {
+   "id": "e-event-kamihama-spa-adventure",
+   "kind": "event",
+   "name": "神濱SPA大冒險",
+   "jp": "神浜スパアドベンチャー",
+   "aliases": [],
+   "keys": [
+    "x:神浜スパアドベンチャー"
+   ],
+   "page": false,
+   "group": "",
+   "short": "期間限定的活動劇情〈神濱SPA大冒險〉；描寫鹿目圓與環彩羽同去溫泉的劇情建議在玩過它之後閱讀。"
+  },
+  {
+   "id": "e-daito-treasure-hunt",
+   "kind": "event",
+   "name": "神濱大東團地寶藏大搜索",
+   "jp": "神浜大東団地お宝大捜索",
+   "aliases": [],
+   "keys": [
+    "x:神浜大東団地お宝大捜索"
+   ],
+   "page": false,
+   "group": "",
+   "short": "復活第三屆月例祭的尋寶活動，以古文書為線索解謎，聚集了比前次更多的魔法少女。"
+  },
+  {
+   "id": "e-daito-redevelopment-plan",
+   "kind": "event",
+   "name": "神濱大東團地再開發計畫",
+   "jp": "神浜大東団地の再開発計画",
+   "aliases": [],
+   "keys": [
+    "x:神浜大東団地の再開発計画"
+   ],
+   "page": false,
+   "group": "",
+   "short": "大東區與大型不動產商合作拆除團地、改建成新商業區的計畫，因團地內出土土器而暫時停擺。"
+  },
+  {
+   "id": "e-daito-summer-event",
+   "kind": "event",
+   "name": "神濱大東團地暑假活動",
+   "jp": "神浜大東団地の夏休みイベント",
+   "aliases": [],
+   "keys": [
+    "x:神浜大東団地の夏休みイベント"
+   ],
+   "page": false,
+   "group": "",
+   "short": "原定為滑水道型流水麵線的團地暑假活動，台子被強風毀損後改成以點數換禮物的碗子麵線。"
+  },
+  {
+   "id": "e-kamihama-sports-festival",
+   "kind": "event",
+   "name": "神濱大運動會",
+   "jp": "神浜大運動会",
+   "aliases": [],
+   "keys": [
+    "x:神浜大運動会"
+   ],
+   "page": true,
+   "group": "",
+   "short": "搞笑活動中神濱市與見瀧原市合辦的大運動會，在神濱市民運動場舉行，分成紅白藍綠四隊。"
+  },
+  {
+   "id": "e-kamihama-great-disaster",
+   "kind": "event",
+   "name": "神濱市大災害",
+   "jp": "神浜市の大災害",
+   "aliases": [
+    "神濱市暴風雨"
+   ],
+   "keys": [
+    "x:神浜市の大災害",
+    "x:神浜市の暴風雨"
+   ],
+   "page": false,
+   "group": "",
+   "short": "第一部尾聲瓦爾普吉斯之夜降臨神濱市所造成的暴風雨與大災害，中央區受害最重，對外被報導為自然災害。"
+  },
+  {
+   "id": "e-kamihama-serial-disappearances",
+   "kind": "event",
+   "name": "神濱市連續失蹤事件",
+   "jp": "神浜市で相次ぐ失踪事件",
+   "aliases": [],
+   "keys": [
+    "x:神浜市の連続失踪事件"
+   ],
+   "page": false,
+   "group": "",
+   "short": "地方報紙報導神濱接連有人失蹤的事件，實際上是記憶キリサキさん吸收了常盤七香隊等魔法少女。"
+  },
+  {
+   "id": "e-kamihama-mayoral-election",
+   "kind": "event",
+   "name": "神濱市長選舉",
+   "jp": "神浜市長選挙",
+   "aliases": [
+    "神濱市長選"
+   ],
+   "keys": [
+    "x:神浜市長選",
+    "x:神浜市長選挙",
+    "x:神浜市の選挙"
+   ],
+   "page": true,
+   "group": "",
+   "short": "第二部中的神濱市長選舉，凸顯東西對立；里見醫療中心院長在助選演說時遭投石，事件被嫁禍東區。"
+  },
+  {
+   "id": "e-kamihama-serial-thefts",
+   "kind": "event",
+   "name": "神濱市連續盜竊事件",
+   "jp": "神浜市連続盗難事件",
+   "aliases": [],
+   "keys": [
+    "x:神浜市連続盗難事件"
+   ],
+   "page": false,
+   "group": "",
+   "short": "盜竊魔女與其使魔造成的連續竊案，東西在眼前突然消失；打倒魔女後，盜品由警察歸還失主。"
+  },
+  {
+   "id": "e-kamihama-kakizome-rally",
+   "kind": "event",
+   "name": "神濱新春試筆拉力賽",
+   "jp": "神浜書き初めラリー",
+   "aliases": [],
+   "keys": [
+    "x:神浜書き初めラリー"
+   ],
+   "page": true,
+   "group": "",
+   "short": "到神濱各店家收集寫有漢字的卡片、組成四字詞寫成新春試筆的三人一隊比賽，重視詞語是否吉利。"
+  },
+  {
+   "id": "e-kamihama-feature-shoot",
+   "kind": "event",
+   "name": "神濱特輯拍攝",
+   "jp": "神浜特集の撮影",
+   "aliases": [],
+   "keys": [
+    "x:神浜特集の撮影"
+   ],
+   "page": false,
+   "group": "",
+   "short": "雜誌神濱特輯的雙人模特兒拍攝，七海八千代與環彩羽搭檔，但照片太像姊妹而沒被採用。"
+  },
+  {
+   "id": "e-kamihama-contemporary-art-award",
+   "kind": "event",
+   "name": "神濱現代藝術賞",
+   "jp": "神浜現代芸術賞",
+   "aliases": [],
+   "keys": [
+    "x:神浜現代芸術賞"
+   ],
+   "page": false,
+   "group": "",
+   "short": "阿莉娜·格雷以《争いのない完成品》奪得第三回金賞的藝術獎，作品並被選為永久典藏。"
+  },
+  {
+   "id": "e-kamihama-music-festival",
+   "kind": "event",
+   "name": "神濱音樂祭",
+   "jp": "神浜音楽祭",
+   "aliases": [],
+   "keys": [
+    "x:神浜音楽祭"
+   ],
+   "page": false,
+   "group": "",
+   "short": "神濱的夏季音樂節，實施新人發掘甄選，入選樂團可登上新人舞台；雪野加奈惠曾想參加。"
+  },
+  {
+   "id": "e-kamihama-magic-president-election",
+   "kind": "event",
+   "name": "神濱魔法總統選舉",
+   "jp": "神浜魔法大統領選挙",
+   "aliases": [],
+   "keys": [
+    "x:神浜魔法大統領選挙"
+   ],
+   "page": false,
+   "group": "",
+   "short": "搞笑短篇中為統治暴風雨過後的神濱而舉辦的第一屆選舉，結果被轄區警察局勸導解散。"
+  },
+  {
+   "id": "e-daito-kamikakushi",
+   "kind": "event",
+   "name": "大東區神隱事件",
+   "jp": "神隠し事件",
+   "aliases": [],
+   "keys": [
+    "x:神隠し事件"
+   ],
+   "page": false,
+   "group": "",
+   "short": "數十年前大東區三名少女相繼失蹤的事件，報紙以「神隱」報導；桑水清佳推論是魔法少女敗給了魔女。"
+  },
+  {
+   "id": "e-sudden-abnormal-weather",
+   "kind": "event",
+   "name": "突發性異常氣象",
+   "jp": "突発的異常気象",
+   "aliases": [],
+   "keys": [
+    "x:突発的異常気象",
+    "x:突発的異常気象（scene0）"
+   ],
+   "page": false,
+   "group": "",
+   "short": "Scene0 中瓦爾普吉斯之夜來襲見瀧原時的對外說法，當天上午七點突然發布避難指示。"
+  },
+  {
+   "id": "e-tatsuki-new-year-ritual",
+   "kind": "event",
+   "name": "龍城家新年儀式",
+   "jp": "竜城家の年始の儀式",
+   "aliases": [],
+   "keys": [
+    "x:竜城家の年始の儀式"
+   ],
+   "page": false,
+   "group": "",
+   "short": "龍城家傳承、只有「正しき者」才能完成的新年儀式，水德寺住持判斷是使用專用小槌的鏡開。"
+  },
+  {
+   "id": "e-first-taito-expedition",
+   "kind": "event",
+   "name": "第一次泰黨征討",
+   "jp": "第一次泰党攻め",
+   "aliases": [],
+   "keys": [
+    "x:第一次泰党攻め"
+   ],
+   "page": false,
+   "group": "",
+   "short": "Puella Historia 神濱戰神子篇中守護隅谷號令攻打泰黨，攻方在森林迷宮中被各個擊破而敗北。"
+  },
+  {
+   "id": "e-second-taito-expedition",
+   "kind": "event",
+   "name": "第二次泰黨征討",
+   "jp": "第二次泰党攻め",
+   "aliases": [],
+   "keys": [
+    "x:第二次泰党攻め"
+   ],
+   "page": false,
+   "group": "",
+   "short": "隅谷任總大將的三方夾擊作戰，山右衛門投降；射向隅谷的暗箭被水名露與千鶴擋下，陰謀因此揭穿。"
+  },
+  {
+   "id": "e-yuna-student-council-election",
+   "kind": "event",
+   "name": "紅晴結菜的學生會長選舉",
+   "jp": "紅晴結菜の生徒会長選挙",
+   "aliases": [],
+   "keys": [
+    "x:紅晴結菜の生徒会長選挙"
+   ],
+   "page": false,
+   "group": "",
+   "short": "紅晴結菜以高一身分破例參選學生會長，被撤銷資格後以連署修改校規，一週後當選。"
+  },
+  {
+   "id": "e-chouseiya-summer-thanksgiving",
+   "kind": "event",
+   "name": "納涼大感謝祭",
+   "jp": "納涼大感謝祭",
+   "aliases": [],
+   "keys": [
+    "x:納涼大感謝祭"
+   ],
+   "page": false,
+   "group": "",
+   "short": "調整屋在某個週日舉辦的夏日感謝祭，八雲御魂邀大家一起來玩，佐鳥籠目也邀了彩羽等人。"
+  },
+  {
+   "id": "e-mixed-age-class",
+   "kind": "event",
+   "name": "縱割授業",
+   "jp": "縦割り授業",
+   "aliases": [],
+   "keys": [
+    "x:縦割り授業"
+   ],
+   "page": false,
+   "group": "",
+   "short": "院內學級由上級生教下級生寫功課的混齡分組課，里見燈花在這裡得出「捨棄是必要的」結論。"
+  },
+  {
+   "id": "e-hospital-free-assignment",
+   "kind": "event",
+   "name": "自由課題",
+   "jp": "自由課題",
+   "aliases": [],
+   "keys": [
+    "x:自由課題"
+   ],
+   "page": false,
+   "group": "",
+   "short": "院內學級長期休課期間的作業，要整理並發表自己的興趣或喜歡的東西。"
+  },
+  {
+   "id": "e-water-park-fireworks-show",
+   "kind": "event",
+   "name": "水上樂園花火秀",
+   "jp": "花火ショー",
+   "aliases": [],
+   "keys": [
+    "x:花火ショー"
+   ],
+   "page": false,
+   "group": "",
+   "short": "水上樂園當晚的花火秀，是麻美夢境與瑪納茲預知夢的最後場景，UFO在花火途中出現。"
+  },
+  {
+   "id": "e-arts-culture-festival",
+   "kind": "event",
+   "name": "藝術文化祭",
+   "jp": "芸術文化祭",
+   "aliases": [],
+   "keys": [
+    "x:芸術文化祭"
+   ],
+   "page": false,
+   "group": "",
+   "short": "水名女學園箏曲部參加的比賽，目標是金賞；天音月夜帶領時得到銀賞。"
+  },
+  {
+   "id": "e-bloody-tragedy-of-futagi",
+   "kind": "event",
+   "name": "血之慘劇",
+   "jp": "血の惨劇",
+   "aliases": [
+    "二木血之慘劇"
+   ],
+   "keys": [
+    "x:血の惨劇"
+   ],
+   "page": true,
+   "group": "",
+   "short": "二木市魔女消失、悲嘆之種枯竭後，魔法少女間為爭奪悲嘆之種互相殘殺的慘劇，紅晴結菜歸咎於神濱。"
+  },
+  {
+   "id": "e-emiri-group-date",
+   "kind": "event",
+   "name": "衣美里辦的聯誼",
+   "jp": "合コン",
+   "aliases": [],
+   "keys": [
+    "x:衣美里の合コン"
+   ],
+   "page": false,
+   "group": "",
+   "short": "綾野梨花失戀後要求、木崎衣美里辦的三對三聯誼，梨花自己承認因為幹勁不足而沒成功。"
+  },
+  {
+   "id": "e-mogi-no-gi",
+   "kind": "event",
+   "name": "裳著之儀",
+   "jp": "裳着の儀",
+   "aliases": [
+    "成人儀式"
+   ],
+   "keys": [
+    "x:裳着の儀",
+    "x:成人の儀式"
+   ],
+   "page": true,
+   "group": "",
+   "short": "時女一族名義上的成年儀式：巫穿華服從斷崖被推落瀑布深潭，實為在巫即將魔女化前將其處死。"
+  },
+  {
+   "id": "e-mitakihara-mass-suicide",
+   "kind": "event",
+   "name": "見瀧原集團自殺事件",
+   "jp": "見滝原の集団自殺騒ぎ",
+   "aliases": [],
+   "keys": [
+    "x:見滝原の集団自殺事件"
+   ],
+   "page": false,
+   "group": "",
+   "short": "佐倉杏子與麻美拆夥後不久，受魔女之吻者集體自殺的事件，阻止的警官反被搶槍而死，真相只有杏子知道。"
+  },
+  {
+   "id": "e-mitakihara-schoolgirl-murder",
+   "kind": "event",
+   "name": "見瀧原女中學生命案",
+   "jp": "見滝原の女子中学生殺害事件",
+   "aliases": [],
+   "keys": [
+    "x:見滝原女子中学生殺害事件"
+   ],
+   "page": false,
+   "group": "",
+   "short": "見瀧原工廠附近發現女中學生遺體的命案，兇手是在與魔女戰鬥時捲入並殺死少女的吳紀里香。"
+  },
+  {
+   "id": "e-chouseiya-christmas-event",
+   "kind": "event",
+   "name": "調整屋聖誕活動",
+   "jp": "調整屋のクリスマスイベント",
+   "aliases": [],
+   "keys": [
+    "x:調整屋のクリスマスイベント"
+   ],
+   "page": false,
+   "group": "",
+   "short": "八雲御魂為讓年紀小的魔法少女開心而籌辦的聖誕活動，主題定為「回到童心」。"
+  },
+  {
+   "id": "e-chouseiya-new-year-party",
+   "kind": "event",
+   "name": "調整屋新年會",
+   "jp": "調整屋の新年会",
+   "aliases": [],
+   "keys": [
+    "x:調整屋の新年会"
+   ],
+   "page": false,
+   "group": "",
+   "short": "1月2日中午在調整屋舉行、八雲御魂第一次辦的新年會，有特製年菜與搗年糕，歡迎自帶料理。"
+  },
+  {
+   "id": "e-chouseiya-award",
+   "kind": "event",
+   "name": "調整屋大獎",
+   "jp": "調整屋アワード",
+   "aliases": [],
+   "keys": [
+    "x:調整屋アワード"
+   ],
+   "page": false,
+   "group": "",
+   "short": "八雲御魂自封的「本年度調整屋大獎」，最難的溫柔部門第一名是十咎桃子。"
+  },
+  {
+   "id": "e-toka-lecture",
+   "kind": "event",
+   "name": "燈花的講義",
+   "jp": "講義",
+   "aliases": [],
+   "keys": [
+    "x:講義"
+   ],
+   "page": false,
+   "group": "",
+   "short": "第一部中里見燈花借六名魔法少女的故事，講解靈魂寶石、魔女與魔女化身三部分的講義。"
+  },
+  {
+   "id": "e-luxury-day",
+   "kind": "event",
+   "name": "奢侈日",
+   "jp": "贅沢デイ",
+   "aliases": [],
+   "keys": [
+    "x:贅沢デイ"
+   ],
+   "page": false,
+   "group": "",
+   "short": "暖桌搬出來那天，七海八千代限定一天准許的奢侈：在暖桌吃料多的火鍋，再吃高級冰淇淋。"
+  },
+  {
+   "id": "e-super-reptile-exhibition",
+   "kind": "event",
+   "name": "超爬蟲類展",
+   "jp": "超爬虫類展",
+   "aliases": [],
+   "keys": [
+    "x:超爬虫類展"
+   ],
+   "page": false,
+   "group": "",
+   "short": "秋野楓提到萬聖節當天要和家人一起去看的展覽，從名稱看是以爬蟲類為主題的特展。"
+  },
+  {
+   "id": "e-super-spicy-curry-challenge",
+   "kind": "event",
+   "name": "超辣咖哩挑戰",
+   "jp": "超辛カレーチャレンジ",
+   "aliases": [],
+   "keys": [
+    "x:超辛カレーチャレンジ"
+   ],
+   "page": false,
+   "group": "",
+   "short": "海之家的夏季挑戰活動，限時吃完特製超辣咖哩可得餐券，七海八千代瞬間完食。"
+  },
+  {
+   "id": "e-karaintine-day",
+   "kind": "event",
+   "name": "辛情人節",
+   "jp": "辛インタインデー",
+   "aliases": [
+    "辛イデー"
+   ],
+   "keys": [
+    "x:辛インタインデー"
+   ],
+   "page": false,
+   "group": "",
+   "short": "由比鶴乃發起的萬萬歲情人節活動，主張和重要的人一起吃辣，推廣運動一度席捲神濱。"
+  },
+  {
+   "id": "e-lost-child-operation",
+   "kind": "event",
+   "name": "迷路作戰",
+   "jp": "迷子作戦",
+   "aliases": [],
+   "keys": [
+    "x:迷子作戦"
+   ],
+   "page": false,
+   "group": "",
+   "short": "由良螢為了把真井燈送進兩家餐會而想的作戰，讓柚希步鳥與柚希理音假裝迷路以引開警護。"
+  },
+  {
+   "id": "e-real-labyrinth-event",
+   "kind": "event",
+   "name": "真實迷宮活動",
+   "jp": "リアル迷宮イベント",
+   "aliases": [],
+   "keys": [
+    "x:迷宮イベント"
+   ],
+   "page": false,
+   "group": "",
+   "short": "塔魯特IF劇情中聖乙女學園學生會主辦的活動，使學園變成魔法迷宮，想逃脫的人會被自己的弱點困住。"
+  },
+  {
+   "id": "e-mikoto-hana-street-attacks",
+   "kind": "event",
+   "name": "連續隨機傷人事件",
+   "jp": "通り魔事件",
+   "aliases": [],
+   "keys": [
+    "x:通り魔事件",
+    "x:通り魔事件（ウワサのみこと）"
+   ],
+   "page": true,
+   "group": "",
+   "short": "瀨奈命與更紗帆奈旅途中所到之處接連發生的隨機傷人事件，元凶是命為了找筆而複製出的手下。"
+  },
+  {
+   "id": "e-yamatai-kuna-war",
+   "kind": "event",
+   "name": "邪馬台國與狗奴國之戰",
+   "jp": "邪馬台国と狗奴国の戦",
+   "aliases": [],
+   "keys": [
+    "x:邪馬台国と狗奴国の戦"
+   ],
+   "page": false,
+   "group": "",
+   "short": "卑彌呼以神意為名重啟對狗奴國的戰爭，真正理由是自知將死；她死後戰爭仍持續，台與努力謀求終戰。"
+  },
+  {
+   "id": "e-outdoor-stage-eating-contest",
+   "kind": "event",
+   "name": "野外舞台大胃王比賽",
+   "jp": "野外ステージ大食い競争",
+   "aliases": [],
+   "keys": [
+    "x:野外ステージ大食い競争"
+   ],
+   "page": false,
+   "group": "",
+   "short": "水名女學園學園祭中由運動社團合辦的大胃王比賽，若菜紡代替沙優希時被要求一天參加兩次。"
+  },
+  {
+   "id": "e-history-in-the-mirror",
+   "kind": "event",
+   "name": "鏡中映出的歷史",
+   "jp": "鏡が映す歴史",
+   "aliases": [],
+   "keys": [
+    "x:鏡が映す歴史"
+   ],
+   "page": false,
+   "group": "",
+   "short": "第二部中鏡子映出的三段人類相殘的歷史，分別是以惡意、以善意，以及得到救贖之道後仍互相殘殺。"
+  },
+  {
+   "id": "e-dark-halloween-party",
+   "kind": "event",
+   "name": "闇色萬聖節派對",
+   "jp": "闇色ハロウィンパーティー",
+   "aliases": [],
+   "keys": [
+    "x:闇色ハロウィンパーティー"
+   ],
+   "page": false,
+   "group": "",
+   "short": "神濱學生會議主辦、御魂與十七夜統籌的萬聖節派對，主題是戴上面具「成為誰也不是」，壓軸是常闇之旅。"
+  },
+  {
+   "id": "e-defense-ministry-scandal",
+   "kind": "event",
+   "name": "防衛省職員犯罪隱匿事件",
+   "jp": "防衛省職員による事件",
+   "aliases": [],
+   "keys": [
+    "x:防衛省職員事件"
+   ],
+   "page": false,
+   "group": "",
+   "short": "國會追究警方隱瞞防衛省職員犯罪的問題；廣江千春許願後隔天，報紙頭版報導官方承認內部資料。"
+  },
+  {
+   "id": "e-factory-gas-mass-suicide-attempt",
+   "kind": "event",
+   "name": "集體自殺未遂事件",
+   "jp": "集団自殺未遂事件",
+   "aliases": [],
+   "keys": [
+    "x:集団自殺未遂事件"
+   ],
+   "page": false,
+   "group": "",
+   "short": "Scene0 某一輪第十六日的集體自殺未遂，志筑仁美吸入瓦斯住院；那隻魔女其實已被佐倉杏子處理。"
+  },
+  {
+   "id": "e-dagashi-world",
+   "kind": "event",
+   "name": "駄菓子World",
+   "jp": "駄菓子ワールド",
+   "aliases": [],
+   "keys": [
+    "x:駄菓子ワールド"
+   ],
+   "page": false,
+   "group": "",
+   "short": "特別活動「駄菓子World」，其雙人招待券是海灘最佳搭檔大賽的副獎，御影選擇和姊姊一起去。"
+  },
+  {
+   "id": "e-disclosure-of-magical-girls",
+   "kind": "event",
+   "name": "魔法少女存在的公開",
+   "jp": "魔法少女の存在の公表",
+   "aliases": [],
+   "keys": [
+    "x:魔法少女の存在の公表"
+   ],
+   "page": true,
+   "group": "",
+   "short": "第二部的核心爭議之一：燈花一方、新瑪吉斯與湯國市的拉比等人，各自嘗試讓世人知道魔法少女的存在。"
+  },
+  {
+   "id": "e-yukuni-magical-girl-awareness",
+   "kind": "event",
+   "name": "讓世人認識魔法少女的活動",
+   "jp": "魔法少女を世間に知ってもらう活動",
+   "aliases": [],
+   "keys": [
+    "x:魔法少女を世間に知ってもらう活動"
+   ],
+   "page": false,
+   "group": "",
+   "short": "冰室拉比在湯國市提議、讓一般人認識魔法少女的活動，祭典事故後反而使魔法少女被視為殺人者。"
+  },
+  {
+   "id": "e-magical-girl-experience-course",
+   "kind": "event",
+   "name": "魔法少女體驗課程",
+   "jp": "魔法少女体験コース",
+   "aliases": [],
+   "keys": [
+    "x:魔法少女体験コース"
+   ],
+   "page": false,
+   "group": "",
+   "short": "Scene0 中巴麻美為有素質的候選人舉辦的實地見習，讓她們旁觀魔女戰鬥。"
+  },
+  {
+   "id": "e-magical-girl-training-camp",
+   "kind": "event",
+   "name": "魔法少女強化合宿",
+   "jp": "魔法少女の強化合宿",
+   "aliases": [],
+   "keys": [
+    "x:魔法少女強化合宿"
+   ],
+   "page": false,
+   "group": "",
+   "short": "龍城明日香在道場舉辦的週末兩天魔法少女集訓，由比鶴乃與深月菲莉希亞參加。"
+  },
+  {
+   "id": "e-magical-girl-fainting-incidents",
+   "kind": "event",
+   "name": "魔法少女連續昏倒事件",
+   "jp": "魔法少女の連続昏倒事件",
+   "aliases": [
+    "魔法少女昏倒事件",
+    "魔法少女襲擊事件"
+   ],
+   "keys": [
+    "x:魔法少女昏倒事件",
+    "x:魔法少女連続昏倒事件"
+   ],
+   "page": true,
+   "group": "",
+   "short": "魔法少女在戰後突然倒下、長睡不醒的連續事件，謠言指向靜海木葉三人，使魔法少女間互相猜疑。"
+  },
+  {
+   "id": "e-black-death",
+   "kind": "event",
+   "name": "黑死病",
+   "jp": "黒死病",
+   "aliases": [
+    "鼠疫",
+    "ペスト"
+   ],
+   "keys": [
+    "x:黒死病"
+   ],
+   "page": false,
+   "group": "",
+   "short": "十四世紀肆虐歐洲的疫病；劇中說它源自卡法魔法少女的願望與魔女化，由她化成的魔女散播。"
+  },
+  {
+   "id": "e-esports-link",
+   "kind": "event",
+   "name": "用電競來連結吧！",
+   "jp": "ｅスポーツでリンクしよ！",
+   "aliases": [],
+   "keys": [
+    "x:ｅスポーツでリンクしよ！"
+   ],
+   "page": false,
+   "group": "",
+   "short": "偶像團體LinkS新歌發表紀念企劃的手機遊戲大會，五人一隊遠端參加，爭奪「偶像戰國時代」的頂點。"
+  }
+ ],
+ "map": {
+  "x:集団摂食障害異変": "x:神浜市民への暗示",
+  "x:飲食の暗示": "x:神浜市民への暗示"
+ }
+}

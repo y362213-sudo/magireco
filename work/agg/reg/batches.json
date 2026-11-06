@@ -1,0 +1,114 @@
+[
+ {
+  "id": "b00",
+  "group": "npc",
+  "n": 287,
+  "w": 1910,
+  "hints": 1,
+  "multi": 29
+ },
+ {
+  "id": "b01",
+  "group": "npc",
+  "n": 289,
+  "w": 4152,
+  "hints": 2,
+  "multi": 20
+ },
+ {
+  "id": "b02",
+  "group": "npc",
+  "n": 287,
+  "w": 1974,
+  "hints": 0,
+  "multi": 11
+ },
+ {
+  "id": "b03",
+  "group": "npc",
+  "n": 284,
+  "w": 1544,
+  "hints": 2,
+  "multi": 9
+ },
+ {
+  "id": "b04",
+  "group": "monster",
+  "n": 244,
+  "w": 1868,
+  "hints": 0,
+  "multi": 8
+ },
+ {
+  "id": "b05",
+  "group": "org",
+  "n": 214,
+  "w": 2529,
+  "hints": 0,
+  "multi": 16
+ },
+ {
+  "id": "b06",
+  "group": "place",
+  "n": 284,
+  "w": 1682,
+  "hints": 0,
+  "multi": 17
+ },
+ {
+  "id": "b07",
+  "group": "place",
+  "n": 283,
+  "w": 2206,
+  "hints": 0,
+  "multi": 15
+ },
+ {
+  "id": "b08",
+  "group": "item",
+  "n": 295,
+  "w": 1312,
+  "hints": 0,
+  "multi": 8
+ },
+ {
+  "id": "b09",
+  "group": "item",
+  "n": 294,
+  "w": 750,
+  "hints": 0,
+  "multi": 1
+ },
+ {
+  "id": "b10",
+  "group": "concept",
+  "n": 239,
+  "w": 1413,
+  "hints": 0,
+  "multi": 4
+ },
+ {
+  "id": "b11",
+  "group": "concept",
+  "n": 238,
+  "w": 1589,
+  "hints": 0,
+  "multi": 8
+ },
+ {
+  "id": "b12",
+  "group": "event",
+  "n": 327,
+  "w": 992,
+  "hints": 0,
+  "multi": 6
+ },
+ {
+  "id": "b13",
+  "group": "misc",
+  "n": 285,
+  "w": 1058,
+  "hints": 0,
+  "multi": 3
+ }
+]
