@@ -31,7 +31,15 @@ cp ../data-wt/tools/* /home/user/tools/
 cp ../data-wt/work/* /home/user/work/ && cp /home/user/work/char_registry.json /home/user/work/agg/ 2>/dev/null || (mkdir -p /home/user/work/agg && cp /home/user/work/char_registry.json /home/user/work/agg/)
 python3 /home/user/tools/chunk.py   # 重建 /home/user/chunks/c000.txt…c185.txt
 pip install opencc markdown
+# 歸併與撰寫階段的資料
+mkdir -p /home/user/work/content /home/user/work/facts /home/user/work/facts_split
+cp -r ../data-wt/work/agg/. /home/user/work/agg/
+cp -r ../data-wt/work/facts/. /home/user/work/facts/
+cp -r ../data-wt/work/facts_split/. /home/user/work/facts_split/
+cp -r ../data-wt/work/plan /home/user/work/
+cp -r ../data-wt/content/. /home/user/work/content/
 ```
+（`git clone` 的網址換成倉庫目前所在的帳號。撰寫階段的續跑方式見 HANDOFF.md 2.5 節。）
 
 ## 補跑缺少的閱讀筆記
 找出 `notes/` 裡缺的或 JSON 不合法的分塊（也可以直接跑 `python3 tools/check_notes.py`，它還會標出事實數過少的筆記）：
