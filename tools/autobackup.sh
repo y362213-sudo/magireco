@@ -6,13 +6,14 @@ while true; do
   [ -d /home/user/work/facts ] && mkdir -p work/facts && cp -u /home/user/work/facts/*.md work/facts/ 2>/dev/null
   mkdir -p work/agg && cp -u /home/user/work/agg/*.json work/agg/ 2>/dev/null
   [ -d /home/user/work/content ] && mkdir -p content && cp -ru /home/user/work/content/. content/ 2>/dev/null
+  mkdir -p work/plan && cp -ru /home/user/work/plan/. work/plan/ 2>/dev/null; cp -u /home/user/tools/* tools/ 2>/dev/null
   git add -A
   if ! git diff --cached --quiet; then
     n=$(ls content/pages 2>/dev/null | wc -l)
     git -c user.name="Claude" -c user.email="noreply@anthropic.com" commit -q -m "Auto-backup: ${n} pages written, intermediate data
 
 Co-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>
-Claude-Session: https://claude.ai/code/session_0162q2rLTSB5tfqukFKvq97K"
+Claude-Session: https://claude.ai/code/session_0162q2rP4GzG7eJL9Ma7V6PZ"
     for i in 1 2 3 4; do git push -q origin data 2>/dev/null && break; sleep $((2**i)); done
     echo "$(date +%H:%M) pushed ${n} notes" >> /home/user/work/autobackup.log
   fi
