@@ -6,6 +6,8 @@ export const meta = {
     { title: 'Edit', detail: 'editor merges section parts into one page and lints it' },
   ],
 }
+// 2026-11-18 起：工作階段模型 Opus 5.5，代理思考程度 high（使用者指定）
+const EFFORT = 'high'
 const COMMON = `背景：「魔紀考據錄」是面向考據粉絲、公開給大眾的魔法紀錄（マギアレコード）劇情考據百科。文字像面向民眾的《時間簡史》。
 動筆前必讀：/home/user/work/STYLE.md（文風、範圍、考據紀律、標記語法、用字）與 /home/user/work/SPEC_CHAR.md（角色頁結構與各節要求）。
 連結與名稱：
@@ -54,11 +56,11 @@ ${c.parts.map(p => `- ${p.key}${p.label ? '（' + p.label + '）' : ''}：${p.ou
 6. 跑 python3 /home/user/tools/check_page.py ${c.out} 修到沒有問題。
 最後只回一行：OK ${c.id} chars=<總字數> secs=<小節數> rel=<關係數>`
 const one = async (c) => {
-  if (c.mode !== 'multi') return agent(SINGLE(c), { label: `char:${c.id}`, phase: 'Write' })
+  if (c.mode !== 'multi') return agent(SINGLE(c), { label: `char:${c.id}`, phase: 'Write', effort: EFFORT })
   const todo = c.parts.filter(p => !p.done)
-  const res = await parallel(todo.map(p => () => agent(PART(c, p), { label: `${p.key}:${c.id}`, phase: 'Write' })))
+  const res = await parallel(todo.map(p => () => agent(PART(c, p), { label: `${p.key}:${c.id}`, phase: 'Write', effort: EFFORT })))
   if (res.some(r => !r)) return null
-  return agent(EDIT(c), { label: `edit:${c.id}`, phase: 'Edit' })
+  return agent(EDIT(c), { label: `edit:${c.id}`, phase: 'Edit', effort: EFFORT })
 }
 // compact args: {id,name,jp,mode,files,base?,baseName?,parts?:[[key,label],...]} -> full job
 const W = '/home/user/work'
