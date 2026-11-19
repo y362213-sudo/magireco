@@ -96,11 +96,22 @@ const ART_PROMPT = (slug) => `背景：「魔紀考據錄」是面向考據粉�
 - 續寫：開始前先用 ls 看 ${W}/content/articles/_parts/ 有沒有 ${slug}.*.md（之前因用量上限中斷留下的）。有的話先讀，確認內容完整就沿用，只寫缺的小節，不要從頭重來。
 - 寫完跑 python3 /home/user/tools/check_page.py ${W}/content/articles/${slug}.json --part，把問題修到沒有（日文引文裡的字不算簡體字）。
 最後只回一行：OK ${slug} chars=<總字數> secs=<小節數>`
+// 小角色合併：一位寫手連續寫 2–3 位素材少的角色，省下每位寫手重讀規格的固定成本
+const BATCH = (cs) => `${COMMON}
+
+你負責連續寫 ${cs.length} 位素材較少的角色頁，一位寫完、檢查通過，再寫下一位（規格與文風只需讀一次）。
+${cs.map((c, i) => `${i + 1}. ${c.name}（${c.jp}，id ${c.id}）→ 輸出 ${c.out}
+   事實彙整 ${c.digest}（整份讀完）；她的劇情檔：${files(c)}（親自讀過，願望、契約、固有魔法多在這裡）`).join('\n')}
+每條事實前的 [cNNN] 是來源分塊（c000–c040 主線、c041–c045 Scene0、c046–c089 角色劇情、c090–c095 服裝劇情、c096–c179 活動、c180–c181 鏡界、c182–c185 登入劇情）。
+開始前先看各輸出檔是否已存在：已存在且 check_page.py 通過的就跳過（之前中斷時寫好的）。
+每位寫完跑 check_page.py 修到沒有問題。最後每位一行：OK <id> chars=<總字數> secs=<小節數> rel=<關係數>`
 // args.items: 角色 compact 物件（char_lanes.py 的格式）或 {"art":"slug"}
 const items = args.items || []
 // 一次只跑一個代理（11/19 校準：1 個代理 ≈ 每小時用掉窗口 15%）
 const res = []
 for (const it of items) {
-  res.push(it.art ? await agent(ART_PROMPT(it.art), { label: `art:${it.art}`, phase: 'Write', effort: EFFORT }) : await one(expand(it)))
+  res.push(it.art ? await agent(ART_PROMPT(it.art), { label: `art:${it.art}`, phase: 'Write', effort: EFFORT })
+    : it.batch ? await agent(BATCH(it.batch.map(expand)), { label: `batch:${it.batch.map(c => c.id).join('+')}`, phase: 'Write', effort: EFFORT })
+    : await one(expand(it)))
 }
-return items.map((it, i) => `${it.art || it.id}: ${res[i] ? String(res[i]).slice(0, 160) : 'FAILED'}`)
+return items.map((it, i) => `${it.art || it.id || it.batch.map(c => c.id).join('+')}: ${res[i] ? String(res[i]).slice(0, 160) : 'FAILED'}`)
