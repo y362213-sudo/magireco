@@ -64,3 +64,4 @@
 - 11/19 13:05（台灣）：改成一次只跑 1 個代理（queue_workflow.js 逐項串行）。舊佇列在 wings-of-magius 剛寫完時停掉；witches-and-familiars 被中斷約 3 分鐘，排在新佇列第一個、會接續暫存檔。新佇列 63 項。預估每小時約用窗口 15%，不會撞 5 小時上限；週額度約週五白天用完。已在 main、data、site-wiki 與工作分支加 CLAUDE.md，新工作階段會自動被指到 HANDOFF.md。
 - 11/19 13:10（台灣）：使用者今晚要自己用額度。暫停時段 11/19 16:20 – 11/20 02:30（台灣）。16:20 後在代理交接時停掉佇列（pause_watch.sh 背景等待 → TaskStop），02:31 的檢查重建佇列續跑。若使用者另有指示以使用者為準。
 - 11/19 13:25（台灣）：小角色合併寫：主角群完成後，一般角色改用 python3 /home/user/tools/batch_singles.py 產生佇列 items（素材 <60KB 的 2–3 位併給一位寫手，130 位 → 87 位代理），變體用 --mode variant。queue_workflow.js 支援 {"batch":[...]}。
+- 11/19 13:31（台灣）檢查：佇列在跑（1 個代理），完成 witches-and-familiars，正在 edit:c1015。估計本窗口用量約 23%，12:59 後速度約每小時 16%，16:20 停時約 70%。
