@@ -50,3 +50,12 @@
 - 續跑：角色重新跑 char_lanes.py（自動跳過完成的）；專題只傳 content/articles/ 裡還沒有 JSON 的 slug
 - 續跑提醒：send_later 約每 5 小時一次
 - send_later：trig_01WUrGKsgebXQFAAhz5axttp（11/19 05:09 UTC）、trig_01514XnGnDdiLF32yhYUNZZg（11/19 10:09 UTC）；每次檢查時再排下一次
+
+## 11/19 00:16 UTC 撞上限（12 條工作流、約 24 個代理同時跑，16 分鐘用完一個窗口）
+- 完成：角色頁 c1006 c1007 c1021 c2002（共 10/32 主角群）；專題 8 篇（start-here story-map kamihama-city why-kamihama-saves magical-girl-basics senses-and-telepathy transformation-and-mana wishes-and-contracts）
+- 使用者要求：額度恢復後**平均分配，一個窗口約用 4 小時**。所以改成**只開一條佇列工作流**（每條工作流同時最多 2 個代理）。
+- 11/19 04:35 UTC 開跑佇列：tools/queue_workflow.js（= .wf/queue_workflow.js），args {"items":[角色 compact 物件 或 {"art":"slug"}]}，67 項：先收尾 8 位快完成的主角，再角色與專題交錯。
+- **檢查時：佇列工作流還在跑就不要再開新的工作流**，只回報進度（python3 /home/user/tools/progress.py --list）。佇列因上限失敗時，等重置後用同樣方式重建佇列（只放未完成的）再開一條。
+- 11/19 04:33 UTC：刪掉兩個 send_later，改成每小時 :05 檢查的排程 trig_01GFGE2bECbqC12mr35Ucydj（額度整點重置，最多晚 5 分鐘接上）。全部做完後要刪掉這個排程。
+- 使用者偏好：說時間一律用台灣時間（UTC+8）。每週額度週五 23:00（台灣）重置。
+- 11/19 12:35（台灣）使用者截圖：週用量已用 43%（剩 57%），目前窗口 12:29 開始、17:29 重置（窗口從重置後第一次使用起算，不是整點）。工作一直不停時窗口會接在 :29 → 檢查排程改成每小時 :31（trig_01GFGE2bECbqC12mr35Ucydj）。目標速度：一個窗口每小時約用 25%。
