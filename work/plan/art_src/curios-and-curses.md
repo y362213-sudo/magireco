@@ -1,4 +1,4 @@
-# 專題素材：奇物與咒術誌（slug curios-and-curses，cat world，o 24）
+# 專題素材：奇物與詛咒誌（slug curios-and-curses，cat world，o 24）
 
 一句話：活動劇情裡的魔法道具、詛咒與一次性法則
 預估字數：8000–12000
