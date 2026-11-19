@@ -1,6 +1,6 @@
 export const meta = {
   name: 'magireco-queue',
-  description: 'Paced queue: character pages (multi/single/variant) and feature articles in one list, at most 2 agents at a time',
+  description: 'Paced queue: character pages and feature articles, ONE agent at a time (paced to avoid hitting the usage limit)',
   phases: [
     { title: 'Write', detail: 'section writers, single writers, article writers' },
     { title: 'Edit', detail: 'editor merges main-cast section parts' },
@@ -60,8 +60,7 @@ ${c.parts.map(p => `- ${p.key}${p.label ? '（' + p.label + '）' : ''}：${p.ou
 const one = async (c) => {
   if (c.mode !== 'multi') return agent(SINGLE(c), { label: `char:${c.id}`, phase: 'Write', effort: EFFORT })
   const todo = c.parts.filter(p => !p.done)
-  const res = await parallel(todo.map(p => () => agent(PART(c, p), { label: `${p.key}:${c.id}`, phase: 'Write', effort: EFFORT })))
-  if (res.some(r => !r)) return null
+  for (const p of todo) { const r = await agent(PART(c, p), { label: `${p.key}:${c.id}`, phase: 'Write', effort: EFFORT }); if (!r) return null }
   return agent(EDIT(c), { label: `edit:${c.id}`, phase: 'Edit', effort: EFFORT })
 }
 // compact args: {id,name,jp,mode,files,base?,baseName?,parts?:[[key,label],...]} -> full job
@@ -99,7 +98,9 @@ const ART_PROMPT = (slug) => `背景：「魔紀考據錄」是面向考據粉�
 最後只回一行：OK ${slug} chars=<總字數> secs=<小節數>`
 // args.items: 角色 compact 物件（char_lanes.py 的格式）或 {"art":"slug"}
 const items = args.items || []
-const res = await pipeline(items, (it) => it.art
-  ? agent(ART_PROMPT(it.art), { label: `art:${it.art}`, phase: 'Write', effort: EFFORT })
-  : one(expand(it)))
+// 一次只跑一個代理（11/19 校準：1 個代理 ≈ 每小時用掉窗口 15%）
+const res = []
+for (const it of items) {
+  res.push(it.art ? await agent(ART_PROMPT(it.art), { label: `art:${it.art}`, phase: 'Write', effort: EFFORT }) : await one(expand(it)))
+}
 return items.map((it, i) => `${it.art || it.id}: ${res[i] ? String(res[i]).slice(0, 160) : 'FAILED'}`)
