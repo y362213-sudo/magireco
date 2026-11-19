@@ -27,7 +27,8 @@ const PROMPT = (slug) => `背景：「魔紀考據錄」是面向考據粉絲、
 
 重要：
 - 不要在回覆、指令或檔案裡大段抄錄劇本原文；引文 10–40 字並掛出處標記。
-- 篇幅大，分次寫：先把各小節 Markdown 存成 ${W}/content/articles/_parts/${slug}.<小節id>.md，再用 python 組成 JSON 並 json.dump，不要一次輸出整份。
+- 篇幅大，分次寫：先把各小節 Markdown 存成 ${W}/content/articles/_parts/${slug}.<小節id>.md，**每寫完一節就存檔**，再用 python 組成 JSON 並 json.dump，不要一次輸出整份。
+- 續寫：開始前先用 ls 看 ${W}/content/articles/_parts/ 有沒有 ${slug}.*.md（之前因用量上限中斷留下的）。有的話先讀，確認內容完整就沿用，只寫缺的小節，不要從頭重來。
 - 寫完跑 python3 /home/user/tools/check_page.py ${W}/content/articles/${slug}.json --part，把問題修到沒有（日文引文裡的字不算簡體字）。
 最後只回一行：OK ${slug} chars=<總字數> secs=<小節數>`
 const slugs = args.slugs || []

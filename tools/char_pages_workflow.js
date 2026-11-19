@@ -19,7 +19,8 @@ const COMMON = `背景：「魔紀考據錄」是面向考據粉絲、公開給�
 重要：
 - 不要寫 apps 欄位（出場劇情之後由程式填）。
 - 不要在回覆、指令或檔案裡大段抄錄劇本原文；出處引文照規格 10–40 字即可。
-- 篇幅大時分次寫：先把各節 Markdown 存成 /home/user/work/content/parts/ 下的暫存 .md，再用 python 組成 JSON 並 json.dump，避免一次輸出過長。`
+- 篇幅大時分次寫：先把各節 Markdown 存成 /home/user/work/content/parts/ 下的暫存 .md（檔名用「<id>.<分段>.<小節>.md」），**每寫完一節就存檔**，再用 python 組成 JSON 並 json.dump，避免一次輸出過長。
+- 續寫：開始前先用 ls 看 /home/user/work/content/parts/ 有沒有你這份工作的暫存 .md（之前因用量上限中斷留下的）。有的話先讀，確認內容完整就沿用，只寫缺的小節，不要從頭重來。`
 const files = (c) => (c.files && c.files.length) ? c.files.join('、') : '（找不到她專屬的角色劇情檔；請用日文名 Grep character_story/ 與 costume_story/）'
 const SINGLE = (c) => `${COMMON}
 
