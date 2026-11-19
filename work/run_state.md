@@ -41,3 +41,12 @@
   trig_01M3ScSVs3yYjf7SLEsPaLYd 11/07 23:21
 - 11/06 19:20 撞上限（22:20 重置）；已完成 12 份分段。22:24 重開 6 條主角群工作流（已完成分段跳過）。check_page 加入兩岸通用字白名單。
 - 11/07 ~03:00 撞上限（03:20 重置）；已完成 38 份分段，6 位分段齊全待編輯。03:23 重開 6 條。
+
+# 第二輪撰寫（工作階段 session_0162q2rP4GzG7eJL9Ma7V6PZ，2026-11-18 起，Opus 5.5 / effort high）
+- 工作流啟動器（Workflow 工具產生的路徑）：/root/.claude/projects/-home-user-magireco/5201b1d8-ee9a-5182-a8a3-89d8d1ed977f/workflows/scripts/magireco-lane-wf_cd347fdc-547.js
+  args: {"script": "/home/user/magireco/.wf/char_pages_workflow.js" 或 ".../article_workflow.js", "args": <lane args>}
+  （workflow() 只認工作目錄內的檔案，所以腳本複製到 /home/user/magireco/.wf/，已加進 .git/info/exclude）
+- 11/19 00:00 UTC 開跑：6 條角色線（char_lanes.py 6 --mode multi，26 位）＋ 4 條專題線（world+systems 53 篇，一條 13–14 篇）
+- 續跑：角色重新跑 char_lanes.py（自動跳過完成的）；專題只傳 content/articles/ 裡還沒有 JSON 的 slug
+- 續跑提醒：send_later 約每 5 小時一次
+- send_later：trig_01WUrGKsgebXQFAAhz5axttp（11/19 05:09 UTC）、trig_01514XnGnDdiLF32yhYUNZZg（11/19 10:09 UTC）；每次檢查時再排下一次
