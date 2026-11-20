@@ -13,7 +13,7 @@ while true; do
     git -c user.name="Claude" -c user.email="noreply@anthropic.com" commit -q -m "Auto-backup: ${n} pages written, intermediate data
 
 Co-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>
-Claude-Session: https://claude.ai/code/session_0162q2rP4GzG7eJL9Ma7V6PZ"
+Claude-Session: https://claude.ai/code/session_016TELh9vfry77r18XwpXV3D"
     for i in 1 2 3 4; do git push -q origin data 2>/dev/null && break; sleep $((2**i)); done
     echo "$(date +%H:%M) pushed ${n} notes" >> /home/user/work/autobackup.log
   fi
