@@ -98,3 +98,6 @@
 - 11/20 06:47（台灣）使用者截圖 06:46：窗口 84%（08:29 重置）、週 89%。使用者要求今晚留 13% 週額度 → 已超過，立即停掉主佇列 w3rb6pbbk（停在 story1:c1011，c1011 core 已完成）與補充線 wii40eijz（between-girl-and-witch 已完成，dream-and-story-worlds 寫到一半、暫存在 _parts）。目前角色頁 25、專題 JSON 35。暫停到 11/21 02:30，排程已更新。教訓：週額度比推算消耗快（使用者自己晚上也用），每天至少要一張截圖校準週額度。
 - 11/20 08:41（台灣）**交接給另一個帳號**：使用者指示改由另一個帳號的工作階段接續。本工作階段已刪除每小時排程 trig_01GFGE2bECbqC12mr35Ucydj、停掉 autobackup，不再跑任何工作流。最後狀態：主角群角色頁 25/32（c1011 秋野楓分段寫到一半，在 content/parts/）、world 15/25、systems 19/28、potential 0/8、一般角色 0/130、變體 0/12；「dream-and-story-worlds」有 4 份小節暫存在 content/articles/_parts/。between-girl-and-witch 已完成（在主佇列尾端，重建佇列時記得只放沒有 JSON 的）。
   教訓（新帳號也適用）：週額度比用 tokens 推算的消耗快，使用者自己也會用；每天至少要一張用量截圖，按「週額度」而不只是 5 小時窗口控速；新的一週開跑前先問使用者要留多少週額度給自己。
+
+# 第三輪撰寫（另一個帳號，工作階段 session_016TELh9vfry77r18XwpXV3D，2026-11-20 起）
+- 11/20 08:54（台灣）：接手。照 RESUME 還原環境（data-wt 在 /home/user/data-wt）。開佇列 queue4（26 項：dream-and-story-worlds 先接續暫存、主角群 7 位 multi、world/systems 專題 19 篇交錯），一次 1 個代理：task wcobztxyx，run wf_b7f4fe9f-c1d，args 在 /home/user/work/queue4.json。autobackup 已開（腳本改成也同步 work/run_state.md）。每小時檢查排程 trig_018W2Rx5uxHAjFJkuZRpTiaf（每小時 :54）。這個帳號的週額度與窗口還沒校準：已請使用者給用量截圖、說要留多少週額度。
