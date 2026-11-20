@@ -106,3 +106,4 @@
 - 11/20 09:00（台灣）使用者改口：也可以按 1 個代理的速度提早用到週額度剩 39%。取消監看 ban9frkin，佇列 wcobztxyx 繼續連續跑。pace.json 改 mode=asap、budget_M=19.5（≈13% 週額度，可用 14%，留 1% 餘裕；1% 週 ≈ 150 萬 tokens 待校準）。pace.py 印 STOP 時（用量 ≥ budget−1.5M）：開 pause_watch.sh 在下一次代理交接時 TaskStop 佇列。1 個代理約每小時 2% 週額度 → 預估約 15–16 點到 39%。
 - 11/20 09:55（台灣）檢查：used 3.4M / budget 19.5M (allowed now 19.5M, 5% of period); remaining items 22。08:51 起完成 dream-and-story-worlds、c1011 秋野楓（主角群 26/32）、yukuni-folklore、other-cities（world 18/25），正在 story1:c1020。佇列繼續跑，autobackup 正常。
 - 11/20 10:55（台灣）檢查：used 6.2M / budget 19.5M (allowed now 19.5M, 9% of period); remaining items 19。這小時完成 c1020 佐鳥籠目（主角群 27/32）、mirrors、scene0（world 20/25），正在 life:c1037。佇列繼續，autobackup 正常。
+- 11/20 11:54（台灣）檢查：used 9.1M / budget 19.5M (allowed now 19.5M, 13% of period); remaining items 16。這小時完成 c1037 里見那由他（主角群 28/32）、historical-magical-girls、puella-historia（world 22/25），正在 life:c2007。佇列繼續，autobackup 正常。
