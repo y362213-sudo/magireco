@@ -104,3 +104,4 @@
 - 11/20 08:55（台灣）使用者指示：均勻分攤額度，11/21 08:00（台灣）時週額度要剩 39%。還在等用量截圖（目前週用量、週重置時間）來算速度。
 - 11/20 08:55（台灣）使用者截圖：窗口 2%（12:29 重置）、週 47%（週六 20:59 重置）。目標 11/21 08:00 剩 39% → 可用約 14% 週額度、約 23 小時、平均每小時約 0.6%。改成控速：tools/pace.py + work/pace.json（budget_M=18，即約 12% 週額度，留餘裕；換算沿用另一帳號的 1% 週 ≈ 150 萬非快取 tokens，待截圖校準）。現在的佇列 wcobztxyx 寫完 dream-and-story-worlds 就停（背景監看 ban9frkin → TaskStop）。之後每小時 :54 檢查：沒有工作流在跑且 pace.py 印 GO 才開下一項（一次一項、1 個代理）。
 - 11/20 09:00（台灣）使用者改口：也可以按 1 個代理的速度提早用到週額度剩 39%。取消監看 ban9frkin，佇列 wcobztxyx 繼續連續跑。pace.json 改 mode=asap、budget_M=19.5（≈13% 週額度，可用 14%，留 1% 餘裕；1% 週 ≈ 150 萬 tokens 待校準）。pace.py 印 STOP 時（用量 ≥ budget−1.5M）：開 pause_watch.sh 在下一次代理交接時 TaskStop 佇列。1 個代理約每小時 2% 週額度 → 預估約 15–16 點到 39%。
+- 11/20 09:55（台灣）檢查：used 3.4M / budget 19.5M (allowed now 19.5M, 5% of period); remaining items 22。08:51 起完成 dream-and-story-worlds、c1011 秋野楓（主角群 26/32）、yukuni-folklore、other-cities（world 18/25），正在 story1:c1020。佇列繼續跑，autobackup 正常。
