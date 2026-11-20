@@ -43,10 +43,10 @@
 | 網站前端與建置腳本 | ✅ 骨架完成，在 `site-wiki` 分支的 `site/` |
 | 寫作規格 | ✅ `work/STYLE.md`、`work/SPEC_*.md` |
 | 條目歸併、事實彙整 | ✅ 完成（2026-11-06）。3850 個 x: key → 3344 個非角色條目（622 個有頁），加上 174 位角色 = `content/entities.json` 3518 筆、796 頁。事實彙整 `work/facts/*.md` 3504 份 |
-| 撰寫角色頁、條目、專題、時間線 | ⏳ 角色頁進行中：**6/174 頁完成**（c1001 環彩羽、c1002 八千代、c1003 鶴乃、c1005 菲莉希亞、c1016 十七夜、c1017 御魂），另有 54 份主角群分段已寫好。條目頁、專題、時間線未開始。專題選題已完成（`work/plan/articles_plan.json`，61 篇） |
+| 撰寫角色頁、條目、專題、時間線 | ⏳ **2026-11-20 15:13（台灣）停在這裡**：主角群角色頁 **32/32 全部完成**（`content/pages/`）；專題 world **25/25**、systems **24/28**（另有 about，共 50 份 JSON 在 `content/articles/`）。未開始：systems 4 篇、一般角色 130 位、變體 12 位、potential 8 篇、條目頁、時間線、固有魔法表、最強論、首頁、辭典。詳見 **2.8** |
 | 查核、建置、發布 | ⬜ 未開始 |
 
-**下一步**：接著寫角色頁，做法見下方「撰寫階段：目前狀態與續跑方式」。
+**下一步**：見 **2.8 目前停點與續跑方式**（2.5、2.6 是較早的紀錄，做法仍適用）。
 
 ---
 
@@ -100,6 +100,29 @@
 9. **寫手存檔續寫**：腳本已要求寫手每寫完一節就存暫存檔、開始前先找暫存檔接著寫，中斷時只損失重讀素材的部分。
 9. **回報數字前先查記錄**：不要憑印象說「幾個代理、幾條工作流」（11/19 曾把 20 個說成 24 個）。進度用 `python3 tools/progress.py --list`。
 10. 跟使用者說時間一律用台灣時間（UTC+8）；用使用者當下的繁簡字體回答。
+
+## 2.8 目前停點與續跑方式（2026-11-20 16:00 台灣，最新，以這節為準）
+
+**狀態**
+- 主角群 32 位角色頁全部完成（`content/pages/`，32 份 JSON，check_page.py 都通過）。
+- 專題：world 25/25、systems 24/28。**沒寫的 systems 4 篇**：`time-magic`、`time-travel-rules`、`law-of-cycles-ultimate-devil`、`variant-forms`（都沒有暫存小節；time-magic 只開始幾秒就停）。
+- 還沒開始：一般角色 130 位（single）、變體 12 位（variant）、potential 8 篇（要等角色頁的「未現的可能」）、最強論、條目頁 622、時間線、固有魔法表、首頁、辭典、查核、建置發布（順序見 2.6 與 6.3）。
+- 沒有任何排程、工作流或背景程序在跑（11/20 16:00 全部停掉）。使用者有兩個帳號，**哪個帳號說「繼續」就由那個帳號接手**；開工前用 `list_triggers` 確認自己帳號沒有殘留的魔紀排程。
+
+**續跑步驟**
+1. 照 RESUME.md 還原環境（data 分支 worktree 放 `/home/user/data-wt`，`git checkout -B data origin/data`）。`tools/` 整個複製到 `/home/user/tools/`，`work/pace.json`、`work/run_state.md` 也複製到 `/home/user/work/`。
+2. 先問使用者這次要用到週額度剩多少（或給一張用量截圖），再決定預算。
+3. 產生佇列：剩下的 4 篇 systems 用 `{"art":"slug"}`；之後一般角色 `python3 tools/batch_singles.py`（2–3 位小角色併給一位寫手），變體 `--mode variant`。把 `{"items":[...]}` 存成 `/home/user/work/queueN.json`。
+4. 開佇列工作流：腳本 `tools/queue_workflow.js`，**一次只跑 1 個代理**。第一次把整份檔案內容當 Workflow 的 `script` 參數、`args` 帶 items；Workflow 回傳的 scriptPath 之後可重用（只在那個工作階段有效）。
+5. 自動備份：`cd /home/user && nohup bash tools/autobackup.sh > /home/user/work/autobackup.out 2>&1 &`（每 10 分鐘把 content、tools、run_state.md、pace.json、queue*.json 推到 data 分支）。把腳本裡的 Claude-Session 網址換成自己的工作階段。工作者重啟後背景程序會消失，每小時檢查時要確認。
+6. 控速：`tools/pace.py` 讀 `/home/user/work/pace.json`（`start`/`end` 為 UTC、`budget_M` 為允許的非快取 tokens 百萬數、`mode`：`asap` 連續跑到預算／否則按時間平均、`queue` 指向佇列檔），印 GO／WAIT／STOP／DONE。`tools/budget_watch.sh <journal.jsonl>` 在背景等到 STOP，再等下一個代理剛開始時結束，這時 TaskStop 佇列，寫到一半的代理不會白費。
+7. 每小時檢查排程（`create_trigger`，名稱以「魔紀考據錄」開頭）：確認 autobackup、跑 pace.py、看佇列、在 run_state.md 記一行。全部做完或使用者要停時刪掉。
+
+**用量校準（11/20，用使用者截圖校準）**
+- 週額度 1% ≈ **134 萬**非快取 tokens（08:50–15:13 代理用 18.8M，週用量 47%→61%）。5 小時窗口 1% ≈ 18.4 萬，整窗 ≈ 1840 萬 ≈ 週 13.7%。兩個帳號的數字接近。
+- 1 個代理（Opus 5.5、effort high）連續寫 ≈ 每小時 3.0M tokens ≈ **週 2.2%／窗口 16%**，一個窗口用不滿，不會撞 5 小時上限。
+- 速度參考：1 個代理一小時約完成 3 項（專題一篇約 15–20 分鐘；主角群一位 3 個代理約 50–60 分鐘）。
+- 每天至少請使用者給一張用量截圖校準；使用者自己也會用額度，週額度以截圖為準。
 
 ## 3. 倉庫結構
 
