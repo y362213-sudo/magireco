@@ -65,3 +65,36 @@
 - 11/19 13:10（台灣）：使用者今晚要自己用額度。暫停時段 11/19 16:20 – 11/20 02:30（台灣）。16:20 後在代理交接時停掉佇列（pause_watch.sh 背景等待 → TaskStop），02:31 的檢查重建佇列續跑。若使用者另有指示以使用者為準。
 - 11/19 13:25（台灣）：小角色合併寫：主角群完成後，一般角色改用 python3 /home/user/tools/batch_singles.py 產生佇列 items（素材 <60KB 的 2–3 位併給一位寫手，130 位 → 87 位代理），變體用 --mode variant。queue_workflow.js 支援 {"batch":[...]}。
 - 11/19 13:31（台灣）檢查：佇列在跑（1 個代理），完成 witches-and-familiars，正在 edit:c1015。估計本窗口用量約 23%，12:59 後速度約每小時 16%，16:20 停時約 70%。
+- 11/19 14:31（台灣）檢查：佇列在跑（1 個代理）。新完成角色頁 c1015、c1008（共 12 頁），正在 life:c1004。本窗口估計約 45%，最近一小時約 21%（比預估 15% 快，角色頁比專題耗）。16:20 停時約 80–85%，不會撞上限。
+- 11/19 14:48（台灣）使用者截圖：窗口 45%（重置 17:30）、週 49%。tokens 推算當時約 53%，所以校準改為窗口 1% ≈ 18.4 萬 tokens（整窗 ≈ 1840 萬）。週 45%→49% 對應窗口 15%→45%：一個窗口 ≈ 週 13%。更正：14:31 回報主角群 12/32 是錯的，實際當時 16/32；14:44 c1004 完成後 17/32（剩 15 位，藍家姬奈分段齊、只差編輯）。本窗口（12:29 起）完成 7 頁角色 + 5 篇專題。
+- 11/19 15:06（台灣）：暫停監看 bm15krp6i 到背景 2 小時上限被停；重開為 b0atgakuc（08:20–09:04 UTC，即 16:20–17:04 台灣）。若 17:04 前沒等到交接，16:31 的檢查或監看結束時直接停佇列 wa1u06vg6。
+- 11/19 15:18（台灣）使用者截圖 15:16：窗口 52%（17:29 重置）、週 50%。使用者指示：17:29 前用到約 99%，然後等當下代理寫完就停、保存進度。暫停時段改為 17:29 – 11/20 02:30。1 條佇列約每小時 16%，到 17:29 只到約 87%，所以加開第二條單篇工作流 wtlk7qgfg（run wf_ee354f31-1d5，只寫 curios-and-curses，取自佇列尾端，不會撞到主佇列），預估多用約 10%。停掉 16:20 監看 b0atgakuc；16:31 的檢查改開 pause_watch.sh 09:29 10:29（排程提示已更新）。
+- 11/19 15:29（台灣）：第二條 curios-and-curses 完成（11 分鐘，2.3 萬字，檢查通過）。15:16–15:29 用約 126 萬 tokens ≈ 窗口 7%，估計現在約 59%。1 條佇列每小時約 16% → 17:29 約 91%。16:31 檢查時用 usage_rate.py（1%≈18.4萬）重算：預估 17:29 低於 92% 就再開一條單篇（emotion-energy-and-entropy，約 7%），高於就不開。
+- 11/19 15:31（台灣）檢查：備份正常，佇列 1 個代理在跑，暫停計畫照 15:18 那筆。
+- 11/19 16:16（台灣）使用者截圖 16:14：窗口 72%、週 52%。校準：07:16–08:14 UTC 384 萬 tokens = 20%，所以窗口 1% ≈ 19–20 萬 tokens。單條佇列約每小時 13.5%，17:29 約 89%，所以開第二條單篇 wxt5ov7u0（run wf_0b7ce0e2-7d0，emotion-energy-and-entropy，約 6.5%），預估 17:29 約 95%。已提前開暫停監看 bh6qrekuw（pause_watch.sh 09:29 10:14），結束時 TaskStop 佇列 wa1u06vg6；16:31 的檢查不用再開監看。
+- 11/19 16:27（台灣）：emotion-energy-and-entropy 完成（1.8 萬字）。
+- 11/19 16:28（台灣）：估計窗口約 77%，單條到 17:29 約 91%，再開一條單篇 w6knj6opj（run wf_43280678-2b5，other-magic-systems，約 5%），目標約 96%。寫手每節存檔，萬一撞上限明天可接續。
+- 11/19 16:40（台灣）使用者要求：專題 curios-and-curses 標題改為「奇物與詛咒誌」（計畫檔、文章 JSON、引用它的其他文章都已改）。
+- 11/19 16:31（台灣）檢查：備份正常，暫停監看 bh6qrekuw 已在跑（16:16 開），佇列 1 條 + 單篇 other-magic-systems。
+- 11/19 16:37（台灣）：other-magic-systems 完成（1.6 萬字）。
+- 11/19 16:36（台灣）：估計約 82%，單條到 17:29 約 94%；再開最後一條單篇 wawnp0l5m（run wf_01b9455f-ccf，mirror-copies，約 3–4%），之後不再加。
+- 11/19 16:51（台灣）：mirror-copies 完成（2.1 萬字）。
+- 11/19 17:06（台灣）使用者截圖 17:05：窗口 96%（比推算的高，tokens 推算約 92%）。改成提前停：監看改為現在開始（pause_watch.sh 09:06 10:00），doppel 專題（16:57 開始，21 節已存檔、快寫完）寫完就停佇列 wa1u06vg6。
+- 11/19 17:09（台灣）：doppel 完成（17:07），下一個 core:c1033 剛開始，手動 TaskStop 佇列 wa1u06vg6（監看還沒反應就一起停掉）。本窗口（12:29–17:29）完成角色頁 11 頁（c1015 c2005 c1014 c1025 c1010 c1008 c1004 c1028 c2001 c2006 c1024）、專題 13 篇（innate-magic-rules kyubey causality-and-aptitude wings-of-magius witches-and-familiars curios-and-curses uwasa-legends emotion-energy-and-entropy other-magic-systems witchification mirror-copies kamihama-east-west doppel）。總計角色頁 21、專題 JSON 22（含 about）。暫停到 11/20 02:30。
+- 11/19 17:31（台灣）檢查：佇列 17:09 已停，沒有工作流在跑，autobackup 因工作者重啟停了，已重開。暫停中，02:31 重建佇列。
+- 11/19 18:31（台灣）暫停中檢查：autobackup 又因工作者重啟停了，已重開。
+- 11/19 19:31（台灣）暫停中檢查：autobackup 確認。
+- 11/19 20:31（台灣）暫停中檢查：autobackup 確認。
+- 11/19 21:31（台灣）暫停中檢查：autobackup 確認。
+- 11/19 22:32（台灣）暫停中檢查：autobackup 確認。
+- 11/19 23:31（台灣）暫停中檢查：autobackup 確認。
+- 11/20 00:31（台灣）暫停中檢查：autobackup 確認。
+- 11/20 01:32（台灣）暫停中檢查：autobackup 確認。
+- 11/20 02:33（台灣）：暫停結束，重建佇列 queue3（43 項：主角群 11 位 multi + world/systems 專題 32 篇，交錯排；c1033 有 core 暫存會接續）。開一條 1 個代理：task w3rb6pbbk，run wf_b81d08bf-75d，journal /root/.claude/projects/-home-user-magireco/5201b1d8-ee9a-5182-a8a3-89d8d1ed977f/subagents/workflows/wf_b81d08bf-75d/journal.jsonl。新窗口從這次開始（約 07:33 重置）。週額度剩多少未知，請使用者早上給截圖再決定要不要補單篇。
+- 11/20 03:31（台灣）檢查：第一小時完成 c1033 冰室拉比（主角群 22/32）+ 專題 magia-union、auto-purification、survival-economy（專題 JSON 25），正在 core:c1009。用量約 313 萬 tokens ≈ 窗口 16%/小時（校準後）。排程提示已更新（去掉暫停時段）。
+- 11/20 04:31（台灣）檢查：新完成 c1009 水波玲奈（主角群 23/32）、專題 adjustment、secrecy-and-society（專題 JSON 27），正在 uwasa-rules。本窗口（02:33 起）約 594 萬 tokens ≈ 30%，每小時約 15%，07:33 重置時約 75%；06:31 檢查時評估要不要補單篇。
+- 11/20 05:31（台灣）檢查：新完成 c2004 美樹沙耶香（主角群 24/32）、專題 uwasa-rules、part2-factions、uwasa-fusion-and-holy（專題 JSON 30），正在 futatsugi-promised-blood。本窗口約 902 萬 tokens ≈ 46%，07:33 約 77%。
+- 11/20 06:32（台灣）檢查：新完成 c1012 御園花凜（主角群 25/32）、專題 futatsugi-promised-blood、connect-and-magia、tokime-clan（專題 JSON 33），正在 witch-breeding-and-control。本窗口約 1214 萬 tokens ≈ 62–66%，07:33 單條約 80%。補一條單篇 wii40eijz（run wf_a5db92a9-7fe：between-girl-and-witch → dream-and-story-worlds，各約 5%），目標約 90%。**注意**：這兩篇也在主佇列 w3rb6pbbk 尾端；主佇列跑到它們之前（還有 30 多項）要在交接時停掉、用未完成項目重建，避免重寫。
+- 11/20 06:47（台灣）使用者截圖 06:46：窗口 84%（08:29 重置）、週 89%。使用者要求今晚留 13% 週額度 → 已超過，立即停掉主佇列 w3rb6pbbk（停在 story1:c1011，c1011 core 已完成）與補充線 wii40eijz（between-girl-and-witch 已完成，dream-and-story-worlds 寫到一半、暫存在 _parts）。目前角色頁 25、專題 JSON 35。暫停到 11/21 02:30，排程已更新。教訓：週額度比推算消耗快（使用者自己晚上也用），每天至少要一張截圖校準週額度。
+- 11/20 08:41（台灣）**交接給另一個帳號**：使用者指示改由另一個帳號的工作階段接續。本工作階段已刪除每小時排程 trig_01GFGE2bECbqC12mr35Ucydj、停掉 autobackup，不再跑任何工作流。最後狀態：主角群角色頁 25/32（c1011 秋野楓分段寫到一半，在 content/parts/）、world 15/25、systems 19/28、potential 0/8、一般角色 0/130、變體 0/12；「dream-and-story-worlds」有 4 份小節暫存在 content/articles/_parts/。between-girl-and-witch 已完成（在主佇列尾端，重建佇列時記得只放沒有 JSON 的）。
+  教訓（新帳號也適用）：週額度比用 tokens 推算的消耗快，使用者自己也會用；每天至少要一張用量截圖，按「週額度」而不只是 5 小時窗口控速；新的一週開跑前先問使用者要留多少週額度給自己。
