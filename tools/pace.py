@@ -17,7 +17,7 @@ used = t / 1e6
 p = lambda s: dt.datetime.fromisoformat(s.replace('Z', '')).replace(tzinfo=dt.timezone.utc)
 now = dt.datetime.now(dt.timezone.utc)
 frac = min(1, max(0, (now - p(P['start'])) / (p(P['end']) - p(P['start']))))
-allowed = P['budget_M'] * frac
+allowed = P['budget_M'] if P.get('mode') == 'asap' else P['budget_M'] * frac
 W = '/home/user/work'
 lanes = {c['id']: c for c in json.loads(subprocess.run(['python3', '/home/user/tools/char_lanes.py', '1', '--mode', 'multi'], capture_output=True, text=True).stdout or '{"chars":[]}')['chars']}
 todo = []
@@ -29,6 +29,7 @@ for it in json.load(open(P['queue']))['items']:
     elif not os.path.exists(f"{W}/content/pages/{it['id']}.json"):
         todo.append(lanes.get(it['id'], it))
 print(f"used {used:.1f}M / budget {P['budget_M']}M (allowed now {allowed:.1f}M, {frac*100:.0f}% of period); remaining items {len(todo)}")
-if not todo: print('DONE')
+if used >= P['budget_M'] - P.get('margin_M', 1.5): print('STOP')  # budget (almost) reached: stop the running queue at the next agent handoff, start nothing
+elif not todo: print('DONE')
 elif used < allowed: print('GO ' + json.dumps({'items': [todo[0]]}, ensure_ascii=False))
 else: print('WAIT')
