@@ -143,3 +143,11 @@
 - 11/21 19:18（台灣）使用者截圖 19:18：週 95%、窗口 58%。校準：88→95% ≈ 10.7M → 週 1% ≈ 150 萬。變體第一批 6 位（本體資料最小的）：c4004 c4028 c2402 c1109 c1133 c2602（w832v3be4 wjkwcqgfq wiixjoua4 wwylklj9d w6oas1uqn wc9h9y2ye），預估到約 98%，19:40 左右完成；之後看截圖再決定剩 6 位（c2003 c2301 c2503 c1104 c2105 c2601）。
 - 11/21 19:24（台灣）變體實測每位 0.23–0.38M（≈ 週 0.2%）。開剩下 6 位：c2003 c2301 c2503 c1104 c2105 c2601（wkpjb8nld wynxstiey wqbczey5t wrlckbyy8 wpgfcewnh wubjk3dse），預估週到約 98%，19:35 左右完成。
 - 11/21 19:35（台灣）變體 12 位全部完成 → **角色頁 174/174 全部寫完**（multi 32、single 130、variant 12）。19:18 起用 4.47M ≈ 週 3% → 估週約 98%。剩：potential 8 篇（角色頁已齊，可以寫了）、最強論、條目頁 622、時間線、固有魔法表、首頁、辭典、查核、建置發布。
+
+# 第四輪（原帳號，工作階段 session_0162q2rNzhvH1gMXcrY7McAe，2026-11-24 起）
+- 11/23 23:51（台灣）使用者截圖：窗口 24%（11/24 02:00 重置）、週 18%（週五 23:00 重置）。指示：繼續按順序寫，2 個代理跑到 11/24 06:00；算出會超過就用 1 個。計算：2 個代理 ≈ 窗口 32%/小時 → 02:00 前約 85–90%（可以）；02:00–06:00 新窗口 4 小時 2 個代理 ≈ 128%（會撞上限）→ 02:00 後改 1 個（≈ 64%）。週約 +17%。
+- 11/23 23:56（台灣）：環境還原。開 wlrnr9id3（run wf_194aa41f-48f）：potential 8 篇分 2 條、各 1 代理（witch-forms→fusion-forms→combos→system-collisions；doppel-evolution→magic-limits→ascension→unanswered）。素材另建 work/plan/potential_pages.md（174 頁「未現的可能」）、potential_notes.md（筆記 potential 1670 條）。autobackup 已開（Claude-Session 換成本工作階段）。
+- 準備第二條（1 個代理）：tools/queue2_workflow.js + work/queue10.json：最強論（3 位分析者各讀 power_pages_1..3.md ＋ work/agg/feats.md〔筆記 feats 2133 條〕，再 1 位綜合者 → content/articles/strongest.json），之後條目頁 135 項（entities.json 順序；彙整 ≥20KB 單獨一項，其餘每項 ≤8 條、合計 ≤45KB；已有專題深入寫的條目寫精簡版）。potential 那條跑完後開。
+- 停止方式（不中斷任何執行中的代理）：queue2 每個代理第一步檢查 /home/user/work/STOP_QUEUE，存在就只回 STOPPED，腳本在交接時結束。背景 tools/stop_at.sh 會在 11/24 05:40（台灣）建立這個檔，05:40 前開始的那項讓它寫完（約 06:00 前後結束）。工作者重啟後 stop_at.sh 會消失，要重開。下次開 queue2 前先刪掉 STOP_QUEUE。
+- 排程：01:50（台灣）檢查 trig_01G34homfZurxmd5R8YLuEw6（看 potential 是否完成、開 queue2、確認背景程序）。
+- 11/24 00:1x（台灣）使用者：這個帳號的訂閱這個月停（約 7 天後、11/30 左右結束）。剩下可用：本週（週五 11/27 23:00 重置前，截圖時剩 82%）、下週（11/27 23:00 起到訂閱結束）、一次「完整重置」卡（12/11 到期，但訂閱先結束，所以要在結束前用掉；按鈕要使用者自己按）。
