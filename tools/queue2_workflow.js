@@ -29,11 +29,12 @@ const SYNTH = `${COMMON}
 三位分析者各負責三分之一的角色，筆記在 ${W}/content/articles/_parts/strongest.analyst1.md、analyst2.md、analyst3.md，整份讀完。需要時 Grep ${W}/agg/feats.md、${W}/plan/power_pages_*.md，或讀角色頁。
 把三份合成一篇「理論上誰最強」，輸出到 ${W}/content/articles/strongest.json（slug strongest、cat power、o 1、t「理論上誰最強」；tiers、secs 照規格）。三份的層級標準可能不一致，要統一尺度；跨份比較時（例如不同份的兩位概念級角色）回原文查證。各層理由與條件決定論、常見誤解、結論要寫完整。tiers 的每位成員 md 一兩句、附出處。
 分節暫存在 ${W}/content/articles/_parts/strongest.<小節>.md。寫完跑 check_page.py --part。最後只回一行：OK strongest chars=<總字數> tiers=<層數> members=<入榜數>`
-const ENT = (es) => `${COMMON}
+const ENT = (it) => `${COMMON}
 
-任務：連續寫 ${es.length} 個設定條目頁（規格與文風只需讀一次）。先讀 ${W}/SPEC_ENTITY.md（條目頁結構、各類別的小節組合、篇幅）。
-${es.map((e, i) => `${i + 1}. ${e.name}（${e.jp}，id ${e.id}，類別 ${e.kind}）→ 輸出 ${W}/content/pages/${e.id}.json
-   事實彙整 ${W}/facts/${e.id}.md（${Math.round(e.size / 1000)}KB，整份讀完）${e.cov && e.cov.length ? `\n   已有專題深入寫過：${e.cov.join('；')}。這頁寫精簡版：概要、資訊欄、設定細節要完整，長篇的經過與分析一兩段帶過並寫「詳見專題〈…〉」，不要重寫一遍。` : ''}`).join('\n')}
+任務：連續寫 ${it.ids.length} 個設定條目頁（規格與文風只需讀一次）。先讀 ${W}/SPEC_ENTITY.md（條目頁結構、各類別的小節組合、篇幅）。
+你的條目：${it.ids.join('、')}。每個條目的名稱、日文名、類別、事實彙整大小、已深入寫過它的專題，在 ${W}/queue10.json 的 items[${it.n}].ents（用 python 取出）。
+- 輸出 ${W}/content/pages/<id>.json；事實彙整 ${W}/facts/<id>.md，整份讀完。
+- cov 不是空的條目：已有專題深入寫過。寫精簡版：概要、資訊欄、設定細節要完整，長篇的經過與分析一兩段帶過並寫「詳見專題〈…〉」，不要重寫一遍。
 開始前先看各輸出檔是否已存在：已存在且 check_page.py 通過的就跳過。暫存 .md 放 ${W}/content/parts/<id>.<小節>.md。
 寫完每頁跑 python3 /home/user/tools/check_page.py <頁面> 修到沒有問題。最後每頁一行：OK <id> chars=<總字數> secs=<小節數> rel=<關係數>`
 const items = args.items || []
@@ -47,8 +48,8 @@ for (const it of items) {
     }
     res.push(ok ? await agent(SYNTH, { label: 'power:synth', phase: 'Power', effort: EFFORT }) : 'STOPPED')
   } else {
-    res.push(await agent(ENT(it.ents), { label: `ent:${it.ents.map(e => e.id).join('+')}`.slice(0, 80), phase: 'Entities', effort: EFFORT }))
+    res.push(await agent(ENT(it), { label: `ent${it.n}:${it.ids.join('+')}`.slice(0, 80), phase: 'Entities', effort: EFFORT }))
   }
   if (String(res[res.length - 1] || '').startsWith('STOPPED')) { log('STOP_QUEUE found: queue stopped at a handoff'); break }
 }
-return items.slice(0, res.length).map((it, i) => `${it.power ? 'strongest' : it.ents.map(e => e.id).join('+')}: ${res[i] ? String(res[i]).slice(0, 200) : 'FAILED'}`)
+return items.slice(0, res.length).map((it, i) => `${it.power ? 'strongest' : it.ids.join('+')}: ${res[i] ? String(res[i]).slice(0, 200) : 'FAILED'}`)
