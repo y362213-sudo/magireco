@@ -58,6 +58,9 @@ def main():
             if ref not in ALIAS and ref.replace(' ', '').replace('　', '') not in ALIAS: unres.append(ref)
         for m in re.finditer(r'\{\{src:([^}|]*)', t):
             sc = re.findall(r'(?<!\d)(\d{6})(?!\d)', m.group(1))
+            if m.group(1).strip().startswith('設定資料集'):
+                if not re.match(r'設定資料集 [1-4]巻 p\d{3}', m.group(1).strip()): nosrc.append(m.group(1)[:50])
+                continue
             if not any(s in S2S for s in sc): nosrc.append(m.group(1)[:50])
         plain = strip_jp(t)
         conv = S2T.convert(plain)
