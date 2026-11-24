@@ -1,0 +1,14 @@
+- **代號由來**：瀧奈的命名，L 是來自瀧奈她們世界的保護對象，M 是三日月莊那一側的魔法少女 {{src:5201 Agent Magica～魔法紀錄×Lycoris Recoil～ 520120-1}}。
+- **本名**：沒有交代。結局後的女性在台詞標記裡也只寫作「？？？」。
+- **出身**：孤兒，被那個人撿回撫養 {{src:5201 Agent Magica～魔法紀錄×Lycoris Recoil～ 520120-6}}。
+- **在 DA 紀錄中的身分**：被恐怖分子長期監禁的保護對象 {{src:5201 Agent Magica～魔法紀錄×Lycoris Recoil～ 520110-4}}。
+- **締約時間**：來到神濱以後。三日月莊的眾人原本以為她是在原本的世界締約的 {{src:5201 Agent Magica～魔法紀錄×Lycoris Recoil～ 520110-9}}。
+- **願望**：具體字句不明，只自稱「為了復仇」{{src:5201 Agent Magica～魔法紀錄×Lycoris Recoil～ 520120-8}}。
+- **固有能力**：連接異空間；必須經由異空間才能移動 {{src:5201 Agent Magica～魔法紀錄×Lycoris Recoil～ 520120-4}}。
+- **組合技**：和少女M的「移動對象」合用，可讓異世界之間互換場所 {{src:5201 Agent Magica～魔法紀錄×Lycoris Recoil～ 520120-4}}。
+- **王牌**：預先保留的魔女結界，可召出魔女，但耗魔力極大 {{src:5201 Agent Magica～魔法紀錄×Lycoris Recoil～ 520120-8}}。
+- **目標**：實現那個人「沒有惡的、平坦的世界」，她承認自己追求的是破壞之後的世界 {{src:5201 Agent Magica～魔法紀錄×Lycoris Recoil～ 520120-9}}。
+- **戰績**：和少女M聯手困住並擊退美冬等人，差點殺死千束，讓整座神濱做好轉移到異世界的準備 {{src:5201 Agent Magica～魔法紀錄×Lycoris Recoil～ 520120-6}}。
+- **魔女化未遂**：魔力耗盡時宣言要魔女化，靈魂寶石的混濁在被說服後停止 {{src:5201 Agent Magica～魔法紀錄×Lycoris Recoil～ 520120-9}}。
+- **最後的台詞**：「請多指教了，我的……後輩」{{src:5201 Agent Magica～魔法紀錄×Lycoris Recoil～ 520120-9}}。
+- **結局後**：一名看了傳單的女性造訪喫茶莉可莉可，暗示是她 {{src:5201 Agent Magica～魔法紀錄×Lycoris Recoil～ 520120-10}}。
