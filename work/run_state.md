@@ -189,3 +189,4 @@
 - 11/24 23:07 台灣：背景程式正常、無 STOP_QUEUE；條目頁 e=608/622（+28，魔女條目）；budget 66.36M/88M；window 2.85M/17M（14:00..19:00 UTC）；02:59 window_guard 已排。
 - 11/24 23:2x 台灣：queue2（won91k2hu）完成，條目頁 622/622（43 頁 check_page 只有日文新字體誤報）。queue2 全程 104 代理、22.0M。開時間線工作流 whvdu7iuf（run wf_ee2f0ae6-15e，腳本 /home/user/magireco/.claude/timeline_workflow.js＝tools/timeline_workflow.js），11 份。
 - 11/25 00:07 台灣：背景程式正常、無 STOP_QUEUE；條目頁 622/622；時間線 3/11（history 296 條、other_world 137、scene0 185，tl_check 都過）；budget 68.93M/88M；window 5.37M/17M（14:00..19:00 UTC）；02:59 window_guard 已排。
+- 11/25 01:07 台灣：背景程式正常、無 STOP_QUEUE；時間線 6/11（pre_story_a 384、pre_story_b 241、part1 348，tl_check 都過），part2_a 進行中；budget 70.99M/88M；window 7.69M/17M（14:00..19:00 UTC）。
