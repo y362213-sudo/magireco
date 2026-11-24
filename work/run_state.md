@@ -190,3 +190,5 @@
 - 11/24 23:2x 台灣：queue2（won91k2hu）完成，條目頁 622/622（43 頁 check_page 只有日文新字體誤報）。queue2 全程 104 代理、22.0M。開時間線工作流 whvdu7iuf（run wf_ee2f0ae6-15e，腳本 /home/user/magireco/.claude/timeline_workflow.js＝tools/timeline_workflow.js），11 份。
 - 11/25 00:07 台灣：背景程式正常、無 STOP_QUEUE；條目頁 622/622；時間線 3/11（history 296 條、other_world 137、scene0 185，tl_check 都過）；budget 68.93M/88M；window 5.37M/17M（14:00..19:00 UTC）；02:59 window_guard 已排。
 - 11/25 01:07 台灣：背景程式正常、無 STOP_QUEUE；時間線 6/11（pre_story_a 384、pre_story_b 241、part1 348，tl_check 都過），part2_a 進行中；budget 70.99M/88M；window 7.69M/17M（14:00..19:00 UTC）。
+- 11/25 03:07 台灣：01:10 左右撞到 5 小時窗口真上限（resets 19:00 UTC），時間線工作流 whvdu7iuf 完成 6/11 後其餘 5 份 FAILED（part2_a 已有 6 份暫存）。代理在 14:00–17:11 窗口只用 7.94M 非快取（cost 加權 49.6M），遠低於 22:59 窗口 63% 時的 12.1M → 有其他用量（推測使用者在別處用同帳號），週額度估計不可靠。容器 19:06 UTC 重啟，已重開 autobackup、budget_stop(88)、window_guard(19:00..00:00,17)。未重開時間線，推播請使用者給用量截圖再決定。
+- 11/25 04:07 台灣：暫停中（等使用者截圖）；背景程式正常；時間線 6/11；11-24T19:08 used 71.23M / 88M；11-24T19:08 window used 0.00M / 17M (window 2026-11-24T19:00..2026-11-25T00:00)
