@@ -183,3 +183,5 @@
 - 11/24 18:06 台灣：背景程式正常、無 STOP_QUEUE；條目頁 e=474/622（+24）；budget 54.17M/88M；window 2.55M/17M（09:00..14:00 UTC）；21:59 window_guard 已排。
 - 11/24 19:07 台灣：背景程式正常、無 STOP_QUEUE；條目頁 e=488/622（+14，地點類大條目）；budget 56.45M/88M；window 4.81M/17M（09:00..14:00 UTC）；21:59 window_guard 已排。
 - 11/24 20:07 台灣：背景程式正常、無 STOP_QUEUE；條目頁 e=519/622（+31）；budget 58.59M/88M；window 6.98M/17M（09:00..14:00 UTC）；21:59 window_guard 已排。
+- 11/24 21:09 台灣：背景程式正常、無 STOP_QUEUE；條目頁 e=554/622（+35）；budget 60.76M/88M；window 9.11M/17M（09:00..14:00 UTC）；21:59 window_guard 已排。
+- 11/24 21:3x 台灣：準備時間線（HANDOFF 6.3）：tools/tl_prep.py 把 timeline_raw 切成 11 份 work/plan/timeline/<份>.jsonl（+units.json）：history、other_world、scene0、part1、pre_story_a/b、part2_a/b、event_a/b、unknown；寫手輸出 content/timeline/<份>.json（每事件多 k 排序鍵），後半份讀前半份併重複；unknown 份歸時代並寫總導言 intro.json。工作流腳本 tools/timeline_workflow.js（1 代理、STOP_QUEUE 閘），檢查工具 tools/tl_check.py。queue2 完成後接著開，args {items:[history,other_world,scene0,pre_story_a,pre_story_b,part1,part2_a,part2_b,event_a,event_b,unknown]}。
