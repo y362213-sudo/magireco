@@ -131,6 +131,29 @@
   5. **不准自己停下執行中的代理或工作流，要先問使用者並得到同意**（使用者 11/21 規定）。容器裡用 .claude/settings.local.json 把 TaskStop 設成 ask。
   4. 回報時不要說「浪費很少、暫存檔會接著用」這種沒查過的話；先查 parts/ 和用量紀錄。
 
+## 2.9 目前停點（2026-11-25 20:00 台灣，最新，以這節為準；2.8 以前是歷史紀錄）
+
+**狀態：HANDOFF 6.3 的撰寫全部完成，6.4 查核完成第一輪，6.5 已發布預覽。**
+- 角色頁 174、條目頁 622、專題 63（含最強論、potential 8 篇）、時間線 3156 條（8 個時代）、固有魔法表 174 列 12 類、辭典（條目自動收錄＋術語 131 條）、首頁（導讀、閱讀順序 12、冷知識 70）。
+- 設定資料集（マギアアーカイブ 1–4 巻，`doppel-ref` 分支，vol1–4/pNNN.jpg）的魔女化身資料已補進 138 個角色頁（資訊欄「魔女化身」＋戰鬥小節「設定資料集中的魔女化身」）。出處標記格式 `{{src:設定資料集 N巻 pNNN|引文}}`，check_page.py 已支援。轉錄資料在 `work/plan/doppel_ref/`。沒資料的 36 頁是 Q 版、Scene0、聯動、後期角色等，設定集本來沒收。第 4 巻 p176–228 魔女圖鑑尚未轉錄（使用者沒下令）。
+- 查核第一輪：86 頁（最強論、world/systems 專題 53、篇幅最大的主角群角色頁 32）。每頁 15–30 條回原文查證並直接修正，紀錄在 `work/verify/<id>.md`。合計 2379 條，約 25% 有問題（有誤、過度推論、出處不符），已全部修正。**沒查到的頁面（其他 142 個角色頁、622 條目頁、potential 8 篇、時間線）錯誤率應該差不多，建議再跑一輪**，腳本 `tools/verify_workflow.js`（args `{items:[{kind:"page"|"art", id}]}`）。
+- 網站：`site-wiki` 分支 `site/content/` 已放入全部內容（11/25 提交）。建置 `cd site && MJK_CONTENT=<content> MJK_DIST=<dist> python3 build.py`，0 個未解析連結，dist 約 87MB（hant、hans 各 42MB）。本機測試要開 `dist/standalone.html`（`index.html` 是給 Artifact 包的片段）。
+- 預覽（私人）：https://claude.ai/artifact/3NQhSg5MmCgvffjmtCYhAY 。超過單次 64MB 上限，要分兩次 publish 同一個 file_path：第一次帶 `data/hant/*`，第二次帶 `data/hans/*`。從別的工作階段更新要傳 `url` 並先 read。分享設定由使用者在 Share 選單操作。
+
+**本輪的工具（都在 tools/）**：`tl_prep.py`（切時間線素材）、`timeline_workflow.js`、`tl_check.py`、`tl_merge.py`（合成 content/timeline.json）、`final_workflow.js`（magic、glossary、home）、`verify_workflow.js`、`budget_stop.sh <from UTC> <M>`、`window_guard.sh <S> <E> <M>`（到上限寫 STOP_QUEUE，工作流在項目之間停下）、`usage_rate.py`。工作流腳本要放在 repo 工作目錄裡（例如 `.claude/`，並加進 .git/info/exclude）Workflow 才讀得到。
+
+**用量教訓（11/24–25）**
+- 使用者會在本地用同一個帳號，代理用量推算的窗口與週額度會偏低。11/24 晚上代理只用了 7.9M 非快取就撞到 5 小時上限。**撞上限或數字對不上時，先請使用者截圖，不要自己重開。**
+- 校準：週 1% ≈ 1.46M 非快取 tokens；窗口 1% ≈ 19 萬（只算代理）。1 個代理（Opus 5.5、effort high）每小時約 2.3–3.3M。
+- 容器在沒有代理跑時大約每小時被回收，背景程式會消失；有代理在跑時要每小時確認並重開。
+- 訂閱約 11/30 結束；週額度在週五 22:59（台灣）重置；使用者還有一張「完整重置」，額度用完時由使用者按。
+
+**下一步（照順序，使用者沒另外指示時）**
+1. 第二輪查核：其他角色頁（篇幅由大到小）、條目頁（組織、地點、事件等大條目優先）、potential、時間線抽查。
+2. 每次查核後重建、重發預覽，提交 `site-wiki`。
+3. 使用者要公開時，提醒他從 Share 選單設定。
+4. 使用者提過本地有半成品「魔紀回憶站」（百合向，GPT 時代文字風格不一），百科完成後可能要結合：建議兩站分開、共用百科的關係與出處資料、先定文風再試寫。等使用者上傳到新分支再評估。
+
 ## 3. 倉庫結構
 
 | 分支 | 內容 |
