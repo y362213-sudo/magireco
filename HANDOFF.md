@@ -140,7 +140,7 @@
 - 網站：`site-wiki` 分支 `site/content/` 已放入全部內容（11/25 提交）。建置 `cd site && MJK_CONTENT=<content> MJK_DIST=<dist> python3 build.py`，0 個未解析連結，dist 約 87MB（hant、hans 各 42MB）。本機測試要開 `dist/standalone.html`（`index.html` 是給 Artifact 包的片段）。
 - 預覽（私人）：https://claude.ai/artifact/3NQhSg5MmCgvffjmtCYhAY 。超過單次 64MB 上限，要分兩次 publish 同一個 file_path：第一次帶 `data/hant/*`，第二次帶 `data/hans/*`。從別的工作階段更新要傳 `url` 並先 read。分享設定由使用者在 Share 選單操作。
 
-**使用者決定（11/25 22:xx）**：角色頁內容詳細、讀來有趣，但有些用詞描述尷尬。使用者之後會抽空把每個大類各看 1–2 頁、指出全部問題，再照那個標準修改全站文字。**在使用者提出之前，不要改寫百科的文風或格式**（含資訊欄格式統一，這要等使用者的標準）。已知問題：固有魔法表與資訊欄格式不一（有的願望附日文原句有的沒有、中文描述夾日文詞），全站 6424 個資訊欄中有 1299 個正文夾日文。
+**使用者決定（11/25 22:xx）**：角色頁內容詳細、讀來有趣，但有些用詞描述尷尬。使用者之後會抽空把每個大類各看 1–2 頁、指出全部問題，再照那個標準修改全站文字。**在使用者提出之前，不要改寫百科的文風或格式**（含資訊欄格式統一，這要等使用者的標準）。11/25 23:xx 使用者指示先做資訊欄格式統一，已完成：規則 work/FORMAT_SPEC.md，工具 tools/fmt_prep.py、fmt_workflow.js、fmt_check.py、fmt_apply.py；392 個欄位送審、259 個改寫（168 頁＋固有魔法表），網站已重發。正文小節的用詞文風仍等使用者的標準。
 
 **本輪的工具（都在 tools/）**：`tl_prep.py`（切時間線素材）、`timeline_workflow.js`、`tl_check.py`、`tl_merge.py`（合成 content/timeline.json）、`final_workflow.js`（magic、glossary、home）、`verify_workflow.js`、`budget_stop.sh <from UTC> <M>`、`window_guard.sh <S> <E> <M>`（到上限寫 STOP_QUEUE，工作流在項目之間停下）、`usage_rate.py`。工作流腳本要放在 repo 工作目錄裡（例如 `.claude/`，並加進 .git/info/exclude）Workflow 才讀得到。
 
