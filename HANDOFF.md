@@ -142,6 +142,14 @@
 
 **使用者決定（11/25 22:xx）**：角色頁內容詳細、讀來有趣，但有些用詞描述尷尬。使用者之後會抽空把每個大類各看 1–2 頁、指出全部問題，再照那個標準修改全站文字。**在使用者提出之前，不要改寫百科的文風或格式**（含資訊欄格式統一，這要等使用者的標準）。11/25 23:xx 使用者指示先做資訊欄格式統一，已完成：規則 work/FORMAT_SPEC.md，工具 tools/fmt_prep.py、fmt_workflow.js、fmt_check.py、fmt_apply.py；392 個欄位送審、259 個改寫（168 頁＋固有魔法表），網站已重發。正文小節的用詞文風仍等使用者的標準。
 
+**改文風時保護事實的做法（使用者 11/26 確認要有；第二輪查核完成後才開始改文風）**
+1. 基準：第二輪查核全部完成、重建發布後，在 data 分支打 tag `style-baseline`（之後所有比對都對這個版本）。
+2. 改文風的規則：只改寫法不改意思；不刪出處標記、連結、人名、數字；盡量局部修改使用者指出的問題類型，不整篇重寫。`work/verify/<id>.md` 的查核紀錄（含判定「正確」與修改過的）一起交給改文風的代理，標明這些敘述已查證，只能換說法。
+3. 程式比對：`python3 tools/style_guard.py <基準 content> <新 content>`，標出遺失的場景出處、連結、數字。
+4. 意思比對：所有被改動的句子把舊句與新句並排，交給另一位代理判斷意思是否相同；不同的退回保留舊句。
+5. 查核過的條目再回查一次（紀錄裡有場景編號，成本約第一次的十分之一）。
+6. 每一版都在 git 歷史裡（data 分支每 10 分鐘自動備份），出錯可以拿舊版比對還原。
+
 **本輪的工具（都在 tools/）**：`tl_prep.py`（切時間線素材）、`timeline_workflow.js`、`tl_check.py`、`tl_merge.py`（合成 content/timeline.json）、`final_workflow.js`（magic、glossary、home）、`verify_workflow.js`、`budget_stop.sh <from UTC> <M>`、`window_guard.sh <S> <E> <M>`（到上限寫 STOP_QUEUE，工作流在項目之間停下）、`usage_rate.py`。工作流腳本要放在 repo 工作目錄裡（例如 `.claude/`，並加進 .git/info/exclude）Workflow 才讀得到。
 
 **用量教訓（11/24–25）**
