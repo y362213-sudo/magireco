@@ -204,3 +204,4 @@
 - 11/25 12:06 台灣：收尾工作流進行中（magic.json 已產出，接著 glossary）；11-25T04:03 used 3.18M / 26M；11-25T04:03 window used 3.18M / 17M (window 2026-11-24T23:59..2026-11-25T04:59)
 - 11/25 12:3x 台灣：收尾工作流 wa312da87 完成（magic 174 列 12 類；glossary 2433→留 131 條，drop 2215、merge 41、fix 126，已套用成 content/glossary.json；home intro 1339 字、path 12、facts 70），共 0.66M。開查核工作流 wt208758n（run wf_6ef55cf0-1a4，tools/verify_workflow.js）：86 頁（strongest、world/systems 專題 52、主角群篇幅最大 32 位角色頁），每頁挑 15–25 條回原文查證並直接修正，紀錄 work/verify/<id>.md。
 - 11/25 12:5x 台灣：預覽版發布到 https://claude.ai/artifact/3NQhSg5MmCgvffjmtCYhAY（私人；v1 hant 資料、v2 hans 資料，分兩次 publish；檔案在 scratchpad/dist，之後重建要用同一個 file_path 重發）。截圖桌面＋手機無錯誤（本機測試要用 standalone.html，index.html 是給 Artifact 包的片段）。查核跑完後重建、重發同一網址。
+- 11/25 13:07 台灣：查核 5/86；11-25T05:04 used 5.57M / 26M；11-25T05:03 window used 0.13M / 17M (window 2026-11-25T04:59..2026-11-25T09:59)；已排 17:58 啟動 window_guard（09:59..14:59 UTC）
