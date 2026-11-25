@@ -206,3 +206,4 @@
 - 11/25 12:5x 台灣：預覽版發布到 https://claude.ai/artifact/3NQhSg5MmCgvffjmtCYhAY（私人；v1 hant 資料、v2 hans 資料，分兩次 publish；檔案在 scratchpad/dist，之後重建要用同一個 file_path 重發）。截圖桌面＋手機無錯誤（本機測試要用 standalone.html，index.html 是給 Artifact 包的片段）。查核跑完後重建、重發同一網址。
 - 11/25 13:07 台灣：查核 5/86；11-25T05:04 used 5.57M / 26M；11-25T05:03 window used 0.13M / 17M (window 2026-11-25T04:59..2026-11-25T09:59)；已排 17:58 啟動 window_guard（09:59..14:59 UTC）
 - 11/25 14:06 台灣：查核 16/86；11-25T06:04 used 8.20M / 26M；11-25T06:03 window used 2.76M / 17M (window 2026-11-25T04:59..2026-11-25T09:59)
+- 11/25 15:07 台灣：查核 27/86；11-25T07:04 used 10.97M / 26M；11-25T07:03 window used 5.51M / 17M (window 2026-11-25T04:59..2026-11-25T09:59)
