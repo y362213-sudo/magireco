@@ -21,6 +21,7 @@ const V = (it) => {
 5. 改完跑 ${lint}，修到沒有問題（日文引文裡的字不算簡體字）。
 6. 寫查核紀錄 ${W}/verify/${rid}.md：每條一行「判定｜敘述摘要｜依據（單元 場景）｜修改內容」。
 不要在回覆、指令或檔案裡大段抄錄劇本原文，引文 10–40 字。
+Bash 一律前景執行：不要用 run_in_background，不要用 TaskStop（它需要使用者批准，會讓整條佇列卡住）；Grep 太慢就縮小路徑或加 head_limit。
 最後只回一行：OK ${it.id} checked=<條數> fixed=<修改條數>`
 }
 const items = args.items || []
