@@ -239,3 +239,5 @@
 - 11/26 15:07 台灣：第二輪查核 161/311；11-26T07:03 used 41.60M / 90M；11-26T07:07 window used 10.89M / 17M (window 2026-11-26T02:59..2026-11-26T07:59)
 - 11/26 16:07 台灣：第二輪查核 161/311；11-26T08:04 used 41.60M / 90M；11-26T08:04 window used 0.00M / 17M (window 2026-11-26T07:59..2026-11-26T12:59)
 - 11/26 16:07 台灣：發現 05:07 判斷錯誤——舊工作流 wgmz0fw7p(wf_cc91bb1e) 其實沒斷，與 w4gpjnh1c(wf_450f2747) 並行跑到現在。w4gpjnh1c 從 04:50 UTC 卡在 verify:e-grief-seed 的 TaskStop；舊的從 06:57 UTC 卡在 verify:e-al-chan 的 TaskStop。重複查核頁：c1109 c1701 c2103 e-kamihama e-hatenashi-mirrors（JSON 都有效）。161/311。等使用者決定。
+- 11/26 17:1x 台灣：使用者同意後停掉 wgmz0fw7p 與 w4gpjnh1c，以剩下 150 項重開 wt9f01hgg（run wf_328d4dc1-ae2，新指示禁 TaskStop）。截圖 17:13：週 36%（代理 41.6M → 1%≈1.16M），窗口 1%（20:59 重設＝07:59..12:59 UTC，與 guard 對齊）。教訓：TaskGet 查不到工作流，不能用來判斷工作流是否還在；要看 subagents/workflows/<run>/ 檔案時間。
+- 11/26 17:2x 台灣：使用者說額度用不完，同意兩條並行。第一條 wt9f01hgg（wf_328d4dc1-ae2）由前往後跑全部 150 項；第二條 wu0q6h1fx（wf_26682e00-0d9）由後往前跑 86 項（時間線→專題→條目到 e-ashitaya）。已完成的會被另一條跳過。
