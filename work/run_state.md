@@ -247,3 +247,4 @@
 - 21:08 台灣：第二輪 243/311；兩條都在跑（一條 e-folklore，二條 e-witch-symbol）；週 57.53M/90M，新窗口 0.35M/17M（12:59–17:59 UTC）
 - 22:08 台灣：第二輪 273/311；兩條都在跑（一條 e-nikaido-haruto，二條 e-takarazaki）；週 62.94M/90M，窗口 5.76M/17M（12:59–17:59 UTC）
 - 23:07 台灣：第二輪 308/311（剩 e-mizuna-masatsuna、e-nicolas-flamel、e-shizuki-hitomi，兩條都在跑）；週 68.91M/90M，窗口 11.73M/17M（12:59–17:59 UTC）
+- 23:2x 台灣：第二輪查核 311/311 完成（第二條 wf_26682e00-0d9 結束，第一條只剩跳過已完成項）。tl_merge 3156 條；重建網站 pages=796；預覽重發 v7 hant、v8 hans；site-wiki 提交 18e1fbd；data 打 tag style-baseline。
