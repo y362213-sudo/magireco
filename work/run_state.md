@@ -249,3 +249,4 @@
 - 23:07 台灣：第二輪 308/311（剩 e-mizuna-masatsuna、e-nicolas-flamel、e-shizuki-hitomi，兩條都在跑）；週 68.91M/90M，窗口 11.73M/17M（12:59–17:59 UTC）
 - 23:2x 台灣：第二輪查核 311/311 完成（第二條 wf_26682e00-0d9 結束，第一條只剩跳過已完成項）。tl_merge 3156 條；重建網站 pages=796；預覽重發 v7 hant、v8 hans；site-wiki 提交 18e1fbd；data 打 tag style-baseline。
 - style-baseline tag 推送被拒（403），基準改記 commit 47e4a7b（HANDOFF 2.9 已註明）
+- 23:2x 台灣：第一條 wf_328d4dc1-ae2 也結束（後段全為 skipped）。目前沒有工作流在跑；每小時檢查排程已停用。等使用者決定是否查 470 個小條目頁。
