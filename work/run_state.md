@@ -245,3 +245,4 @@
 - 19:07 台灣：第二輪 190/311；兩條都在跑（一條 e-mitakihara，二條 potential-unanswered）；週 48.89M/90M，窗口 7.29M/17M（至 20:59）
 - 20:07 台灣：第二輪 214/311；兩條都在跑（一條 e-hotel-feint-hope，二條 e-ryugasaki）；週 52.82M/90M，窗口 11.18M/17M（至 20:59）
 - 21:08 台灣：第二輪 243/311；兩條都在跑（一條 e-folklore，二條 e-witch-symbol）；週 57.53M/90M，新窗口 0.35M/17M（12:59–17:59 UTC）
+- 22:08 台灣：第二輪 273/311；兩條都在跑（一條 e-nikaido-haruto，二條 e-takarazaki）；週 62.94M/90M，窗口 5.76M/17M（12:59–17:59 UTC）
