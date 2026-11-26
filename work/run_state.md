@@ -250,3 +250,5 @@
 - 23:2x 台灣：第二輪查核 311/311 完成（第二條 wf_26682e00-0d9 結束，第一條只剩跳過已完成項）。tl_merge 3156 條；重建網站 pages=796；預覽重發 v7 hant、v8 hans；site-wiki 提交 18e1fbd；data 打 tag style-baseline。
 - style-baseline tag 推送被拒（403），基準改記 commit 47e4a7b（HANDOFF 2.9 已註明）
 - 23:2x 台灣：第一條 wf_328d4dc1-ae2 也結束（後段全為 skipped）。目前沒有工作流在跑；每小時檢查排程已停用。等使用者決定是否查 470 個小條目頁。
+- 11/27 07:5x 台灣：容器曾被回收（背景程式消失），已重開。使用者截圖 07:43：週 56%（23:00 重置）、窗口 0%（12:40 重設）。校準：70.7M＝56% → 1%≈1.26M。budget_stop 改 120M；window_guard 改 23:40/04:40/09:40/14:40 UTC 窗口，17M。小條目頁查核（verify_small_workflow.js，6 頁一代理，每頁 8–12 條）：第一條 wf_f935f2cc-a4c（wgqq3ibls，79 組大→小），第二條 wf_06d45a50-2b2（wfn2sd6a4，40 組小→大）。每小時檢查排程已重新啟用。
+- 11/27 08:0x 台灣：使用者要求 5 小時窗口用滿 → window_guard 上限改 18.5M（≈95%）。準備時間線第三輪（verify_tl3_workflow.js，queue_tl3.json laneA 34 段、laneB 24 段，每段 60 條挑 20–25 條沒查過的），小條目頁查完後接著開。使用者 11:00 台灣會自己看用量。
