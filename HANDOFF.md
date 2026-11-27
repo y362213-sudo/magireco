@@ -156,7 +156,7 @@
 - 角色頁補查（只查第一次沒抽到的小節，`tools/workflows/verify_char3_workflow.js`，紀錄 `work/verify/<cid>-r3.md`）：**174/174 頁全部完成**（11/28 01:1x），4622 條，正確 79%、過度推論 10%、有誤 7%、出處不符 4%，已全部修正。
 - 時間線第三輪（`verify_tl3_workflow.js`、`work/queue_tl3.json`）與時間線閱讀改版（預設只顯示主線、依章收合、一句話標題、重點標記）：**使用者 11/27 指示暫時擱置**。
 - 全站累計查證約 2.28 萬條；全站約 6.7 萬句有出處標記，約三成查過。
-- 改文風基準更新為 data commit `BASELINE`（site-wiki 940d77f，預覽 v11/v12）。
+- 改文風基準更新為 data commit `fb3b0b7`（site-wiki 940d77f，預覽 v11/v12）。
 - 用量校準（11/27 截圖）：週 1%≈1.27M 代理非快取 tokens；5 小時窗口 100%≈17.4M。容器約每小時被回收，背景程式要重開。窗口的真實起點會漂移（11/27 是 23:40、04:39、09:40、14:40 UTC）。
 
 **本輪的工具（都在 tools/）**：`tl_prep.py`（切時間線素材）、`timeline_workflow.js`、`tl_check.py`、`tl_merge.py`（合成 content/timeline.json）、`final_workflow.js`（magic、glossary、home）、`verify_workflow.js`、`budget_stop.sh <from UTC> <M>`、`window_guard.sh <S> <E> <M>`（到上限寫 STOP_QUEUE，工作流在項目之間停下）、`usage_rate.py`。工作流腳本要放在 repo 工作目錄裡（例如 `.claude/`，並加進 .git/info/exclude）Workflow 才讀得到。
